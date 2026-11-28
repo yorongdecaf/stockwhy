@@ -2,6 +2,33 @@
  "date": "2026-11-29",
  "items": [
   {
+   "title": "부산시, 건축물 관리제도 이행 우수기관 2년 연속 선정",
+   "link": "https://www.yna.co.kr/view/AKR20261129007500051",
+   "published": "2026-11-29T07:14+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "1년새 4배로 불어난 메모리 시장…올해 1조 달러 육박할 듯",
+   "link": "https://www.yna.co.kr/view/AKR20261127140200003",
+   "published": "2026-11-29T07:07+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[특파원시선] '날씨세'와 이상기후 사이",
+   "link": "https://www.yna.co.kr/view/AKR20261128039800075",
+   "published": "2026-11-29T07:07+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "[뉴욕증시-주간전망] 고용보고서와 젠슨 황의 입…반등 시험대",
    "link": "https://www.yna.co.kr/view/AKR20261129007400009",
    "published": "2026-11-29T07:00+09:00",
@@ -2126,19 +2153,19 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-11-29T07:13+09:00",
+ "updated_at": "2026-11-29T07:39+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 40,
-   "yna_market": 29,
-   "yna_world": 35,
-   "hk_finance": 40,
-   "hk_economy": 40,
-   "mk_stock": 40,
-   "cnbc_economy": 6,
-   "cnbc_finance": 6,
+   "yna_economy": 2,
+   "yna_market": 0,
+   "yna_world": 1,
+   "hk_finance": 0,
+   "hk_economy": 0,
+   "mk_stock": 0,
+   "cnbc_economy": 0,
+   "cnbc_finance": 0,
    "bok": 0
   },
   "errors": {
