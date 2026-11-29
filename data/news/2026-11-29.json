@@ -2,6 +2,105 @@
  "date": "2026-11-29",
  "items": [
   {
+   "title": "[단독] 韓 주총 분석해보니…블랙록 ‘기업편’ JP모건 ‘거수기’",
+   "link": "https://www.mk.co.kr/news/stock/12220892",
+   "published": "2026-11-29T22:27+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[단독] 국민연금, 주주제안 찬성률 가장 높았다",
+   "link": "https://www.mk.co.kr/news/stock/12220890",
+   "published": "2026-11-29T22:23+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "12월 미국 FOMC, 금리 인상만 보면 놓친다ㅣ월가는 이렇게 읽는다(4화) [매플 인뎁스]",
+   "link": "https://www.mk.co.kr/news/stock/12220886",
+   "published": "2026-11-29T22:07+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "KB 상위 50위권 고가 아파트 3년 10개월만에 최대폭 하락",
+   "link": "https://www.yna.co.kr/view/AKR20261129029700003",
+   "published": "2026-11-29T13:22+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "SK 사회적가치연구원, 사회연대경제 활성화 공로 대통령표창",
+   "link": "https://www.yna.co.kr/view/AKR20261129029400003",
+   "published": "2026-11-29T13:01+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"하닉 대박에 배당금만 6조 쥔다\"…주가 2배 더 올라야 한다는 이 회사 [노정동의 어쩌다 투자자]",
+   "link": "https://www.hankyung.com/article/2026112748796",
+   "published": "2026-11-29T13:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "코스피 42% 떨어졌는데…두 자릿수 수익률 낸 ETF는",
+   "link": "https://www.hankyung.com/article/2026112968207",
+   "published": "2026-11-29T12:57+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[영상] \"착륙 중단, 고도 올려!\"…LA 앞바다 5.0 지진에 비행기 재이륙",
+   "link": "https://www.yna.co.kr/view/AKR20261129028800704",
+   "published": "2026-11-29T12:41+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "직장갑질119 \"일터기본법, 노동법 체계 맞지 않고 근간 흔들어\"",
+   "link": "https://www.yna.co.kr/view/AKR20261129028600004",
+   "published": "2026-11-29T12:39+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "일정 이익 충족하면 시총 미달해도 상폐 면한다…퇴출 기준 완화 [종합]",
+   "link": "https://www.hankyung.com/article/2026112968037",
+   "published": "2026-11-29T12:26+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"기초연구 강국이 어쩌다\"…日이공계 교수 20% 연구자금 없다",
+   "link": "https://www.yna.co.kr/view/AKR20261129028500073",
+   "published": "2026-11-29T12:25+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "네타냐후 연정협상 막히자 가자·서안 난타…희생자 속출",
    "link": "https://www.yna.co.kr/view/AKR20261129026500009",
    "published": "2026-11-29T12:11+09:00",
@@ -27,6 +126,15 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "[속보] 시총 미달해도 일정 이익 충족시 상폐 면한다…퇴출기준 완화",
+   "link": "https://www.hankyung.com/article/2026112967977",
+   "published": "2026-11-29T12:08+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "[속보] 시총 미달해도 일정 이익 충족시 상폐 면한다…퇴출기준 완화",
@@ -164,6 +272,15 @@
    "category": "kr"
   },
   {
+   "title": "\"반도체 슈퍼사이클 초과 부가가치 576조원…기업 328조·정부 177조·가계 41조 흐른다\"",
+   "link": "https://www.hankyung.com/article/202611275414i",
+   "published": "2026-11-29T12:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "엔비디아 복귀한 젠슨 황, 개발자회의 GTC 기조발표는 없을 듯",
    "link": "https://www.yna.co.kr/view/AKR20261129025500091",
    "published": "2026-11-29T11:41+09:00",
@@ -196,6 +313,15 @@
    "published": "2026-11-29T11:22+09:00",
    "source": "연합뉴스 경제",
    "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"한국은 공짜라면서요?\"…외국인 많이 보이더니 이유 있었다 [프라이스&]",
+   "link": "https://www.hankyung.com/article/202611296688i",
+   "published": "2026-11-29T11:22+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -353,6 +479,33 @@
    "category": "kr"
   },
   {
+   "title": "\"점심부터 1인 1냄비\"…젊은 직장인 열광한 '혼밥 메뉴' [박상경의 영수증 리뷰]",
+   "link": "https://www.hankyung.com/article/202611273655g",
+   "published": "2026-11-29T11:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "주거비 부담이 커지자…원룸·셋방 사는 가구 68만 늘었다",
+   "link": "https://www.hankyung.com/article/202611286141i",
+   "published": "2026-11-29T10:57+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "목표가 줄하향에도 쓸어담았다…큰손들 꽂힌 '이 종목'",
+   "link": "https://www.hankyung.com/article/202611296623i",
+   "published": "2026-11-29T10:52+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "日여당, 셋째 출산부터 8천만원 지급 제안…'무상 출산'도 추진",
    "link": "https://www.yna.co.kr/view/AKR20261129022100073",
    "published": "2026-11-29T10:40+09:00",
@@ -360,6 +513,15 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "폐원전 뜯었더니 1000조 쏟아졌다…'세계 최초' 노리는 한국 [김리안의 에네르기파WAR]",
+   "link": "https://www.hankyung.com/article/202611275161i",
+   "published": "2026-11-29T10:40+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
@@ -380,11 +542,29 @@
    "category": "kr"
   },
   {
+   "title": "\"한때 100만대 넘게 팔았는데\"…현대차, 중국서 다시 승부수 [최수진의 모빌리티톡]",
+   "link": "https://www.hankyung.com/article/202611275204g",
+   "published": "2026-11-29T10:30+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "LG전자, 멕시코 대학에 브랜드 체험공간 마련",
    "link": "https://www.yna.co.kr/view/AKR20261129021800003",
    "published": "2026-11-29T10:21+09:00",
    "source": "연합뉴스 경제",
    "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "장부에 안 잡힌 땅값…공시 속 '숨은 자산가치' 찾기 [돈 되는 공시 읽기]",
+   "link": "https://www.hankyung.com/article/202611274710i",
+   "published": "2026-11-29T10:21+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -2945,22 +3125,22 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-11-29T12:19+09:00",
+ "updated_at": "2026-11-29T13:30+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 28,
+   "yna_economy": 3,
    "yna_market": 0,
-   "yna_world": 6,
-   "mk_stock": 0,
+   "yna_world": 2,
+   "hk_finance": 6,
+   "hk_economy": 6,
+   "mk_stock": 3,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
   },
   "errors": {
-   "hk_finance": "HTTPError: HTTP Error 403: Forbidden",
-   "hk_economy": "HTTPError: HTTP Error 403: Forbidden",
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
   }
  }
