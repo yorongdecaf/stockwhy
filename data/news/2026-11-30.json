@@ -2,6 +2,15 @@
  "date": "2026-11-30",
  "items": [
   {
+   "title": "“포스코인터내셔널, 신규 농장·정제공장 효과…팜사업 성장 본격화 기대”",
+   "link": "https://www.mk.co.kr/news/stock/12221265",
+   "published": "2026-11-30T16:40+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "“ETF 분산투자했는데 계좌 녹았네요”…열에 넷은 ‘붕어빵’이었다",
    "link": "https://www.mk.co.kr/news/stock/12221247",
    "published": "2026-11-30T14:59+09:00",
@@ -27,6 +36,87 @@
    "source_id": "mk_stock",
    "tier": "press",
    "category": "kr"
+  },
+  {
+   "title": "\"여진만 100회 이상\"…美 LA서 대규모 지진 발생 우려도",
+   "link": "https://www.yna.co.kr/view/AKR20261130010400075",
+   "published": "2026-11-30T07:33+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[연합뉴스 이 시각 헤드라인] - 07:30",
+   "link": "https://www.yna.co.kr/view/AKR20261130008100011",
+   "published": "2026-11-30T07:30+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "프랑코 이후 51년 만에…스페인 극우, 정권 입성 눈앞",
+   "link": "https://www.yna.co.kr/view/AKR20261129003500085",
+   "published": "2026-11-30T07:28+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "스페인 8년 만에 정권교체 확실시…보수 야당·극우당 과반 확보",
+   "link": "https://www.yna.co.kr/view/AKR20261130008600085",
+   "published": "2026-11-30T07:21+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[인도軍 탐방] 장교 양성 산실 국방사관학교…\"경쟁률 1천300대 1\"",
+   "link": "https://www.yna.co.kr/view/AKR20261129028200009",
+   "published": "2026-11-30T07:21+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[인도軍 탐방] '자주국방 자존심' 테자스 전투기…직접 본 곡예비행",
+   "link": "https://www.yna.co.kr/view/AKR20261129028100009",
+   "published": "2026-11-30T07:21+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[인도軍 탐방] 포병학교서 K-방산 위용…실사격에 외신 관심 집중",
+   "link": "https://www.yna.co.kr/view/AKR20261129028000009",
+   "published": "2026-11-30T07:21+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[인도軍 탐방] 인도양 지키는 해군 심장부…뭄바이 군항 가보니",
+   "link": "https://www.yna.co.kr/view/AKR20261129027900009",
+   "published": "2026-11-30T07:21+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[인도軍 탐방] 잠수함부터 전투기까지…'세계 4위' 군사력 엿보다",
+   "link": "https://www.yna.co.kr/view/AKR20261129027200009",
+   "published": "2026-11-30T07:21+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
   },
   {
    "title": "[속보] 스페인 총선 개표 94%…보수 야당·극우 총 185석으로 과반",
@@ -2099,19 +2189,19 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-11-30T07:13+09:00",
+ "updated_at": "2026-11-30T07:43+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 40,
-   "yna_market": 27,
-   "yna_world": 39,
-   "hk_finance": 40,
-   "hk_economy": 40,
-   "mk_stock": 40,
-   "cnbc_economy": 5,
-   "cnbc_finance": 2,
+   "yna_economy": 1,
+   "yna_market": 0,
+   "yna_world": 8,
+   "hk_finance": 0,
+   "hk_economy": 0,
+   "mk_stock": 1,
+   "cnbc_economy": 0,
+   "cnbc_finance": 0,
    "bok": 0
   },
   "errors": {
