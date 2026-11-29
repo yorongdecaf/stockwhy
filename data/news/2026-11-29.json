@@ -2,6 +2,42 @@
  "date": "2026-11-29",
  "items": [
   {
+   "title": "증안펀드 확충 힘실은 李대통령…“그 정도로 효과 있을지 모르겠다”",
+   "link": "https://www.mk.co.kr/news/politics/12221194",
+   "published": "2026-11-30T03:07+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"내년 상반기는 성장주, 3분기엔 배당주\"",
+   "link": "https://www.mk.co.kr/news/stock/12221118",
+   "published": "2026-11-30T02:20+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "국민연금, 美캘퍼스보다 주주제안 찬성률 높았다",
+   "link": "https://www.mk.co.kr/news/stock/12221117",
+   "published": "2026-11-30T02:20+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "시총 미달해도 … 이익 내면 상폐 면제",
+   "link": "https://www.mk.co.kr/news/stock/12221116",
+   "published": "2026-11-30T02:20+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "30%나 떨어졌는데, 외국인들 몰려와 ‘줍줍’…케이뱅크 MSCI 편입, 반등할까",
    "link": "https://www.mk.co.kr/news/stock/12221087",
    "published": "2026-11-30T02:11+09:00",
@@ -92,6 +128,114 @@
    "category": "kr"
   },
   {
+   "title": "中 국가공무원 시험 평균 경쟁률 97대 1…최고 6천대1 기록",
+   "link": "https://www.yna.co.kr/view/AKR20261129046400083",
+   "published": "2026-11-29T17:43+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "캐시카우로 뜬 중압케이블…\"내년 美서만 2조 매출\"",
+   "link": "https://www.hankyung.com/article/2026112971851",
+   "published": "2026-11-29T17:33+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "전선 수요 폭증하는 초대형 美 데이터센터",
+   "link": "https://www.hankyung.com/article/2026112971881",
+   "published": "2026-11-29T17:31+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "콩·석류로 만든 고보습 화장품",
+   "link": "https://www.hankyung.com/article/2026112971861",
+   "published": "2026-11-29T17:31+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "파키스탄, 후티반군 공격받는 '방위협정국' 사우디에 병력 파견",
+   "link": "https://www.yna.co.kr/view/AKR20261129044600104",
+   "published": "2026-11-29T17:27+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "'서핀 USA' 부른 비치보이스 리드보컬 마이크 러브 별세",
+   "link": "https://www.yna.co.kr/view/AKR20261129044300009",
+   "published": "2026-11-29T17:25+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "전비 부족 러시아, 민간자산 몰수 혈안…푸틴 충성파도 표적",
+   "link": "https://www.yna.co.kr/view/AKR20261129044000009",
+   "published": "2026-11-29T17:20+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "北 어떻게 해커부대 육성했나…\"김일성 때부터 영재 조기발굴\"",
+   "link": "https://www.yna.co.kr/view/AKR20261129043500009",
+   "published": "2026-11-29T17:14+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "레미콘값 4.1% 올라…공사비 수억원 더 든다",
+   "link": "https://www.hankyung.com/article/2026112971471",
+   "published": "2026-11-29T17:12+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "AI 전력 수요에 부활한 원전…우라늄 장기계약값 사상 최고",
+   "link": "https://www.hankyung.com/article/2026112971501",
+   "published": "2026-11-29T17:11+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "호텔 60만원·마트 1만원대…성탄 케이크 양극화",
+   "link": "https://www.hankyung.com/article/2026112971491",
+   "published": "2026-11-29T17:11+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "한 알 4500원…'딸기의 왕' 킹스베리",
+   "link": "https://www.hankyung.com/article/2026112971481",
+   "published": "2026-11-29T17:10+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "프랑코 이후 극우 정권 입성하나…스페인 총선 돌입(종합)",
    "link": "https://www.yna.co.kr/view/AKR20261128052351085",
    "published": "2026-11-29T17:00+09:00",
@@ -99,6 +243,15 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "이자 내느라 지갑 닫는다…\"금리 인상, 소비 회복 지연 우려\"",
+   "link": "https://www.hankyung.com/article/2026112971207",
+   "published": "2026-11-29T16:52+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "이란, 호르무즈서 동일 선박 반복 공격…두달간 최소 6척",
@@ -128,6 +281,24 @@
    "category": "kr"
   },
   {
+   "title": "수도·가스·종량제봉투까지…더는 못 버틴 지자체, 요금 줄인상",
+   "link": "https://www.hankyung.com/article/2026112971097",
+   "published": "2026-11-29T16:35+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "세전이익 10억 이상 코스닥 기업…시총 200억 미달해도 상폐 안한다",
+   "link": "https://www.hankyung.com/article/202611297042i",
+   "published": "2026-11-29T16:33+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "[쇼츠] \"델타 1972, 고어라운드!\"…5.0 지진에 긴박했던 LA공항",
    "link": "https://www.yna.co.kr/view/AKR20261129040900704",
    "published": "2026-11-29T16:30+09:00",
@@ -153,6 +324,24 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "[단독] 두께 빼먹은 中 철강, 한국 시장 파고든다…\"6mm라더니 5.1mm\"",
+   "link": "https://www.hankyung.com/article/202611297077i",
+   "published": "2026-11-29T16:05+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "반도체 호황의 역설…'천수답 경제'에 갇힌 한국",
+   "link": "https://www.hankyung.com/article/202611296660i",
+   "published": "2026-11-29T16:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "전산학 최고난제 'P 대 NP 문제' AI가 풀까? 이미 풀었나?",
@@ -3395,22 +3584,22 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-11-29T17:11+09:00",
+ "updated_at": "2026-11-29T18:19+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 1,
-   "yna_market": 0,
-   "yna_world": 7,
-   "mk_stock": 7,
+   "yna_economy": 0,
+   "yna_market": 1,
+   "yna_world": 4,
+   "hk_finance": 2,
+   "hk_economy": 10,
+   "mk_stock": 4,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
   },
   "errors": {
-   "hk_finance": "HTTPError: HTTP Error 403: Forbidden",
-   "hk_economy": "HTTPError: HTTP Error 403: Forbidden",
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
   }
  }
