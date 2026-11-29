@@ -119,11 +119,56 @@
    "category": "kr"
   },
   {
+   "title": "\"월 600만원 벌어도 저축 51만원\"…3040이 빠진 '이자 블랙홀'",
+   "link": "https://www.hankyung.com/article/2026112975067",
+   "published": "2026-11-29T22:13+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "중립국 스위스, 무기수출 규제 완화할듯…국민투표 찬성 우세",
+   "link": "https://www.yna.co.kr/view/AKR20261129057200082",
+   "published": "2026-11-29T22:08+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "12월 미국 FOMC, 금리 인상만 보면 놓친다ㅣ월가는 이렇게 읽는다(4화) [매플 인뎁스]",
    "link": "https://www.mk.co.kr/news/stock/12220886",
    "published": "2026-11-29T22:07+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "네타냐후·아이젠코트, '총리 윤번제' 놓고 거국연정 담판(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261129048651079",
+   "published": "2026-11-29T21:49+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "이란, 40년 넘게 고수한 '성직자만 정보장관' 원칙 깼다",
+   "link": "https://www.yna.co.kr/view/AKR20261129056800079",
+   "published": "2026-11-29T21:34+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "소스 300박스 주문하고 \"연락하지마\"…공정위 '지급명령'",
+   "link": "https://www.hankyung.com/article/2026112974817",
+   "published": "2026-11-29T21:15+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -135,6 +180,15 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "못난이 과일로 소주 만들었더니…두 달 만에 50만 병 팔렸다 [권용훈의 트렌드워치]",
+   "link": "https://www.hankyung.com/article/202611297356i",
+   "published": "2026-11-29T21:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "EU, 플러그인 하이브리드차 배출량 규제 연기",
@@ -4016,7 +4070,7 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-11-29T21:16+09:00",
+ "updated_at": "2026-11-29T22:34+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
@@ -4024,8 +4078,8 @@
    "yna_economy": 0,
    "yna_market": 0,
    "yna_world": 3,
-   "hk_finance": 2,
-   "hk_economy": 1,
+   "hk_finance": 0,
+   "hk_economy": 3,
    "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
