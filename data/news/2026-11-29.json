@@ -101,6 +101,15 @@
    "category": "kr"
   },
   {
+   "title": "민주콩고 에볼라 사망자 6천명 넘어…방역, 확산 속도 못따라가",
+   "link": "https://www.yna.co.kr/view/AKR20261129057500079",
+   "published": "2026-11-29T23:16+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "[단독] 韓 주총 분석해보니…블랙록 ‘기업편’ JP모건 ‘거수기’",
    "link": "https://www.mk.co.kr/news/stock/12220892",
    "published": "2026-11-29T22:27+09:00",
@@ -153,6 +162,15 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "내 노후자금 어쩌나…\"국민연금, 석 달 만에 202조 날아갔다\"",
+   "link": "https://www.hankyung.com/article/2026112974877",
+   "published": "2026-11-29T21:37+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "이란, 40년 넘게 고수한 '성직자만 정보장관' 원칙 깼다",
@@ -4070,16 +4088,16 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-11-29T22:34+09:00",
+ "updated_at": "2026-11-29T23:40+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
    "yna_economy": 0,
    "yna_market": 0,
-   "yna_world": 3,
-   "hk_finance": 0,
-   "hk_economy": 3,
+   "yna_world": 1,
+   "hk_finance": 1,
+   "hk_economy": 0,
    "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
