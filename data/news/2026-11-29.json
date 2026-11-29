@@ -2,6 +2,150 @@
  "date": "2026-11-29",
  "items": [
   {
+   "title": "이랜드월드, 하도급대금 연동 우수기업 선정…공정위원장 표창",
+   "link": "https://www.yna.co.kr/view/AKR20261129017200030",
+   "published": "2026-11-29T09:28+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"부동산 팔아 선박 산다\"...약세장 속 급등한 해운주",
+   "link": "https://www.hankyung.com/article/202611296530i",
+   "published": "2026-11-29T09:10+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"증안펀드 40조까지 확대 가능…이르면 12월 1∼2조 투입\"",
+   "link": "https://www.hankyung.com/article/2026112965247",
+   "published": "2026-11-29T09:06+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "경기도, 내년 지역화폐 예산 194억 감액…시군마다 대책 강구",
+   "link": "https://www.yna.co.kr/view/AKR20261127123400061",
+   "published": "2026-11-29T09:01+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "전남광주 통합지원금 투자 밑그림 정부에 미리 제시…왜?",
+   "link": "https://www.yna.co.kr/view/AKR20261127121800054",
+   "published": "2026-11-29T09:01+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "세계의 날씨(11월29일)",
+   "link": "https://www.yna.co.kr/view/AKR20261129014700009",
+   "published": "2026-11-29T09:01+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "세무사시험 '3점차 과락' 수험생 \"정답 오류\" 소송냈다 패소",
+   "link": "https://www.yna.co.kr/view/AKR20261128027000004",
+   "published": "2026-11-29T09:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "채용형 인턴 '계약 종료' 구두 통보한 강원랜드…부당해고 판결",
+   "link": "https://www.yna.co.kr/view/AKR20261127164700004",
+   "published": "2026-11-29T09:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "농협은행, 내년 경영전략 확정…AI 은행·슈퍼플랫폼 추진",
+   "link": "https://www.yna.co.kr/view/AKR20261128051400002",
+   "published": "2026-11-29T09:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"고작 월 20만원인데\"…노후 준비 포기하면 안 되는 이유",
+   "link": "https://www.hankyung.com/article/202611262891i",
+   "published": "2026-11-29T09:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "'월가의 암살자' 파미 콰디르, 그가 찍은 한국 중소형주는 '이것'",
+   "link": "https://www.hankyung.com/article/202611296316i",
+   "published": "2026-11-29T09:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "PER 3배의 반도체… \"메모리 사이클은 더 가파르고 더 길다\" [2027년 대전망]",
+   "link": "https://www.hankyung.com/article/202611274833i",
+   "published": "2026-11-29T09:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "비트코인, 6만달러 회복했지만…“추가 하락 가능성” 경고",
+   "link": "https://www.hankyung.com/article/202611274488i",
+   "published": "2026-11-29T09:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"30만원씩 따박따박 넣었는데\"…연말정산 세금 더 줄이는 법 [김연지의 연금빌드업]",
+   "link": "https://www.hankyung.com/article/2026112748776",
+   "published": "2026-11-29T09:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "기다리는 동안에도 열 수 있는 '코인의 문' [김민승의 ₿피셜]",
+   "link": "https://www.hankyung.com/article/202611274115i",
+   "published": "2026-11-29T09:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"집 대신 주식 사라더니\"…정부에 뒤통수 맞은 中 개미 '분노' [차이나 워치]",
+   "link": "https://www.hankyung.com/article/202611263474i",
+   "published": "2026-11-29T08:54+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "한빛원전 일부 가동 중단…전남광주 원전회계 169억 감소",
    "link": "https://www.yna.co.kr/view/AKR20261127073600054",
    "published": "2026-11-29T08:31+09:00",
@@ -36,6 +180,15 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "\"집 살 돈까지 증시로\"…美 가계 금융자산 내 주식 비중 최고",
+   "link": "https://www.hankyung.com/article/2026112964527",
+   "published": "2026-11-29T08:23+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "\"12월 초 북중정상회담 가능성…단둥 철로 주변 가림막 등장\"",
@@ -2333,16 +2486,16 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-11-29T08:37+09:00",
+ "updated_at": "2026-11-29T09:45+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 8,
+   "yna_economy": 6,
    "yna_market": 0,
-   "yna_world": 6,
-   "hk_finance": 3,
-   "hk_economy": 3,
+   "yna_world": 1,
+   "hk_finance": 6,
+   "hk_economy": 4,
    "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
