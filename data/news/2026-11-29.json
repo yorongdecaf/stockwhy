@@ -2,6 +2,276 @@
  "date": "2026-11-29",
  "items": [
   {
+   "title": "네타냐후 연정협상 막히자 가자·서안 난타…희생자 속출",
+   "link": "https://www.yna.co.kr/view/AKR20261129026500009",
+   "published": "2026-11-29T12:11+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "시총 미달해도 일정 이익 충족시 상폐 면한다…퇴출기준 완화",
+   "link": "https://www.yna.co.kr/view/AKR20261129026200008",
+   "published": "2026-11-29T12:10+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "中, 대만 지방선거 민진당 약진에 \"통일대세 못막아\"…대만 반발",
+   "link": "https://www.yna.co.kr/view/AKR20261129027700083",
+   "published": "2026-11-29T12:10+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[속보] 시총 미달해도 일정 이익 충족시 상폐 면한다…퇴출기준 완화",
+   "link": "https://www.yna.co.kr/view/AKR20261129026700008",
+   "published": "2026-11-29T12:02+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "1억원의 주인공은?…12월 1일 '모두의 아이디어' 톱5 경연",
+   "link": "https://www.yna.co.kr/view/AKR20261127125800063",
+   "published": "2026-11-29T12:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "임금체불 대지급금 안 갚은 사업주 2천574명 신용제재",
+   "link": "https://www.yna.co.kr/view/AKR20261128038900530",
+   "published": "2026-11-29T12:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "초심야 근로자 '추가 휴식' 권고…새벽배송 규제 신호탄 되나",
+   "link": "https://www.yna.co.kr/view/AKR20261128037900530",
+   "published": "2026-11-29T12:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "진옥동 신한금융 회장에 '사회연대경제 발전' 대통령 표창",
+   "link": "https://www.yna.co.kr/view/AKR20261127151800002",
+   "published": "2026-11-29T12:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "피자나라치킨공주, 소스 제조대금 늑장 지급…공정위 제재",
+   "link": "https://www.yna.co.kr/view/AKR20261127073000002",
+   "published": "2026-11-29T12:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "국민성장펀드, 현대차·두산·대한항공 등에 4.3조원 지원",
+   "link": "https://www.yna.co.kr/view/AKR20261128036900002",
+   "published": "2026-11-29T12:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "12월 중소기업 경기전망지수 79.8…석 달 연속 하락세",
+   "link": "https://www.yna.co.kr/view/AKR20261127153100030",
+   "published": "2026-11-29T12:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "중기부, 1차 '모두의 창업' 결선 진출자 100명 뽑는다",
+   "link": "https://www.yna.co.kr/view/AKR20261127165700030",
+   "published": "2026-11-29T12:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "한은 \"반도체 호황이 더한 576조원…내년부터 내수 뒷받침\"",
+   "link": "https://www.yna.co.kr/view/AKR20261127144900002",
+   "published": "2026-11-29T12:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "증시 변동성 확대에…금감원, 국내주식 ELS 손실위험 집중점검",
+   "link": "https://www.yna.co.kr/view/AKR20261128053700002",
+   "published": "2026-11-29T12:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "금감원, 금융상품 설계 단계부터 소비자 보호 강화",
+   "link": "https://www.yna.co.kr/view/AKR20261129001600002",
+   "published": "2026-11-29T12:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "AMRO, 내달 10일까지 연례협의…한국 경제동향 점검",
+   "link": "https://www.yna.co.kr/view/AKR20261129021900002",
+   "published": "2026-11-29T12:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[게시판] 행안부, '재난 피해자 보험청구 혁신' 성과로 적극행정 대상",
+   "link": "https://www.yna.co.kr/view/AKR20261129021700530",
+   "published": "2026-11-29T12:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "경총 \"민주당 정년연장 특위안, 8년 아닌 4년 만에 65세 정년\"",
+   "link": "https://www.yna.co.kr/view/AKR20261129023600003",
+   "published": "2026-11-29T12:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "엔비디아 복귀한 젠슨 황, 개발자회의 GTC 기조발표는 없을 듯",
+   "link": "https://www.yna.co.kr/view/AKR20261129025500091",
+   "published": "2026-11-29T11:41+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "한일경제계, 양국의회에 출입국·결제 간소화 등 협력 과제 건의",
+   "link": "https://www.yna.co.kr/view/AKR20261129024900073",
+   "published": "2026-11-29T11:34+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "미얀마군, 반군과 내전 중인 지역 4차례 공습…최소 59명 사망",
+   "link": "https://www.yna.co.kr/view/AKR20261129024700104",
+   "published": "2026-11-29T11:26+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "NH농협금융, 업계 최대 치매극복선도기업 인증…\"포용금융 확대\"",
+   "link": "https://www.yna.co.kr/view/AKR20261129023500002",
+   "published": "2026-11-29T11:22+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "이란, '이라크 정부 지지' 트럼프에 발끈…\"외세 개입 안돼\"",
+   "link": "https://www.yna.co.kr/view/AKR20261129024400009",
+   "published": "2026-11-29T11:21+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[게시판] 하나금융, 지역사회 나눔문화 확산 공로로 과천시장 표창",
+   "link": "https://www.yna.co.kr/view/AKR20261129024300002",
+   "published": "2026-11-29T11:15+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "서울시 주거비 지원에…소득 30% 넘게 쓰는 출산가구 40% 감소",
+   "link": "https://www.yna.co.kr/view/AKR20261127143100004",
+   "published": "2026-11-29T11:15+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "서울 신길음1구역, 지하철 연결통로 설치 않기로…주택공급 탄력",
+   "link": "https://www.yna.co.kr/view/AKR20261127151000004",
+   "published": "2026-11-29T11:15+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "서울영커리언스, 2027년 인턴십 참여 기업 300곳 모집",
+   "link": "https://www.yna.co.kr/view/AKR20261127153700004",
+   "published": "2026-11-29T11:15+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "지상 360도 영상 첫 도입…울주군, 찾아가는 지적재조사 호응",
+   "link": "https://www.yna.co.kr/view/AKR20261127098200057",
+   "published": "2026-11-29T11:10+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "전남광주시 통합지원금 투자기관 설립 추진…2028년 출범 가능",
+   "link": "https://www.yna.co.kr/view/AKR20261127144100054",
+   "published": "2026-11-29T11:05+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "태백시, 외국인 계절근로자 395명 출국…내년 513명 확대",
+   "link": "https://www.yna.co.kr/view/AKR20261127139400062",
+   "published": "2026-11-29T11:01+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "정부, 내년 농림·식품 분야 주요 R&D 예산 1조90억원 책정",
    "link": "https://www.yna.co.kr/view/AKR20261128050800030",
    "published": "2026-11-29T11:00+09:00",
@@ -40,6 +310,42 @@
   {
    "title": "코트라, 베이징서 K-콘텐츠 수출 상담회…1천140만달러 규모",
    "link": "https://www.yna.co.kr/view/AKR20261129021400003",
+   "published": "2026-11-29T11:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "해수부, 부산서 '선박 보안·해적 피해 예방' 연수회",
+   "link": "https://www.yna.co.kr/view/AKR20261128031800051",
+   "published": "2026-11-29T11:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[게시판] 농식품부, 91호 우수벤처창업기업에 '에스앤이컴퍼니' 선정",
+   "link": "https://www.yna.co.kr/view/AKR20261127156000030",
+   "published": "2026-11-29T11:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "해수부, 고수온·산소부족 피해 양식 어가에 155억원 지급키로",
+   "link": "https://www.yna.co.kr/view/AKR20261127162400030",
+   "published": "2026-11-29T11:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"금리 오르면 이자부담 가구 소비 위축…내수 회복 지연 우려\"",
+   "link": "https://www.yna.co.kr/view/AKR20261128052000002",
    "published": "2026-11-29T11:00+09:00",
    "source": "연합뉴스 경제",
    "source_id": "yna_economy",
@@ -2639,22 +2945,22 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-11-29T11:04+09:00",
+ "updated_at": "2026-11-29T12:19+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 10,
-   "yna_market": 1,
-   "yna_world": 5,
-   "hk_finance": 0,
-   "hk_economy": 1,
+   "yna_economy": 28,
+   "yna_market": 0,
+   "yna_world": 6,
    "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
   },
   "errors": {
+   "hk_finance": "HTTPError: HTTP Error 403: Forbidden",
+   "hk_economy": "HTTPError: HTTP Error 403: Forbidden",
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
   }
  }
