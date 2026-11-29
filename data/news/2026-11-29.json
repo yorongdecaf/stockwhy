@@ -128,6 +128,42 @@
    "category": "kr"
   },
   {
+   "title": "[르포] 압록강변 가림막·호텔 예약중단…'김정은 방중설'에 단둥 촉각(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261129038651083",
+   "published": "2026-11-29T21:09+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "EU, 플러그인 하이브리드차 배출량 규제 연기",
+   "link": "https://www.yna.co.kr/view/AKR20261129056300082",
+   "published": "2026-11-29T20:52+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "10조원대 증안펀드 납입 결정…20조원대 확대도 검토",
+   "link": "https://www.hankyung.com/article/2026112974177",
+   "published": "2026-11-29T20:43+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "사우디-후티, 홍해 항구 타격전…'제다 보복' 위협에 긴장",
+   "link": "https://www.yna.co.kr/view/AKR20261129054700079",
+   "published": "2026-11-29T20:19+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "미래에셋, '회사채 토큰증권' 내년 2월 발행…토큰증권 본격화하나",
    "link": "https://www.yna.co.kr/view/AKR20261129054300008",
    "published": "2026-11-29T20:02+09:00",
@@ -144,6 +180,24 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "'지금 담아야 돈 번다' 기관 싹쓸이…개미는 미련 없이 던졌다 [한경우의 돈 되는 데이터]",
+   "link": "https://www.hankyung.com/article/2026112751716",
+   "published": "2026-11-29T20:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"산타 랠리 물 건너갔다\"…그래도 전문가들이 콕 집은 피난처 [투자톡]",
+   "link": "https://www.hankyung.com/article/2026112748906",
+   "published": "2026-11-29T20:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "10조원대 증안펀드 자금 납입키로…발동요건도 재논의",
@@ -3962,16 +4016,16 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-11-29T20:18+09:00",
+ "updated_at": "2026-11-29T21:16+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 2,
+   "yna_economy": 0,
    "yna_market": 0,
-   "yna_world": 2,
-   "hk_finance": 0,
-   "hk_economy": 0,
+   "yna_world": 3,
+   "hk_finance": 2,
+   "hk_economy": 1,
    "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
