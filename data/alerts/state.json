@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-11-30T10:13+09:00",
+ "last_run_at": "2026-11-30T11:13+09:00",
  "alerted_links": [
   "https://www.yna.co.kr/view/AKR20261119010051091",
   "https://www.mk.co.kr/news/stock/12213396",
@@ -138,7 +138,10 @@
   "https://www.mk.co.kr/news/stock/12221336",
   "https://www.yna.co.kr/view/AKR20261130033200008",
   "https://www.yna.co.kr/view/AKR20261130033800008",
-  "https://www.mk.co.kr/news/stock/12221277"
+  "https://www.mk.co.kr/news/stock/12221277",
+  "https://www.yna.co.kr/view/AKR20261130070300002",
+  "https://www.yna.co.kr/view/AKR20261130070700002",
+  "https://www.mk.co.kr/news/economy/12221471"
  ],
  "alerts": [
   {
@@ -570,15 +573,24 @@
     "헤럴드경제 https://biz.heraldcorp.com/article/10953444",
     "블록미디어 https://www.blockmedia.co.kr/archives/1171967"
    ]
+  },
+  {
+   "time": "2026-11-30T11:13+09:00",
+   "title": "금융위 긴급 점검회의: 증안펀드 기존 약정 10조7600억원 30일부터 출자금 납입 개시, 규모 추가 확대 합의(증액 규모 미확정)",
+   "files": [
+    "alerts/2026-11-30/1054_stabilization-fund-paid-in.jpg",
+    "alerts/2026-11-30/1054_stabilization-fund-paid-in.txt",
+    "alerts/2026-11-30/1054_stabilization-fund-paid-in.json"
+   ],
+   "sources": [
+    "연합뉴스 속보 https://www.yna.co.kr/view/AKR20261130070300002",
+    "헤럴드경제 https://biz.heraldcorp.com/article/10953733",
+    "아시아경제 https://view.asiae.co.kr/article/2026113010045706963",
+    "뉴스토마토 https://www.newstomato.com/ReadNews.aspx?no=1322329"
+   ]
   }
  ],
  "skipped": [
-  {
-   "time": "2026-11-24T12:13+09:00",
-   "title": "11:09 이후 신규 수집분 없음(뉴스 파일 updated_at 11:09, 90분 이내라 수집 재실행 안 함)",
-   "reason": "11:13 실행에서 이미 검토한 항목뿐. 알림 기준에 맞는 신규 건 없음",
-   "link": null
-  },
   {
    "time": "2026-11-24T13:13+09:00",
    "title": "11:09 이후 수집분(12:22 수집): 임금근로 일자리 4년만 최대폭 증가·20대 감소(연합), 채권시장 54% '11월 금통위 인상 예상'(연합), 코스피 6~7%↑·대만증시 급등(연합), 젠슨황 관련 해설",
@@ -1165,6 +1177,12 @@
    "time": "2026-11-30T10:13+09:00",
    "title": "09:52 수집분 기타: 거래소 상장공시시스템 악성코드 138명 정보 유출(연합·매경), 삼성증권 ROE 목표, 국제유가, 의무보유 해제, 증권사 리포트·생활·국제 기사",
    "reason": "보안사고·리포트·생활·국제 기사로 알림 기준(시장 급변·지표·금리·상위종목 공시) 밖. 코스피 기사 원문 WebFetch 권한 응답 없음 → 검색 제목 6개 매체 교차 확인한 수치만 사용, 수급 금액·환율은 확인 안 돼 제외. 매경 published 시각이 +9시간 밀려 있음(18:xx=09:xx)",
+   "link": null
+  },
+  {
+   "time": "2026-11-30T11:13+09:00",
+   "title": "09:52 이후 수집분(11:13 수집, news.yml 재수집): 10월 국세 6조 증가, BOJ 근원물가 3% 전망, DL이앤씨 9,309억 재건축 수주, 김정은 방중, 거래소 해킹(종합), 외국인 보유주택·로봇주·KT&G 등 기업 단신, 매경 해설·리포트(시각 +9시간 표기 이상), 국제·게시판·인사 기사",
+   "reason": "증안펀드 납입 개시·확대 합의만 알림(29일 회동 결과 공식 발표). 나머지는 주요 지표·금리 결정·상위30 공시 아님, 후속·해설·비시장 기사. 증액 규모·투입 시점은 미확정이라 카드에서 제외, 씨티 40조 추정·12월 투입 전망은 단일 출처라 제외",
    "link": null
   }
  ],
