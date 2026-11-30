@@ -2,6 +2,33 @@
  "date": "2026-11-30",
  "items": [
   {
+   "title": "2년 뒤 대선 놓고 줄 선 4조원…미래 정치에 돈 거는 월스트리트 [언팩 아메리카]",
+   "link": "https://www.mk.co.kr/news/stock/12222051",
+   "published": "2026-12-01T05:25+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "코스피 9000 간다더니, 7000까지 낮춰잡았다…그래도 비중 늘리라는 모건스탠리",
+   "link": "https://www.mk.co.kr/news/stock/12222020",
+   "published": "2026-12-01T05:03+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "뮤즈엠, 격투기 대회로 스포츠 엔터 진출…바이포엠과 콘텐츠 동맹",
+   "link": "https://www.mk.co.kr/news/stock/12222015",
+   "published": "2026-12-01T04:43+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "“반토막 났지만 이틀은 웃었네요”…20조 증안펀드 기대감에 증권주 부활",
    "link": "https://www.mk.co.kr/news/stock/12222010",
    "published": "2026-12-01T03:56+09:00",
@@ -227,6 +254,33 @@
    "category": "kr"
   },
   {
+   "title": "교정차랑 몰고 탈주한 美임산부 수감자 나흘만에 붙잡혀",
+   "link": "https://www.yna.co.kr/view/AKR20261130171000009",
+   "published": "2026-11-30T20:25+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "부득이한 비거주 인정 3→4년 확대…병원도 가업상속공제 대상",
+   "link": "https://www.yna.co.kr/view/AKR20261130170600002",
+   "published": "2026-11-30T20:24+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
+   "link": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
+   "published": "2026-11-30T20:06+09:00",
+   "source": "CNBC Economy",
+   "source_id": "cnbc_economy",
+   "tier": "press",
+   "category": "us"
+  },
+  {
    "title": "[속보] 증안펀드 출자기관, 오늘부터 자금납입 신속 개시",
    "link": "https://www.mk.co.kr/news/economy/12221471",
    "published": "2026-11-30T20:01+09:00",
@@ -234,6 +288,78 @@
    "source_id": "mk_stock",
    "tier": "press",
    "category": "kr"
+  },
+  {
+   "title": "유엔 \"인신매매범, 온라인 모집 활동 증가…소녀 성착취 급증\"",
+   "link": "https://www.yna.co.kr/view/AKR20261130169900009",
+   "published": "2026-11-30T19:53+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "'美기지 타격에 스타링크 썼나' 묻자 이란 \"정당한 전리품\"",
+   "link": "https://www.yna.co.kr/view/AKR20261130169200079",
+   "published": "2026-11-30T19:49+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "모건스탠리, 내년 코스피 목표치 9,000→7,000 하향",
+   "link": "https://www.yna.co.kr/view/AKR20261130169800008",
+   "published": "2026-11-30T19:47+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "재경위, 종부세 거주 차등·전기차 세액 공제 등 與 주도 의결(종합2보)",
+   "link": "https://www.yna.co.kr/view/AKR20261130090352001",
+   "published": "2026-11-30T19:46+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "롯데관광개발, 나인앤컴퍼니 인수 PEF에 400억 출자...VIP 가족 겨냥",
+   "link": "https://www.hankyung.com/article/202611300108i",
+   "published": "2026-11-30T19:32+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "11월 D램 가격 1.8% 상승…낸드는 23개월 만에 하락 전환",
+   "link": "https://www.yna.co.kr/view/AKR20261130168000003",
+   "published": "2026-11-30T19:26+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "거래소·에프앤가이드도 뚫렸다",
+   "link": "https://www.hankyung.com/article/2026113001031",
+   "published": "2026-11-30T19:26+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "러 \"북한과 관계 매우 중시\"…'대러 군사지원 중단설' 일축",
+   "link": "https://www.yna.co.kr/view/AKR20261130166100109",
+   "published": "2026-11-30T19:23+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
   },
   {
    "title": "“삼성전자·하이닉스 팔고 삼성전자우 담았다”…주식 초고수들 엇갈린 선택 [주식 초고수는 지금]",
@@ -250,6 +376,15 @@
    "published": "2026-11-30T19:10+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[인사] 지식재산처",
+   "link": "https://www.yna.co.kr/view/AKR20261130165000063",
+   "published": "2026-11-30T19:08+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -7580,18 +7715,18 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-11-30T19:12+09:00",
+ "updated_at": "2026-11-30T20:33+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 11,
-   "yna_market": 2,
-   "yna_world": 11,
-   "hk_finance": 19,
-   "hk_economy": 40,
-   "mk_stock": 10,
-   "cnbc_economy": 0,
+   "yna_economy": 4,
+   "yna_market": 1,
+   "yna_world": 4,
+   "hk_finance": 1,
+   "hk_economy": 1,
+   "mk_stock": 3,
+   "cnbc_economy": 1,
    "cnbc_finance": 0,
    "bok": 0
   },
