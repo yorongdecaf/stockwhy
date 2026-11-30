@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-11-30T09:13+09:00",
+ "last_run_at": "2026-11-30T10:13+09:00",
  "alerted_links": [
   "https://www.yna.co.kr/view/AKR20261119010051091",
   "https://www.mk.co.kr/news/stock/12213396",
@@ -129,7 +129,16 @@
   "https://view.asiae.co.kr/article/2026112912472658020",
   "https://www.yna.co.kr/view/AKR20261129058852002",
   "https://www.yna.co.kr/view/AKR20261129058851002",
-  "https://www.hankyung.com/article/2026113077927"
+  "https://www.hankyung.com/article/2026113077927",
+  "https://www.yna.co.kr/view/AKR20261130037700008",
+  "https://www.yna.co.kr/view/AKR20261130030900008",
+  "https://www.hankyung.com/article/2026113079806",
+  "https://www.yna.co.kr/view/AKR20261130030300008",
+  "https://www.yna.co.kr/view/AKR20261130029900008",
+  "https://www.mk.co.kr/news/stock/12221336",
+  "https://www.yna.co.kr/view/AKR20261130033200008",
+  "https://www.yna.co.kr/view/AKR20261130033800008",
+  "https://www.mk.co.kr/news/stock/12221277"
  ],
  "alerts": [
   {
@@ -544,15 +553,26 @@
     "뉴스1 https://www.news1.kr/economy/trend/6369772",
     "서울경제TV https://www.sentv.co.kr/article/view/sentv202611300012"
    ]
+  },
+  {
+   "time": "2026-11-30T10:13+09:00",
+   "title": "코스피 5,012.87(+1.98%) 개장 후 장 초반 3%대 급등, 25일 -6.16% 급락 이후 5천선 탈환, 증안펀드 기대·외국인 매수, SK하이닉스 5~7%대",
+   "files": [
+    "alerts/2026-11-30/0928_kospi-5000-reclaim.jpg",
+    "alerts/2026-11-30/0928_kospi-5000-reclaim.txt",
+    "alerts/2026-11-30/0928_kospi-5000-reclaim.json"
+   ],
+   "sources": [
+    "연합뉴스 https://www.yna.co.kr/view/AKR20261130037700008 (제목)",
+    "세계일보 https://www.segye.com/newsView/20261130504272",
+    "SBS https://news.sbs.co.kr/news/endPage.do?news_id=N1008869442",
+    "디지털데일리 https://www.ddaily.co.kr/page/view/2026113009322048321",
+    "헤럴드경제 https://biz.heraldcorp.com/article/10953444",
+    "블록미디어 https://www.blockmedia.co.kr/archives/1171967"
+   ]
   }
  ],
  "skipped": [
-  {
-   "time": "2026-11-24T11:13+09:00",
-   "title": "09:51 이후 수집분(11:09 수집): 코스피 6~7%·코스닥 5% 상승폭 확대(연합 속보), 닛케이 4.5%↑, 젠슨황 복귀 막전막후·후속 해설, 삼성전자 임원 인사, 홈플러스 온라인배송 중단, 앤트로픽 ETF 편입, 증권사 목표가, 사이드카 101번 해설(매경) 등",
-   "reason": "코스피 급등은 10:13 매수 사이드카 알림과 같은 사건 후속, 젠슨황 관련은 이미 알린 사건 후속, 인사·해설·리포트·코스피 상위30 밖 기사. 알림 기준에 맞는 신규 건 없음. 참고: 매경 증권 RSS published가 실제보다 약 9시간 늦게(미래 시각) 찍힘",
-   "link": null
-  },
   {
    "time": "2026-11-24T12:13+09:00",
    "title": "11:09 이후 신규 수집분 없음(뉴스 파일 updated_at 11:09, 90분 이내라 수집 재실행 안 함)",
@@ -1139,6 +1159,12 @@
    "time": "2026-11-30T09:13+09:00",
    "title": "08:41 수집분 기타: 증권사 리포트·전망(한투·NH·하나·DS·대신), 마켓뷰, 코스닥 거래대금, 국제·생활 기사",
    "reason": "리포트·해설·국제·생활 기사로 알림 기준 밖. 산업활동동향은 원문 WebFetch 권한 응답 없음 → 검색으로 5개 매체 제목 교차 확인한 수치(생산 -2.1%, 소매판매 -4.2%)만 사용, 투자 수치·반도체 세부 수치는 2곳 확인 안 돼 제외",
+   "link": null
+  },
+  {
+   "time": "2026-11-30T10:13+09:00",
+   "title": "09:52 수집분 기타: 거래소 상장공시시스템 악성코드 138명 정보 유출(연합·매경), 삼성증권 ROE 목표, 국제유가, 의무보유 해제, 증권사 리포트·생활·국제 기사",
+   "reason": "보안사고·리포트·생활·국제 기사로 알림 기준(시장 급변·지표·금리·상위종목 공시) 밖. 코스피 기사 원문 WebFetch 권한 응답 없음 → 검색 제목 6개 매체 교차 확인한 수치만 사용, 수급 금액·환율은 확인 안 돼 제외. 매경 published 시각이 +9시간 밀려 있음(18:xx=09:xx)",
    "link": null
   }
  ],
