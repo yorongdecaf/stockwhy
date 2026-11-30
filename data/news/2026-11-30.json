@@ -2,6 +2,15 @@
  "date": "2026-11-30",
  "items": [
   {
+   "title": "“증안펀드, 외국인 주머니로 들어갈라”…매물받이 우려도",
+   "link": "https://www.mk.co.kr/news/stock/12222066",
+   "published": "2026-12-01T05:57+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "2년 뒤 대선 놓고 줄 선 4조원…미래 정치에 돈 거는 월스트리트 [언팩 아메리카]",
    "link": "https://www.mk.co.kr/news/stock/12222051",
    "published": "2026-12-01T05:25+09:00",
@@ -218,6 +227,15 @@
    "category": "kr"
   },
   {
+   "title": "트럼프 \"이스라엘, 새 정부 구성전까지 이란 공격안돼\"(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261130172951009",
+   "published": "2026-11-30T21:48+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "[속보] 코스피 4%대 급등…매수 사이드카 발동",
    "link": "https://www.mk.co.kr/news/stock/12221563",
    "published": "2026-11-30T21:23+09:00",
@@ -225,6 +243,33 @@
    "source_id": "mk_stock",
    "tier": "press",
    "category": "kr"
+  },
+  {
+   "title": "트럼프 \"이스라엘, 새 정부 구성전까지 이란 공격안돼\"",
+   "link": "https://www.yna.co.kr/view/AKR20261130172900009",
+   "published": "2026-11-30T21:15+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "ICC, 두테르테 필리핀 전 대통령 '반인도 범죄' 재판 시작(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261130165651098",
+   "published": "2026-11-30T21:06+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "중국, 한미일 생산 PPS에 반덤핑 관세 5년 연장 결정",
+   "link": "https://www.yna.co.kr/view/AKR20261130171900089",
+   "published": "2026-11-30T21:03+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
   },
   {
    "title": "고난도 ELS 투자, 원금손실 가능성 땐 투자자에게 직접 알린다",
@@ -272,6 +317,15 @@
    "category": "kr"
   },
   {
+   "title": "\"코스피 내년엔 7000\" 충격 전망…국내 증시 목표치 '뚝'",
+   "link": "https://www.hankyung.com/article/2026113001637",
+   "published": "2026-11-30T20:15+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
    "link": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
    "published": "2026-11-30T20:06+09:00",
@@ -286,6 +340,15 @@
    "published": "2026-11-30T20:01+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"한국 분이세요?\" 대기만 1시간…시골 식당도 대박 터졌다 [현장+]",
+   "link": "https://www.hankyung.com/article/202611308912g",
+   "published": "2026-11-30T20:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -306,6 +369,15 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "첨단칩도,'증류'도 막힌 中…내년에 美·中 AI격차 더 벌어진다",
+   "link": "https://www.hankyung.com/article/202611309833i",
+   "published": "2026-11-30T19:48+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "모건스탠리, 내년 코스피 목표치 9,000→7,000 하향",
@@ -7715,18 +7787,18 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-11-30T20:33+09:00",
+ "updated_at": "2026-11-30T21:59+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 4,
-   "yna_market": 1,
+   "yna_economy": 0,
+   "yna_market": 0,
    "yna_world": 4,
    "hk_finance": 1,
-   "hk_economy": 1,
-   "mk_stock": 3,
-   "cnbc_economy": 1,
+   "hk_economy": 2,
+   "mk_stock": 1,
+   "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
   },
