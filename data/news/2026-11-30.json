@@ -2,6 +2,24 @@
  "date": "2026-11-30",
  "items": [
   {
+   "title": "글로벌에스엠, 3분기 영업익 26억원…전년比 30.3%↑·순익 393% 급증",
+   "link": "https://www.mk.co.kr/news/stock/12221612",
+   "published": "2026-11-30T22:51+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "S&P500이냐 나스닥이냐 고민될 때…1만원에 배당주까지 담는 ETF ‘눈길’",
+   "link": "https://www.mk.co.kr/news/stock/12221588",
+   "published": "2026-11-30T22:31+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "[속보] 코스피 4%대 급등…매수 사이드카 발동",
    "link": "https://www.mk.co.kr/news/stock/12221563",
    "published": "2026-11-30T21:23+09:00",
@@ -227,6 +245,186 @@
    "category": "kr"
   },
   {
+   "title": "2028년 지속가능성 공시 의무화…\"법적 리스크 대비 서둘러야\"",
+   "link": "https://www.yna.co.kr/view/AKR20261130046400003",
+   "published": "2026-11-30T14:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "GS 허태수 \"선도기업 AX 성공 방정식, 제조현장 기본공식 돼야\"",
+   "link": "https://www.yna.co.kr/view/AKR20261130081100003",
+   "published": "2026-11-30T14:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[부고] 김응준(hy 홍보부문 홍보팀장)씨 모친상",
+   "link": "https://www.yna.co.kr/view/AKR20261130102300030",
+   "published": "2026-11-30T13:56+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[영상] \"남중국해 인근 EEZ서 中 불법 해양조사\"…필리핀 항공기 투입",
+   "link": "https://www.yna.co.kr/view/AKR20261130100800704",
+   "published": "2026-11-30T13:56+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "거제남부관광단지 조성계획 승인에 주민·환경단체 찬반 엇갈려",
+   "link": "https://www.yna.co.kr/view/AKR20261130097900052",
+   "published": "2026-11-30T13:53+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "인천경제청, 청라하늘대교 '외국인 통행료 감면' 뒤늦게 검토",
+   "link": "https://www.yna.co.kr/view/AKR20261130100000065",
+   "published": "2026-11-30T13:49+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "은평구, 내년 노인일자리 참여자 6천284명 모집",
+   "link": "https://www.yna.co.kr/view/AKR20261130101100004",
+   "published": "2026-11-30T13:49+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "노동부, '심야 소집' DL그룹 회장 상황 조사…근로감독 가능성",
+   "link": "https://www.yna.co.kr/view/AKR20261130092700530",
+   "published": "2026-11-30T13:17+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "삼성중공업, 9천703억원 자사주 전량 소각…\"주주가치 제고\"",
+   "link": "https://www.yna.co.kr/view/AKR20261130092800003",
+   "published": "2026-11-30T13:15+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "스페인 우파승리에 트럼프 \"훌륭한 뉴스\"…르펜 \"애국주의 물결\"(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261130012351071",
+   "published": "2026-11-30T13:13+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "오세훈 서울시장, 中 대사 만나 교류 협력 활성화 방안 논의",
+   "link": "https://www.yna.co.kr/view/AKR20261130092600004",
+   "published": "2026-11-30T13:11+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "'대한민국 수출관문' 인천공항, 올해 전체 수출액 57% 담당",
+   "link": "https://www.yna.co.kr/view/AKR20261127150100065",
+   "published": "2026-11-30T13:10+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"10조 풀린다\"…증안펀드 가동에 코스피 5150 돌파",
+   "link": "https://www.hankyung.com/article/2026113088556",
+   "published": "2026-11-30T13:10+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "공장 멈추고 줄소송 예고까지…제지 양강에 무슨 일이?",
+   "link": "https://www.hankyung.com/article/202611275236i",
+   "published": "2026-11-30T13:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "美 알래스카 애투섬 인근서 규모 7.5 지진…쓰나미 경보 발령(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261130089851530",
+   "published": "2026-11-30T12:50+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"20만원 들던 투자, 1만원이면 된다\"…미래에셋의 ETF 승부수",
+   "link": "https://www.hankyung.com/article/202611308801i",
+   "published": "2026-11-30T12:44+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "재경위 조세소위, '전기차 국내생산세액공제 신설' 등 의결",
+   "link": "https://www.yna.co.kr/view/AKR20261130090300001",
+   "published": "2026-11-30T12:41+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "한일·일한의원연맹, 도쿄서 합동총회…\"한일협력 실질성과내야\"",
+   "link": "https://www.yna.co.kr/view/AKR20261130090900073",
+   "published": "2026-11-30T12:38+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "재일교포 \"세금 같이 내도 주민투표 제외\"…日정부 상대 손배소",
+   "link": "https://www.yna.co.kr/view/AKR20261130090400009",
+   "published": "2026-11-30T12:37+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "서학 초고수, 기술주 갈아타… 스페이스X·엔비디아 사고, 마이크론·SK하닉 ADR 팔아",
+   "link": "https://www.hankyung.com/article/202611308796i",
+   "published": "2026-11-30T12:37+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "러시아 캄차카반도 바다서 규모 7.4 지진 발생",
    "link": "https://www.yna.co.kr/view/AKR20261130089800530",
    "published": "2026-11-30T12:27+09:00",
@@ -241,6 +439,15 @@
    "published": "2026-11-30T12:26+09:00",
    "source": "연합뉴스 경제",
    "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[속보] 코스피 4%대 급등…매수 사이드카 발동",
+   "link": "https://www.hankyung.com/article/2026113088147",
+   "published": "2026-11-30T12:19+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
    "tier": "press",
    "category": "kr"
   },
@@ -4862,17 +5069,17 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-11-30T12:34+09:00",
+ "updated_at": "2026-11-30T14:07+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 38,
-   "yna_market": 2,
-   "yna_world": 8,
-   "hk_finance": 12,
-   "hk_economy": 9,
-   "mk_stock": 4,
+   "yna_economy": 10,
+   "yna_market": 1,
+   "yna_world": 5,
+   "hk_finance": 4,
+   "hk_economy": 1,
+   "mk_stock": 2,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
