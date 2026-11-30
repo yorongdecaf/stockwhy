@@ -191,6 +191,114 @@
    "category": "kr"
   },
   {
+   "title": "경기도 리스차량 취득세 올해 500억원 전망…채권 면제 2년 연장",
+   "link": "https://www.yna.co.kr/view/AKR20261130075400061",
+   "published": "2026-11-30T11:12+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "금융투자협회에도 해킹 시도 확인…피해 여부 점검중",
+   "link": "https://www.yna.co.kr/view/AKR20261130075900008",
+   "published": "2026-11-30T11:12+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "日기업 '운동부 학생 채용 우대' 내건 이유…\"AI시대 소통 중요\"",
+   "link": "https://www.yna.co.kr/view/AKR20261130071000009",
+   "published": "2026-11-30T11:12+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "토스뱅크 3분기 누적 순익 992억원…역대 최대",
+   "link": "https://www.yna.co.kr/view/AKR20261130067600002",
+   "published": "2026-11-30T11:11+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "'간편하고 신선한' 임실 김장축제…역대 최고 8억원 매출",
+   "link": "https://www.yna.co.kr/view/AKR20261130075000055",
+   "published": "2026-11-30T11:09+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "스페인 차기총리 유력 페이호…자수성가한 관료 출신 리더",
+   "link": "https://www.yna.co.kr/view/AKR20261130069700009",
+   "published": "2026-11-30T11:09+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "전북교육청, 내달 초순 지역업체 물품 집중구매 주간 운영",
+   "link": "https://www.yna.co.kr/view/AKR20261130070400055",
+   "published": "2026-11-30T11:06+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "NH농협은행, 기업뱅킹에 AI 에이전트 도입",
+   "link": "https://www.yna.co.kr/view/AKR20261130074500002",
+   "published": "2026-11-30T11:06+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "춘천 동남권 복합복지센터 밑그림…2029년 준공 목표",
+   "link": "https://www.yna.co.kr/view/AKR20261130073400062",
+   "published": "2026-11-30T11:06+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "방글라 당국, '인신매매 위기' 로힝야족 난민 등 317명 구조",
+   "link": "https://www.yna.co.kr/view/AKR20261130055500009",
+   "published": "2026-11-30T11:06+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "증안펀드 규모 확대키로…기존 10.7조원 오늘부터 납입",
+   "link": "https://www.yna.co.kr/view/AKR20261130074000002",
+   "published": "2026-11-30T11:05+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "中 11월 제조업 PMI 49.4…두 달 연속 경기 위축",
+   "link": "https://www.yna.co.kr/view/AKR20261130072500009",
+   "published": "2026-11-30T11:05+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "[인사] 한국농촌경제연구원",
    "link": "https://www.yna.co.kr/view/AKR20261130074100030",
    "published": "2026-11-30T11:04+09:00",
@@ -576,6 +684,15 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "\"한국 증시 끔찍한 도박판 전락\"…외국인 200조 내던졌다 [분석+]",
+   "link": "https://www.hankyung.com/article/2026113081256",
+   "published": "2026-11-30T10:12+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "칩 수출 통제권 이견…\"트럼프-공화당 강경파 충돌 조짐\"",
@@ -4088,18 +4205,18 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-11-30T11:13+09:00",
+ "updated_at": "2026-11-30T11:18+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 40,
-   "yna_market": 7,
-   "yna_world": 13,
-   "hk_finance": 11,
-   "hk_economy": 10,
-   "mk_stock": 5,
-   "cnbc_economy": 1,
+   "yna_economy": 7,
+   "yna_market": 2,
+   "yna_world": 3,
+   "hk_finance": 1,
+   "hk_economy": 0,
+   "mk_stock": 0,
+   "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
   },
