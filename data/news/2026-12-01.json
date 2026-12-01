@@ -2,6 +2,15 @@
  "date": "2026-12-01",
  "items": [
   {
+   "title": "하루만에 18%·14% 와르르…중국 정부 “원정도박 말라” 소식에 카지노주 ‘찬바람’",
+   "link": "https://www.mk.co.kr/news/stock/12223328",
+   "published": "2026-12-02T07:27+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "벤처 심사역 출신 박현주 장남, 미래에셋증권 합류 1년 만에 팀장",
    "link": "https://www.mk.co.kr/news/stock/12223302",
    "published": "2026-12-02T07:00+09:00",
@@ -290,6 +299,33 @@
    "category": "kr"
   },
   {
+   "title": "이스라엘 총리 후보 아이젠코트, 야권과 연정협상 마무리",
+   "link": "https://www.yna.co.kr/view/AKR20261201193600079",
+   "published": "2026-12-01T22:32+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[속보] 김정은 차량행렬, 中인민대회당 떠나 北대사관 방향 이동",
+   "link": "https://www.yna.co.kr/view/AKR20261201193400083",
+   "published": "2026-12-01T22:15+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "유로존,11월 인플레이션 완화…그래도 금리인상가능성 \"96%\"",
+   "link": "https://www.hankyung.com/article/202612012947i",
+   "published": "2026-12-01T22:10+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "러, 덴마크 국방무관 맞추방…\"러 무관 추방은 도발\"",
    "link": "https://www.yna.co.kr/view/AKR20261201192600109",
    "published": "2026-12-01T22:05+09:00",
@@ -297,6 +333,24 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "머스크와 손잡고 우주로…엔비디아,AI 영토 무한 확장",
+   "link": "https://www.hankyung.com/article/202612012999i",
+   "published": "2026-12-01T22:05+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "Gen Z is more likely to bet on sports than invest, poll finds",
+   "link": "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html",
+   "published": "2026-12-01T22:03+09:00",
+   "source": "CNBC Finance",
+   "source_id": "cnbc_finance",
+   "tier": "press",
+   "category": "us"
   },
   {
    "title": "유엔 \"이스라엘, 레바논서 전쟁범죄 저질렀을 가능성\"",
@@ -324,6 +378,15 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "엔비디아 새 AI 모델 공개에 시간외 4%↑…美 정부 지분투자설도[월가 업&다운]",
+   "link": "https://www.hankyung.com/article/202612012994i",
+   "published": "2026-12-01T21:53+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "“회사 문 닫아 포기했던 퇴직금, 통장에 꽂혔다”…모바일로 찾은 ‘숨은 내 돈’",
@@ -378,6 +441,15 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "시진핑 \"北 지지 변함없다\"…김정은 \"中 관계, 최우선 전략 과제\"",
+   "link": "https://www.hankyung.com/article/202612012968i",
+   "published": "2026-12-01T21:14+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "10개 중 9개가 한국산…미국인들 블프에 쓸어담은 '이것' [분석+]",
@@ -7472,19 +7544,19 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-01T22:16+09:00",
+ "updated_at": "2026-12-01T22:54+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 1,
+   "yna_economy": 0,
    "yna_market": 0,
-   "yna_world": 9,
+   "yna_world": 2,
    "hk_finance": 1,
-   "hk_economy": 2,
+   "hk_economy": 3,
    "mk_stock": 1,
    "cnbc_economy": 0,
-   "cnbc_finance": 0,
+   "cnbc_finance": 1,
    "bok": 0
   },
   "errors": {
