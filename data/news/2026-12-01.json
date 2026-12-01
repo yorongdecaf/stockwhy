@@ -2,6 +2,15 @@
  "date": "2026-12-01",
  "items": [
   {
+   "title": "벤처 심사역 출신 박현주 장남, 미래에셋증권 합류 1년 만에 팀장",
+   "link": "https://www.mk.co.kr/news/stock/12223302",
+   "published": "2026-12-02T07:00+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "“증안펀드 가동으로 바닥 지지…FOMC 이후 본격 반등 가능성” [머니닥터 시장진단]",
    "link": "https://www.mk.co.kr/news/stock/12223201",
    "published": "2026-12-02T04:37+09:00",
@@ -281,6 +290,24 @@
    "category": "kr"
   },
   {
+   "title": "러, 덴마크 국방무관 맞추방…\"러 무관 추방은 도발\"",
+   "link": "https://www.yna.co.kr/view/AKR20261201192600109",
+   "published": "2026-12-01T22:05+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "유엔 \"이스라엘, 레바논서 전쟁범죄 저질렀을 가능성\"",
+   "link": "https://www.yna.co.kr/view/AKR20261201191900085",
+   "published": "2026-12-01T21:57+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "“내년 코스피 8500까지 열려 있다”…하나증권이 꼽은 증시 주도주는",
    "link": "https://www.mk.co.kr/news/stock/12222640",
    "published": "2026-12-01T21:54+09:00",
@@ -288,6 +315,15 @@
    "source_id": "mk_stock",
    "tier": "press",
    "category": "kr"
+  },
+  {
+   "title": "시진핑, '국빈방중' 김정은에 최고예우…예포 21발·의장대 사열",
+   "link": "https://www.yna.co.kr/view/AKR20261201192200083",
+   "published": "2026-12-01T21:54+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
   },
   {
    "title": "“회사 문 닫아 포기했던 퇴직금, 통장에 꽂혔다”…모바일로 찾은 ‘숨은 내 돈’",
@@ -299,11 +335,101 @@
    "category": "kr"
   },
   {
+   "title": "김정은 \"북중관계 발전, 제1전략사업\"…시진핑 \"北 확고히 지지\"",
+   "link": "https://www.yna.co.kr/view/AKR20261201190400083",
+   "published": "2026-12-01T21:40+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "블랙록 “美 국채금리 충분히 높아…추가 손실 크지 않을 것”[월가 업&다운]",
+   "link": "https://www.hankyung.com/article/202612012982i",
+   "published": "2026-12-01T21:37+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "'보이스피싱 의심 통화에 AI를 부른다'…최고의 아이디어 선정",
+   "link": "https://www.yna.co.kr/view/AKR20261201191600063",
+   "published": "2026-12-01T21:35+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "김정은 국빈방중에 中 외교·안보·경제 분야 고위급 총집결(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261201185951083",
+   "published": "2026-12-01T21:30+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"네타냐후, 이번주 이란 타격 추진…美 만류로 철회\"",
+   "link": "https://www.yna.co.kr/view/AKR20261201190800079",
+   "published": "2026-12-01T21:19+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "10개 중 9개가 한국산…미국인들 블프에 쓸어담은 '이것' [분석+]",
+   "link": "https://www.hankyung.com/article/202612012000g",
+   "published": "2026-12-01T21:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "러, 우크라 곳곳 대낮 미사일 공습…5명 사망",
+   "link": "https://www.yna.co.kr/view/AKR20261201189300109",
+   "published": "2026-12-01T20:54+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "시진핑, '中 건군 주역' 주더 기념행사서 일류군대·청렴 강조",
+   "link": "https://www.yna.co.kr/view/AKR20261201189400089",
+   "published": "2026-12-01T20:53+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "말레이, 美에 엔비디아 반도체 고객사 명단 제공 요청",
+   "link": "https://www.yna.co.kr/view/AKR20261201189600084",
+   "published": "2026-12-01T20:53+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "[속보] NH투자증권도 해킹 피해…5102명 정보 유출",
    "link": "https://www.mk.co.kr/news/stock/12222617",
    "published": "2026-12-01T20:40+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "인텔 다음은 엔비디아?…트럼프 \"정부 지분 인수 검토\"",
+   "link": "https://www.hankyung.com/article/202612012938i",
+   "published": "2026-12-01T20:38+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -7346,18 +7472,18 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-01T20:41+09:00",
+ "updated_at": "2026-12-01T22:16+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 7,
+   "yna_economy": 1,
    "yna_market": 0,
-   "yna_world": 16,
-   "hk_finance": 16,
-   "hk_economy": 40,
-   "mk_stock": 3,
-   "cnbc_economy": 1,
+   "yna_world": 9,
+   "hk_finance": 1,
+   "hk_economy": 2,
+   "mk_stock": 1,
+   "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
   },
