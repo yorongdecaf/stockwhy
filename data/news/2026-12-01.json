@@ -2,6 +2,24 @@
  "date": "2026-12-01",
  "items": [
   {
+   "title": "“지금 쌀때 사셔야 합니다”…월가가 장바구니에 담으라는 종목은",
+   "link": "https://www.mk.co.kr/news/stock/12222391",
+   "published": "2026-12-01T18:20+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[MK시그널] 펩트론, 약물전달 플랫폼 기술이전 기대감 등에 주가 상승세... MK시그널 추천 후 상승률 25.70% 기록",
+   "link": "https://www.mk.co.kr/news/stock/12222390",
+   "published": "2026-12-01T18:19+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "증안펀드 기대감에 증권주 급등…“단기 트레이딩 전략 유효”[오늘 나온 보고서]",
    "link": "https://www.mk.co.kr/news/stock/12222335",
    "published": "2026-12-01T18:02+09:00",
@@ -79,6 +97,24 @@
    "published": "2026-12-01T14:47+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[특징주] 삼전·닉스, 장초반 2∼3%대 상승…4거래일 연속 강세",
+   "link": "https://www.yna.co.kr/view/AKR20261201039800008",
+   "published": "2026-12-01T09:12+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "한투운용, 손익차등형 글로벌 전략산업 펀드 출시",
+   "link": "https://www.yna.co.kr/view/AKR20261201037000008",
+   "published": "2026-12-01T09:10+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
    "tier": "press",
    "category": "kr"
   },
@@ -2783,22 +2819,22 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-01T09:14+09:00",
+ "updated_at": "2026-12-01T09:22+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 21,
-   "yna_market": 5,
-   "yna_world": 7,
-   "hk_finance": 9,
-   "hk_economy": 7,
-   "mk_stock": 4,
+   "yna_economy": 1,
+   "yna_market": 1,
+   "yna_world": 0,
+   "hk_finance": 0,
+   "hk_economy": 0,
+   "mk_stock": 2,
    "cnbc_economy": 0,
-   "cnbc_finance": 0
+   "cnbc_finance": 0,
+   "bok": 0
   },
   "errors": {
-   "bok": "TimeoutError: The read operation timed out",
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
   }
  }
