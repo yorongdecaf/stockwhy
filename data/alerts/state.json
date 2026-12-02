@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-02T08:13+09:00",
+ "last_run_at": "2026-12-02T09:13+09:00",
  "alerted_links": [
   "https://www.yna.co.kr/view/AKR20261119010051091",
   "https://www.mk.co.kr/news/stock/12213396",
@@ -149,7 +149,15 @@
   "https://www.dailian.co.kr/news/view/1721663",
   "https://www.yna.co.kr/view/AKR20261202009100072",
   "https://www.newspim.com/news/view/20261202000020",
-  "https://biz.heraldcorp.com/article/10955971"
+  "https://biz.heraldcorp.com/article/10955971",
+  "https://www.hankyung.com/article/2026120233647",
+  "https://www.yna.co.kr/view/AKR20261202023700002",
+  "https://www.yna.co.kr/view/AKR20261202020500002",
+  "https://www.yna.co.kr/view/AKR20261202028500064",
+  "https://www.yna.co.kr/view/AKR20261202027100051",
+  "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+  "https://www.yna.co.kr/view/AKR20261202028651009",
+  "https://www.yna.co.kr/view/AKR20261202028600009"
  ],
  "alerts": [
   {
@@ -642,15 +650,37 @@
     "디지털데일리 https://www.ddaily.co.kr/page/view/2026120206414517805",
     "MTN https://news.mtn.co.kr/article/2026120206131727634"
    ]
+  },
+  {
+   "time": "2026-12-02T09:13+09:00",
+   "title": "11월 소비자물가 2.7%(3개월 연속 둔화), 석유류 +11.1%(기여 0.44%p), 신선식품 -7.4%, 근원물가(식료품·에너지 제외) 2.9%",
+   "files": [
+    "alerts/2026-12-02/0800_nov-cpi.jpg",
+    "alerts/2026-12-02/0800_nov-cpi.txt",
+    "alerts/2026-12-02/0800_nov-cpi.json"
+   ],
+   "sources": [
+    "뉴스핌 https://www.newspim.com/news/view/20261202000053",
+    "이투데이 https://www.etoday.co.kr/news/view/2655603",
+    "뉴스1 https://www.news1.kr/economy/trend/6372689"
+   ]
+  },
+  {
+   "time": "2026-12-02T09:13+09:00",
+   "title": "워런 버핏 별세(향년 96세), 버크셔 해서웨이 공식 성명",
+   "files": [
+    "alerts/2026-12-02/0801_buffett-dies.jpg",
+    "alerts/2026-12-02/0801_buffett-dies.txt",
+    "alerts/2026-12-02/0801_buffett-dies.json"
+   ],
+   "sources": [
+    "버크셔 성명(Business Wire, StockTitan) https://www.stocktitan.net/news/BRK/berkshire-hathaway-announces-the-passing-of-warren-e-buffett-its-1djkl9xw2plc.html",
+    "Investing.com https://www.investing.com/news/company-news/legendary-investor-and-former-berkshire-hathaway-ceo-warren-buffett-dies-at-96-5059991",
+    "연합뉴스 https://www.yna.co.kr/view/AKR20261202028651009 (제목)"
+   ]
   }
  ],
  "skipped": [
-  {
-   "time": "2026-11-26T09:13+09:00",
-   "title": "08:46 수집분: 증권사 리포트(현대차·기아 로보택시, 에이피알·한화솔루션 목표가, 코나아이, 미디어업, 연말 美증시 박스권), 원주시·강원 지역 기사, 뉴욕 임대료 동결 판결, 앤트로픽 해외뉴스 영상, 매경 해설(시각 표기 이상분, 지난 회차 검토)",
-   "reason": "리포트·지역·해외 비시장·해설 기사로 알림 기준 밖. 금통위 결정은 오전 발표 후 다음 회차에서 검토. 신규 알림 없음",
-   "link": null
-  },
   {
    "time": "2026-11-26T10:13+09:00",
    "title": "09:54 수집분: 코스피 반등 출발, 삼전·하이닉스 특징주, 스페이스X 관련주, 관세 후속(종합), 미 AI칩 규제 해설, 지역·국제 비시장 기사, 매경 해설(시각 표기 이상분)",
@@ -1236,6 +1266,12 @@
    "time": "2026-12-02T08:13+09:00",
    "title": "07:13 이후 수집분(updated_at 07:13, 90분 이내라 재수집 생략): 카지노주 급락 특징주(매경 07:27), 매경 증권 +9시간 표기 항목(연금계좌 국채, KT 요금제, 개인 거래대금 감소)",
    "reason": "특징주(시총 상위 30 밖)·생활·해설 기사로 기준 밖. 신규 알림 없음",
+   "link": null
+  },
+  {
+   "time": "2026-12-02T09:13+09:00",
+   "title": "08:13 이후 수집분 나머지: 엔비디아 메가스피드 칩 판매 보도, 엔비디아 CFO 발언, 전기차 세액공제·할당관세·주택 임대 정책(1일 발표 후속), 지역 물가, 증권사 리포트·목표가, IPO 전망, 국제·생활 기사",
+   "reason": "시총 상위 30·빅테크 실적·시장 급변 기준 밖이거나 정책 후속·리포트. 소비자물가·버핏 별세 2건만 발송",
    "link": null
   }
  ],
