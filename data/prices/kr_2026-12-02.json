@@ -1,0 +1,426 @@
+{
+ "market": "kr",
+ "date": "2026-12-02",
+ "status": "ok",
+ "source": "종목: 야후 .KS 일봉(KRX 정규장 종가) / 범위·지수: 네이버 증권",
+ "fetched_at": "2026-12-02T18:24:13+09:00",
+ "universe": "코스피 시가총액 상위 30 보통주 (ETF·우선주 제외, 수집 시점 시총 순)",
+ "index": {
+  "KOSPI": {
+   "close": 5348.86,
+   "chg": 1.22,
+   "chg_str": "+1.22%"
+  },
+  "KOSDAQ": {
+   "close": 732.2,
+   "chg": 0.07,
+   "chg_str": "+0.07%"
+  }
+ },
+ "cover_sub": "코스피 +1.22% · 코스닥 +0.07%",
+ "rising_count": 19,
+ "up_label": "상승",
+ "up_top3": [
+  {
+   "rank": 26,
+   "name": "LS ELECTRIC",
+   "code": "010120",
+   "close": 151700.0,
+   "prev_close": 141300.0,
+   "chg": 7.3602,
+   "chg_str": "+7.36%",
+   "naver_chg": "+7.22%",
+   "mcap_eok": 227250.0
+  },
+  {
+   "rank": 29,
+   "name": "효성중공업",
+   "code": "298040",
+   "close": 2116000.0,
+   "prev_close": 1985000.0,
+   "chg": 6.5995,
+   "chg_str": "+6.60%",
+   "naver_chg": "+6.05%",
+   "mcap_eok": 196282.0
+  },
+  {
+   "rank": 5,
+   "name": "삼성전기",
+   "code": "009150",
+   "close": 995000.0,
+   "prev_close": 941000.0,
+   "chg": 5.7386,
+   "chg_str": "+5.74%",
+   "naver_chg": "+4.36%",
+   "mcap_eok": 733492.0
+  }
+ ],
+ "down_top3": [
+  {
+   "rank": 8,
+   "name": "현대차",
+   "code": "005380",
+   "close": 273500.0,
+   "prev_close": 280000.0,
+   "chg": -2.3214,
+   "chg_str": "-2.32%",
+   "naver_chg": "-3.04%",
+   "mcap_eok": 552412.0
+  },
+  {
+   "rank": 15,
+   "name": "삼성SDI",
+   "code": "006400",
+   "close": 464500.0,
+   "prev_close": 474500.0,
+   "chg": -2.1075,
+   "chg_str": "-2.11%",
+   "naver_chg": "-2.42%",
+   "mcap_eok": 373111.0
+  },
+  {
+   "rank": 19,
+   "name": "현대모비스",
+   "code": "012330",
+   "close": 336000.0,
+   "prev_close": 343000.0,
+   "chg": -2.0408,
+   "chg_str": "-2.04%",
+   "naver_chg": "-2.19%",
+   "mcap_eok": 301348.0
+  }
+ ],
+ "missing": [],
+ "all": [
+  {
+   "rank": 26,
+   "name": "LS ELECTRIC",
+   "code": "010120",
+   "close": 151700.0,
+   "prev_close": 141300.0,
+   "chg": 7.3602,
+   "chg_str": "+7.36%",
+   "naver_chg": "+7.22%",
+   "mcap_eok": 227250.0
+  },
+  {
+   "rank": 29,
+   "name": "효성중공업",
+   "code": "298040",
+   "close": 2116000.0,
+   "prev_close": 1985000.0,
+   "chg": 6.5995,
+   "chg_str": "+6.60%",
+   "naver_chg": "+6.05%",
+   "mcap_eok": 196282.0
+  },
+  {
+   "rank": 5,
+   "name": "삼성전기",
+   "code": "009150",
+   "close": 995000.0,
+   "prev_close": 941000.0,
+   "chg": 5.7386,
+   "chg_str": "+5.74%",
+   "naver_chg": "+4.36%",
+   "mcap_eok": 733492.0
+  },
+  {
+   "rank": 3,
+   "name": "SK스퀘어",
+   "code": "402340",
+   "close": 836000.0,
+   "prev_close": 805000.0,
+   "chg": 3.8509,
+   "chg_str": "+3.85%",
+   "naver_chg": "+2.98%",
+   "mcap_eok": 1093650.0
+  },
+  {
+   "rank": 2,
+   "name": "SK하이닉스",
+   "code": "000660",
+   "close": 1291000.0,
+   "prev_close": 1260000.0,
+   "chg": 2.4603,
+   "chg_str": "+2.46%",
+   "naver_chg": "+1.59%",
+   "mcap_eok": 9047028.0
+  },
+  {
+   "rank": 7,
+   "name": "삼성생명",
+   "code": "032830",
+   "close": 280000.0,
+   "prev_close": 274500.0,
+   "chg": 2.0036,
+   "chg_str": "+2.00%",
+   "naver_chg": "+1.28%",
+   "mcap_eok": 556000.0
+  },
+  {
+   "rank": 25,
+   "name": "메리츠금융지주",
+   "code": "138040",
+   "close": 135900.0,
+   "prev_close": 133300.0,
+   "chg": 1.9505,
+   "chg_str": "+1.95%",
+   "naver_chg": "+1.95%",
+   "mcap_eok": 227425.0
+  },
+  {
+   "rank": 11,
+   "name": "삼성물산",
+   "code": "028260",
+   "close": 289500.0,
+   "prev_close": 284000.0,
+   "chg": 1.9366,
+   "chg_str": "+1.94%",
+   "naver_chg": "+1.94%",
+   "mcap_eok": 469475.0
+  },
+  {
+   "rank": 30,
+   "name": "한진칼",
+   "code": "180640",
+   "close": 274000.0,
+   "prev_close": 269000.0,
+   "chg": 1.8587,
+   "chg_str": "+1.86%",
+   "naver_chg": "+1.49%",
+   "mcap_eok": 182261.0
+  },
+  {
+   "rank": 27,
+   "name": "HMM",
+   "code": "011200",
+   "close": 23300.0,
+   "prev_close": 22950.0,
+   "chg": 1.5251,
+   "chg_str": "+1.53%",
+   "naver_chg": "+1.53%",
+   "mcap_eok": 219774.0
+  },
+  {
+   "rank": 1,
+   "name": "삼성전자",
+   "code": "005930",
+   "close": 195500.0,
+   "prev_close": 193200.0,
+   "chg": 1.1905,
+   "chg_str": "+1.19%",
+   "naver_chg": "+0.36%",
+   "mcap_eok": 11335934.0
+  },
+  {
+   "rank": 21,
+   "name": "NAVER",
+   "code": "035420",
+   "close": 166200.0,
+   "prev_close": 164600.0,
+   "chg": 0.9721,
+   "chg_str": "+0.97%",
+   "naver_chg": "+0.61%",
+   "mcap_eok": 262782.0
+  },
+  {
+   "rank": 13,
+   "name": "SK",
+   "code": "034730",
+   "close": 554000.0,
+   "prev_close": 549000.0,
+   "chg": 0.9107,
+   "chg_str": "+0.91%",
+   "naver_chg": "-0.18%",
+   "mcap_eok": 397315.0
+  },
+  {
+   "rank": 16,
+   "name": "한화에어로스페이스",
+   "code": "012450",
+   "close": 695000.0,
+   "prev_close": 689000.0,
+   "chg": 0.8708,
+   "chg_str": "+0.87%",
+   "naver_chg": "+0.87%",
+   "mcap_eok": 358366.0
+  },
+  {
+   "rank": 20,
+   "name": "HD현대중공업",
+   "code": "329180",
+   "close": 261500.0,
+   "prev_close": 259500.0,
+   "chg": 0.7707,
+   "chg_str": "+0.77%",
+   "naver_chg": "+0.58%",
+   "mcap_eok": 273949.0
+  },
+  {
+   "rank": 22,
+   "name": "삼성화재",
+   "code": "000810",
+   "close": 570000.0,
+   "prev_close": 566000.0,
+   "chg": 0.7067,
+   "chg_str": "+0.71%",
+   "naver_chg": "+0.71%",
+   "mcap_eok": 254491.0
+  },
+  {
+   "rank": 24,
+   "name": "우리금융지주",
+   "code": "316140",
+   "close": 31500.0,
+   "prev_close": 31300.0,
+   "chg": 0.639,
+   "chg_str": "+0.64%",
+   "naver_chg": "+0.80%",
+   "mcap_eok": 232438.0
+  },
+  {
+   "rank": 18,
+   "name": "두산에너빌리티",
+   "code": "034020",
+   "close": 48700.0,
+   "prev_close": 48500.0,
+   "chg": 0.4124,
+   "chg_str": "+0.41%",
+   "naver_chg": "-0.10%",
+   "mcap_eok": 310352.0
+  },
+  {
+   "rank": 6,
+   "name": "삼성바이오로직스",
+   "code": "207940",
+   "close": 1305000.0,
+   "prev_close": 1300000.0,
+   "chg": 0.3846,
+   "chg_str": "+0.38%",
+   "naver_chg": "+0.46%",
+   "mcap_eok": 634206.0
+  },
+  {
+   "rank": 10,
+   "name": "셀트리온",
+   "code": "068270",
+   "close": 222500.0,
+   "prev_close": 222500.0,
+   "chg": 0.0,
+   "chg_str": "+0.00%",
+   "naver_chg": "-0.22%",
+   "mcap_eok": 515327.0
+  },
+  {
+   "rank": 12,
+   "name": "신한지주",
+   "code": "055550",
+   "close": 87500.0,
+   "prev_close": 87500.0,
+   "chg": 0.0,
+   "chg_str": "+0.00%",
+   "naver_chg": "+0.23%",
+   "mcap_eok": 405974.0
+  },
+  {
+   "rank": 17,
+   "name": "하나금융지주",
+   "code": "086790",
+   "close": 120800.0,
+   "prev_close": 121100.0,
+   "chg": -0.2477,
+   "chg_str": "-0.25%",
+   "naver_chg": "+0.25%",
+   "mcap_eok": 326668.0
+  },
+  {
+   "rank": 14,
+   "name": "기아",
+   "code": "000270",
+   "close": 98200.0,
+   "prev_close": 98700.0,
+   "chg": -0.5066,
+   "chg_str": "-0.51%",
+   "naver_chg": "-0.71%",
+   "mcap_eok": 382605.0
+  },
+  {
+   "rank": 23,
+   "name": "LG전자",
+   "code": "066570",
+   "close": 151700.0,
+   "prev_close": 152700.0,
+   "chg": -0.6549,
+   "chg_str": "-0.65%",
+   "naver_chg": "-1.05%",
+   "mcap_eok": 246119.0
+  },
+  {
+   "rank": 28,
+   "name": "POSCO홀딩스",
+   "code": "005490",
+   "close": 259000.0,
+   "prev_close": 261000.0,
+   "chg": -0.7663,
+   "chg_str": "-0.77%",
+   "naver_chg": "-0.77%",
+   "mcap_eok": 205236.0
+  },
+  {
+   "rank": 4,
+   "name": "LG에너지솔루션",
+   "code": "373220",
+   "close": 319500.0,
+   "prev_close": 322500.0,
+   "chg": -0.9302,
+   "chg_str": "-0.93%",
+   "naver_chg": "-1.09%",
+   "mcap_eok": 746460.0
+  },
+  {
+   "rank": 9,
+   "name": "KB금융",
+   "code": "105560",
+   "close": 148300.0,
+   "prev_close": 150100.0,
+   "chg": -1.1992,
+   "chg_str": "-1.20%",
+   "naver_chg": "-1.00%",
+   "mcap_eok": 527066.0
+  },
+  {
+   "rank": 19,
+   "name": "현대모비스",
+   "code": "012330",
+   "close": 336000.0,
+   "prev_close": 343000.0,
+   "chg": -2.0408,
+   "chg_str": "-2.04%",
+   "naver_chg": "-2.19%",
+   "mcap_eok": 301348.0
+  },
+  {
+   "rank": 15,
+   "name": "삼성SDI",
+   "code": "006400",
+   "close": 464500.0,
+   "prev_close": 474500.0,
+   "chg": -2.1075,
+   "chg_str": "-2.11%",
+   "naver_chg": "-2.42%",
+   "mcap_eok": 373111.0
+  },
+  {
+   "rank": 8,
+   "name": "현대차",
+   "code": "005380",
+   "close": 273500.0,
+   "prev_close": 280000.0,
+   "chg": -2.3214,
+   "chg_str": "-2.32%",
+   "naver_chg": "-3.04%",
+   "mcap_eok": 552412.0
+  }
+ ]
+}
