@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-02T09:13+09:00",
+ "last_run_at": "2026-12-02T10:13+09:00",
  "alerted_links": [
   "https://www.yna.co.kr/view/AKR20261119010051091",
   "https://www.mk.co.kr/news/stock/12213396",
@@ -157,7 +157,10 @@
   "https://www.yna.co.kr/view/AKR20261202027100051",
   "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
   "https://www.yna.co.kr/view/AKR20261202028651009",
-  "https://www.yna.co.kr/view/AKR20261202028600009"
+  "https://www.yna.co.kr/view/AKR20261202028600009",
+  "https://www.fnnews.com/news/202612020907458993",
+  "https://www.etoday.co.kr/news/view/2655649",
+  "https://www.kado.net/news/articleView.html?idxno=2088654"
  ],
  "alerts": [
   {
@@ -678,15 +681,23 @@
     "Investing.com https://www.investing.com/news/company-news/legendary-investor-and-former-berkshire-hathaway-ceo-warren-buffett-dies-at-96-5059991",
     "연합뉴스 https://www.yna.co.kr/view/AKR20261202028651009 (제목)"
    ]
+  },
+  {
+   "time": "2026-12-02T10:13+09:00",
+   "title": "코스피 5,383.17(+1.87%) 출발 후 9시20분 5,420대(+2.5%대), 11월 13일 이후 13거래일 만에 5,400선 회복·5거래일 연속 상승, 美 필라델피아 반도체 +4.71%, 외국인 순매수, SK하이닉스 5% 안팎·삼성전자 3% 안팎",
+   "files": [
+    "alerts/2026-12-02/0920_kospi-5400-reclaim.jpg",
+    "alerts/2026-12-02/0920_kospi-5400-reclaim.txt",
+    "alerts/2026-12-02/0920_kospi-5400-reclaim.json"
+   ],
+   "sources": [
+    "이투데이 https://www.etoday.co.kr/news/view/2655649",
+    "강원도민일보 https://www.kado.net/news/articleView.html?idxno=2088654",
+    "파이낸셜뉴스 https://www.fnnews.com/news/202612020907458993"
+   ]
   }
  ],
  "skipped": [
-  {
-   "time": "2026-11-26T10:13+09:00",
-   "title": "09:54 수집분: 코스피 반등 출발, 삼전·하이닉스 특징주, 스페이스X 관련주, 관세 후속(종합), 미 AI칩 규제 해설, 지역·국제 비시장 기사, 매경 해설(시각 표기 이상분)",
-   "reason": "후속·해설·특징주·비시장 기사로 알림 기준 밖. 금통위 인상만 알림. 연합 원문 WebFetch는 권한 응답 시간초과로 실패 → 파이낸셜뉴스·한국경제·뉴스핌·디지털타임스 검색 결과로 수치 교차 확인",
-   "link": null
-  },
   {
    "time": "2026-11-26T11:13+09:00",
    "title": "10:13 이후 신규 수집분 없음(최신 수집 09:54, 79분 경과로 재수집 기준 90분 미만)",
@@ -1272,6 +1283,12 @@
    "time": "2026-12-02T09:13+09:00",
    "title": "08:13 이후 수집분 나머지: 엔비디아 메가스피드 칩 판매 보도, 엔비디아 CFO 발언, 전기차 세액공제·할당관세·주택 임대 정책(1일 발표 후속), 지역 물가, 증권사 리포트·목표가, IPO 전망, 국제·생활 기사",
    "reason": "시총 상위 30·빅테크 실적·시장 급변 기준 밖이거나 정책 후속·리포트. 소비자물가·버핏 별세 2건만 발송",
+   "link": null
+  },
+  {
+   "time": "2026-12-02T10:13+09:00",
+   "title": "저장소 수집분 updated_at 08:39(90분 초과), news.yml 재수집 요청이 실행 환경 권한에서 거부되어 웹 검색으로 09:13 이후 뉴스 확인",
+   "reason": "코스피 5,400 회복 1건만 발송. 그 외 공식 발표·지표 속보 없음",
    "link": null
   }
  ],
