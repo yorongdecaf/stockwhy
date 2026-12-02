@@ -2,6 +2,15 @@
  "date": "2026-12-02",
  "items": [
   {
+   "title": "여러분은 ‘아는’ 종목에 투자하고 있습니까?…버핏이 남긴 투자 바이블",
+   "link": "https://www.mk.co.kr/news/world/12224434",
+   "published": "2026-12-03T05:37+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "첫 투자 금액은 114달러 … 1600억달러로 불린 버핏",
    "link": "https://www.mk.co.kr/news/stock/12224254",
    "published": "2026-12-03T02:37+09:00",
@@ -191,11 +200,137 @@
    "category": "kr"
   },
   {
+   "title": "'영국 유학 와보니 모두 중국인'…20개 대학원 과정서 90% 넘어",
+   "link": "https://www.yna.co.kr/view/AKR20261202189900085",
+   "published": "2026-12-02T22:05+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "러 \"'북한의 대러 군사지원 중단' 우크라 주장은 거짓\"",
+   "link": "https://www.yna.co.kr/view/AKR20261202189800109",
+   "published": "2026-12-02T21:54+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "'세계 3대 패션스쿨'이 한복과 만나면?…브뤼셀서 작품전",
+   "link": "https://www.yna.co.kr/view/AKR20261202188000098",
+   "published": "2026-12-02T21:30+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "이형일 \"잠재성장률 3% 실천방안 내년 경제정책방향에 담겠다\"",
+   "link": "https://www.hankyung.com/article/2026120257297",
+   "published": "2026-12-02T21:04+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "젠슨황 '12시간 청문회'…\"엔비디아 칩 中 우회 반출 인정\"(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261202147751009",
+   "published": "2026-12-02T21:00+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "올해 첫 '4조 백화점' 나야 나…신세계 강남 vs 롯데 잠실",
+   "link": "https://www.hankyung.com/article/202612024772g",
+   "published": "2026-12-02T21:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "엔비디아 막히자 화웨이로…中 기술 기업들, AI 투자 '비상'",
+   "link": "https://www.hankyung.com/article/202612025718i",
+   "published": "2026-12-02T20:39+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "“인버스 탄 개미들 어쩌나”…증시 반등전 외인은 이미 레버리지 샀다는데",
    "link": "https://www.mk.co.kr/news/stock/12223818",
    "published": "2026-12-02T20:33+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "김정은, 국빈방중 이틀째 '中권력심장'서 차담…'트럼프급 예우'(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261202100551083",
+   "published": "2026-12-02T20:32+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[인사] 농협중앙회·농협경제지주",
+   "link": "https://www.yna.co.kr/view/AKR20261202185900030",
+   "published": "2026-12-02T20:29+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "日매체 \"김정은, 톈진 도착한 듯…도시계획 전시시설 시찰\"",
+   "link": "https://www.yna.co.kr/view/AKR20261202185600073",
+   "published": "2026-12-02T20:27+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[속보] 日매체 \"김정은, 톈진 도착한 듯…도시계획 전시시설 시찰\"",
+   "link": "https://www.yna.co.kr/view/AKR20261202185700073",
+   "published": "2026-12-02T20:25+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "추경호 현장 행정으로 국내생산세액공제 대상에 '전기차' 포함(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261202154551053",
+   "published": "2026-12-02T20:19+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "코스닥社 임원이 PEF 임원에 인수정보 흘려…200억대 부당이득(종합2보)",
+   "link": "https://www.yna.co.kr/view/AKR20261202100451002",
+   "published": "2026-12-02T20:12+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"청년들 취업 어쩌려고…\" 정년 65세 못 박자 경제계 '발끈'",
+   "link": "https://www.hankyung.com/article/202612024720g",
+   "published": "2026-12-02T20:04+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -234,6 +369,15 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "차기 하나은행장에 강성묵 하나금융 부회장",
+   "link": "https://www.hankyung.com/article/2026120256831",
+   "published": "2026-12-02T19:41+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "교황, 이스라엘 정착민의 서안 교회 방화 규탄",
@@ -7859,18 +8003,18 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-02T20:13+09:00",
+ "updated_at": "2026-12-02T22:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 7,
-   "yna_market": 1,
-   "yna_world": 9,
-   "hk_finance": 13,
-   "hk_economy": 39,
-   "mk_stock": 0,
-   "cnbc_economy": 1,
+   "yna_economy": 3,
+   "yna_market": 0,
+   "yna_world": 7,
+   "hk_finance": 0,
+   "hk_economy": 5,
+   "mk_stock": 1,
+   "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
   },
