@@ -209,6 +209,78 @@
    "category": "kr"
   },
   {
+   "title": "내일부터 전기료·가스비·연료비도 납품대금에 연동",
+   "link": "https://www.yna.co.kr/view/AKR20261202074800030",
+   "published": "2026-12-02T13:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "김정은, '국빈 방중' 이틀째…추가 정상회담·경제 시찰 가능성",
+   "link": "https://www.yna.co.kr/view/AKR20261202100500083",
+   "published": "2026-12-02T12:46+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "與특위 노사합의없이 종료…'2037년 65세 정년' 법안 내일 발의",
+   "link": "https://www.yna.co.kr/view/AKR20261202100300001",
+   "published": "2026-12-02T12:35+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "코스닥社 임원이 PEF 임원에 인수정보 흘려…200억대 부당이득(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261202100400002",
+   "published": "2026-12-02T12:22+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "퇴진·기부·승계…하나씩 내려놓은 버핏의 1년7개월",
+   "link": "https://www.yna.co.kr/view/AKR20261202100100009",
+   "published": "2026-12-02T12:19+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "北김정은, 국빈관 아닌 대사관 숙소로…보안·경호 고려한듯",
+   "link": "https://www.yna.co.kr/view/AKR20261202081100009",
+   "published": "2026-12-02T12:17+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "춘천시, 2억원 이상 공공 발주공사 상시 품질관리 도입",
+   "link": "https://www.yna.co.kr/view/AKR20261202096100062",
+   "published": "2026-12-02T12:11+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "오픈AI, 올해 450억달러 현금 소진 전망…투자 부담 확대",
+   "link": "https://www.hankyung.com/article/202612024380i",
+   "published": "2026-12-02T12:10+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "\"매일 먹는 건강 한 끼\"…CJ푸드빌, '커먼이츠' 강남 1호점 개점",
    "link": "https://www.yna.co.kr/view/AKR20261202096900030",
    "published": "2026-12-02T12:06+09:00",
@@ -333,6 +405,15 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "기업금융 올해 10조 늘린 농협銀…\"발로 뛰며 거래 확장\"",
+   "link": "https://www.hankyung.com/article/202611309649i",
+   "published": "2026-12-02T11:59+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "7억원대 공금 빼돌린 광주 지주택 추진위원장 실형",
@@ -5132,17 +5213,17 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-02T12:13+09:00",
+ "updated_at": "2026-12-02T13:08+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 40,
-   "yna_market": 9,
-   "yna_world": 18,
-   "hk_finance": 6,
-   "hk_economy": 9,
-   "mk_stock": 2,
+   "yna_economy": 4,
+   "yna_market": 1,
+   "yna_world": 2,
+   "hk_finance": 0,
+   "hk_economy": 2,
+   "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
