@@ -2,6 +2,69 @@
  "date": "2026-12-03",
  "items": [
   {
+   "title": "\"기업의 성공 왜 국가가 몰수하나\" … 여야, 한목소리로 과잉규제 지적",
+   "link": "https://www.mk.co.kr/news/stock/12225443",
+   "published": "2026-12-04T02:39+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[단독] 신한證, 美 AI 기업 ‘람다’ 투자 잭팟…1년 만에 2배 회수",
+   "link": "https://www.mk.co.kr/news/stock/12225425",
+   "published": "2026-12-04T02:36+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "하나증권 각자대표 체제로 … 관리 정영균·WM 박재현",
+   "link": "https://www.mk.co.kr/news/stock/12225420",
+   "published": "2026-12-04T02:34+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "ETF는 거래 줄었는데, 인버스 ETN은 확 늘었다",
+   "link": "https://www.mk.co.kr/news/stock/12225417",
+   "published": "2026-12-04T02:34+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "반등장에도 팔아치운 개미, 반도체 대거 사들인 외국인",
+   "link": "https://www.mk.co.kr/news/stock/12225416",
+   "published": "2026-12-04T02:34+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "ETF에 담아라 … 미국과 한국, 반도체와 채권",
+   "link": "https://www.mk.co.kr/news/stock/12225415",
+   "published": "2026-12-04T02:34+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "美 AI클라우드 '람다' 투자 … 신한투자證, 1년새 2배 회수",
+   "link": "https://www.mk.co.kr/news/stock/12225411",
+   "published": "2026-12-04T02:33+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "스틱인베, ‘1조’ 국민성장펀드 스케일업 1호 펀드 결성",
    "link": "https://www.mk.co.kr/news/stock/12225301",
    "published": "2026-12-04T01:41+09:00",
@@ -281,6 +344,42 @@
    "category": "kr"
   },
   {
+   "title": "네팔 정부, 대홍수 99일만에 실종자 3천915명를 사망자로 판정",
+   "link": "https://www.yna.co.kr/view/AKR20261203176800084",
+   "published": "2026-12-03T17:31+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[쇼츠] 무인전투기 MQ-28, 첫 공대지 무장 투하 시험 성공",
+   "link": "https://www.yna.co.kr/view/AKR20261203177600704",
+   "published": "2026-12-03T17:31+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "송미령, 한식당 찾아 한식 인재 양성 논의…\"실전형 교육 강화\"",
+   "link": "https://www.yna.co.kr/view/AKR20261203163500030",
+   "published": "2026-12-03T17:30+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[동정] 노용석 중기차관, '벤처캐피탈 송년의 밤' 행사서 유공자 포상",
+   "link": "https://www.yna.co.kr/view/AKR20261203108200030",
+   "published": "2026-12-03T17:30+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "“네오클라우드 자금 선별 지원” 복귀한 젠슨황도 바꾸지 못했다",
    "link": "https://www.mk.co.kr/news/business/12224695",
    "published": "2026-12-03T17:29+09:00",
@@ -288,6 +387,114 @@
    "source_id": "mk_stock",
    "tier": "press",
    "category": "kr"
+  },
+  {
+   "title": "중국군 \"'日 도발행위' 대응 군용기 전투대비순찰\"…일본 반발(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261203125751073",
+   "published": "2026-12-03T17:29+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[쇼츠] 이스라엘 장거리 요격체계 '애로4' 시험발사",
+   "link": "https://www.yna.co.kr/view/AKR20261203175500704",
+   "published": "2026-12-03T17:29+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[쇼츠] 하늘 가리킨 순간 '쾅'…차량 블박에 찍힌 러 미사일 공습",
+   "link": "https://www.yna.co.kr/view/AKR20261203172500704",
+   "published": "2026-12-03T17:28+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "KB·하나 이어 신한도 은행장 교체…'변화·혁신'에 무게(종합2보)",
+   "link": "https://www.yna.co.kr/view/AKR20261203167451002",
+   "published": "2026-12-03T17:24+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[쇼츠] EU 특수부대, 러 '그림자 선박' 차단",
+   "link": "https://www.yna.co.kr/view/AKR20261203172300704",
+   "published": "2026-12-03T17:21+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "중기부, '모두의 창업' 정보 유출 업체 퇴출…1년간 참여 제한",
+   "link": "https://www.yna.co.kr/view/AKR20261203174000030",
+   "published": "2026-12-03T17:18+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "경남대, 창원국가산단 입주기업과 채용 연계형 현장실습 확대",
+   "link": "https://www.yna.co.kr/view/AKR20261203175000052",
+   "published": "2026-12-03T17:18+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "영월군, 지방소멸대응기금 2년 연속 최우수…120억원 확보",
+   "link": "https://www.yna.co.kr/view/AKR20261203174300062",
+   "published": "2026-12-03T17:17+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "식약처 내년 예산 8천850억원…AI도입·식의약 안전강화 투자",
+   "link": "https://www.yna.co.kr/view/AKR20261203170900017",
+   "published": "2026-12-03T17:16+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[영상] 공대공에 공대지까지…무인전투기 MQ-28, 정밀유도탄 투하 성공",
+   "link": "https://www.yna.co.kr/view/AKR20261203168100704",
+   "published": "2026-12-03T17:13+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "사우디 수도 리야드에 후티 미사일 잔해 낙하…4명 부상",
+   "link": "https://www.yna.co.kr/view/AKR20261203173200079",
+   "published": "2026-12-03T17:13+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "톈진서도 하루 묵은 김정은…경제산업 시찰 등 다목적 포석 관측",
+   "link": "https://www.yna.co.kr/view/AKR20261203157800089",
+   "published": "2026-12-03T17:11+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
   },
   {
    "title": "남양주시, 신도시 공사 상생 협력…발주 계획 브리핑",
@@ -5465,20 +5672,20 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-03T17:13+09:00",
+ "updated_at": "2026-12-03T17:41+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 40,
-   "yna_market": 24,
-   "yna_world": 39,
-   "hk_finance": 23,
-   "hk_economy": 40,
-   "mk_stock": 20,
-   "cnbc_economy": 1,
+   "yna_economy": 7,
+   "yna_market": 0,
+   "yna_world": 9,
+   "hk_finance": 0,
+   "hk_economy": 0,
+   "mk_stock": 7,
+   "cnbc_economy": 0,
    "cnbc_finance": 0,
-   "bok": 1
+   "bok": 0
   },
   "errors": {
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
