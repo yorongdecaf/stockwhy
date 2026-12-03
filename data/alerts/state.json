@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-12-03T21:13+09:00",
+  "last_run_at": "2026-12-03T22:13+09:00",
   "alerted_links": [
     "https://www.yna.co.kr/view/AKR20261119010051091",
     "https://www.mk.co.kr/news/stock/12213396",
@@ -169,7 +169,10 @@
     "https://www.hankyung.com/article/2026120377436",
     "https://www.ajunews.com/view/20261203154707345",
     "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612030157",
-    "https://www.etoday.co.kr/news/view/2656561"
+    "https://www.etoday.co.kr/news/view/2656561",
+    "https://www.yna.co.kr/view/AKR20261203193600002",
+    "https://www.hankyung.com/article/202612038472i",
+    "https://www.yna.co.kr/view/AKR20261203192900009"
   ],
   "alerts": [
     {
@@ -762,15 +765,25 @@
         "한국경제TV https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612030157",
         "이투데이 https://www.etoday.co.kr/news/view/2656561"
       ]
+    },
+    {
+      "time": "2026-12-03T22:13+09:00",
+      "title": "빅테크 8곳(오픈AI·구글 등) 양자내성 암호 전환 공동성명·美 NSA 등 권고 후 비트코인 11%대 급락, 5만2천달러대, 하루 청산 17억달러 이상",
+      "files": [
+        "alerts/2026-12-03/2045_bitcoin-quantum-crash.jpg",
+        "alerts/2026-12-03/2045_bitcoin-quantum-crash.txt",
+        "alerts/2026-12-03/2045_bitcoin-quantum-crash.json"
+      ],
+      "sources": [
+        "연합뉴스 https://www.yna.co.kr/view/AKR20261203193600002",
+        "한국경제 https://www.hankyung.com/article/202612038472i",
+        "코인데스크 https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
+        "헤럴드경제(청산) https://biz.heraldcorp.com/article/10958619",
+        "bitcoin.com(청산 $1.77B)"
+      ]
     }
   ],
   "skipped": [
-    {
-      "time": "2026-11-27T20:13+09:00",
-      "title": "18:58 이후 수집분(19:53 수집): 국내 송금업체 해킹 25억 피해·금감원 점검, 피노 188억 유상증자, 무신사 실적(기존 검토분), 대만 성장전망 13.28% 상향, 노사정 논의, 유럽 항공사 파산, 매경 기사(시각 +9시간 표기 이상: 국민연금 수익률·코스닥 급등 후속·F4·ETF 기획·특징주), 국제·행사 기사",
-      "reason": "비상위30 공시·실적, 대만 지표는 기준 밖, 기존 검토·알림 후속, 기획·특징주·비시장 기사. 신규 알림 없음",
-      "link": null
-    },
     {
       "time": "2026-11-27T21:14+09:00",
       "title": "19:53 이후 수집분(20:49 수집): SK하이닉스 자사주 일일 매수 주문량 2배(연합), 러시아 항공유 수출 금지 연장, 백화점주 해설(한경), 매경 기사(시각 +9시간 표기 이상: 국민연금 수익률·코스닥 급등 후속·외국인 순매수·F4·한은 인상 후속·ETF 기획·비상위30 실적, 이전 검토분)",
@@ -1361,10 +1374,16 @@
       "title": "20:13 이후 수집분: 신규 없음. 매경 시각 이상 표기분(람다 투자 회수·하나증권 인사·코스피 5500 회복 종합·구글 앱 외부결제 허용·자본시장 대전환위 등)은 기검토 또는 기준 밖, 연합 빅테크 암호체계 공동성명(국제·기준 밖)",
       "reason": "알림 기준 해당 건 없음. 신규 알림 없음",
       "link": null
+    },
+    {
+      "time": "2026-12-03T22:13+09:00",
+      "title": "20:13 이후 수집분(22:13 dispatch 재수집): 후티·폴란드·가자 등 국제, 마이크론 골드만 매수추천(해설), 금융위 인사, 신세계 AI 지분투자, 美 상무 청문회 수용, 美 중국차 규제(19:25, 해설성), 기타 생활·투자 기사",
+      "reason": "알림 기준 밖 또는 기존 후속. 비트코인 급락 1건만 알림",
+      "link": null
     }
   ],
-  "last_attempt_at": "2026-12-03T21:13+09:00",
-  "last_run_note": "21:13 실행: 뉴스 파일 updated_at 20:13(60분 전, 재수집 불필요). 20:13 이후 신규 수집분 없음(매경 +9시간 표기분은 기검토). 신규 알림 없음",
+  "last_attempt_at": "2026-12-03T22:13+09:00",
+  "last_run_note": "22:13 실행: 뉴스 updated_at 20:13(120분 전)→news.yml dispatch 재수집 성공(22:13). 비트코인 급락 1건 알림. WebFetch는 검색 결과 URL(코인데스크)만 가능",
   "last_error_resolved": {
     "time": "2026-12-03T20:13+09:00",
     "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
