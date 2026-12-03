@@ -1347,6 +1347,10 @@
   "last_error": {
     "time": "2026-12-03T13:13+09:00",
     "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
-    "first_seen": "2026-12-03T13:13+09:00"
-  }
+    "first_seen": "2026-12-03T13:13+09:00",
+    "last_seen": "2026-12-03T14:13+09:00",
+    "count": 2
+  },
+  "last_attempt_at": "2026-12-03T14:13+09:00",
+  "last_run_note": "14:13 실행: news.yml dispatch 재차 권한 거부, 뉴스 파일 updated_at 11:13 그대로. 수집 공백 구간 누락 방지를 위해 last_run_at은 13:13 유지"
 }
