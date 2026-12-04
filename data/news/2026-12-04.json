@@ -2,6 +2,24 @@
  "date": "2026-12-04",
  "items": [
   {
+   "title": "증권맨이 최고란 말, 나온지 얼마됐다고…석 달 만에 증권사 순익 60% 뚝",
+   "link": "https://www.mk.co.kr/news/stock/12226639",
+   "published": "2026-12-05T07:12+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "버핏도 처음엔 ‘싼 주식’만 찾았다…우리가 몰랐던 ‘투자의 전설’ [버핏100]",
+   "link": "https://www.mk.co.kr/news/stock/12226575",
+   "published": "2026-12-05T05:41+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "반도체 투심 급반전 … 오전에 3% 오르던 코스피, 오후엔 매도 사이드카",
    "link": "https://www.mk.co.kr/news/stock/12226408",
    "published": "2026-12-05T02:41+09:00",
@@ -137,6 +155,33 @@
    "category": "kr"
   },
   {
+   "title": "산타 언제 오실까…북미항공사령부 올해도 성탄절 경로 추적",
+   "link": "https://www.yna.co.kr/view/AKR20261204173400009",
+   "published": "2026-12-04T21:14+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "'하룻밤 묵었을 뿐인데 단골 됐다'…호텔 욕실의 은밀한 비밀 [씬메이커]",
+   "link": "https://www.hankyung.com/article/202612048826g",
+   "published": "2026-12-04T21:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "보츠와나서 코끼리 41마리 폐사…\"급수시설 손상 탓\"",
+   "link": "https://www.yna.co.kr/view/AKR20261204171800099",
+   "published": "2026-12-04T20:53+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "“삼전닉스급 성과급 가능했는데”…분기순익 60% 줄었다는 이 업계",
    "link": "https://www.mk.co.kr/news/stock/12226048",
    "published": "2026-12-04T20:14+09:00",
@@ -182,6 +227,24 @@
    "category": "kr"
   },
   {
+   "title": "\"중국이 제일 무서워요\"…잘나가던 K반도체에 켜진 경고등 [분석+]",
+   "link": "https://www.hankyung.com/article/202612040042g",
+   "published": "2026-12-04T20:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "키옥시아 18조원 자사주 매입…美증시 ADS 상장도 '속도'",
+   "link": "https://www.hankyung.com/article/2026120407691",
+   "published": "2026-12-04T19:56+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "KT&G, 스웨덴산 니코틴 파우치 ‘LOOP’ 출시…인천공항 면세점서 판매",
    "link": "https://www.mk.co.kr/news/stock/12226027",
    "published": "2026-12-04T19:53+09:00",
@@ -205,6 +268,15 @@
    "published": "2026-12-04T19:53+09:00",
    "source": "한국경제 경제",
    "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"역사상 가장 큰 폭락 시작됐다\"…'부자아빠' 또 섬뜩한 경고",
+   "link": "https://www.hankyung.com/article/2026120407687",
+   "published": "2026-12-04T19:42+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
    "tier": "press",
    "category": "kr"
   },
@@ -6581,22 +6653,22 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-04T19:57+09:00",
+ "updated_at": "2026-12-04T22:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 6,
-   "yna_market": 4,
-   "yna_world": 9,
-   "hk_finance": 11,
-   "hk_economy": 6,
-   "mk_stock": 0,
+   "yna_economy": 0,
+   "yna_market": 0,
+   "yna_world": 2,
+   "hk_finance": 1,
+   "hk_economy": 3,
+   "mk_stock": 2,
    "cnbc_economy": 0,
-   "cnbc_finance": 0,
-   "bok": 0
+   "cnbc_finance": 0
   },
   "errors": {
+   "bok": "TimeoutError: The read operation timed out",
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
   }
  }
