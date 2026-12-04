@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-04T15:12+09:00",
+ "last_run_at": "2026-12-04T16:13+09:00",
  "alerted_links": [
   "https://www.yna.co.kr/view/AKR20261119010051091",
   "https://www.mk.co.kr/news/stock/12213396",
@@ -191,7 +191,11 @@
   "https://www.mk.co.kr/news/stock/12226166",
   "https://www.mk.co.kr/news/stock/12226141",
   "https://www.etoday.co.kr/news/view/2657069",
-  "https://www.newstomato.com/ReadNews.aspx?no=1323056"
+  "https://www.newstomato.com/ReadNews.aspx?no=1323056",
+  "https://www.yna.co.kr/view/AKR20261204125300008",
+  "https://www.yna.co.kr/view/AKR20261204124100008",
+  "https://www.yna.co.kr/view/AKR20261204123700008",
+  "https://www.yna.co.kr/view/AKR20261204123800008"
  ],
  "alerts": [
   {
@@ -845,15 +849,24 @@
     "OBC 더원방송 https://www.theonetv.kr/news/articleView.html?idxno=256733",
     "한국경제(제목: 고점 대비 7.61%) https://www.hankyung.com/article/2026120400456"
    ]
+  },
+  {
+   "time": "2026-12-04T16:13+09:00",
+   "title": "코스피 5,241.55(-276.72p, -5.01%) 마감, 7거래일 만에 하락·6거래일 상승분(820.76p)의 약 3분의 1 반납, 올해 26번째 5% 이상 급락. 코스닥 711.39(-5.92%). 삼성전자 18만8,800원(-6.07%)·SK하이닉스 125만3,000원(-6.28%), 외국인 9,579억 순매도",
+   "files": [
+    "alerts/2026-12-04/1533_kospi-5pct-close.jpg",
+    "alerts/2026-12-04/1533_kospi-5pct-close.txt",
+    "alerts/2026-12-04/1533_kospi-5pct-close.json"
+   ],
+   "sources": [
+    "이투데이 https://www.etoday.co.kr/news/view/2657115",
+    "EBN https://www.ebn.co.kr/news/articleView.html?idxno=1733986",
+    "아주경제 https://www.ajunews.com/view/20261204155938040",
+    "연합뉴스(목록 제목)"
+   ]
   }
  ],
  "skipped": [
-  {
-   "time": "2026-11-28T14:14+09:00",
-   "title": "코스피 5000선 뚫을까…다음주 주요변수 미리보기",
-   "link": "https://www.hankyung.com/article/202611275312i",
-   "reason": "주간 전망 칼럼, 알림 기준 미해당"
-  },
   {
    "time": "2026-11-28T14:14+09:00",
    "title": "루카셴코, 푸틴에 이례적 반론",
@@ -1444,10 +1457,16 @@
    "title": "14:12 이후 수집분(15:12 재수집): 인도 RBI 50bp 인상, 현대건설 압구정3 5.5조 도급, 테일러메이드 매각, 美의회 칩규제 3법 NDAA 포함 접근, 억만장자 통계, 가상자산 과세 유예(매경 +9시간 표기), 수출 포상 등",
    "reason": "RBI는 연준·한은 아님, 현대건설은 시총 상위30 밖, 칩규제는 입법 단계, 나머지 개별·해설·행사. 연합·한경 원문은 WebFetch 권한 대기 만료로 이투데이·뉴스토마토·더원방송으로 확인. 삼성전자·SK하이닉스 등락률(-5.72%·-6.21%)과 정확 지수는 단일 출처라 카드에서 제외",
    "link": null
+  },
+  {
+   "time": "2026-12-04T16:13+09:00",
+   "title": "15:12 이후 수집분(15:56 수집): 코스피·코스닥 마감(알림), 환율 기준가, 투자자별 매매 표, TSMC 외국인 지분, 삼성증권 정보유출 보상, 코나아이 특징주, 매경 +9시간 시각 표기분(JP모간 단독·테일러메이드·가상자산 과세 유예 등)",
+   "reason": "마감은 사이드카 알림의 후속이지만 지수 확정치·7거래일 만의 하락 전환이라 기준 4로 1건 알림. 나머지 표·개별·국제·해설·이전 검토분. 아주경제 외국인 순매도 1조3,378억은 이투데이·EBN(9,579억)과 달라 2곳 일치값 사용. 연합 원문 WebFetch는 권한 대기 만료",
+   "link": null
   }
  ],
- "last_attempt_at": "2026-12-04T15:12+09:00",
- "last_run_note": "15:12 실행: news.yml 재수집(13:13→15:12), 양대 시장 매도 사이드카 알림 1건(13:05 급반전 알림의 확대 국면, 사이드카는 기준 4 해당으로 판단)",
+ "last_attempt_at": "2026-12-04T16:13+09:00",
+ "last_run_note": "16:13 실행: 뉴스 파일 15:56 수집분(재수집 불필요), 코스피 5% 급락 마감 알림 1건",
  "last_error_resolved": {
   "time": "2026-12-03T20:13+09:00",
   "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
