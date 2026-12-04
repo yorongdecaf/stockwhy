@@ -2,6 +2,33 @@
  "date": "2026-12-05",
  "items": [
   {
+   "title": "3달러 맥모닝 즐긴 200조 자산가 … ‘공포’ 속에서 ‘원칙’ 지켰다 [버핏100]",
+   "link": "https://www.mk.co.kr/news/stock/12226336",
+   "published": "2026-12-05T14:00+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "비트코인 반토막 났는데 … “그 많던 돈은 다 어디로 갔나요?”",
+   "link": "https://www.mk.co.kr/news/stock/12226212",
+   "published": "2026-12-05T14:00+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "金 30%·銀 60% ‘폭락 쇼크’ … “원자재ETF 반등 시기 왜 달라요?”",
+   "link": "https://www.mk.co.kr/news/stock/12226462",
+   "published": "2026-12-05T14:00+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "SK하이닉스, 美 뉴욕주 59조원 규모 낸드공장 건설 계획 철회",
    "link": "https://www.mk.co.kr/news/stock/12226648",
    "published": "2026-12-05T07:40+09:00",
@@ -20,6 +47,177 @@
    "category": "kr"
   },
   {
+   "title": "美민주당 고강도 조사 앞두고…루비오 장관 오른팔 국무부 떠나",
+   "link": "https://www.yna.co.kr/view/AKR20261205010400071",
+   "published": "2026-12-05T07:04+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[우분투칼럼] 나이지리아 가스관 두 길…사하라인가 대서양인가",
+   "link": "https://www.yna.co.kr/view/AKR20261203118300898",
+   "published": "2026-12-05T07:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[신상잇슈] 하이트진로 '일품진로 겨울 에디션'·파리바게뜨 '베리밤'",
+   "link": "https://www.yna.co.kr/view/AKR20261204108600030",
+   "published": "2026-12-05T07:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[마켓人] 경제개혁 운동 벌여온 김우찬 코스닥시장위원장",
+   "link": "https://www.yna.co.kr/view/AKR20261201175100008",
+   "published": "2026-12-05T07:00+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[사이테크+] \"나무 압축하지 않고도 강하고 투명한 셀룰로스 필름 제작\"",
+   "link": "https://www.yna.co.kr/view/AKR20261204126600009",
+   "published": "2026-12-05T07:00+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "트럼프, TSMC 美공장 기공식서 \"반도체 지배해야 미래 지배\"",
+   "link": "https://www.yna.co.kr/view/AKR20261205010100071",
+   "published": "2026-12-05T06:59+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "오픈AI·엔비디아 악재에 AI 인프라주 급락",
+   "link": "https://www.yna.co.kr/view/AKR20261205010000009",
+   "published": "2026-12-05T06:43+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "Federal Reserve Board announces approval of application by First Bancorp",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+   "published": "2026-12-05T06:30+09:00",
+   "source": "미국 연준 보도자료",
+   "source_id": "fed_press",
+   "tier": "official",
+   "category": "us_policy"
+  },
+  {
+   "title": "엔비디아 8% 급락…AI 수익성 우려에 나스닥 2.3% 하락 [월가 업&다운]",
+   "link": "https://www.hankyung.com/article/202612050956i",
+   "published": "2026-12-05T06:23+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "뉴욕증시, 엔비디아·오픈AI 겹악재에 하락…나스닥 2.4%↓",
+   "link": "https://www.yna.co.kr/view/AKR20261205008900072",
+   "published": "2026-12-05T06:14+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "트럼프, 연준 금리결정 앞두고 \"금리 낮춰야…사고방식 잘못돼\"",
+   "link": "https://www.yna.co.kr/view/AKR20261205007500071",
+   "published": "2026-12-05T06:06+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[부동산캘린더] 내주 세종스마트시티 엘 수자인 등 9천666가구 분양",
+   "link": "https://www.yna.co.kr/view/AKR20261204140400003",
+   "published": "2026-12-05T06:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "주유소 기름값 29주째 하락…서울 3주 연속 평균 1천800원대",
+   "link": "https://www.yna.co.kr/view/AKR20261204143000003",
+   "published": "2026-12-05T06:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "이 돈이면 차라리 수입차?…'국민 첫 차' 가격표에 화들짝",
+   "link": "https://www.hankyung.com/article/2026120405761",
+   "published": "2026-12-05T06:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "개그우먼은 세 번 떨어졌지만…800대 1 뚫고 치폴레 점장된 비결 [권용훈의 직업불만족(族)]",
+   "link": "https://www.hankyung.com/article/202611275200i",
+   "published": "2026-12-05T06:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"中 연계 해커들, AI 활용해 美 CIA·FBI 등 잇따라 해킹\"",
+   "link": "https://www.yna.co.kr/view/AKR20261205008100072",
+   "published": "2026-12-05T05:58+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "젠슨황 스캔들로 트럼프에 반기 높이는 공화…가속하는 레임덕",
+   "link": "https://www.yna.co.kr/view/AKR20261205007200071",
+   "published": "2026-12-05T05:55+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+   "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+   "published": "2026-12-05T05:45+09:00",
+   "source": "CNBC Finance",
+   "source_id": "cnbc_finance",
+   "tier": "press",
+   "category": "us"
+  },
+  {
+   "title": "AI 암호위협에 비트코인 5만달러 깨졌다…2년 4개월만에 처음",
+   "link": "https://www.yna.co.kr/view/AKR20261205006700075",
+   "published": "2026-12-05T05:43+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "버핏도 처음엔 ‘싼 주식’만 찾았다…우리가 몰랐던 ‘투자의 전설’ [버핏100]",
    "link": "https://www.mk.co.kr/news/stock/12226575",
    "published": "2026-12-05T05:41+09:00",
@@ -27,6 +225,141 @@
    "source_id": "mk_stock",
    "tier": "press",
    "category": "kr"
+  },
+  {
+   "title": "美연방대법원, 군기지 총기난사범 총살형 허용…주말 집행",
+   "link": "https://www.yna.co.kr/view/AKR20261205006500071",
+   "published": "2026-12-05T05:38+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "'200조원 부자' 버핏의 마지막 길…조촐한 가족장으로 영면",
+   "link": "https://www.yna.co.kr/view/AKR20261205005800072",
+   "published": "2026-12-05T05:06+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "1.5조달러 국방비 절실한 트럼프…레이건 내세워 공화결집 호소",
+   "link": "https://www.yna.co.kr/view/AKR20261205005000071",
+   "published": "2026-12-05T05:03+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "엔비디아, 분기보고서 제출 마감시한 넘길듯…주가 7%대 급락",
+   "link": "https://www.yna.co.kr/view/AKR20261205005600091",
+   "published": "2026-12-05T05:00+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "美, '中핵심광물 금지' 방산업체엔 예외…대체공급망 확보 난항",
+   "link": "https://www.yna.co.kr/view/AKR20261205005400071",
+   "published": "2026-12-05T04:54+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "정치쇼 전락한 젠슨 황 청문회...고용 감소에 대한 Fed의 자세[월가 백브리핑]",
+   "link": "https://www.hankyung.com/article/202612050928i",
+   "published": "2026-12-05T04:54+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "트럼프에 등돌린 볼턴 前안보보좌관, 불법 기밀보유 징역 6개월",
+   "link": "https://www.yna.co.kr/view/AKR20261205004900071",
+   "published": "2026-12-05T04:45+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "남미 '메르코수르' 35년 만에 존립 기로…회원국 '동상이몽'",
+   "link": "https://www.yna.co.kr/view/AKR20261205004700087",
+   "published": "2026-12-05T04:37+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "'가능한사랑', 크리틱스 3개부문 후보…전도연, 韓최초 여우주연상 도전(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261205003551075",
+   "published": "2026-12-05T04:26+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "젠슨황, 美핵기밀 취급 최고수준 인가 수년간 유지…최근 박탈",
+   "link": "https://www.yna.co.kr/view/AKR20261205004300091",
+   "published": "2026-12-05T03:47+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "라가르드, ECB 떠나 다보스로…프랑스 대선 출마설 여전",
+   "link": "https://www.yna.co.kr/view/AKR20261205004000082",
+   "published": "2026-12-05T03:16+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"美중간선거 직전 3주간 '검은돈' 난무…선거자금 불투명 심각\"",
+   "link": "https://www.yna.co.kr/view/AKR20261205003700071",
+   "published": "2026-12-05T02:53+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"기업엔 푼돈\"…EU집행위 2인자, '빅테크 디지털세' 강력 지지",
+   "link": "https://www.yna.co.kr/view/AKR20261205003800098",
+   "published": "2026-12-05T02:52+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "'가능한 사랑', 크리틱스초이스 작품상 등 3개 부문 후보 올라",
+   "link": "https://www.yna.co.kr/view/AKR20261205003500075",
+   "published": "2026-12-05T02:44+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "러 핵무기 개발 연구소서 폭발로 5명 사망…\"핵시설 위험 없어\"(종합2보)",
+   "link": "https://www.yna.co.kr/view/AKR20261204158152109",
+   "published": "2026-12-05T02:43+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
   },
   {
    "title": "반도체 투심 급반전 … 오전에 3% 오르던 코스피, 오후엔 매도 사이드카",
@@ -83,6 +416,87 @@
    "category": "kr"
   },
   {
+   "title": "경제대국 브라질서 4명 중 1명은 빈곤층…하루 6천원 미만 생활",
+   "link": "https://www.yna.co.kr/view/AKR20261205002800087",
+   "published": "2026-12-05T02:37+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "찰스 3세, 빅테크 불러모아 '책임 있는 AI 개발' 강조",
+   "link": "https://www.yna.co.kr/view/AKR20261205002700085",
+   "published": "2026-12-05T02:07+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "美 11월 고용 예상밖 '급랭'…금리인상 압력 누그러지나",
+   "link": "https://www.hankyung.com/article/2026120408851",
+   "published": "2026-12-05T02:03+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"솔리다임, 450억달러 규모 美뉴욕 낸드공장 계획 철회\"",
+   "link": "https://www.hankyung.com/article/2026120408861",
+   "published": "2026-12-05T01:58+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "이스라엘군, 시리아서 중화기 동원 무장괴한 제거…시리아 반발",
+   "link": "https://www.yna.co.kr/view/AKR20261205002500079",
+   "published": "2026-12-05T01:53+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "美민주, 하원 의석 260석으로 늘어…1990년 이후 최다 의석",
+   "link": "https://www.yna.co.kr/view/AKR20261205002300071",
+   "published": "2026-12-05T01:46+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "중재국 파키스탄 총리, 美·이란에 '이슬라마바드 회담' 제안",
+   "link": "https://www.yna.co.kr/view/AKR20261205002200079",
+   "published": "2026-12-05T01:34+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "美 소비자심리 10개월 만에 최고…\"생활비 불만은 지속\"",
+   "link": "https://www.yna.co.kr/view/AKR20261205002000072",
+   "published": "2026-12-05T01:32+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "오픈AI·젠슨 황 쇼크에 AI 매도세 확산[박신영의 개장전 요것만]",
+   "link": "https://www.hankyung.com/article/202612050916i",
+   "published": "2026-12-05T01:30+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "휘닉스중앙 매각에 3곳 ‘눈독’…이달말 본입찰 예상",
    "link": "https://www.mk.co.kr/news/stock/12226279",
    "published": "2026-12-05T01:28+09:00",
@@ -92,6 +506,15 @@
    "category": "kr"
   },
   {
+   "title": "에스토니아 \"러시아와 전쟁 땐 호르무즈처럼 해상 봉쇄\"",
+   "link": "https://www.yna.co.kr/view/AKR20261205001700082",
+   "published": "2026-12-05T01:14+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "“제가 오전에 꿈을 꿨던건가요”…코스피, 오픈AI발 충격에 5.01% 하락",
    "link": "https://www.mk.co.kr/news/stock/12226247",
    "published": "2026-12-05T01:05+09:00",
@@ -99,6 +522,33 @@
    "source_id": "mk_stock",
    "tier": "press",
    "category": "kr"
+  },
+  {
+   "title": "\"고용 감소에도 12월 금리 올린다\"…두 차례 추가 인상 가능성은 약화 [Fed 워치]",
+   "link": "https://www.hankyung.com/article/202612050906i",
+   "published": "2026-12-05T01:04+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "트럼프 \"푸틴 G20 안 올 듯\"…미중러 정상회담 재개최 불발",
+   "link": "https://www.yna.co.kr/view/AKR20261205001500071",
+   "published": "2026-12-05T01:02+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "트럼프 슈퍼팩, 중간선거서 6천200억원 쏟아붓고도 참패",
+   "link": "https://www.yna.co.kr/view/AKR20261205000300071",
+   "published": "2026-12-05T00:44+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
   },
   {
    "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
@@ -2243,20 +2693,20 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-05T00:43+09:00",
+ "updated_at": "2026-12-05T07:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 1,
    "fed_speech": 0,
-   "yna_economy": 40,
-   "yna_market": 25,
-   "yna_world": 39,
-   "hk_finance": 40,
-   "hk_economy": 40,
-   "mk_stock": 40,
-   "cnbc_economy": 11,
-   "cnbc_finance": 11,
-   "bok": 2
+   "yna_economy": 5,
+   "yna_market": 5,
+   "yna_world": 27,
+   "hk_finance": 2,
+   "hk_economy": 6,
+   "mk_stock": 3,
+   "cnbc_economy": 0,
+   "cnbc_finance": 1,
+   "bok": 0
   },
   "errors": {
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
