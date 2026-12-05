@@ -11,6 +11,87 @@
    "category": "kr"
   },
   {
+   "title": "\"전기차 탄 줄 알았네\"…8년 만에 확 바뀐 아빠들의 드림카 [신차털기]",
+   "link": "https://www.hankyung.com/article/202612049392g",
+   "published": "2026-12-05T14:57+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "10만원 넘어도 '없어서 못 판다'…연말 소비자 지갑 열린다",
+   "link": "https://www.hankyung.com/article/2026120512937",
+   "published": "2026-12-05T14:54+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "트럼프, 백악관 대변인에 왈츠 주유엔 대사 지명(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261205034351009",
+   "published": "2026-12-05T14:43+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "트럼프 \"김정은과 아주 좋은 관계…조만간 만날 것\"",
+   "link": "https://www.yna.co.kr/view/AKR20261205035300009",
+   "published": "2026-12-05T14:41+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "올리브영만 가는 줄 알았더니…외국인들 지갑 여는 '이곳'",
+   "link": "https://www.hankyung.com/article/2026120512827",
+   "published": "2026-12-05T14:36+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "세계식량가격지수 두 달 연속 하락…설탕 가격 9.7% 내려",
+   "link": "https://www.yna.co.kr/view/AKR20261205035000030",
+   "published": "2026-12-05T14:33+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"내가 먼저 접근\"…젠슨황, 청문회서 앨리스황과 관계 전말 증언",
+   "link": "https://www.yna.co.kr/view/AKR20261205034900091",
+   "published": "2026-12-05T14:32+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "'경영난' 日혼다, 새 사장에 40대 기술전문가 선임 유력",
+   "link": "https://www.yna.co.kr/view/AKR20261205034500073",
+   "published": "2026-12-05T14:24+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "홍콩매체, 한준호 '싱가포르인 비하 논란' 발언 보도",
+   "link": "https://www.yna.co.kr/view/AKR20261205033700089",
+   "published": "2026-12-05T14:15+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "트럼프, 백악관 대변인에 왈츠 주유엔 대사 지명",
    "link": "https://www.yna.co.kr/view/AKR20261205034300009",
    "published": "2026-12-05T14:02+09:00",
@@ -3377,7 +3458,7 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-05T14:13+09:00",
+ "updated_at": "2026-12-05T15:01+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
@@ -3386,7 +3467,7 @@
    "yna_market": 0,
    "yna_world": 5,
    "hk_finance": 0,
-   "hk_economy": 1,
+   "hk_economy": 3,
    "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
