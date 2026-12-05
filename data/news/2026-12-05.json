@@ -2,6 +2,15 @@
  "date": "2026-12-05",
  "items": [
   {
+   "title": "“밤잠 설치던 서학개미 희소식”…한국서도 美증시 낮 11시 매매 가능",
+   "link": "https://www.mk.co.kr/news/stock/12226831",
+   "published": "2026-12-05T20:30+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "3달러 맥모닝 즐긴 200조 자산가 … ‘공포’ 속에서 ‘원칙’ 지켰다 [버핏100]",
    "link": "https://www.mk.co.kr/news/stock/12226336",
    "published": "2026-12-05T14:00+09:00",
@@ -25,6 +34,78 @@
    "published": "2026-12-05T14:00+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "트럼프, '재즈 전설' 빌리 홀리데이 80년만에 사후 사면",
+   "link": "https://www.yna.co.kr/view/AKR20261205031200009",
+   "published": "2026-12-05T12:18+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "트럼프 \"각국 관세에 美 타격…美에 공장 안지으면 300% 관세\"",
+   "link": "https://www.yna.co.kr/view/AKR20261205030000071",
+   "published": "2026-12-05T11:58+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "도쿄도지사, 중국인 전철역살인에 中겨냥 독설…차별발언 논란도",
+   "link": "https://www.yna.co.kr/view/AKR20261205029800073",
+   "published": "2026-12-05T11:49+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "美텍사스서 또 ICE 총격…한낮 쇼핑센터 발포로 남성 1명 중상",
+   "link": "https://www.yna.co.kr/view/AKR20261205029600075",
+   "published": "2026-12-05T11:39+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "'황 리스크'에 출렁…AI주 급락에도 S&P 500 주간 보합",
+   "link": "https://www.yna.co.kr/view/AKR20261205028700009",
+   "published": "2026-12-05T11:16+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"35살은 왜 지원 안 해줘요\"…청년 혜택에 분통 터진 이유 [김익환의 부처 핸즈업]",
+   "link": "https://www.hankyung.com/article/202612051169i",
+   "published": "2026-12-05T11:14+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "노동장관, '첫 단체협약' 리노공업 방문 \"일터 민주주의 출발점\"",
+   "link": "https://www.yna.co.kr/view/AKR20261205028900530",
+   "published": "2026-12-05T11:11+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"단돈 3000원에 이런 걸\"…연말에 인기 폭발하는 다이소 제품",
+   "link": "https://www.hankyung.com/article/2026120511707",
+   "published": "2026-12-05T11:02+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -3233,17 +3314,17 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-05T11:13+09:00",
+ "updated_at": "2026-12-05T12:28+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 7,
-   "yna_market": 3,
-   "yna_world": 9,
-   "hk_finance": 2,
-   "hk_economy": 5,
-   "mk_stock": 0,
+   "yna_economy": 1,
+   "yna_market": 1,
+   "yna_world": 4,
+   "hk_finance": 1,
+   "hk_economy": 1,
+   "mk_stock": 1,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
