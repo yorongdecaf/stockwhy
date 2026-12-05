@@ -2,11 +2,101 @@
  "date": "2026-12-05",
  "items": [
   {
+   "title": "AI ‘보안 공포’에 엑스게이트 일주일 새 134% 폭등 [이주의 Bull기둥]",
+   "link": "https://www.mk.co.kr/news/stock/12226879",
+   "published": "2026-12-06T00:56+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "“밤잠 설치던 서학개미 희소식”…한국서도 美증시 낮 11시 매매 가능",
    "link": "https://www.mk.co.kr/news/stock/12226831",
    "published": "2026-12-05T20:30+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "공항서 지워진 존 웨인 이름, 트럼프가 국유림에 붙여",
+   "link": "https://www.yna.co.kr/view/AKR20261205042300009",
+   "published": "2026-12-05T17:00+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "美 뉴욕 지하철서 10대들에 폭행당한 중국계 40대 남성 숨져",
+   "link": "https://www.yna.co.kr/view/AKR20261205041500009",
+   "published": "2026-12-05T16:22+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "파키스탄 무장단체, 남서부 광산 습격…30여명 붙잡고 인질극",
+   "link": "https://www.yna.co.kr/view/AKR20261205041200084",
+   "published": "2026-12-05T16:18+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"日 반중정서 확대 배경엔 '아시아 최고' 우월감 상실\"",
+   "link": "https://www.yna.co.kr/view/AKR20261205039300073",
+   "published": "2026-12-05T15:54+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "中고속도로 터널서 트럭 화재…26명 사망",
+   "link": "https://www.yna.co.kr/view/AKR20261205039400089",
+   "published": "2026-12-05T15:51+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "공짜로 받은 컵을 2만원에?…줄서기 알바 등장한 스타벅스",
+   "link": "https://www.hankyung.com/article/2026120513217",
+   "published": "2026-12-05T15:30+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "세계의 날씨(12월5일)",
+   "link": "https://www.yna.co.kr/view/AKR20261205036300009",
+   "published": "2026-12-05T15:00+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "'삼전닉스만 보고 있었는데'…전문가가 찍은 다음 승부처 [이수의 ETF줌인]",
+   "link": "https://www.hankyung.com/article/2026120401056",
+   "published": "2026-12-05T15:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "엔화는 약한데, 왜 지금 엔 캐리를 봐야 하나 [이주영의 시장을 꿰뚫는 기술]",
+   "link": "https://www.hankyung.com/article/202612037353i",
+   "published": "2026-12-05T15:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
    "tier": "press",
    "category": "kr"
   },
@@ -3458,17 +3548,17 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-05T15:01+09:00",
+ "updated_at": "2026-12-05T17:12+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 1,
+   "yna_economy": 0,
    "yna_market": 0,
-   "yna_world": 5,
-   "hk_finance": 0,
-   "hk_economy": 3,
-   "mk_stock": 0,
+   "yna_world": 6,
+   "hk_finance": 2,
+   "hk_economy": 1,
+   "mk_stock": 1,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
