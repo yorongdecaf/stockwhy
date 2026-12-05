@@ -11,11 +11,101 @@
    "category": "kr"
   },
   {
+   "title": "집단성폭행 혐의 佛 유명 작가 우엘벡, 신작 출간 보류돼",
+   "link": "https://www.yna.co.kr/view/AKR20261205051400009",
+   "published": "2026-12-05T20:49+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "범죄 미드 '덱스터' 심취해 모방 살인…英 대학생 종신형",
+   "link": "https://www.yna.co.kr/view/AKR20261205050800009",
+   "published": "2026-12-05T20:34+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "“밤잠 설치던 서학개미 희소식”…한국서도 美증시 낮 11시 매매 가능",
    "link": "https://www.mk.co.kr/news/stock/12226831",
    "published": "2026-12-05T20:30+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "대형 참다랑어 한국 쿼터 501t→881t…전체 쿼터도 28% 증가",
+   "link": "https://www.hankyung.com/article/2026120514387",
+   "published": "2026-12-05T20:03+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "한때 한국인 '쇼핑 성지' 였는데…마지막 파격 세일에 '텅텅' [류은혁의 유통기한]",
+   "link": "https://www.hankyung.com/article/202612040864i",
+   "published": "2026-12-05T20:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "바이낸스, 양자컴 보안 연구에 131억 지원…비트코인 12% 하락",
+   "link": "https://www.hankyung.com/article/2026120514307",
+   "published": "2026-12-05T19:59+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"오만만 UAE 앞바다서 유조선 잇단 피격\"",
+   "link": "https://www.yna.co.kr/view/AKR20261205050100099",
+   "published": "2026-12-05T19:39+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "웅진씽크빅, 해킹으로 고객 자녀 이름 등 개인정보 212건 유출",
+   "link": "https://www.yna.co.kr/view/AKR20261205049800030",
+   "published": "2026-12-05T19:29+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "국내 연안 참다랑어 어획량 늘린다…대형어 쿼터 75.8% 확대",
+   "link": "https://www.yna.co.kr/view/AKR20261204169900051",
+   "published": "2026-12-05T19:27+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "파키스탄 무장단체, 광산 공격 5명 사망…20여명 붙잡고 인질극(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261205041251084",
+   "published": "2026-12-05T19:22+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"버핏도 손실 보고 던졌다\"…본전 기다리지 않은 이유",
+   "link": "https://www.hankyung.com/article/2026120514157",
+   "published": "2026-12-05T19:21+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
    "tier": "press",
    "category": "kr"
   },
@@ -27,6 +117,15 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "특별한 날에만 꺼내 마셨는데…요즘 한국인 푹 빠진 술 [권용훈의 트렌드워치]",
+   "link": "https://www.hankyung.com/article/202612023072i",
+   "published": "2026-12-05T18:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "호르무즈서 美 전투기 추락…\"격추\"·\"오인사격\" 엇갈려(종합)",
@@ -3575,22 +3674,22 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-05T19:13+09:00",
+ "updated_at": "2026-12-05T21:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 0,
+   "yna_economy": 2,
    "yna_market": 0,
-   "yna_world": 3,
+   "yna_world": 4,
+   "hk_finance": 2,
+   "hk_economy": 3,
    "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
   },
   "errors": {
-   "hk_finance": "HTTPError: HTTP Error 403: Forbidden",
-   "hk_economy": "HTTPError: HTTP Error 403: Forbidden",
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
   }
  }
