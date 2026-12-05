@@ -2,6 +2,15 @@
  "date": "2026-12-05",
  "items": [
   {
+   "title": "맘스터치·케이조선·BKR…올해 ‘빅 딜’ 해 넘길까 [M&A복덕방]",
+   "link": "https://www.mk.co.kr/news/stock/12226943",
+   "published": "2026-12-06T06:28+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "AI ‘보안 공포’에 엑스게이트 일주일 새 134% 폭등 [이주의 Bull기둥]",
    "link": "https://www.mk.co.kr/news/stock/12226879",
    "published": "2026-12-06T00:56+09:00",
@@ -11,6 +20,15 @@
    "category": "kr"
   },
   {
+   "title": "AI is changing the labor market — even if it’s not killing jobs",
+   "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+   "published": "2026-12-05T22:00+09:00",
+   "source": "CNBC Economy",
+   "source_id": "cnbc_economy",
+   "tier": "press",
+   "category": "us"
+  },
+  {
    "title": "집단성폭행 혐의 佛 유명 작가 우엘벡, 신작 출간 보류돼",
    "link": "https://www.yna.co.kr/view/AKR20261205051400009",
    "published": "2026-12-05T20:49+09:00",
@@ -18,6 +36,15 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "평균소득 7587만원의 착시…상위 20%가 전체 소득 절반 차지",
+   "link": "https://www.hankyung.com/article/2026120514747",
+   "published": "2026-12-05T20:48+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "범죄 미드 '덱스터' 심취해 모방 살인…英 대학생 종신형",
@@ -3674,18 +3701,18 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-05T21:13+09:00",
+ "updated_at": "2026-12-05T23:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 2,
+   "yna_economy": 0,
    "yna_market": 0,
-   "yna_world": 4,
-   "hk_finance": 2,
-   "hk_economy": 3,
-   "mk_stock": 0,
-   "cnbc_economy": 0,
+   "yna_world": 0,
+   "hk_finance": 0,
+   "hk_economy": 1,
+   "mk_stock": 1,
+   "cnbc_economy": 1,
    "cnbc_finance": 0,
    "bok": 0
   },
