@@ -20,6 +20,33 @@
    "category": "kr"
   },
   {
+   "title": "\"이란, 미국과 협상 교착에 영국에 중재 요청\"",
+   "link": "https://www.yna.co.kr/view/AKR20261205047400085",
+   "published": "2026-12-05T18:24+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "호르무즈서 美 전투기 추락…\"격추\"·\"오인사격\" 엇갈려(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261205027251009",
+   "published": "2026-12-05T17:37+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "中 고위급 부패조사 속도…전현직 '지방 1인자' 줄줄이 낙마(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261205032551089",
+   "published": "2026-12-05T17:15+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "공항서 지워진 존 웨인 이름, 트럼프가 국유림에 붙여",
    "link": "https://www.yna.co.kr/view/AKR20261205042300009",
    "published": "2026-12-05T17:00+09:00",
@@ -3548,22 +3575,22 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-05T17:12+09:00",
+ "updated_at": "2026-12-05T19:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
    "yna_economy": 0,
    "yna_market": 0,
-   "yna_world": 6,
-   "hk_finance": 2,
-   "hk_economy": 1,
-   "mk_stock": 1,
+   "yna_world": 3,
+   "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
   },
   "errors": {
+   "hk_finance": "HTTPError: HTTP Error 403: Forbidden",
+   "hk_economy": "HTTPError: HTTP Error 403: Forbidden",
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
   }
  }
