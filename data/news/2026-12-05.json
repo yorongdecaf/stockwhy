@@ -11,6 +11,15 @@
    "category": "kr"
   },
   {
+   "title": "트럼프, 백악관 대변인에 왈츠 주유엔 대사 지명",
+   "link": "https://www.yna.co.kr/view/AKR20261205034300009",
+   "published": "2026-12-05T14:02+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "3달러 맥모닝 즐긴 200조 자산가 … ‘공포’ 속에서 ‘원칙’ 지켰다 [버핏100]",
    "link": "https://www.mk.co.kr/news/stock/12226336",
    "published": "2026-12-05T14:00+09:00",
@@ -36,6 +45,60 @@
    "source_id": "mk_stock",
    "tier": "press",
    "category": "kr"
+  },
+  {
+   "title": "송미령 장관 \"화천, 지역자산 활용 기본소득 모범 사례\"",
+   "link": "https://www.yna.co.kr/view/AKR20261205021000030",
+   "published": "2026-12-05T14:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "네팔, 'DNA로 신원 파악' 대홍수 희생자 시신 유족에 인도",
+   "link": "https://www.yna.co.kr/view/AKR20261205033200084",
+   "published": "2026-12-05T13:14+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "젠슨황, 美하원 청문회서 \"모른다\" 260회…\"메시지 주기적 삭제\"(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261205026251091",
+   "published": "2026-12-05T13:05+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "中 고위급 부패조사 속도…한달새 전현직 '지방 1인자' 3명 낙마",
+   "link": "https://www.yna.co.kr/view/AKR20261205032500089",
+   "published": "2026-12-05T13:00+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "입기만 하면 '품절'…외국인 매출 1조 롯데百이 제니 택한 이유 [김소연의 얼굴전략]",
+   "link": "https://www.hankyung.com/article/202612040008g",
+   "published": "2026-12-05T13:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "'가능한사랑', 크리틱스 3개부문 후보…전도연, 여우주연상 도전(종합2보)",
+   "link": "https://www.yna.co.kr/view/AKR20261205003552075",
+   "published": "2026-12-05T12:44+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
   },
   {
    "title": "트럼프, '재즈 전설' 빌리 홀리데이 80년만에 사후 사면",
@@ -3314,17 +3377,17 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-05T12:28+09:00",
+ "updated_at": "2026-12-05T14:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
    "yna_economy": 1,
-   "yna_market": 1,
-   "yna_world": 4,
-   "hk_finance": 1,
+   "yna_market": 0,
+   "yna_world": 5,
+   "hk_finance": 0,
    "hk_economy": 1,
-   "mk_stock": 1,
+   "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
