@@ -2,6 +2,15 @@
  "date": "2026-12-06",
  "items": [
   {
+   "title": "李 대통령 ‘주가누르기 방지법’ 직접 수정 지시…靑 “독소조항 걷어내”",
+   "link": "https://www.mk.co.kr/news/politics/12227077",
+   "published": "2026-12-06T23:22+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "[단독] 센트로이드PE, 잭니클라우스GC 인수 추진",
    "link": "https://www.mk.co.kr/news/stock/12227059",
    "published": "2026-12-06T22:10+09:00",
@@ -65,11 +74,65 @@
    "category": "kr"
   },
   {
+   "title": "실적 눈높이 또 올라간 로봇주...에스피지 영업익 전망 20%↑",
+   "link": "https://www.hankyung.com/article/202612062091i",
+   "published": "2026-12-06T14:32+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "美CIA 국장, 젠슨 황 '불륜 미신고' 공개 비판",
+   "link": "https://www.yna.co.kr/view/AKR20261206031300009",
+   "published": "2026-12-06T14:30+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "미군 \"中, 위성으로 지상발사 미사일 요격 시험\" 공식 확인",
+   "link": "https://www.yna.co.kr/view/AKR20261206030700009",
+   "published": "2026-12-06T14:28+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "에코프로비엠·삼성SDI 개미들 '한숨'…증권가 전망 어떻길래",
+   "link": "https://www.hankyung.com/article/202612037116i",
+   "published": "2026-12-06T14:15+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "코스피 반등할때 부자들은 '지수'를 샀다...초고수는 바이오주 담아",
+   "link": "https://www.hankyung.com/article/202612062064i",
+   "published": "2026-12-06T14:07+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "신대방역 일대 복합 역세권으로…지구단위계획 열람공고",
    "link": "https://www.yna.co.kr/view/AKR20261206029200004",
    "published": "2026-12-06T13:56+09:00",
    "source": "연합뉴스 경제",
    "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"반등장서 뭘 살까\"…증권가가 다시 본 셀트리온·삼성SDS",
+   "link": "https://www.hankyung.com/article/202612037113i",
+   "published": "2026-12-06T13:55+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
    "tier": "press",
    "category": "kr"
   },
@@ -117,6 +180,15 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "美 올해 마지막 금리 결정…中 수출·물가에 쏠린 눈",
+   "link": "https://www.hankyung.com/article/202612062032i",
+   "published": "2026-12-06T13:15+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "\"삼전닉스 이제 엔비디아와 경쟁\"…나스닥 23시간 거래 시대 [노정동의 어쩌다 투자자]",
@@ -3413,17 +3485,17 @@
    "category": "kr_policy"
   }
  ],
- "updated_at": "2026-12-06T14:12+09:00",
+ "updated_at": "2026-12-06T14:50+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 3,
+   "yna_economy": 0,
    "yna_market": 0,
-   "yna_world": 4,
-   "hk_finance": 2,
+   "yna_world": 2,
+   "hk_finance": 4,
    "hk_economy": 1,
-   "mk_stock": 2,
+   "mk_stock": 1,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
