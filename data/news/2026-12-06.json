@@ -2,6 +2,33 @@
  "date": "2026-12-06",
  "items": [
   {
+   "title": "“다른 곳 말고 미국 주식으로 오세요”...나스닥, 이제 하루 23시간 거래된다",
+   "link": "https://www.mk.co.kr/news/world/12227030",
+   "published": "2026-12-06T20:00+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "스페이스X는 왜 지수 편입 날 빠졌나ㅣ월가는 이렇게 읽는다(5화) [매플 인뎁스]",
+   "link": "https://www.mk.co.kr/news/stock/12227026",
+   "published": "2026-12-06T19:53+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "“주식으로 돈 좀 벌었어요”…금융자산 10억 넘는 부자, 작년 7만명 늘어",
+   "link": "https://www.mk.co.kr/news/stock/12227014",
+   "published": "2026-12-06T19:33+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "“배당 받아 용돈 좀 벌어보려는데…지금 사도 되나요?”",
    "link": "https://www.mk.co.kr/news/stock/12226993",
    "published": "2026-12-06T17:53+09:00",
@@ -16,6 +43,204 @@
    "published": "2026-12-06T14:55+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "건설 추락사고 막을 국민 아이디어 16건 선정…현장 적용 검토",
+   "link": "https://www.yna.co.kr/view/AKR20261204153500530",
+   "published": "2026-12-06T11:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "국립종자원, 보리·밀 정부 보급종 124t 추가 공급",
+   "link": "https://www.yna.co.kr/view/AKR20261204137800030",
+   "published": "2026-12-06T11:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "무협 \"내년 수출 1조4천억달러…반도체·컴퓨터 30%대 증가\"",
+   "link": "https://www.yna.co.kr/view/AKR20261206013800003",
+   "published": "2026-12-06T11:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"20대 비정규직 비중 5년 새 40→44%…월평균 임금은 1.6%↓\"",
+   "link": "https://www.yna.co.kr/view/AKR20261206021200003",
+   "published": "2026-12-06T11:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "美국방, 한국과 비교하며 일본 압박…\"방위에 더 많이 지출해야\"",
+   "link": "https://www.yna.co.kr/view/AKR20261206020000073",
+   "published": "2026-12-06T11:00+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "네 번째 임기 앞둔 룰라 브라질 대통령 피부암 수술",
+   "link": "https://www.yna.co.kr/view/AKR20261206021400009",
+   "published": "2026-12-06T10:57+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "'10억 부자' 54.5만 명…사상 첫 50만·인구 1% 돌파",
+   "link": "https://www.hankyung.com/article/202612061869i",
+   "published": "2026-12-06T10:48+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"AI 상담원 답답했죠?\"…美캘리포니아, 인간 상담원 연결 의무화",
+   "link": "https://www.yna.co.kr/view/AKR20261206019500091",
+   "published": "2026-12-06T10:42+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "AI發 암호 위기…비트코인이 유독 민감한 4가지 이유",
+   "link": "https://www.hankyung.com/article/202612061794i",
+   "published": "2026-12-06T10:32+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+   "link": "https://www.yna.co.kr/view/AKR20261206016700011",
+   "published": "2026-12-06T10:30+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"테슬라보다 더 싸게\"…중국산 반값 로보택시의 역습 [최수진의 모빌리티톡]",
+   "link": "https://www.hankyung.com/article/202612040359g",
+   "published": "2026-12-06T10:30+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "고점 대비 68% 급락한 비트코인…“바닥이냐 아니냐”",
+   "link": "https://www.hankyung.com/article/202612061796i",
+   "published": "2026-12-06T10:18+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "23년 만의 가족여행…현대차그룹 '더 무빙 룸', 광고·CSR 어워드 수상",
+   "link": "https://www.hankyung.com/article/202612061819g",
+   "published": "2026-12-06T10:18+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "LGU+, 야구 방송 중계에 5G 네트워크 슬라이싱 실증",
+   "link": "https://www.yna.co.kr/view/AKR20261206015700017",
+   "published": "2026-12-06T10:04+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "은행 정기예금 금리 줄줄이 인상…연 4%대 상품 속속 등장",
+   "link": "https://www.yna.co.kr/view/AKR20261205042600002",
+   "published": "2026-12-06T10:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "“대출부터 갚지 마세요”…월세 300만원 받는 부부의 재테크",
+   "link": "https://www.hankyung.com/article/202612049579i",
+   "published": "2026-12-06T10:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "中 전기차의 '탈CATL' 가속…배터리 제왕의 독주 흔들린다 [차이나 워치]",
+   "link": "https://www.hankyung.com/article/202612038409i",
+   "published": "2026-12-06T09:54+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "프랑스 전통 연회 둘러싼 '극우 논란'…경찰·시위대 또 충돌",
+   "link": "https://www.yna.co.kr/view/AKR20261206014800009",
+   "published": "2026-12-06T09:45+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "전남광주 개발이익 시민환원 제도화…지역 재투자 유도",
+   "link": "https://www.yna.co.kr/view/AKR20261204137900054",
+   "published": "2026-12-06T09:40+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "이자 쏠쏠하네…2억원 넣어도 고금리 주는 파킹통장",
+   "link": "https://www.hankyung.com/article/202612040537i",
+   "published": "2026-12-06T09:31+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "NH농협금융, 소상공인에 2조3천725억원 보증부 대출 공급",
+   "link": "https://www.yna.co.kr/view/AKR20261206014700002",
+   "published": "2026-12-06T09:28+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "전기차 가격 낮출 '배터리 구독'…새 시장 열릴까",
+   "link": "https://www.hankyung.com/article/2026120617177",
+   "published": "2026-12-06T09:10+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -108,6 +333,33 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "\"내 퇴직연금 어쩌나\"…파랗게 물든 계좌에 꼭 해야 할 3가지",
+   "link": "https://www.hankyung.com/article/202612037175i",
+   "published": "2026-12-06T09:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "양자컴퓨팅·美금리 인상 우려에 알트코인 급락…추가 하락 가능성",
+   "link": "https://www.hankyung.com/article/202612040340i",
+   "published": "2026-12-06T09:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "'삼전닉스로 노후 대비하자' 개미들 몰리더니…'깜짝 결과' [김연지의 연금빌드업]",
+   "link": "https://www.hankyung.com/article/2026120402806",
+   "published": "2026-12-06T09:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "창원시, 겨울방학 대학생 알바 9일 신청 마감…100명 선발",
@@ -2918,17 +3170,17 @@
    "category": "kr_policy"
   }
  ],
- "updated_at": "2026-12-06T09:13+09:00",
+ "updated_at": "2026-12-06T11:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 10,
+   "yna_economy": 9,
    "yna_market": 0,
-   "yna_world": 10,
-   "hk_finance": 1,
-   "hk_economy": 5,
-   "mk_stock": 1,
+   "yna_world": 4,
+   "hk_finance": 2,
+   "hk_economy": 10,
+   "mk_stock": 3,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
