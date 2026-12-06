@@ -2,6 +2,15 @@
  "date": "2026-12-06",
  "items": [
   {
+   "title": "“배당 받아 용돈 좀 벌어보려는데…지금 사도 되나요?”",
+   "link": "https://www.mk.co.kr/news/stock/12226993",
+   "published": "2026-12-06T17:53+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "삼전닉스 담은 2배 ETF, 해외서 봇물…주가 변동성 더 커질라",
    "link": "https://www.mk.co.kr/news/stock/12226958",
    "published": "2026-12-06T14:55+09:00",
@@ -9,6 +18,222 @@
    "source_id": "mk_stock",
    "tier": "press",
    "category": "kr"
+  },
+  {
+   "title": "레바논 정부·헤즈볼라 갈등…닷새간 시위에 군경 80여명 부상",
+   "link": "https://www.yna.co.kr/view/AKR20261206014300009",
+   "published": "2026-12-06T09:09+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "美보험사 CEO 살해범 \"진심으로 죄송…나는 결코 영웅 아냐\"",
+   "link": "https://www.yna.co.kr/view/AKR20261206012800009",
+   "published": "2026-12-06T09:06+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "G마켓 \"중소 판매자 지원 온라인박람회 거래액 1조3천억원 돌파\"",
+   "link": "https://www.yna.co.kr/view/AKR20261206013900030",
+   "published": "2026-12-06T09:04+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "용인 '팜앤포레스트 타운' 내년 6월 건축 착공…2029년 개장",
+   "link": "https://www.yna.co.kr/view/AKR20261204111700061",
+   "published": "2026-12-06T09:01+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "세계의 날씨(12월6일)",
+   "link": "https://www.yna.co.kr/view/AKR20261206014000009",
+   "published": "2026-12-06T09:01+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "평창군, 진부면 도시재생대학 운영…주민 주도 마을관리 지원",
+   "link": "https://www.yna.co.kr/view/AKR20261204069600062",
+   "published": "2026-12-06T09:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "'부장님 닮은 AI' 만드는 신한금융…내년 그룹 전반 확대",
+   "link": "https://www.yna.co.kr/view/AKR20261204166500002",
+   "published": "2026-12-06T09:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "우리은행·서울교육청, 청소년 도박 예방 위해 학교 현장 지원",
+   "link": "https://www.yna.co.kr/view/AKR20261204167000002",
+   "published": "2026-12-06T09:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "주가 상승에 금융자산 10억 이상 부자 50만명 첫 돌파",
+   "link": "https://www.yna.co.kr/view/AKR20261205045700002",
+   "published": "2026-12-06T09:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"젠슨 황 청문회는 노다지\"…美 주주 집단소송 변호인단 '쾌재'",
+   "link": "https://www.yna.co.kr/view/AKR20261206013100091",
+   "published": "2026-12-06T09:00+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "창원시, 겨울방학 대학생 알바 9일 신청 마감…100명 선발",
+   "link": "https://www.yna.co.kr/view/AKR20261204147600052",
+   "published": "2026-12-06T08:57+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"美, 호르무즈서 추락 F-16 아군 오인사격 가능성 조사\"",
+   "link": "https://www.yna.co.kr/view/AKR20261206012100072",
+   "published": "2026-12-06T08:42+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "MLB 샌디에이고, 일본 거포 스즈키에 2050년까지 277억 분할지급",
+   "link": "https://www.yna.co.kr/view/AKR20261206012000007",
+   "published": "2026-12-06T08:34+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "재건축 이주·학군수요…내년 강남발 전월세 수급 '뇌관'",
+   "link": "https://www.yna.co.kr/view/AKR20261206002300003",
+   "published": "2026-12-06T08:28+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "부산서 '북극협력주간'…북극 관련 국제협력 논의",
+   "link": "https://www.yna.co.kr/view/AKR20261204164600051",
+   "published": "2026-12-06T08:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[팩트체크] 자동차 사고 당해도 이제 합의금 없다?…달라진 보상 기준은",
+   "link": "https://www.yna.co.kr/view/AKR20261202171800518",
+   "published": "2026-12-06T08:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "개미들 '비명' 터졌는데…'코스피 또 고비 온다' 서늘한 경고 [주간전망]",
+   "link": "https://www.hankyung.com/article/2026120512526",
+   "published": "2026-12-06T08:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "암 진단 후 보험료 납입면제…갱신 때도 적용될까요?",
+   "link": "https://www.hankyung.com/article/202612049831i",
+   "published": "2026-12-06T08:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "K-뮤지컬, 토니상 날개 달고 해외진출 확대…\"인지도 달라져\"",
+   "link": "https://www.yna.co.kr/view/AKR20261205034700005",
+   "published": "2026-12-06T07:30+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "헤드폰 쓰고 커피 한 잔…'시간당 1만원' 2030 핫플 어디길래 [박수림의 요즘 여기]",
+   "link": "https://www.hankyung.com/article/202612040197g",
+   "published": "2026-12-06T07:30+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "현대차, 미국서 또 일냈다…'7만대 판매' 신기록 예고한 車",
+   "link": "https://www.hankyung.com/article/2026120616407",
+   "published": "2026-12-06T07:24+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "美 뉴욕주·트럼프 정부 또 충돌…이민자 구금시설 저지 소송",
+   "link": "https://www.yna.co.kr/view/AKR20261206007200072",
+   "published": "2026-12-06T07:23+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "트럼프 '입'으로 백악관 돌아오는 왈츠…정책조언 역할도 할듯",
+   "link": "https://www.yna.co.kr/view/AKR20261206006600071",
+   "published": "2026-12-06T07:17+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "크리스마스 트리 앞에서 아기들과 사진 찍는데 러시아 드론 공격",
+   "link": "https://www.yna.co.kr/view/AKR20261206006700009",
+   "published": "2026-12-06T07:12+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
   },
   {
    "title": "로마서 넉달간 사제폭탄 폭발 40여건…범죄조직 간 다툼 의심",
@@ -90,6 +315,24 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "상장사 합병가액 산정방식의 변화와 이사회의 과제 [디엘지 기업법무 핵심노트]",
+   "link": "https://www.hankyung.com/article/202611300023i",
+   "published": "2026-12-06T07:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "한국에 푹 빠졌다…\"가격 10배 폭등\" 러시아 MZ 홀린 '핫템' [권용훈의 트렌드워치]",
+   "link": "https://www.hankyung.com/article/202612048939i",
+   "published": "2026-12-06T07:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "초저가 매장도 '선택과 집중'…단독 앱은 닫고 오프라인은 늘려",
@@ -2675,16 +2918,16 @@
    "category": "kr_policy"
   }
  ],
- "updated_at": "2026-12-06T07:12+09:00",
+ "updated_at": "2026-12-06T09:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 23,
-   "yna_market": 7,
-   "yna_world": 18,
-   "hk_finance": 0,
-   "hk_economy": 1,
+   "yna_economy": 10,
+   "yna_market": 0,
+   "yna_world": 10,
+   "hk_finance": 1,
+   "hk_economy": 5,
    "mk_stock": 1,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
