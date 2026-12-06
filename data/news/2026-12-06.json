@@ -2,6 +2,51 @@
  "date": "2026-12-06",
  "items": [
   {
+   "title": "나스닥 23시간 문 연다 … 오전 11시부터 거래",
+   "link": "https://www.mk.co.kr/news/stock/12227299",
+   "published": "2026-12-07T02:37+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "국민성장펀드 수혈에도 투자처 고심 깊은 PEF",
+   "link": "https://www.mk.co.kr/news/stock/12227256",
+   "published": "2026-12-07T02:29+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "센트로이드, 잭니클라우스GC 인수 추진",
+   "link": "https://www.mk.co.kr/news/stock/12227255",
+   "published": "2026-12-07T02:28+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "공제회 돈줄 반토막…사모펀드 자금난 '한파'",
+   "link": "https://www.mk.co.kr/news/stock/12227253",
+   "published": "2026-12-07T02:28+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "3달러 맥모닝 즐긴 200조 자산가…버핏의 투자철학과 인생 [버핏100]",
+   "link": "https://www.mk.co.kr/news/stock/12227210",
+   "published": "2026-12-07T02:14+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "ETF 400조시대 … 삼성은 국내형, 미래에셋은 해외형 1위",
    "link": "https://www.mk.co.kr/news/stock/12227186",
    "published": "2026-12-07T01:58+09:00",
@@ -92,6 +137,15 @@
    "category": "kr"
   },
   {
+   "title": "레바논 정부·헤즈볼라 갈등…닷새간 시위에 군경 80여명 부상(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261206014351009",
+   "published": "2026-12-06T18:04+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "“배당 받아 용돈 좀 벌어보려는데…지금 사도 되나요?”",
    "link": "https://www.mk.co.kr/news/stock/12226993",
    "published": "2026-12-06T17:53+09:00",
@@ -99,6 +153,69 @@
    "source_id": "mk_stock",
    "tier": "press",
    "category": "kr"
+  },
+  {
+   "title": "이스라엘군 \"하마스 군사조직 수장 사비흐 공습으로 제거\"",
+   "link": "https://www.yna.co.kr/view/AKR20261206042100079",
+   "published": "2026-12-06T17:46+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "삼양식품·KT&G·메리츠 주목받는 '한국판 버핏株'",
+   "link": "https://www.hankyung.com/article/2026120624021",
+   "published": "2026-12-06T17:45+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "환율·채권, 연말까지 원화강세 지속 가능성",
+   "link": "https://www.hankyung.com/article/2026120623291",
+   "published": "2026-12-06T17:27+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "뉴욕·상하이 증시…올 마지막 FOMC, 점도표에 쏠린 눈",
+   "link": "https://www.hankyung.com/article/2026120623321",
+   "published": "2026-12-06T17:27+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "GS건설, 사가정·여의도서 1조6천억원 정비사업 수주",
+   "link": "https://www.yna.co.kr/view/AKR20261206028900003",
+   "published": "2026-12-06T17:23+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"일본은행, 이달 기준금리 1.5%로 인상 방침…정부에 전달\"",
+   "link": "https://www.yna.co.kr/view/AKR20261206041800073",
+   "published": "2026-12-06T17:19+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "中중소은행들 예금 금리 인하…\"대형은행 대비 금리우위 사라져\"",
+   "link": "https://www.yna.co.kr/view/AKR20261206040600083",
+   "published": "2026-12-06T17:13+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
   },
   {
    "title": "정치자금으로 '메이크업' 논란…다카이치 \"화장 못한단 지적에\"",
@@ -110,6 +227,15 @@
    "category": "world"
   },
   {
+   "title": "[포토] 기름값 29주째 내림세…서울 휘발유 1800원대",
+   "link": "https://www.hankyung.com/article/202612062259i",
+   "published": "2026-12-06T16:57+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "\"美, 호르무즈서 추락 F-16 아군 오인사격 가능성 조사\"(종합)",
    "link": "https://www.yna.co.kr/view/AKR20261206012151072",
    "published": "2026-12-06T16:55+09:00",
@@ -117,6 +243,15 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "돌아온 '예테크'…연말 목돈, 은행권 연 4%대 예금에 담아볼까",
+   "link": "https://www.hankyung.com/article/202612062251i",
+   "published": "2026-12-06T16:50+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "\"월급 300만원인데 더 떼간다고?\"…새해 달라지는 10가지",
@@ -3854,17 +3989,17 @@
    "category": "kr_policy"
   }
  ],
- "updated_at": "2026-12-06T17:13+09:00",
+ "updated_at": "2026-12-06T18:12+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 0,
+   "yna_economy": 1,
    "yna_market": 0,
-   "yna_world": 2,
-   "hk_finance": 0,
-   "hk_economy": 19,
-   "mk_stock": 4,
+   "yna_world": 4,
+   "hk_finance": 3,
+   "hk_economy": 2,
+   "mk_stock": 5,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
