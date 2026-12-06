@@ -2,6 +2,15 @@
  "date": "2026-12-06",
  "items": [
   {
+   "title": "개미의 비명, 이러니 클 수밖에…ETF 거래 톱10, 절반이 레버리지·인버스",
+   "link": "https://www.mk.co.kr/news/stock/12227337",
+   "published": "2026-12-07T06:25+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "포스코그룹, 잭니클라우스GC 매각 불발",
    "link": "https://www.mk.co.kr/news/stock/12227325",
    "published": "2026-12-07T04:27+09:00",
@@ -119,11 +128,74 @@
    "category": "kr"
   },
   {
+   "title": "'15명 희생' 호주 시드니 유대인 총격테러 1년…추모행사 열려",
+   "link": "https://www.yna.co.kr/view/AKR20261206051600084",
+   "published": "2026-12-06T21:57+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "이스라엘 아이젠코트 연정 시한 임박…네타냐후 실각 현실화?",
+   "link": "https://www.yna.co.kr/view/AKR20261206051000079",
+   "published": "2026-12-06T21:40+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "벤츠, 독일 공장폐쇄 대신 근무시간 늘리기로…주 35시간 폐지",
+   "link": "https://www.yna.co.kr/view/AKR20261206051200082",
+   "published": "2026-12-06T21:35+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "나이지리아서 무장 괴한 동시다발 습격…최소 72명 사망",
+   "link": "https://www.yna.co.kr/view/AKR20261206050700079",
+   "published": "2026-12-06T21:29+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "“다른 곳 말고 미국 주식으로 오세요”...나스닥, 이제 하루 23시간 거래된다",
    "link": "https://www.mk.co.kr/news/world/12227030",
    "published": "2026-12-06T20:00+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "삼전닉스 5조 넘게 팔더니…개미들 쓸어담은 '뜻밖의 종목' [한경우의 돈 되는 데이터]",
+   "link": "https://www.hankyung.com/article/2026120403526",
+   "published": "2026-12-06T20:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "코스피 18% 폭락에도 조용히 웃었다…공통점 살펴보니 [투자톡]",
+   "link": "https://www.hankyung.com/article/2026120406696",
+   "published": "2026-12-06T20:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "美·中 빅테크 두바이 집결…자이텍스 글로벌 2026 개막",
+   "link": "https://www.hankyung.com/article/202612049869i",
+   "published": "2026-12-06T20:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -4286,16 +4358,16 @@
    "category": "kr_policy"
   }
  ],
- "updated_at": "2026-12-06T20:13+09:00",
+ "updated_at": "2026-12-06T22:12+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
    "yna_economy": 0,
    "yna_market": 0,
-   "yna_world": 3,
-   "hk_finance": 9,
-   "hk_economy": 20,
+   "yna_world": 4,
+   "hk_finance": 2,
+   "hk_economy": 1,
    "mk_stock": 1,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
