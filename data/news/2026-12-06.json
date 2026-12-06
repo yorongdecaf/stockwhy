@@ -2,6 +2,24 @@
  "date": "2026-12-06",
  "items": [
   {
+   "title": "[단독] 센트로이드PE, 잭니클라우스GC 인수 추진",
+   "link": "https://www.mk.co.kr/news/stock/12227059",
+   "published": "2026-12-06T22:10+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "베테랑 부장의 노하우를 AI에 담는다…신한금융, 내년 그룹 전체로 확대",
+   "link": "https://www.mk.co.kr/news/economy/12227055",
+   "published": "2026-12-06T22:06+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "“다른 곳 말고 미국 주식으로 오세요”...나스닥, 이제 하루 23시간 거래된다",
    "link": "https://www.mk.co.kr/news/world/12227030",
    "published": "2026-12-06T20:00+09:00",
@@ -43,6 +61,96 @@
    "published": "2026-12-06T14:55+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "신대방역 일대 복합 역세권으로…지구단위계획 열람공고",
+   "link": "https://www.yna.co.kr/view/AKR20261206029200004",
+   "published": "2026-12-06T13:56+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "파키스탄, 무장단체 광산 인질극 진압…인질 8명·군인 1명 숨져",
+   "link": "https://www.yna.co.kr/view/AKR20261206028600084",
+   "published": "2026-12-06T13:47+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "함안군, 말레이시아서 단감 판촉…연 100만달러 농산물 수출협약",
+   "link": "https://www.yna.co.kr/view/AKR20261206028400052",
+   "published": "2026-12-06T13:36+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "中 \"톈원 우주 탐사선, 지구 근처 소행성 샘플 채취 성공\"",
+   "link": "https://www.yna.co.kr/view/AKR20261206027300083",
+   "published": "2026-12-06T13:35+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "점심시간에 나스닥서 앤트로픽 산다...\"얇은 호가 주의\"",
+   "link": "https://www.hankyung.com/article/202612061870i",
+   "published": "2026-12-06T13:32+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "자숙풀렸나…日자민당 비자금 연루 의원 모금행사 작년 60% 급증",
+   "link": "https://www.yna.co.kr/view/AKR20261206027100073",
+   "published": "2026-12-06T13:24+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"삼전닉스 이제 엔비디아와 경쟁\"…나스닥 23시간 거래 시대 [노정동의 어쩌다 투자자]",
+   "link": "https://www.hankyung.com/article/2026120512396",
+   "published": "2026-12-06T13:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "'조회수 1300만' 터졌다…中 뒤흔든 단발머리 여성의 정체 [차이나 워치]",
+   "link": "https://www.hankyung.com/article/202612062009i",
+   "published": "2026-12-06T12:52+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[영상] \"준비, 조준, 발사\"…'미군기지 난사' 하산, 같은 기지서 총살형",
+   "link": "https://www.yna.co.kr/view/AKR20261206026000704",
+   "published": "2026-12-06T12:26+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "롯데, 한일 대학생·대학원생 대상 첫 공동 디자인 공모전",
+   "link": "https://www.yna.co.kr/view/AKR20261206025800030",
+   "published": "2026-12-06T12:25+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -3305,17 +3413,17 @@
    "category": "kr_policy"
   }
  ],
- "updated_at": "2026-12-06T12:04+09:00",
+ "updated_at": "2026-12-06T14:12+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 11,
+   "yna_economy": 3,
    "yna_market": 0,
-   "yna_world": 3,
-   "hk_finance": 0,
+   "yna_world": 4,
+   "hk_finance": 2,
    "hk_economy": 1,
-   "mk_stock": 0,
+   "mk_stock": 2,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
