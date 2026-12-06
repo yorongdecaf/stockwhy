@@ -2,6 +2,42 @@
  "date": "2026-12-06",
  "items": [
   {
+   "title": "ETF 400조시대 … 삼성은 국내형, 미래에셋은 해외형 1위",
+   "link": "https://www.mk.co.kr/news/stock/12227186",
+   "published": "2026-12-07T01:58+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "ETF 거래 1위 KODEX 200 … 톱10 중 절반 레버리지·인버스",
+   "link": "https://www.mk.co.kr/news/stock/12227185",
+   "published": "2026-12-07T01:57+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "녹아내린 금은동 … 지금 살 타이밍?",
+   "link": "https://www.mk.co.kr/news/stock/12227172",
+   "published": "2026-12-07T01:29+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "이번주 머니 캘린더",
+   "link": "https://www.mk.co.kr/news/stock/12227170",
+   "published": "2026-12-07T01:29+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "李 대통령 ‘주가누르기 방지법’ 직접 수정 지시…靑 “독소조항 걷어내”",
    "link": "https://www.mk.co.kr/news/politics/12227077",
    "published": "2026-12-06T23:22+09:00",
@@ -65,6 +101,78 @@
    "category": "kr"
   },
   {
+   "title": "정치자금으로 '메이크업' 논란…다카이치 \"화장 못한단 지적에\"",
+   "link": "https://www.yna.co.kr/view/AKR20261206040200073",
+   "published": "2026-12-06T17:07+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"美, 호르무즈서 추락 F-16 아군 오인사격 가능성 조사\"(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261206012151072",
+   "published": "2026-12-06T16:55+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"월급 300만원인데 더 떼간다고?\"…새해 달라지는 10가지",
+   "link": "https://www.hankyung.com/article/202612049551H",
+   "published": "2026-12-06T16:17+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "맨손으로 가발 팔던 나라…'수출 1조달러' 기적 쌓다",
+   "link": "https://www.hankyung.com/article/2026120618331",
+   "published": "2026-12-06T16:12+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "무협, 바이어 찾아내 손잡아 줬다…中企 수출상담 6903건 연결",
+   "link": "https://www.hankyung.com/article/2026120618371",
+   "published": "2026-12-06T16:11+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "미장일 하던 청년, 멕시코 법인에 입사…'무역아카데미' 미래 수출 주역 키워낸다",
+   "link": "https://www.hankyung.com/article/2026120618351",
+   "published": "2026-12-06T16:11+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "중국과 18년째 독점 거래…선박 엔진 소재 입지 다져",
+   "link": "https://www.hankyung.com/article/2026120618421",
+   "published": "2026-12-06T16:10+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "조선 기자재 국산화로 中 시장 뚫고 글로벌 도약",
+   "link": "https://www.hankyung.com/article/2026120618431",
+   "published": "2026-12-06T16:10+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "호주서 또 상어 공격에 20대 서퍼 숨져…올해 6명째 사망",
    "link": "https://www.yna.co.kr/view/AKR20261206037400084",
    "published": "2026-12-06T16:07+09:00",
@@ -72,6 +180,96 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "반도체 세정장비 기술력 높여 대만·헝가리까지 개척",
+   "link": "https://www.hankyung.com/article/2026120618411",
+   "published": "2026-12-06T16:05+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "원전 밸브 경쟁력 입증…미국·UAE로 무대 넓혀",
+   "link": "https://www.hankyung.com/article/2026120618441",
+   "published": "2026-12-06T16:05+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "AI 칩 검사 부품 수요 이끌어…수출액 역대 최대",
+   "link": "https://www.hankyung.com/article/2026120618391",
+   "published": "2026-12-06T16:04+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "고기능 화학소재로 중국부터 북미까지 공략",
+   "link": "https://www.hankyung.com/article/2026120618401",
+   "published": "2026-12-06T16:04+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "'금탑훈장' 기술력으로 반도체 소재 제품군 넓혀",
+   "link": "https://www.hankyung.com/article/2026120618511",
+   "published": "2026-12-06T16:04+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "친환경 車 흡음재 생산…테슬라·GM에도 납품",
+   "link": "https://www.hankyung.com/article/2026120618491",
+   "published": "2026-12-06T16:03+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "공장설비 자재 조달…12개국 생산거점 원스톱 공급",
+   "link": "https://www.hankyung.com/article/2026120618481",
+   "published": "2026-12-06T16:03+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "반도체 검사장비 국산화…20개국으로 판로 확대",
+   "link": "https://www.hankyung.com/article/2026120618501",
+   "published": "2026-12-06T16:03+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "HBM 검사장비로 '은탑훈장'…매출 과반이 해외서",
+   "link": "https://www.hankyung.com/article/2026120618461",
+   "published": "2026-12-06T16:02+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "고강도 경량 자동차부품, 북미·유럽 시장서 호평",
+   "link": "https://www.hankyung.com/article/2026120618471",
+   "published": "2026-12-06T16:02+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "중남미 AI 전환 수요 공략…아르헨티나서 무역·혁신 포럼",
@@ -83,6 +281,15 @@
    "category": "kr"
   },
   {
+   "title": "롯데, 한·일 청년 대상 첫 디자인 공모전",
+   "link": "https://www.hankyung.com/article/202612062189i",
+   "published": "2026-12-06T16:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "'인종차별 논란' 한준호, 외신 통해 \"경솔한 표현 사과\"",
    "link": "https://www.yna.co.kr/view/AKR20261206037200009",
    "published": "2026-12-06T15:59+09:00",
@@ -90,6 +297,24 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "[단독] '여수 1호' 석유화학 사업재편 실타래 풀렸다",
+   "link": "https://www.hankyung.com/article/202612061918i",
+   "published": "2026-12-06T15:53+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"어제 동지 오늘 적\"…로봇개 시장서 맞붙은 두 방산기업",
+   "link": "https://www.hankyung.com/article/202612062164i",
+   "published": "2026-12-06T15:51+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "[쇼츠] 중국 고속도로 터널서 트럭 화재로 26명 사망",
@@ -3629,17 +3854,17 @@
    "category": "kr_policy"
   }
  ],
- "updated_at": "2026-12-06T16:13+09:00",
+ "updated_at": "2026-12-06T17:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 2,
+   "yna_economy": 0,
    "yna_market": 0,
-   "yna_world": 8,
-   "hk_finance": 4,
-   "hk_economy": 2,
-   "mk_stock": 0,
+   "yna_world": 2,
+   "hk_finance": 0,
+   "hk_economy": 19,
+   "mk_stock": 4,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
