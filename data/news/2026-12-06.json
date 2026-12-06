@@ -2,6 +2,15 @@
  "date": "2026-12-06",
  "items": [
   {
+   "title": "포스코그룹, 잭니클라우스GC 매각 불발",
+   "link": "https://www.mk.co.kr/news/stock/12227325",
+   "published": "2026-12-07T04:27+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "나스닥 23시간 문 연다 … 오전 11시부터 거래",
    "link": "https://www.mk.co.kr/news/stock/12227299",
    "published": "2026-12-07T02:37+09:00",
@@ -137,6 +146,60 @@
    "category": "kr"
   },
   {
+   "title": "독일 첫 극우 주총리 눈앞…정보기관 견제 뿌리째 흔들",
+   "link": "https://www.yna.co.kr/view/AKR20261206045600082",
+   "published": "2026-12-06T19:07+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "'유럽 밀착' 카니 캐나다 총리, 샤를마뉴상 수상자로 선정",
+   "link": "https://www.yna.co.kr/view/AKR20261206044800098",
+   "published": "2026-12-06T18:37+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "'인종차별 논란' 한준호, 외신 통해 \"경솔한 표현 사과\"(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261206037251009",
+   "published": "2026-12-06T18:16+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "전력기기 ETF 급등…파킹형 상품에 뭉칫돈",
+   "link": "https://www.hankyung.com/article/2026120624111",
+   "published": "2026-12-06T18:09+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "내 퇴직연금 지킬 세 가지 원칙 [한경 프리미엄9 TODAY]",
+   "link": "https://www.hankyung.com/article/2026120624211",
+   "published": "2026-12-06T18:06+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "최근 5년 실질임금…20대 '나홀로' 감소",
+   "link": "https://www.hankyung.com/article/2026120623671",
+   "published": "2026-12-06T18:05+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "레바논 정부·헤즈볼라 갈등…닷새간 시위에 군경 80여명 부상(종합)",
    "link": "https://www.yna.co.kr/view/AKR20261206014351009",
    "published": "2026-12-06T18:04+09:00",
@@ -146,11 +209,137 @@
    "category": "world"
   },
   {
+   "title": "\"韓은 아시아의 전략시장…AI·K컬처의 나라에 투자 늘릴 것\"",
+   "link": "https://www.hankyung.com/article/2026120623751",
+   "published": "2026-12-06T18:04+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "싱가포르 재정 버팀목은 국부펀드…번 돈 절반 '미래 곳간' 채운다",
+   "link": "https://www.hankyung.com/article/2026120623741",
+   "published": "2026-12-06T18:03+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "연습생 뽑을 필요 없다?…中서 등장한 '신종 아이돌'에 발칵",
+   "link": "https://www.hankyung.com/article/2026120623851",
+   "published": "2026-12-06T18:02+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "안전자산 옛말…金, 증시와 동반 하락",
+   "link": "https://www.hankyung.com/article/2026120623871",
+   "published": "2026-12-06T18:01+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "버핏이라면 한국서 뭘 샀을까…종목 추려보니 '뜻밖의 결과'",
+   "link": "https://www.hankyung.com/article/2026120623691",
+   "published": "2026-12-06T18:01+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "삼전닉스, 첨단 패키징 강화…후공정업계는 '낙수효과'",
+   "link": "https://www.hankyung.com/article/2026120624321",
+   "published": "2026-12-06T18:01+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "옛 동지에서 적으로…로템·LIG '로봇개' 격돌",
+   "link": "https://www.hankyung.com/article/2026120624301",
+   "published": "2026-12-06T18:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "내년 韓 조선 수주 17% 감소 전망…발주량 줄고 中과 경쟁 격화",
+   "link": "https://www.hankyung.com/article/2026120624271",
+   "published": "2026-12-06T17:59+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "韓 반도체 패키징 거점 떠오른 베트남",
+   "link": "https://www.hankyung.com/article/2026120624311",
+   "published": "2026-12-06T17:59+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "신한금융 '부장 노하우' 담은 AI에이전트 개발",
+   "link": "https://www.hankyung.com/article/2026120624281",
+   "published": "2026-12-06T17:58+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "60t 변압기에 종이 1.6t…AI센터 파고든 제지",
+   "link": "https://www.hankyung.com/article/2026120624481",
+   "published": "2026-12-06T17:58+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "제약·바이오 실적 '훈풍'…올해 영업이익 47% 증가",
+   "link": "https://www.hankyung.com/article/2026120624451",
+   "published": "2026-12-06T17:56+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "헬스케어 뜨고 전력·방산 지고…증권가 선호주 달라졌다",
+   "link": "https://www.hankyung.com/article/2026120624061",
+   "published": "2026-12-06T17:56+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "“배당 받아 용돈 좀 벌어보려는데…지금 사도 되나요?”",
    "link": "https://www.mk.co.kr/news/stock/12226993",
    "published": "2026-12-06T17:53+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "에코프로비엠·현대로템…증권사 평가 최대폭 하락",
+   "link": "https://www.hankyung.com/article/2026120624051",
+   "published": "2026-12-06T17:53+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
    "tier": "press",
    "category": "kr"
   },
@@ -169,6 +358,114 @@
    "published": "2026-12-06T17:45+09:00",
    "source": "한국경제 증권",
    "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "'고향사랑기부' 한경과 함께 나눠요",
+   "link": "https://www.hankyung.com/article/2026120624031",
+   "published": "2026-12-06T17:42+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "고향 아니어도, 환급받아도, 다른 기부했어도…혜택은 그대로",
+   "link": "https://www.hankyung.com/article/2026120624241",
+   "published": "2026-12-06T17:41+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"10억 부자 됐어요\"…한국인들 돈 불려준 '효자' 정체",
+   "link": "https://www.hankyung.com/article/2026120623661",
+   "published": "2026-12-06T17:38+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "차세대 사료 원료로 뜨는 곤충…건기식 소재로 영토 넓힌다",
+   "link": "https://www.hankyung.com/article/2026120623471",
+   "published": "2026-12-06T17:36+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "원가 절감에 사활 건 해외기업…분리수거 잘하는 韓에 눈독",
+   "link": "https://www.hankyung.com/article/2026120623481",
+   "published": "2026-12-06T17:35+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "단순 사육 넘어 '기업화' 가속…해외 수주 따고 스마트팜 구축",
+   "link": "https://www.hankyung.com/article/2026120623461",
+   "published": "2026-12-06T17:35+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"백화점 VIP 혜택도 선물\"…신세계, 기프트카드 출시",
+   "link": "https://www.hankyung.com/article/2026120623421",
+   "published": "2026-12-06T17:34+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"12월에 반바지가 왜 이렇게 잘 팔려?\"…유통업계 '당혹'",
+   "link": "https://www.hankyung.com/article/2026120623411",
+   "published": "2026-12-06T17:34+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[포토] K유물의 맛있는 변신",
+   "link": "https://www.hankyung.com/article/2026120623381",
+   "published": "2026-12-06T17:34+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[단독] '여수 1호' 석화재편 최종 타결…타협 열쇠는 차등 배당",
+   "link": "https://www.hankyung.com/article/2026120623651",
+   "published": "2026-12-06T17:34+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"참치회 맘껏 먹을 수 있나\"…애호가들 좋아할 '희소식'",
+   "link": "https://www.hankyung.com/article/2026120623391",
+   "published": "2026-12-06T17:30+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "경상수지 흑자 신기록 행진 이어갈까",
+   "link": "https://www.hankyung.com/article/2026120623301",
+   "published": "2026-12-06T17:30+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -3989,17 +4286,17 @@
    "category": "kr_policy"
   }
  ],
- "updated_at": "2026-12-06T18:12+09:00",
+ "updated_at": "2026-12-06T20:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 1,
+   "yna_economy": 0,
    "yna_market": 0,
-   "yna_world": 4,
-   "hk_finance": 3,
-   "hk_economy": 2,
-   "mk_stock": 5,
+   "yna_world": 3,
+   "hk_finance": 9,
+   "hk_economy": 20,
+   "mk_stock": 1,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
