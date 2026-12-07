@@ -254,6 +254,15 @@
    "category": "kr"
   },
   {
+   "title": "\"방화범에게 사는 소화기\"…다이먼, 보안에 빅테크 AI 사용 비판",
+   "link": "https://www.yna.co.kr/view/AKR20261207161100009",
+   "published": "2026-12-07T20:28+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "“미장에서 짭짤했는데, 세금 안내도 돼?”…서학개미 절세 꿀팁 살펴보니",
    "link": "https://www.mk.co.kr/news/stock/12227592",
    "published": "2026-12-07T20:13+09:00",
@@ -272,6 +281,15 @@
    "category": "kr"
   },
   {
+   "title": "\"수익 인증 믿고 6억 투자했는데…\" 70명 채팅방의 대반전",
+   "link": "https://www.hankyung.com/article/2026120751057",
+   "published": "2026-12-07T20:05+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "감비아 대선서 배로 대통령 3선…득표율은 39%로 재선 대비 저조",
    "link": "https://www.yna.co.kr/view/AKR20261207160100099",
    "published": "2026-12-07T20:03+09:00",
@@ -279,6 +297,33 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "워런 버핏처럼 주식 골라봤더니…18년 뒤 성적표 '반전' [분석+]",
+   "link": "https://www.hankyung.com/article/2026120745776",
+   "published": "2026-12-07T20:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "소송에 제재에 몇년씩 허송세월…\"이겨도 진 게임\" 기업들 한숨",
+   "link": "https://www.hankyung.com/article/202612074206g",
+   "published": "2026-12-07T20:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "아시아증시 낮시간 파고든 월가…美23시간 거래의 파장",
+   "link": "https://www.hankyung.com/article/202612075075i",
+   "published": "2026-12-07T19:46+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "'천지닝 낙마' 중국 상하이 당서기에 장궈칭 부총리",
@@ -7265,16 +7310,16 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-07T20:13+09:00",
+ "updated_at": "2026-12-07T21:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 2,
+   "yna_economy": 0,
    "yna_market": 0,
-   "yna_world": 4,
-   "hk_finance": 1,
-   "hk_economy": 17,
+   "yna_world": 1,
+   "hk_finance": 2,
+   "hk_economy": 2,
    "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
