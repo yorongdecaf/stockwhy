@@ -218,11 +218,110 @@
    "category": "kr"
   },
   {
+   "title": "[속보] '가능한 사랑', 골든글로브상 외국어 작품상 후보 지명",
+   "link": "https://www.yna.co.kr/view/AKR20261207165400075",
+   "published": "2026-12-07T22:06+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[속보] '가능한 사랑', 골든글로브상 비영어 각본상 후보 지명",
+   "link": "https://www.yna.co.kr/view/AKR20261207165300075",
+   "published": "2026-12-07T22:06+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "'천지닝 낙마' 中상하이 당서기에 장궈칭…부총리직 겸임(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261207159351089",
+   "published": "2026-12-07T22:05+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "삼성전자 21조 쓴다는데…\"호재다\" 개미들 술렁이는 이유 [분석+]",
+   "link": "https://www.hankyung.com/article/2026120747236",
+   "published": "2026-12-07T22:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "테슬라·스페이스X, 합병 논의 종료…\"기업가치 평가 합의 안돼\"",
+   "link": "https://www.hankyung.com/article/2026120751607",
+   "published": "2026-12-07T21:28+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "테슬라·스페이스X, 합병 협상 종료…\"기업가치 평가 합의 안돼\"",
+   "link": "https://www.yna.co.kr/view/AKR20261207163800009",
+   "published": "2026-12-07T21:25+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"은퇴 후 부부 생활비 월 374만원 필요한데\"…연금 수령액은 얼마",
+   "link": "https://www.hankyung.com/article/2026120751587",
+   "published": "2026-12-07T21:25+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "테슬라 몸값 너무 비쌌나…스페이스X와 합병 무산",
+   "link": "https://www.hankyung.com/article/202612075156i",
+   "published": "2026-12-07T21:18+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "온라인 그루밍 끝 13세 자살…독일 의대생 징역 9년6개월",
+   "link": "https://www.yna.co.kr/view/AKR20261207162800082",
+   "published": "2026-12-07T21:13+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "“평생 모은 6억원 몽땅 날렸다”…올해 5130명이 피해 본 ‘가짜 주식 앱’ 뭐길래",
    "link": "https://www.mk.co.kr/news/economy/12227673",
    "published": "2026-12-07T21:10+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"이런 것까지 판다고?\"…'배달앱' 켰다가 깜짝 놀란 이유 [트렌드+]",
+   "link": "https://www.hankyung.com/article/202612074381g",
+   "published": "2026-12-07T21:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "AI의 암호해독능력 어느 정도길래…美,암호화연구까지 규제",
+   "link": "https://www.hankyung.com/article/202612075109i",
+   "published": "2026-12-07T20:48+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -7310,16 +7409,16 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-07T21:13+09:00",
+ "updated_at": "2026-12-07T22:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
    "yna_economy": 0,
    "yna_market": 0,
-   "yna_world": 1,
+   "yna_world": 5,
    "hk_finance": 2,
-   "hk_economy": 2,
+   "hk_economy": 4,
    "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
