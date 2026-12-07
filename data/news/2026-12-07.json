@@ -2,6 +2,15 @@
  "date": "2026-12-07",
  "items": [
   {
+   "title": "코오롱티슈진 ‘인보사’ 美 임상 3상 2건 모두 유효성 입증 실패",
+   "link": "https://www.mk.co.kr/news/it/12228155",
+   "published": "2026-12-08T03:24+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "“자산운용사 친구, 동창회 안나옵니다”…순이익 94% 사라졌다는데",
    "link": "https://www.mk.co.kr/news/stock/12228148",
    "published": "2026-12-08T03:02+09:00",
@@ -272,11 +281,38 @@
    "category": "kr"
   },
   {
+   "title": "아이젠코트 \"美와 대이란 합동공격 지지\"…작전 저지 의혹 일축",
+   "link": "https://www.yna.co.kr/view/AKR20261207156600079",
+   "published": "2026-12-07T19:04+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "우박·호우 피해 5천969㏊…농식품부, 긴급 복구 지원",
+   "link": "https://www.yna.co.kr/view/AKR20261207155700030",
+   "published": "2026-12-07T18:52+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "가상화폐 시대 종말 올까? … 잠자던 비트코인 2만8천개 움직였다",
    "link": "https://www.mk.co.kr/news/stock/12227487",
    "published": "2026-12-07T18:48+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "삼전닉스 독주에 도전장…\"中 CXMT, 지난달 HBM3E 양산 시작\"",
+   "link": "https://www.hankyung.com/article/2026120750467",
+   "published": "2026-12-07T18:46+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
    "tier": "press",
    "category": "kr"
   },
@@ -308,6 +344,42 @@
    "category": "kr"
   },
   {
+   "title": "\"중국 CXMT, 지난달 HBM3E 양산 시작…초기 수율 40%\"",
+   "link": "https://www.yna.co.kr/view/AKR20261207154500089",
+   "published": "2026-12-07T18:33+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"독일, 우크라에 '표적 정보' 제공…사이버군 파견 검토\"",
+   "link": "https://www.yna.co.kr/view/AKR20261207153900082",
+   "published": "2026-12-07T18:24+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"美증시, 이익 급증에 적정 주가 가늠 어려워\"",
+   "link": "https://www.hankyung.com/article/2026120749641",
+   "published": "2026-12-07T18:10+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "GS건설, 실적개선 기대감…\"AIDC가 새 성장동력\"",
+   "link": "https://www.hankyung.com/article/2026120749631",
+   "published": "2026-12-07T18:09+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "한경협 \"내년 성장률 3.9%, 반도체 빼면 1.6%에 그쳐\"",
    "link": "https://www.hankyung.com/article/2026120749281",
    "published": "2026-12-07T18:08+09:00",
@@ -322,6 +394,15 @@
    "published": "2026-12-07T18:08+09:00",
    "source": "한국경제 경제",
    "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "금값 반등…\"가상자산 못 믿겠다\"",
+   "link": "https://www.hankyung.com/article/2026120749621",
+   "published": "2026-12-07T18:08+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
    "tier": "press",
    "category": "kr"
   },
@@ -389,6 +470,24 @@
    "category": "kr"
   },
   {
+   "title": "삼전-마이크론 실시간 저울질…코스피, 美악재 선반영 줄어들 듯",
+   "link": "https://www.hankyung.com/article/2026120749141",
+   "published": "2026-12-07T18:03+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "나스닥 담은 ETF 132조…투자 셈법 바뀐다",
+   "link": "https://www.hankyung.com/article/2026120749151",
+   "published": "2026-12-07T18:03+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "'꼬마 계열사' 수장서 은행장 직행…신한 승계 공식 깬 김정남",
    "link": "https://www.hankyung.com/article/2026120749521",
    "published": "2026-12-07T18:02+09:00",
@@ -412,6 +511,15 @@
    "published": "2026-12-07T18:02+09:00",
    "source": "한국경제 경제",
    "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "美·英, 해외주식 '이월공제' 무기한인데…韓은 손실 못넘겨 불이익",
+   "link": "https://www.hankyung.com/article/2026120749121",
+   "published": "2026-12-07T18:02+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
    "tier": "press",
    "category": "kr"
   },
@@ -524,6 +632,15 @@
    "category": "kr"
   },
   {
+   "title": "\"객실 모자란다\"…글로벌 큰손들, 오피스 뜯어고쳐 호텔로 개조",
+   "link": "https://www.hankyung.com/article/2026120748151",
+   "published": "2026-12-07T17:54+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "폴라리스AI, 65억원 유상증자…㈜폴라리스세원에 제3자배정",
    "link": "https://www.yna.co.kr/view/AKR20261207150500008",
    "published": "2026-12-07T17:53+09:00",
@@ -542,11 +659,38 @@
    "category": "kr"
   },
   {
+   "title": "나스닥 23시간 개장 첫날…엔비디아 낙폭 확 줄었다",
+   "link": "https://www.hankyung.com/article/2026120748961",
+   "published": "2026-12-07T17:53+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "코오롱생명과학, 애프터마켓서 10%대 급등",
    "link": "https://www.yna.co.kr/view/AKR20261207148500008",
    "published": "2026-12-07T17:52+09:00",
    "source": "연합뉴스 마켓+",
    "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "1년 만에 국민소득 5만弗 넘지만…체감경기는 '싸늘'",
+   "link": "https://www.hankyung.com/article/2026120749291",
+   "published": "2026-12-07T17:49+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "4만弗도 체감 못하는데, 국민소득 5만弗?",
+   "link": "https://www.hankyung.com/article/2026120748991",
+   "published": "2026-12-07T17:49+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
    "tier": "press",
    "category": "kr"
   },
@@ -6905,17 +7049,17 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-07T18:13+09:00",
+ "updated_at": "2026-12-07T19:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 10,
-   "yna_market": 3,
-   "yna_world": 6,
-   "hk_finance": 6,
-   "hk_economy": 24,
-   "mk_stock": 15,
+   "yna_economy": 1,
+   "yna_market": 0,
+   "yna_world": 3,
+   "hk_finance": 11,
+   "hk_economy": 0,
+   "mk_stock": 1,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
