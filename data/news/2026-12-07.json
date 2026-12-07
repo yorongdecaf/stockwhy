@@ -200,6 +200,42 @@
    "category": "kr"
   },
   {
+   "title": "이란 원자력청장 \"최고지도자 핵협상 승인 안해…협상계획 없어\"",
+   "link": "https://www.yna.co.kr/view/AKR20261207167100079",
+   "published": "2026-12-07T23:09+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "'여객기에 폭탄 설치' 협박에 크로아티아 수도 공항 한때 폐쇄",
+   "link": "https://www.yna.co.kr/view/AKR20261207165900099",
+   "published": "2026-12-07T22:48+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "'가능한 사랑', 골든글로브 4개부문 도전…전도연, 韓 첫 여우주연상 후보",
+   "link": "https://www.yna.co.kr/view/AKR20261207166051075",
+   "published": "2026-12-07T22:43+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "LG엔솔, 사이버공격에 초유의 공장 셧다운 후 재가동 수순(종합3보)",
+   "link": "https://www.yna.co.kr/view/AKR20261207138751003",
+   "published": "2026-12-07T22:37+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "졸스, 중국 알리바바·VIP용 80만 달러 수주 확보…이달 공급 본격화",
    "link": "https://www.mk.co.kr/news/stock/12227716",
    "published": "2026-12-07T22:34+09:00",
@@ -209,6 +245,15 @@
    "category": "kr"
   },
   {
+   "title": "드라마로 옮겨진 호그와트 마법학교…'해리포터' 성탄절에 첫선",
+   "link": "https://www.yna.co.kr/view/AKR20261207166100085",
+   "published": "2026-12-07T22:34+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "70명 리딩방, 나빼고 69명이 바람잡이였다…6억 입금하자 연락두절",
    "link": "https://www.mk.co.kr/news/stock/12227715",
    "published": "2026-12-07T22:33+09:00",
@@ -216,6 +261,42 @@
    "source_id": "mk_stock",
    "tier": "press",
    "category": "kr"
+  },
+  {
+   "title": "금값 떨어져도 실물 금괴 사들이는 세계 부자들…왜?",
+   "link": "https://www.hankyung.com/article/202612075190i",
+   "published": "2026-12-07T22:26+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[속보] '가능한 사랑', 골든글로브 작품상 후보까지 올라…총 4개 부문",
+   "link": "https://www.yna.co.kr/view/AKR20261207166000075",
+   "published": "2026-12-07T22:24+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[속보] '가능한 사랑' 전도연, 골든글로브 여우주연상 후보 지명",
+   "link": "https://www.yna.co.kr/view/AKR20261207165800075",
+   "published": "2026-12-07T22:20+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "EU 외교대표, 트럼프 맏사위 공개 비판 \"러 시각 그대로 수용\"",
+   "link": "https://www.yna.co.kr/view/AKR20261207165100098",
+   "published": "2026-12-07T22:12+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
   },
   {
    "title": "[속보] '가능한 사랑', 골든글로브상 외국어 작품상 후보 지명",
@@ -7409,16 +7490,16 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-07T22:13+09:00",
+ "updated_at": "2026-12-07T23:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 0,
+   "yna_economy": 1,
    "yna_market": 0,
-   "yna_world": 5,
-   "hk_finance": 2,
-   "hk_economy": 4,
+   "yna_world": 7,
+   "hk_finance": 0,
+   "hk_economy": 1,
    "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
