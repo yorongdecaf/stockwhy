@@ -2,6 +2,24 @@
  "date": "2026-12-07",
  "items": [
   {
+   "title": "졸스, 중국 알리바바·VIP용 80만 달러 수주 확보…이달 공급 본격화",
+   "link": "https://www.mk.co.kr/news/stock/12227716",
+   "published": "2026-12-07T22:34+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "70명 리딩방, 나빼고 69명이 바람잡이였다…6억 입금하자 연락두절",
+   "link": "https://www.mk.co.kr/news/stock/12227715",
+   "published": "2026-12-07T22:33+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "“평생 모은 6억원 몽땅 날렸다”…올해 5130명이 피해 본 ‘가짜 주식 앱’ 뭐길래",
    "link": "https://www.mk.co.kr/news/economy/12227673",
    "published": "2026-12-07T21:10+09:00",
@@ -146,11 +164,101 @@
    "category": "kr"
   },
   {
+   "title": "친구 고용해 임금체불…치킨집 업주 벌금형 집유",
+   "link": "https://www.yna.co.kr/view/AKR20261207094500053",
+   "published": "2026-12-07T14:04+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[영상] 크리스마스 트리에 러 드론 '쾅'…아기와 사진 찍던 5명 부상",
+   "link": "https://www.yna.co.kr/view/AKR20261207092500704",
+   "published": "2026-12-07T14:01+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "금감원, 대부업자 전국 순회 설명회…\"위법사항 엄정 제재\"",
+   "link": "https://www.yna.co.kr/view/AKR20261207092000002",
+   "published": "2026-12-07T14:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "재경부, 국제탄소시장 투자포럼…한국 기업 해외 감축사업 지원",
+   "link": "https://www.yna.co.kr/view/AKR20261207094400002",
+   "published": "2026-12-07T14:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[게시판] 데이터처, 적극행정 우수공무원 12명·우수부서 2곳 시상",
+   "link": "https://www.yna.co.kr/view/AKR20261207093800002",
+   "published": "2026-12-07T14:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "“성장주 투자가 가치투자 아니냐고요?” … 버핏의 전략은 달랐다",
    "link": "https://www.mk.co.kr/news/stock/12227131",
    "published": "2026-12-07T13:50+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "전북도, 지역 건설업체 참여 확대 협약…공동도급 49%↑",
+   "link": "https://www.yna.co.kr/view/AKR20261207094100055",
+   "published": "2026-12-07T13:49+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[쇼츠] \"내일 타격한다\" 예고 후 '쾅'…사우디 랜드마크에 드론 공격",
+   "link": "https://www.yna.co.kr/view/AKR20261207091300704",
+   "published": "2026-12-07T13:49+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "대만 당국자 \"시진핑 내년 4연임 전망…침략적 대만정책 예상\"",
+   "link": "https://www.yna.co.kr/view/AKR20261207086700083",
+   "published": "2026-12-07T13:47+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "광주세관·해남군·수협, 수산물 공정 유통 협력",
+   "link": "https://www.yna.co.kr/view/AKR20261207090200054",
+   "published": "2026-12-07T13:34+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "박찬대 인천시장, 주한 인도대사 접견…미래산업 협력 강화",
+   "link": "https://www.yna.co.kr/view/AKR20261207088000065",
+   "published": "2026-12-07T13:19+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -4781,22 +4889,22 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-07T13:13+09:00",
+ "updated_at": "2026-12-07T14:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 3,
-   "yna_market": 1,
+   "yna_economy": 7,
+   "yna_market": 0,
    "yna_world": 3,
-   "hk_finance": 0,
-   "hk_economy": 0,
-   "mk_stock": 1,
+   "mk_stock": 2,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
   },
   "errors": {
+   "hk_finance": "HTTPError: HTTP Error 403: Forbidden",
+   "hk_economy": "HTTPError: HTTP Error 403: Forbidden",
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
   }
  }
