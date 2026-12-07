@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-12-07T13:13+09:00",
+  "last_run_at": "2026-12-07T14:13+09:00",
   "alerted_links": [
     "https://www.yna.co.kr/view/AKR20261119010051091",
     "https://www.mk.co.kr/news/stock/12213396",
@@ -1575,8 +1575,8 @@
       "link": null
     }
   ],
-  "last_attempt_at": "2026-12-07T13:13+09:00",
-  "last_run_note": "13:13 실행: news.yml dispatch 후 updated_at 13:13. 신규 8건 중 알림 기준 해당 없음. 알림 없음",
+  "last_attempt_at": "2026-12-07T14:13+09:00",
+  "last_run_note": "14:13 실행: news.yml dispatch 후 updated_at 14:13. 신규 항목(졸스 수주·리딩방 사기·노무라 목표가 조정·한미약품 대표 해임 논의 등) 중 알림 기준 해당 없음. 알림 없음",
   "last_error_resolved": {
     "time": "2026-12-03T20:13+09:00",
     "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
