@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05",
+"updated": "2026-12-08",
 "list": [
 {
 "sym": "MMM",
@@ -35,11 +35,6 @@
 "sym": "AMD",
 "name": "Advanced Micro Devices",
 "sector": "Information Technology"
-},
-{
-"sym": "AES",
-"name": "AES Corporation",
-"sector": "Utilities"
 },
 {
 "sym": "AFL",
@@ -310,11 +305,6 @@
 "sym": "BBY",
 "name": "Best Buy",
 "sector": "Consumer Discretionary"
-},
-{
-"sym": "TECH",
-"name": "Bio-Techne",
-"sector": "Health Care"
 },
 {
 "sym": "BIIB",
@@ -1972,6 +1962,11 @@
 "sector": "Financials"
 },
 {
+"sym": "RKT",
+"name": "Rocket Companies",
+"sector": "Financials"
+},
+{
 "sym": "ROK",
 "name": "Rockwell Automation",
 "sector": "Industrials"
@@ -2040,6 +2035,11 @@
 "sym": "NOW",
 "name": "ServiceNow",
 "sector": "Information Technology"
+},
+{
+"sym": "SN",
+"name": "SharkNinja",
+"sector": "Consumer Discretionary"
 },
 {
 "sym": "SHW",
