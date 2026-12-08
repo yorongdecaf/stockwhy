@@ -2,6 +2,15 @@
  "date": "2026-12-08",
  "items": [
   {
+   "title": "주가누르기 방지법 국회통과…지주사들, 일제히 양봉으로 화답",
+   "link": "https://www.mk.co.kr/news/stock/12229304",
+   "published": "2026-12-09T06:38+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "與 주총 개혁 먼저…의무공개매수제는 여야 재논의",
    "link": "https://www.mk.co.kr/news/stock/12229275",
    "published": "2026-12-09T05:58+09:00",
@@ -218,6 +227,60 @@
    "category": "kr"
   },
   {
+   "title": "트럼프, 젠슨황 추궁한 의원들 비판…\"변화 이끄는 기업에 피해\"",
+   "link": "https://www.yna.co.kr/view/AKR20261208192100071",
+   "published": "2026-12-08T23:05+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "독일 '극우 방화벽' 무너져…AfD, 나치 이후 첫 주정부 집권(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261208186451082",
+   "published": "2026-12-08T22:18+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "'가스부국' 이란 난방 아끼려 휴업…美봉쇄에 돈줄·에너지 가뭄",
+   "link": "https://www.yna.co.kr/view/AKR20261208189900079",
+   "published": "2026-12-08T22:15+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "日, 내년부터 민간·군사 이중용도 기술 수출관리 강화",
+   "link": "https://www.yna.co.kr/view/AKR20261208189800073",
+   "published": "2026-12-08T22:10+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"남은 3주에 달렸다\"…직장인 '13월의 월급' 늘리는 비결 [연말정산의 고수]",
+   "link": "https://www.hankyung.com/article/2026120245726",
+   "published": "2026-12-08T22:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "AI가 암호기술까지 뚫자…올해 147% 폭등한 '이 주식'",
+   "link": "https://www.hankyung.com/article/202612087723i",
+   "published": "2026-12-08T21:52+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "우리투자증권, 강남권 자산관리 영업망 확대…GS타워에 특화점포",
    "link": "https://www.mk.co.kr/news/stock/12228763",
    "published": "2026-12-08T21:49+09:00",
@@ -254,6 +317,15 @@
    "category": "kr"
   },
   {
+   "title": "호주, 중국계 40대 간첩혐의 체포…\"中 MSS 위해 정보수집\"(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261208164751083",
+   "published": "2026-12-08T21:20+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "아틀라스에 지주사 랠리까지… 현대모비스 순매수 1위 [주식 초고수는 지금]",
    "link": "https://www.mk.co.kr/news/stock/12228745",
    "published": "2026-12-08T21:19+09:00",
@@ -261,6 +333,15 @@
    "source_id": "mk_stock",
    "tier": "press",
    "category": "kr"
+  },
+  {
+   "title": "도쿄 연간 강수량 역대 최대…日 곳곳 12월에 '초여름 더위'",
+   "link": "https://www.yna.co.kr/view/AKR20261208188100073",
+   "published": "2026-12-08T21:15+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
   },
   {
    "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
@@ -7688,18 +7769,18 @@
    "category": "us_policy"
   }
  ],
- "updated_at": "2026-12-08T21:13+09:00",
+ "updated_at": "2026-12-08T23:12+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 5,
-   "yna_market": 1,
-   "yna_world": 9,
-   "hk_finance": 3,
-   "hk_economy": 4,
-   "mk_stock": 2,
-   "cnbc_economy": 2,
+   "yna_economy": 0,
+   "yna_market": 0,
+   "yna_world": 6,
+   "hk_finance": 0,
+   "hk_economy": 2,
+   "mk_stock": 1,
+   "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
   },
