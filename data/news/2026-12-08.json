@@ -2,6 +2,24 @@
  "date": "2026-12-08",
  "items": [
   {
+   "title": "與 주총 개혁 먼저…의무공개매수제는 여야 재논의",
+   "link": "https://www.mk.co.kr/news/stock/12229275",
+   "published": "2026-12-09T05:58+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "“머스크 형만 믿고 있었는데”…스페이스X 합병 결렬에 테슬라 ‘뚝’",
+   "link": "https://www.mk.co.kr/news/stock/12229232",
+   "published": "2026-12-09T04:51+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "철강株 바닥 찍었나…현대제철 12% '쑥'",
    "link": "https://www.mk.co.kr/news/stock/12229151",
    "published": "2026-12-09T02:41+09:00",
@@ -245,11 +263,200 @@
    "category": "kr"
   },
   {
+   "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+   "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+   "published": "2026-12-08T21:10+09:00",
+   "source": "CNBC Economy",
+   "source_id": "cnbc_economy",
+   "tier": "press",
+   "category": "us"
+  },
+  {
+   "title": "프랑스 대선 칸시장 돌풍…\"결선서 르펜 꺾는다\" 첫 여론조사",
+   "link": "https://www.yna.co.kr/view/AKR20261208187700085",
+   "published": "2026-12-08T21:07+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "시진핑, 폴란드 총리에 \"중국-유럽간 이견은 일시적…해결 가능\"",
+   "link": "https://www.yna.co.kr/view/AKR20261208187100083",
+   "published": "2026-12-08T21:05+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "사우디 연합군 \"후티 반군, 민간 주유소 공격해 4명 부상\"",
+   "link": "https://www.yna.co.kr/view/AKR20261208187400079",
+   "published": "2026-12-08T21:01+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "카드사마저 뚫렸다…금융권 전방위 해킹에 '비상'",
+   "link": "https://www.yna.co.kr/view/AKR20261208185400002",
+   "published": "2026-12-08T20:59+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "독일 극우당 전후 첫 주정부 집권…AfD 후보 주총리 선출",
+   "link": "https://www.yna.co.kr/view/AKR20261208186400082",
+   "published": "2026-12-08T20:49+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "한은총재 \"반도체 호황에도 K자형 경제 뚜렷…긴축 유지\"",
+   "link": "https://www.yna.co.kr/view/AKR20261208186300002",
+   "published": "2026-12-08T20:47+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "대동, 비상 경영 돌입…임원 보수 최대 50% 삭감·희망퇴직 시행",
+   "link": "https://www.yna.co.kr/view/AKR20261208185800030",
+   "published": "2026-12-08T20:45+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "日 육상자위대 초급장교, '사적 훈련' 참가 후 사망…몸에 상처",
+   "link": "https://www.yna.co.kr/view/AKR20261208185600073",
+   "published": "2026-12-08T20:43+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "커피빈, '커피서울'로 매장 상호 변경…로고 사용 계약 종료",
+   "link": "https://www.yna.co.kr/view/AKR20261208185500030",
+   "published": "2026-12-08T20:30+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"일라이릴리 차세대 비만약, '블록버스터' 마운자로 능가\"",
+   "link": "https://www.yna.co.kr/view/AKR20261208185100009",
+   "published": "2026-12-08T20:22+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "세계 1·2위 클라우드에 칼빼든 EU…아마존과 MS '게이트키퍼'지정",
+   "link": "https://www.hankyung.com/article/202612087645i",
+   "published": "2026-12-08T20:21+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "엔비디아 반토막날 동안 44% 올랐다…‘AI찐수혜주’라는 초통령게임",
    "link": "https://www.mk.co.kr/news/it/12228656",
    "published": "2026-12-08T20:13+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "韓총리, 포브스 '세계 가장 영향력 있는 여성 100인'서 57위(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261208085951073",
+   "published": "2026-12-08T20:07+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "정부 \"내년 국고채 219.8조 발행\"…상반기 55~60% 공급",
+   "link": "https://www.hankyung.com/article/202612087646i",
+   "published": "2026-12-08T20:04+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "'44만전자·270만닉스' 간다더니…새 보고서에 개미들 '술렁' [분석+]",
+   "link": "https://www.hankyung.com/article/2026120869486",
+   "published": "2026-12-08T20:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "상속세가 주식 시가를 넘을 때, 무엇으로 낼 것인가? [가온의 패밀리오피스 리포트]",
+   "link": "https://www.hankyung.com/article/202612074523i",
+   "published": "2026-12-08T20:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "영국, 내년 5월부터 16세 미만 SNS 금지…\"호주보다 엄격하게\"",
+   "link": "https://www.yna.co.kr/view/AKR20261208182800085",
+   "published": "2026-12-08T19:50+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "독일 첫 극우 주총리 일단 무산…AfD 후보 과반 실패(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261208177751082",
+   "published": "2026-12-08T19:44+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "中 왕이, 러시아 안보수장과 회동…\"국제 현안 광범위한 합의\"",
+   "link": "https://www.yna.co.kr/view/AKR20261208180500083",
+   "published": "2026-12-08T19:35+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "LNG선 피격에도…국제유가 나흘째 하락 이유는",
+   "link": "https://www.hankyung.com/article/202612087598i",
+   "published": "2026-12-08T19:27+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "JP모건, 코스피 1만2500 간다더니…7200으로 눈높이 낮췄다",
+   "link": "https://www.hankyung.com/article/2026120876177",
+   "published": "2026-12-08T19:21+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
    "tier": "press",
    "category": "kr"
   },
@@ -263,11 +470,38 @@
    "category": "kr"
   },
   {
+   "title": "JP모건 \"내년 코스피 전망 12,500→7,200 하향…변동성 부담\"",
+   "link": "https://www.yna.co.kr/view/AKR20261208180200008",
+   "published": "2026-12-08T19:10+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "첫 외부 CEO도 9개월 만에 물러나…한미약품·한미사이언스 나란히 장중 8%대 급락",
    "link": "https://www.mk.co.kr/news/stock/12228573",
    "published": "2026-12-08T19:02+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+   "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+   "published": "2026-12-08T19:00+09:00",
+   "source": "CNBC Economy",
+   "source_id": "cnbc_economy",
+   "tier": "press",
+   "category": "us"
+  },
+  {
+   "title": "FOMC 개막…점도표에 따른 채권 투자 전략은",
+   "link": "https://www.hankyung.com/article/202612087574i",
+   "published": "2026-12-08T18:56+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
    "tier": "press",
    "category": "kr"
   },
@@ -7454,18 +7688,18 @@
    "category": "us_policy"
   }
  ],
- "updated_at": "2026-12-08T18:50+09:00",
+ "updated_at": "2026-12-08T21:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 4,
+   "yna_economy": 5,
    "yna_market": 1,
-   "yna_world": 4,
+   "yna_world": 9,
    "hk_finance": 3,
-   "hk_economy": 20,
-   "mk_stock": 0,
-   "cnbc_economy": 0,
+   "hk_economy": 4,
+   "mk_stock": 2,
+   "cnbc_economy": 2,
    "cnbc_finance": 0,
    "bok": 0
   },
