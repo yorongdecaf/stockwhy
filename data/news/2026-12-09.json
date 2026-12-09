@@ -155,11 +155,92 @@
    "category": "kr"
   },
   {
+   "title": "Liesman: Fed's Warsh is set to defy Trump on rates…again",
+   "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
+   "published": "2026-12-09T22:05+09:00",
+   "source": "CNBC Economy",
+   "source_id": "cnbc_economy",
+   "tier": "press",
+   "category": "us"
+  },
+  {
+   "title": "[속보] 이스라엘 초정통파 정당 UTJ, 아이젠코트 연정 합류",
+   "link": "https://www.yna.co.kr/view/AKR20261209183800079",
+   "published": "2026-12-09T21:49+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "美,반도체 3법으로 中 AI칩 봉쇄…삼성·SK 현지공장 예외",
+   "link": "https://www.hankyung.com/article/202612090319i",
+   "published": "2026-12-09T21:23+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"미 의존 벗어나자\"…유럽 우주 인프라 투자 2013년 이후 갑절",
+   "link": "https://www.yna.co.kr/view/AKR20261209181700085",
+   "published": "2026-12-09T21:19+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"트럼프, '금리 낮춰야' 연준 이사들에 직접 이메일\"(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261209053551071",
+   "published": "2026-12-09T21:16+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "李대통령 \"재개발 시기 통제 필요…'공공관리 반쯤 강제' 연구\"",
+   "link": "https://www.yna.co.kr/view/AKR20261209180100001",
+   "published": "2026-12-09T21:06+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "日 \"北, 탄도미사일 최소 2발 발사…日EEZ 밖 낙하\"(종합2보)",
+   "link": "https://www.yna.co.kr/view/AKR20261209153452073",
+   "published": "2026-12-09T21:02+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "日 안보문서 개정 앞두고 美 국방차관보 방일해 방위비 논의",
+   "link": "https://www.yna.co.kr/view/AKR20261209179600073",
+   "published": "2026-12-09T21:01+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "김성식 예보 사장 “내년 예보료율 재산정…금융디지털化 부실 전이 빨라져”",
    "link": "https://www.mk.co.kr/news/economy/12229797",
    "published": "2026-12-09T21:00+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"커피 한 잔에 명품 에코백\"…비 오는 새벽에도 '오픈런' [박수림의 요즘 여기]",
+   "link": "https://www.hankyung.com/article/202612099172g",
+   "published": "2026-12-09T21:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -187,6 +268,15 @@
    "published": "2026-12-09T20:13+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "삼성전자, SK하닉과 달랐다…'12월 주가 상승' 예측한 이유 [분석+]",
+   "link": "https://www.hankyung.com/article/2026120993076",
+   "published": "2026-12-09T20:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
    "tier": "press",
    "category": "kr"
   },
@@ -6761,18 +6851,18 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-09T20:13+09:00",
+ "updated_at": "2026-12-09T22:12+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 3,
+   "yna_economy": 2,
    "yna_market": 0,
-   "yna_world": 8,
-   "hk_finance": 0,
-   "hk_economy": 1,
-   "mk_stock": 2,
-   "cnbc_economy": 0,
+   "yna_world": 4,
+   "hk_finance": 1,
+   "hk_economy": 2,
+   "mk_stock": 0,
+   "cnbc_economy": 1,
    "cnbc_finance": 0,
    "bok": 0
   },
