@@ -1,1671 +1,1671 @@
 {
- "last_run_at": "2026-12-09T08:13+09:00",
- "alerted_links": [
-  "https://www.yna.co.kr/view/AKR20261119010051091",
-  "https://www.mk.co.kr/news/stock/12213396",
-  "https://www.mk.co.kr/news/stock/12213291",
-  "https://www.mk.co.kr/news/stock/12213253",
-  "https://www.ddaily.co.kr/page/view/2026111819455714632",
-  "https://www.fnnews.com/news/202611181658459544",
-  "https://www.ajunews.com/view/20261119100443319",
-  "https://www.yna.co.kr/view/AKR20261119094200003",
-  "https://www.yna.co.kr/view/AKR20261119109900003",
-  "https://www.hankyung.com/article/2026111974217",
-  "https://www.yna.co.kr/view/AKR20261119064800003",
-  "https://www.yna.co.kr/view/AKR20261120010700072",
-  "https://www.yna.co.kr/view/AKR20261120010000091",
-  "https://www.hankyung.com/article/2026112087777",
-  "https://www.hankyung.com/article/202611208779i",
-  "https://www.yna.co.kr/view/AKR20261120002700091",
-  "https://www.yna.co.kr/view/AKR20261120003100091",
-  "https://www.yna.co.kr/view/AKR20261120003151091",
-  "https://www.mk.co.kr/news/stock/12214337",
-  "https://www.yna.co.kr/view/AKR20261120046000008",
-  "https://www.yna.co.kr/view/AKR20261120039200008",
-  "https://www.yna.co.kr/view/AKR20261120041900008",
-  "https://www.yna.co.kr/view/AKR20261121009251072",
-  "https://www.yna.co.kr/view/AKR20261121009200072",
-  "https://www.yna.co.kr/view/AKR20261121008700072",
-  "https://www.yna.co.kr/view/AKR20261121011100091",
-  "https://www.yna.co.kr/view/AKR20261121000600072",
-  "https://www.mk.co.kr/news/stock/12215112",
-  "https://www.mk.co.kr/news/stock/12214855",
-  "https://www.mk.co.kr/news/stock/12214868",
-  "https://www.mk.co.kr/news/stock/12215738",
-  "https://www.mk.co.kr/news/stock/12215737",
-  "https://www.mk.co.kr/news/stock/12215684",
-  "https://www.yna.co.kr/view/AKR20261123030651002",
-  "https://www.yna.co.kr/view/AKR20261123032251008",
-  "https://www.mk.co.kr/news/stock/12215820",
-  "https://www.yna.co.kr/view/AKR20261123037300008",
-  "https://www.mk.co.kr/news/stock/12215849",
-  "https://www.hankyung.com/article/2026112454807",
-  "https://www.yna.co.kr/view/AKR20261124011600009",
-  "https://www.mk.co.kr/news/stock/12216703",
-  "https://www.hankyung.com/article/2026112454041",
-  "https://www.hankyung.com/article/202611245387i",
-  "https://www.hankyung.com/article/202611235352i",
-  "https://www.yna.co.kr/view/AKR20261123176000009",
-  "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo-market-rally.html",
-  "https://www.cnbc.com/2026/11/23/john-williams-fed-inflation-rate-hikes.html",
-  "https://www.yna.co.kr/view/AKR20261124037651008",
-  "https://www.yna.co.kr/view/AKR20261124037600008",
-  "https://www.yna.co.kr/view/AKR20261124038100008",
-  "https://www.yna.co.kr/view/AKR20261124037100008",
-  "https://www.yna.co.kr/view/AKR20261124036100008",
-  "https://www.yna.co.kr/view/AKR20261124046000008",
-  "https://www.yna.co.kr/view/AKR20261124036700008",
-  "https://www.yna.co.kr/view/AKR20261124045800008",
-  "https://www.yna.co.kr/view/AKR20261124036000008",
-  "https://www.yna.co.kr/view/AKR20261124035900008",
-  "https://www.hankyung.com/article/2026112458726",
-  "https://www.hankyung.com/article/2026112458656",
-  "https://www.hankyung.com/article/202611245819i",
-  "https://www.hankyung.com/article/2026112459656",
-  "https://www.mk.co.kr/news/stock/12216778",
-  "https://www.mk.co.kr/news/stock/12216774",
-  "https://www.mk.co.kr/news/stock/12216794",
-  "https://www.yna.co.kr/view/AKR20261125011251072",
-  "https://www.yna.co.kr/view/AKR20261125012700009",
-  "https://www.yna.co.kr/view/AKR20261125011200072",
-  "https://www.yna.co.kr/view/AKR20261125036751008",
-  "https://www.yna.co.kr/view/AKR20261125041100008",
-  "https://www.yna.co.kr/view/AKR20261125038300008",
-  "https://www.yna.co.kr/view/AKR20261125035900008",
-  "https://www.yna.co.kr/view/AKR20261125036700008",
-  "https://www.yna.co.kr/view/AKR20261125035700008",
-  "https://www.yna.co.kr/view/AKR20261125035600008",
-  "https://www.yna.co.kr/view/AKR20261125043900008",
-  "https://www.mk.co.kr/news/stock/12217746",
-  "https://www.mk.co.kr/news/stock/12217745",
-  "https://www.yna.co.kr/view/AKR20261125080800002",
-  "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11066953&menuNo=201264",
-  "https://www.sisajournal-e.com/news/articleView.html?idxno=425321",
-  "https://seoul.co.kr/news/economy/securities/2026/11/25/20261125500206",
-  "https://www.kado.net/news/articleView.html?idxno=2087273",
-  "https://www.mk.co.kr/news/stock/12218153",
-  "https://www.yna.co.kr/view/AKR20261125133251008",
-  "https://www.yna.co.kr/view/AKR20261125043951008",
-  "https://www.yna.co.kr/view/AKR20261125133200008",
-  "https://www.yna.co.kr/view/AKR20261125132300008",
-  "https://www.yna.co.kr/view/AKR20261125132100008",
-  "https://www.hankyung.com/article/202611259565i",
-  "https://www.hankyung.com/article/2026112584786",
-  "https://www.mk.co.kr/news/stock/12217139",
-  "https://www.yna.co.kr/view/AKR20261124137500008",
-  "https://www.yna.co.kr/view/AKR20261125166100003",
-  "https://www.fnnews.com/news/202611251748582259",
-  "https://view.asiae.co.kr/article/2026112518354693979",
-  "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
-  "https://www.newspim.com/news/view/20261125001312",
-  "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611250203",
-  "https://www.yna.co.kr/view/AKR20261126001100072",
-  "https://www.yna.co.kr/view/AKR20261125188100009",
-  "https://www.yna.co.kr/view/AKR20261125185751071",
-  "https://www.yna.co.kr/view/AKR20261125185700071",
-  "https://www.hankyung.com/article/202611250639i",
-  "https://www.hankyung.com/article/2026112506641",
-  "https://www.hankyung.com/article/202611250671i",
-  "https://www.yna.co.kr/view/AKR20261126018300072",
-  "https://www.yna.co.kr/view/AKR20261126054900002",
-  "https://www.yna.co.kr/view/AKR20261126081300003",
-  "https://m.sedaily.com/article/20119264",
-  "https://www.bloter.net/news/articleView.html?idxno=679758",
-  "https://www.yna.co.kr/view/AKR20261127056700008",
-  "https://www.yna.co.kr/view/AKR20261127058100008",
-  "https://www.hankyung.com/article/2026112742596",
-  "https://www.mk.co.kr/news/stock/12219974",
-  "https://www.yna.co.kr/view/AKR20261127070800008",
-  "https://www.hankyung.com/article/2026112753461",
-  "https://zdnet.co.kr/view/?no=20261126190726",
-  "https://www.etnews.com/20261127000197",
-  "https://www.yna.co.kr/view/AKR20261128004800072",
-  "https://www.yna.co.kr/view/AKR20261128004851072",
-  "https://www.mk.co.kr/news/stock/12220603",
-  "https://www.yna.co.kr/view/AKR20261128008900009",
-  "https://www.yna.co.kr/view/AKR20261129026200008",
-  "https://www.yna.co.kr/view/AKR20261129026700008",
-  "https://www.hankyung.com/article/2026112968037",
-  "https://view.asiae.co.kr/article/2026112912472658020",
-  "https://www.yna.co.kr/view/AKR20261129058852002",
-  "https://www.yna.co.kr/view/AKR20261129058851002",
-  "https://www.hankyung.com/article/2026113077927",
-  "https://www.yna.co.kr/view/AKR20261130037700008",
-  "https://www.yna.co.kr/view/AKR20261130030900008",
-  "https://www.hankyung.com/article/2026113079806",
-  "https://www.yna.co.kr/view/AKR20261130030300008",
-  "https://www.yna.co.kr/view/AKR20261130029900008",
-  "https://www.mk.co.kr/news/stock/12221336",
-  "https://www.yna.co.kr/view/AKR20261130033200008",
-  "https://www.yna.co.kr/view/AKR20261130033800008",
-  "https://www.mk.co.kr/news/stock/12221277",
-  "https://www.yna.co.kr/view/AKR20261130070300002",
-  "https://www.yna.co.kr/view/AKR20261130070700002",
-  "https://www.mk.co.kr/news/economy/12221471",
-  "https://www.yna.co.kr/view/AKR20261130089500008",
-  "https://www.yna.co.kr/view/AKR20261130090000008",
-  "https://www.mk.co.kr/news/stock/12221563",
-  "https://www.fnnews.com/news/202612010903219420",
-  "https://www.dailian.co.kr/news/view/1721663",
-  "https://www.yna.co.kr/view/AKR20261202009100072",
-  "https://www.newspim.com/news/view/20261202000020",
-  "https://biz.heraldcorp.com/article/10955971",
-  "https://www.hankyung.com/article/2026120233647",
-  "https://www.yna.co.kr/view/AKR20261202023700002",
-  "https://www.yna.co.kr/view/AKR20261202020500002",
-  "https://www.yna.co.kr/view/AKR20261202028500064",
-  "https://www.yna.co.kr/view/AKR20261202027100051",
-  "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-  "https://www.yna.co.kr/view/AKR20261202028651009",
-  "https://www.yna.co.kr/view/AKR20261202028600009",
-  "https://www.fnnews.com/news/202612020907458993",
-  "https://www.etoday.co.kr/news/view/2655649",
-  "https://www.kado.net/news/articleView.html?idxno=2088654",
-  "https://www.yna.co.kr/view/AKR20261202090100002",
-  "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
-  "https://www.hankyung.com/article/202612025804i",
-  "https://www.yna.co.kr/view/AKR20261202182600001",
-  "https://www.yna.co.kr/view/AKR20261202186200001",
-  "https://www.hankyung.com/article/2026120377436",
-  "https://www.ajunews.com/view/20261203154707345",
-  "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612030157",
-  "https://www.etoday.co.kr/news/view/2656561",
-  "https://www.yna.co.kr/view/AKR20261203193600002",
-  "https://www.hankyung.com/article/202612038472i",
-  "https://www.yna.co.kr/view/AKR20261203192900009",
-  "https://www.yna.co.kr/view/AKR20261204004600072",
-  "https://news.mtn.co.kr/article/2026120406001890734",
-  "https://www.sedaily.com/article/20122618",
-  "https://www.yna.co.kr/view/AKR20261204081851008",
-  "https://www.yna.co.kr/view/AKR20261204081800008",
-  "https://www.yna.co.kr/view/AKR20261204081200008",
-  "https://www.yna.co.kr/view/AKR20261204106451008",
-  "https://www.hankyung.com/article/2026120400456",
-  "https://www.hankyung.com/article/2026120400207",
-  "https://www.hankyung.com/article/2026120400176",
-  "https://www.yna.co.kr/view/AKR20261204110800008",
-  "https://www.yna.co.kr/view/AKR20261204106400008",
-  "https://www.hankyung.com/article/2026120499306",
-  "https://www.hankyung.com/article/2026120498977",
-  "https://www.yna.co.kr/view/AKR20261204104300008",
-  "https://www.mk.co.kr/news/stock/12226166",
-  "https://www.mk.co.kr/news/stock/12226141",
-  "https://www.etoday.co.kr/news/view/2657069",
-  "https://www.newstomato.com/ReadNews.aspx?no=1323056",
-  "https://www.yna.co.kr/view/AKR20261204125300008",
-  "https://www.yna.co.kr/view/AKR20261204124100008",
-  "https://www.yna.co.kr/view/AKR20261204123700008",
-  "https://www.yna.co.kr/view/AKR20261204123800008",
-  "https://www.yna.co.kr/view/AKR20261204130700002",
-  "https://www.hankyung.com/article/2026120407437",
-  "https://www.hankyung.com/article/2026120406081",
-  "https://www.yna.co.kr/view/AKR20261204006200082",
-  "https://www.yna.co.kr/view/AKR20261204176051072",
-  "https://www.yna.co.kr/view/AKR20261204176000072",
-  "https://www.yna.co.kr/view/AKR20261204175600072",
-  "https://www.hankyung.com/article/2026120408737",
-  "https://www.hankyung.com/article/2026120408851",
-  "https://www.hankyung.com/article/202612050906i",
-  "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-  "https://www.yna.co.kr/view/AKR20261204175000072",
-  "https://www.yna.co.kr/view/AKR20261204175051072",
-  "https://www.hankyung.com/article/2026120408677",
-  "https://www.hankyung.com/article/2026120408861",
-  "https://www.hankyung.com/article/202612040890i",
-  "https://www.mk.co.kr/news/stock/12226648",
-  "https://www.yna.co.kr/view/AKR20261205027400009",
-  "https://www.yna.co.kr/view/AKR20261206041800073",
-  "https://www.hankyung.com/article/2026120734827",
-  "https://www.mk.co.kr/news/it/12227521",
-  "https://www.yna.co.kr/view/AKR20261207119000089",
-  "https://www.hankyung.com/article/202612074116i",
-  "https://www.yna.co.kr/view/AKR20261208018400002",
-  "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11067545&menuNo=201264",
-  "https://www.hankyung.com/article/2026120855257",
-  "https://www.yna.co.kr/view/AKR20261208186300002",
-  "https://www.yna.co.kr/view/AKR20261209022700003",
-  "https://www.yna.co.kr/view/AKR20261209022000003",
-  "https://www.hankyung.com/article/2026120979927",
-  "https://www.yna.co.kr/view/AKR20261209019500002",
-  "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11067596&menuNo=201264"
- ],
- "alerts": [
-  {
-   "time": "2026-11-19T11:13+09:00",
-   "title": "앤트로픽 공모가 $83 확정, 역대 최대 IPO",
-   "files": [
-    "alerts/2026-11-19/0724_anthropic-ipo.jpg",
-    "alerts/2026-11-19/0724_anthropic-ipo.txt",
-    "alerts/2026-11-19/0724_anthropic-ipo.json"
-   ],
-   "sources": [
-    "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html",
-    "https://finance.yahoo.com/markets/stocks/articles/anthropic-prices-ipo-83-per-222443646.html",
-    "https://www.fool.com/investing/2026/11/18/it-s-official-anthropic-prices-its-ipo-at-usd83-a-share-here-s-what-we-know-and-what-we-don-t/"
-   ]
-  },
-  {
-   "time": "2026-11-19T12:15+09:00",
-   "title": "한중 FTA 서비스·투자 협상 8년 8개월 만에 타결, 엔터주 급등",
-   "files": [
-    "alerts/2026-11-19/1215_korea-china-fta.jpg",
-    "alerts/2026-11-19/1215_korea-china-fta.txt",
-    "alerts/2026-11-19/1215_korea-china-fta.json"
-   ],
-   "sources": [
+  "last_run_at": "2026-12-09T09:13+09:00",
+  "alerted_links": [
+    "https://www.yna.co.kr/view/AKR20261119010051091",
+    "https://www.mk.co.kr/news/stock/12213396",
+    "https://www.mk.co.kr/news/stock/12213291",
+    "https://www.mk.co.kr/news/stock/12213253",
     "https://www.ddaily.co.kr/page/view/2026111819455714632",
     "https://www.fnnews.com/news/202611181658459544",
-    "https://www.ajunews.com/view/20261119100443319"
-   ]
-  },
-  {
-   "time": "2026-11-19T15:12+09:00",
-   "title": "한국 수출 1조 달러 돌파, 세계 4번째",
-   "files": [
-    "alerts/2026-11-19/1512_export-1-trillion.jpg",
-    "alerts/2026-11-19/1512_export-1-trillion.txt",
-    "alerts/2026-11-19/1512_export-1-trillion.json"
-   ],
-   "sources": [
-    "https://view.asiae.co.kr/article/2026111914222961475",
-    "https://biz.heraldcorp.com/article/10942813",
-    "https://news.tf.co.kr/read/economy/2390985.htm",
-    "https://www.segye.com/newsView/20261119511982"
-   ]
-  },
-  {
-   "time": "2026-11-20T07:13+09:00",
-   "title": "앤트로픽 상장 첫날 +17%(종가 $97.17), 뉴욕증시 2%대 급락·다우 5만선 아래",
-   "files": [
-    "alerts/2026-11-20/0600_anthropic-debut-selloff.jpg",
-    "alerts/2026-11-20/0600_anthropic-debut-selloff.txt",
-    "alerts/2026-11-20/0600_anthropic-debut-selloff.json"
-   ],
-   "sources": [
-    "https://finance.yahoo.com/markets/live/stock-market-today-thursday-november-19-dow-sp-500-nasdaq-anthropic-ipo-live-141306032.html",
+    "https://www.ajunews.com/view/20261119100443319",
+    "https://www.yna.co.kr/view/AKR20261119094200003",
+    "https://www.yna.co.kr/view/AKR20261119109900003",
+    "https://www.hankyung.com/article/2026111974217",
+    "https://www.yna.co.kr/view/AKR20261119064800003",
     "https://www.yna.co.kr/view/AKR20261120010700072",
+    "https://www.yna.co.kr/view/AKR20261120010000091",
+    "https://www.hankyung.com/article/2026112087777",
     "https://www.hankyung.com/article/202611208779i",
-    "https://newspim.com/news/view/20261120000052"
-   ]
-  },
-  {
-   "time": "2026-11-20T10:13+09:00",
-   "title": "코스피 4.08% 급락 출발(시가 4,928.51), 5,000선 붕괴",
-   "files": [
-    "alerts/2026-11-20/0900_kospi-5000-break.jpg",
-    "alerts/2026-11-20/0900_kospi-5000-break.txt",
-    "alerts/2026-11-20/0900_kospi-5000-break.json"
-   ],
-   "sources": [
-    "https://m.sedaily.com/article/20116783",
-    "https://www.ajunews.com/view/20261120093431097",
-    "https://www.inews24.com/view/2028498",
-    "https://www.ebn.co.kr/news/articleView.html?idxno=1732421"
-   ]
-  },
-  {
-   "time": "2026-11-21T07:25+09:00",
-   "title": "나스닥 -5.28%(22,617.73) 폭락, 엔비디아 -14%(SEC 회계 검토 보도), 다우·S&P500 조정 진입",
-   "files": [
-    "alerts/2026-11-21/0600_nasdaq-plunge-correction.jpg",
-    "alerts/2026-11-21/0600_nasdaq-plunge-correction.txt",
-    "alerts/2026-11-21/0600_nasdaq-plunge-correction.json"
-   ],
-   "sources": [
-    "https://www.fnnews.com/news/202611210627335528",
+    "https://www.yna.co.kr/view/AKR20261120002700091",
+    "https://www.yna.co.kr/view/AKR20261120003100091",
+    "https://www.yna.co.kr/view/AKR20261120003151091",
+    "https://www.mk.co.kr/news/stock/12214337",
+    "https://www.yna.co.kr/view/AKR20261120046000008",
+    "https://www.yna.co.kr/view/AKR20261120039200008",
+    "https://www.yna.co.kr/view/AKR20261120041900008",
     "https://www.yna.co.kr/view/AKR20261121009251072",
-    "https://www.tradingkey.com/analysis/stocks/us-stocks/262316111-nasdaq-falls-ai-stock-selloff-nvidia-sec-probe-tradingkey",
-    "https://www.dt.co.kr/article/12096377"
-   ]
-  },
-  {
-   "time": "2026-11-22T20:13+09:00",
-   "title": "F4 긴급회의: 증안펀드 즉시 가동 준비, 자사주 매수한도 3개월 완화, 불법 공매도 3개월 특별감시",
-   "files": [
-    "alerts/2026-11-22/1822_f4-stabilization-fund.jpg",
-    "alerts/2026-11-22/1822_f4-stabilization-fund.txt",
-    "alerts/2026-11-22/1822_f4-stabilization-fund.json"
-   ],
-   "sources": [
-    "https://www.seoul.co.kr/news/economy/2026/11/22/20261122500096",
-    "https://www.etoday.co.kr/news/view/2651358",
-    "https://news1.kr/economy/trend/6362116"
-   ]
-  },
-  {
-   "time": "2026-11-23T10:13+09:00",
-   "title": "11월 1~20일 수출 774억 달러(+101.5%) 역대 최대, 반도체 384.7억 달러(+294.4%)·비중 49.7%",
-   "files": [
-    "alerts/2026-11-23/0919_export-nov20.jpg",
-    "alerts/2026-11-23/0919_export-nov20.txt",
-    "alerts/2026-11-23/0919_export-nov20.json"
-   ],
-   "sources": [
-    "https://www.ajunews.com/view/20261123092143955",
-    "https://view.asiae.co.kr/article/2026112309193139916",
-    "https://www.yna.co.kr/view/AKR20261123030651002"
-   ]
-  },
-  {
-   "time": "2026-11-23T10:13+09:00",
-   "title": "코스피 -2.77% 출발(시가 4,734.90), 장중 4,709, 美 반도체 급락 여파",
-   "files": [
-    "alerts/2026-11-23/0900_kospi-4700.jpg",
-    "alerts/2026-11-23/0900_kospi-4700.txt",
-    "alerts/2026-11-23/0900_kospi-4700.json"
-   ],
-   "sources": [
-    "https://view.asiae.co.kr/article/2026112309284486130",
-    "https://www.seoul.co.kr/news/economy/securities/2026/11/23/20261123500027",
-    "https://www.yna.co.kr/view/AKR20261123032251008"
-   ]
-  },
-  {
-   "time": "2026-11-24T07:30+09:00",
-   "title": "젠슨 황 엔비디아 CEO 복귀, 엔비디아 +31%·나스닥 +6.5%",
-   "files": [
-    "alerts/2026-11-24/0715_nvidia-huang-return.jpg",
-    "alerts/2026-11-24/0715_nvidia-huang-return.txt",
-    "alerts/2026-11-24/0715_nvidia-huang-return.json"
-   ],
-   "sources": [
-    "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm",
-    "https://www.cnn.com/2026/11/23/markets/us-stocks-rebound-intl",
+    "https://www.yna.co.kr/view/AKR20261121009200072",
+    "https://www.yna.co.kr/view/AKR20261121008700072",
+    "https://www.yna.co.kr/view/AKR20261121011100091",
+    "https://www.yna.co.kr/view/AKR20261121000600072",
+    "https://www.mk.co.kr/news/stock/12215112",
+    "https://www.mk.co.kr/news/stock/12214855",
+    "https://www.mk.co.kr/news/stock/12214868",
+    "https://www.mk.co.kr/news/stock/12215738",
+    "https://www.mk.co.kr/news/stock/12215737",
+    "https://www.mk.co.kr/news/stock/12215684",
+    "https://www.yna.co.kr/view/AKR20261123030651002",
+    "https://www.yna.co.kr/view/AKR20261123032251008",
+    "https://www.mk.co.kr/news/stock/12215820",
+    "https://www.yna.co.kr/view/AKR20261123037300008",
+    "https://www.mk.co.kr/news/stock/12215849",
     "https://www.hankyung.com/article/2026112454807",
-    "https://www.mk.co.kr/news/stock/12216703"
-   ]
-  },
-  {
-   "time": "2026-11-24T07:30+09:00",
-   "title": "윌리엄스 뉴욕연은 총재 '할 일 남았다, 시간 두고 대응'",
-   "files": [
-    "alerts/2026-11-24/0715_fed-williams.jpg",
-    "alerts/2026-11-24/0715_fed-williams.txt",
-    "alerts/2026-11-24/0715_fed-williams.json"
-   ],
-   "sources": [
+    "https://www.yna.co.kr/view/AKR20261124011600009",
+    "https://www.mk.co.kr/news/stock/12216703",
+    "https://www.hankyung.com/article/2026112454041",
+    "https://www.hankyung.com/article/202611245387i",
+    "https://www.hankyung.com/article/202611235352i",
+    "https://www.yna.co.kr/view/AKR20261123176000009",
+    "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo-market-rally.html",
     "https://www.cnbc.com/2026/11/23/john-williams-fed-inflation-rate-hikes.html",
-    "https://www.bloomberg.com/news/articles/2026-11-23/fed-s-williams-says-officials-must-act-over-time-on-inflation",
-    "https://www.aol.com/articles/fed-lower-inflation-williams-says-210546000.html"
-   ]
-  },
-  {
-   "time": "2026-11-24T10:13+09:00",
-   "title": "코스피 4,880.16(+3.64%) 출발·장중 5천선 회복, 09:06 매수 사이드카(코스닥도), 삼전닉스 7~8%대 급등",
-   "files": [
-    "alerts/2026-11-24/1013_kospi-buy-sidecar.jpg",
-    "alerts/2026-11-24/1013_kospi-buy-sidecar.txt",
-    "alerts/2026-11-24/1013_kospi-buy-sidecar.json"
-   ],
-   "sources": [
-    "https://www.seoul.co.kr/news/economy/securities/2026/11/24/20261124500025",
-    "https://www.news1.kr/finance/market-exr/6363736",
+    "https://www.yna.co.kr/view/AKR20261124037651008",
+    "https://www.yna.co.kr/view/AKR20261124037600008",
     "https://www.yna.co.kr/view/AKR20261124038100008",
-    "https://www.hankyung.com/article/2026112458656"
-   ]
-  },
-  {
-   "time": "2026-11-25T07:20+09:00",
-   "title": "엔비디아 -5.86%(155.38달러) 하루 만에 반락, AMD·마이크론 급락, 나스닥 -1.48%, 다우 +0.85% 5만선 회복",
-   "files": [
-    "alerts/2026-11-25/0600_nvidia-chip-reversal.jpg",
-    "alerts/2026-11-25/0600_nvidia-chip-reversal.txt",
-    "alerts/2026-11-25/0600_nvidia-chip-reversal.json"
-   ],
-   "sources": [
-    "https://www.fool.com/coverage/stock-market-today/2026/11/24/stock-market-today-nov-24-tech-sell-off-drags-nasdaq-as-dow-gains-on-value-rotation/",
-    "https://www.tipranks.com/news/u-s-stocks-post-mixed-results-as-nvidia-rally-fades",
-    "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-november-24-dow-sp-500-nasdaq-chip-stocks-nvidia-140629923.html",
+    "https://www.yna.co.kr/view/AKR20261124037100008",
+    "https://www.yna.co.kr/view/AKR20261124036100008",
+    "https://www.yna.co.kr/view/AKR20261124046000008",
+    "https://www.yna.co.kr/view/AKR20261124036700008",
+    "https://www.yna.co.kr/view/AKR20261124045800008",
+    "https://www.yna.co.kr/view/AKR20261124036000008",
+    "https://www.yna.co.kr/view/AKR20261124035900008",
+    "https://www.hankyung.com/article/2026112458726",
+    "https://www.hankyung.com/article/2026112458656",
+    "https://www.hankyung.com/article/202611245819i",
+    "https://www.hankyung.com/article/2026112459656",
+    "https://www.mk.co.kr/news/stock/12216778",
+    "https://www.mk.co.kr/news/stock/12216774",
+    "https://www.mk.co.kr/news/stock/12216794",
     "https://www.yna.co.kr/view/AKR20261125011251072",
-    "https://www.yna.co.kr/view/AKR20261125012700009"
-   ]
-  },
-  {
-   "time": "2026-11-25T10:15+09:00",
-   "title": "코스피 4,809.00(-3.94%) 출발, 09:08 매도 사이드카(올해 62번째), 삼전닉스 7%대 급락",
-   "files": [
-    "alerts/2026-11-25/1015_kospi-sell-sidecar.jpg",
-    "alerts/2026-11-25/1015_kospi-sell-sidecar.txt",
-    "alerts/2026-11-25/1015_kospi-sell-sidecar.json"
-   ],
-   "sources": [
-    "https://biz.heraldcorp.com/article/10948311",
-    "https://news.jkn.co.kr/post/1120839",
-    "https://www.industrynews.co.kr/news/articleView.html?idxno=90178",
-    "https://www.ngetnews.com/news/articleView.html?idxno=556297",
-    "https://www.yna.co.kr/view/AKR20261125036751008"
-   ]
-  },
-  {
-   "time": "2026-11-25T13:15+09:00",
-   "title": "10월 예금은행 주담대 금리 4.98%(+0.10%p) 14년 7개월 만에 최고, 가계대출 5.02% 5%대 진입",
-   "files": [
-    "alerts/2026-11-25/1315_bok-mortgage-rate.jpg",
-    "alerts/2026-11-25/1315_bok-mortgage-rate.txt",
-    "alerts/2026-11-25/1315_bok-mortgage-rate.json"
-   ],
-   "sources": [
+    "https://www.yna.co.kr/view/AKR20261125012700009",
+    "https://www.yna.co.kr/view/AKR20261125011200072",
+    "https://www.yna.co.kr/view/AKR20261125036751008",
+    "https://www.yna.co.kr/view/AKR20261125041100008",
+    "https://www.yna.co.kr/view/AKR20261125038300008",
+    "https://www.yna.co.kr/view/AKR20261125035900008",
+    "https://www.yna.co.kr/view/AKR20261125036700008",
+    "https://www.yna.co.kr/view/AKR20261125035700008",
+    "https://www.yna.co.kr/view/AKR20261125035600008",
+    "https://www.yna.co.kr/view/AKR20261125043900008",
+    "https://www.mk.co.kr/news/stock/12217746",
+    "https://www.mk.co.kr/news/stock/12217745",
+    "https://www.yna.co.kr/view/AKR20261125080800002",
     "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11066953&menuNo=201264",
-    "https://www.sedaily.com/article/20118749",
-    "https://www.dailian.co.kr/news/view/1719443",
-    "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611250083"
-   ]
-  },
-  {
-   "time": "2026-11-25T17:15+09:00",
-   "title": "코스피 4,697.51(-6.16%) 마감, 1월 13일 이후 최저 종가, 삼성전자 -9.87% 시총 1천조 하회, SK하이닉스 -11.05%, 외국인 약 1.9조 순매도",
-   "files": [
-    "alerts/2026-11-25/1715_kospi-close-crash.jpg",
-    "alerts/2026-11-25/1715_kospi-close-crash.txt",
-    "alerts/2026-11-25/1715_kospi-close-crash.json"
-   ],
-   "sources": [
     "https://www.sisajournal-e.com/news/articleView.html?idxno=425321",
     "https://seoul.co.kr/news/economy/securities/2026/11/25/20261125500206",
-    "https://www.kado.net/news/articleView.html?idxno=2087273"
-   ]
-  },
-  {
-   "time": "2026-11-25T19:13+09:00",
-   "title": "삼성전기 보유 자사주 전량(보통주 200만주·우선주 5만3,430주) 소각 결의, 24일 종가 기준 약 1조7,319억원(장부가 1,467억원의 약 12배), 12월 2일 소각",
-   "files": [
-    "alerts/2026-11-25/1913_semco-buyback-burn.jpg",
-    "alerts/2026-11-25/1913_semco-buyback-burn.txt",
-    "alerts/2026-11-25/1913_semco-buyback-burn.json"
-   ],
-   "sources": [
+    "https://www.kado.net/news/articleView.html?idxno=2087273",
+    "https://www.mk.co.kr/news/stock/12218153",
+    "https://www.yna.co.kr/view/AKR20261125133251008",
+    "https://www.yna.co.kr/view/AKR20261125043951008",
+    "https://www.yna.co.kr/view/AKR20261125133200008",
+    "https://www.yna.co.kr/view/AKR20261125132300008",
+    "https://www.yna.co.kr/view/AKR20261125132100008",
+    "https://www.hankyung.com/article/202611259565i",
+    "https://www.hankyung.com/article/2026112584786",
+    "https://www.mk.co.kr/news/stock/12217139",
+    "https://www.yna.co.kr/view/AKR20261124137500008",
+    "https://www.yna.co.kr/view/AKR20261125166100003",
     "https://www.fnnews.com/news/202611251748582259",
     "https://view.asiae.co.kr/article/2026112518354693979",
-    "https://www.yna.co.kr/view/AKR20261125166100003"
-   ]
-  },
-  {
-   "time": "2026-11-25T23:25+09:00",
-   "title": "美 10월 근원 PCE 3.3%(예상 3.2%·9월 3.1%), 전체 PCE 3.8% 예상 부합, 3분기 GDP 4.3%로 상향(잠정 3.4%), 개인소득 +0.7%",
-   "files": [
-    "alerts/2026-11-25/2230_us-pce-gdp.jpg",
-    "alerts/2026-11-25/2230_us-pce-gdp.txt",
-    "alerts/2026-11-25/2230_us-pce-gdp.json"
-   ],
-   "sources": [
     "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
     "https://www.newspim.com/news/view/20261125001312",
-    "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611250203"
-   ]
-  },
-  {
-   "time": "2026-11-26T07:13+09:00",
-   "title": "나스닥 장중 -4.6% → -0.62% 마감(23,585.80), S&P500 -0.25%, 엔비디아 장중 -9%대 → -3.91%, AI 투자 우려·PCE·관세",
-   "files": [
-    "alerts/2026-11-26/0600_nasdaq-rollercoaster.jpg",
-    "alerts/2026-11-26/0600_nasdaq-rollercoaster.txt",
-    "alerts/2026-11-26/0600_nasdaq-rollercoaster.json"
-   ],
-   "sources": [
-    "https://abcnews.com/Business/stocks-tumble-tech-sell-off-resumes-nvidia-falls/story?id=138442070",
-    "https://www.kmib.co.kr/article/20261126500040",
-    "https://www.yna.co.kr/view/AKR20261126001100072"
-   ]
-  },
-  {
-   "time": "2026-11-26T07:13+09:00",
-   "title": "USTR 301조 과잉생산 관세안 14개 경제주체, 한국·일본·EU·대만 15% 상한 유지, 중국 20%, 한국 불충분 시 최대 25%, 1월 공청회",
-   "files": [
-    "alerts/2026-11-26/0700_ustr-overcapacity-tariff.jpg",
-    "alerts/2026-11-26/0700_ustr-overcapacity-tariff.txt",
-    "alerts/2026-11-26/0700_ustr-overcapacity-tariff.json"
-   ],
-   "sources": [
-    "https://www.khan.co.kr/en/article/202611252257007/",
-    "https://en.sedaily.com/world/2026/11/26/us-sets-15-percent-tariff-on-korea-warns-of-25-percent-if",
-    "https://www.internationaltradeinsights.com/2026/11/ustr-announces-proposed-section-301-excess-capacity-tariffs-on-fourteen-economies/"
-   ]
-  },
-  {
-   "time": "2026-11-26T08:25+09:00",
-   "title": "美연준 11월 베이지북: 12개 지역 중 8곳 성장·4곳 보합, 임금·복리후생 '소폭'→'완만한' 상승, 물가 완만한 상승, 에너지·운송·관세 비용 압박",
-   "files": [
-    "alerts/2026-11-26/0800_fed-beige-book.jpg",
-    "alerts/2026-11-26/0800_fed-beige-book.txt",
-    "alerts/2026-11-26/0800_fed-beige-book.json"
-   ],
-   "sources": [
+    "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611250203",
+    "https://www.yna.co.kr/view/AKR20261126001100072",
+    "https://www.yna.co.kr/view/AKR20261125188100009",
+    "https://www.yna.co.kr/view/AKR20261125185751071",
+    "https://www.yna.co.kr/view/AKR20261125185700071",
+    "https://www.hankyung.com/article/202611250639i",
+    "https://www.hankyung.com/article/2026112506641",
+    "https://www.hankyung.com/article/202611250671i",
     "https://www.yna.co.kr/view/AKR20261126018300072",
-    "https://www.investing.com/news/economy-news/fed-beige-book-shows-slight-growth-sticky-inflation-ahead-of-dec-meeting-5051430",
-    "https://www.newsquawk.com/headlines/fed-beige-book-eight-of-the-twelve-federal-reserve-districts-reported-growth-in-the-slight-to-moderate-range-while-four-districts-reported-no-change"
-   ]
-  },
-  {
-   "time": "2026-11-26T10:13+09:00",
-   "title": "한은 금통위 기준금리 연 3.00%→3.25% 0.25%p 인상(석 달 만), 올해 성장률 전망 3.9%, 내년 2.9%→4.1% 상향, 반도체 호황·물가 부담",
-   "files": [
-    "alerts/2026-11-26/1013_bok-rate-hike.jpg",
-    "alerts/2026-11-26/1013_bok-rate-hike.txt",
-    "alerts/2026-11-26/1013_bok-rate-hike.json"
-   ],
-   "sources": [
-    "https://www.fnnews.com/news/202611261002322163",
-    "https://www.hankyung.com/article/202611261251i",
-    "https://hankyung.com/article/202611261473i",
-    "https://newspim.com/news/view/20261126000341",
-    "https://www.yna.co.kr/view/AKR20261126054900002"
-   ]
-  },
-  {
-   "time": "2026-11-26T13:13+09:00",
-   "title": "삼성SDI 자사주 보통주 333만주·우선주 17.8만주 전량 소각 결정, 25일 종가 기준 1조4234억원(장부가 3451억원의 약 4배), 12월 3일 예정",
-   "files": [
-    "alerts/2026-11-26/1121_samsungsdi-buyback-cancel.jpg",
-    "alerts/2026-11-26/1121_samsungsdi-buyback-cancel.txt",
-    "alerts/2026-11-26/1121_samsungsdi-buyback-cancel.json"
-   ],
-   "sources": [
+    "https://www.yna.co.kr/view/AKR20261126054900002",
     "https://www.yna.co.kr/view/AKR20261126081300003",
     "https://m.sedaily.com/article/20119264",
     "https://www.bloter.net/news/articleView.html?idxno=679758",
-    "https://www.chickstockfi.com/disclosures/20261126800186"
-   ]
-  },
-  {
-   "time": "2026-11-27T12:14+09:00",
-   "title": "코스닥 5%대 급등에 매수 사이드카 발동(10:22), 11시 무렵 코스닥 6%대·코스피 2% 안팎(4,800선 회복)",
-   "files": [
-    "alerts/2026-11-27/1022_kosdaq-buy-sidecar.jpg",
-    "alerts/2026-11-27/1022_kosdaq-buy-sidecar.txt",
-    "alerts/2026-11-27/1022_kosdaq-buy-sidecar.json"
-   ],
-   "sources": [
     "https://www.yna.co.kr/view/AKR20261127056700008",
     "https://www.yna.co.kr/view/AKR20261127058100008",
     "https://www.hankyung.com/article/2026112742596",
+    "https://www.mk.co.kr/news/stock/12219974",
     "https://www.yna.co.kr/view/AKR20261127070800008",
-    "https://www.fnnews.com/news/202611271023506006",
-    "https://view.asiae.co.kr/article/2026112710333297907",
-    "https://www.sankyungtoday.com/news/articleView.html?idxno=64462",
-    "https://www.seoul.co.kr/news/economy/securities/2026/11/27/20261127500029"
-   ]
-  },
-  {
-   "time": "2026-11-27T18:13+09:00",
-   "title": "제3차 ESS 중앙계약시장 1,194MW(14개소), 삼성SDI 63%(751MW)·SK온 37%(443MW), LG엔솔 불참, 12월 4일 최종 확정",
-   "files": [
-    "alerts/2026-11-27/0922_samsungsdi-ess-3rd-auction.jpg",
-    "alerts/2026-11-27/0922_samsungsdi-ess-3rd-auction.txt",
-    "alerts/2026-11-27/0922_samsungsdi-ess-3rd-auction.json"
-   ],
-   "sources": [
     "https://www.hankyung.com/article/2026112753461",
     "https://zdnet.co.kr/view/?no=20261126190726",
-    "https://www.etnews.com/20261127000197"
-   ]
-  },
-  {
-   "time": "2026-11-28T07:20+09:00",
-   "title": "뉴욕증시 27일 조기폐장 마감: 나스닥 +2.31%(24,129.50)·S&P500 +1.60%·다우 +1.18%, 나스닥 주간 6%↑·다우 4년여 만에 최대 주간 상승, SK하이닉스 ADR +7.38%·마이크론 +7.34%·SOX +4.69%",
-   "files": [
-    "alerts/2026-11-28/0300_nasdaq-weekly-rebound.jpg",
-    "alerts/2026-11-28/0300_nasdaq-weekly-rebound.txt",
-    "alerts/2026-11-28/0300_nasdaq-weekly-rebound.json"
-   ],
-   "sources": [
-    "연합뉴스(koreatimes.com/article/11633097)",
-    "이코노미블록(WSJ 인용, economybloc.com/article/126989)",
-    "매일경제 12220603 제목"
-   ]
-  },
-  {
-   "time": "2026-11-29T13:13+09:00",
-   "title": "거래소 상장규정 개정 예고: 시총 미달이어도 세전이익 코스피 30억·코스닥 10억 초과 시 관리종목 면제(27.1.1 시행 예정)",
-   "files": [
-    "alerts/2026-11-29/1226_delisting-rule-eased.jpg",
-    "alerts/2026-11-29/1226_delisting-rule-eased.txt",
-    "alerts/2026-11-29/1226_delisting-rule-eased.json"
-   ],
-   "sources": [
-    "한국경제 https://www.hankyung.com/article/2026112968037",
-    "아시아경제 https://view.asiae.co.kr/article/2026112912472658020",
-    "연합뉴스 https://www.yna.co.kr/view/AKR20261129026200008"
-   ]
-  },
-  {
-   "time": "2026-11-30T09:13+09:00",
-   "title": "10월 산업활동동향: 전산업생산 -2.1%(1년 만에 최대 폭 감소)·소매판매 -4.2%·투자 감소, 두 달 만에 트리플 감소",
-   "files": [
-    "alerts/2026-11-30/0800_oct-triple-decline.jpg",
-    "alerts/2026-11-30/0800_oct-triple-decline.txt",
-    "alerts/2026-11-30/0800_oct-triple-decline.json"
-   ],
-   "sources": [
-    "연합뉴스 https://www.yna.co.kr/view/AKR20261129058852002",
-    "한국경제 https://www.hankyung.com/article/2026113077927",
-    "파이낸셜뉴스 https://www.fnnews.com/news/202611300816039342",
-    "뉴스1 https://www.news1.kr/economy/trend/6369772",
-    "서울경제TV https://www.sentv.co.kr/article/view/sentv202611300012"
-   ]
-  },
-  {
-   "time": "2026-11-30T10:13+09:00",
-   "title": "코스피 5,012.87(+1.98%) 개장 후 장 초반 3%대 급등, 25일 -6.16% 급락 이후 5천선 탈환, 증안펀드 기대·외국인 매수, SK하이닉스 5~7%대",
-   "files": [
-    "alerts/2026-11-30/0928_kospi-5000-reclaim.jpg",
-    "alerts/2026-11-30/0928_kospi-5000-reclaim.txt",
-    "alerts/2026-11-30/0928_kospi-5000-reclaim.json"
-   ],
-   "sources": [
-    "연합뉴스 https://www.yna.co.kr/view/AKR20261130037700008 (제목)",
-    "세계일보 https://www.segye.com/newsView/20261130504272",
-    "SBS https://news.sbs.co.kr/news/endPage.do?news_id=N1008869442",
-    "디지털데일리 https://www.ddaily.co.kr/page/view/2026113009322048321",
-    "헤럴드경제 https://biz.heraldcorp.com/article/10953444",
-    "블록미디어 https://www.blockmedia.co.kr/archives/1171967"
-   ]
-  },
-  {
-   "time": "2026-11-30T11:13+09:00",
-   "title": "금융위 긴급 점검회의: 증안펀드 기존 약정 10조7600억원 30일부터 출자금 납입 개시, 규모 추가 확대 합의(증액 규모 미확정)",
-   "files": [
-    "alerts/2026-11-30/1054_stabilization-fund-paid-in.jpg",
-    "alerts/2026-11-30/1054_stabilization-fund-paid-in.txt",
-    "alerts/2026-11-30/1054_stabilization-fund-paid-in.json"
-   ],
-   "sources": [
-    "연합뉴스 속보 https://www.yna.co.kr/view/AKR20261130070300002",
-    "헤럴드경제 https://biz.heraldcorp.com/article/10953733",
-    "아시아경제 https://view.asiae.co.kr/article/2026113010045706963",
-    "뉴스토마토 https://www.newstomato.com/ReadNews.aspx?no=1322329"
-   ]
-  },
-  {
-   "time": "2026-11-30T13:13+09:00",
-   "title": "코스피 낮 4%대 급등, 유가증권시장 매수 사이드카 발동(프로그램 매수 5분 정지), 증안펀드 납입 기대",
-   "files": [
-    "alerts/2026-11-30/1217_kospi-buy-sidecar.jpg",
-    "alerts/2026-11-30/1217_kospi-buy-sidecar.txt",
-    "alerts/2026-11-30/1217_kospi-buy-sidecar.json"
-   ],
-   "sources": [
-    "연합뉴스 속보 https://www.yna.co.kr/view/AKR20261130089500008 (제목)",
-    "세계일보 https://www.segye.com/newsView/20261130509477",
-    "브릿지경제 https://www.viva100.com/article/20261130500627",
-    "시사저널 https://www.sisajournal.com/news/articleView.html?idxno=395700",
-    "매일신문 https://www.imaeil.com/page/view/2026113012212591657"
-   ]
-  },
-  {
-   "time": "2026-12-01T09:13+09:00",
-   "title": "11월 수출 1216억4천만달러(+100.2%) 월간 역대 최대, 반도체 629억8천만달러(+264.9%, 비중 51.8%), 무역흑자 486억1천만달러, 자동차 -2.8%",
-   "files": [
-    "alerts/2026-12-01/0903_nov-exports-record.jpg",
-    "alerts/2026-12-01/0903_nov-exports-record.txt",
-    "alerts/2026-12-01/0903_nov-exports-record.json"
-   ],
-   "sources": [
-    "파이낸셜뉴스 https://www.fnnews.com/news/202612010903219420",
-    "데일리안 https://www.dailian.co.kr/news/view/1721663",
-    "서플(머니투데이) https://supple.kr/news/cmx3xxb4oa3dukwp8yvpgvjkv"
-   ]
-  },
-  {
-   "time": "2026-12-02T07:13+09:00",
-   "title": "이란 혁명수비대 \"호르무즈 유조선 3척 기뢰 피격\" 주장(독립 확인 안 됨), WTI 86.41달러(+4.87%)·브렌트 94.79달러(+4.81%), 나스닥 +1.31%",
-   "files": [
-    "alerts/2026-12-02/0537_hormuz-oil-jump.jpg",
-    "alerts/2026-12-02/0537_hormuz-oil-jump.txt",
-    "alerts/2026-12-02/0537_hormuz-oil-jump.json"
-   ],
-   "sources": [
-    "뉴스핌 https://www.newspim.com/news/view/20261202000020",
-    "헤럴드경제 https://biz.heraldcorp.com/article/10955971",
-    "The National https://www.thenationalnews.com/business/energy/2026/12/01/oil-up-nearly-5-on-supply-concerns-amid-rising-regional-tension/",
-    "디지털데일리 https://www.ddaily.co.kr/page/view/2026120206414517805",
-    "MTN https://news.mtn.co.kr/article/2026120206131727634"
-   ]
-  },
-  {
-   "time": "2026-12-02T09:13+09:00",
-   "title": "11월 소비자물가 2.7%(3개월 연속 둔화), 석유류 +11.1%(기여 0.44%p), 신선식품 -7.4%, 근원물가(식료품·에너지 제외) 2.9%",
-   "files": [
-    "alerts/2026-12-02/0800_nov-cpi.jpg",
-    "alerts/2026-12-02/0800_nov-cpi.txt",
-    "alerts/2026-12-02/0800_nov-cpi.json"
-   ],
-   "sources": [
-    "뉴스핌 https://www.newspim.com/news/view/20261202000053",
-    "이투데이 https://www.etoday.co.kr/news/view/2655603",
-    "뉴스1 https://www.news1.kr/economy/trend/6372689"
-   ]
-  },
-  {
-   "time": "2026-12-02T09:13+09:00",
-   "title": "워런 버핏 별세(향년 96세), 버크셔 해서웨이 공식 성명",
-   "files": [
-    "alerts/2026-12-02/0801_buffett-dies.jpg",
-    "alerts/2026-12-02/0801_buffett-dies.txt",
-    "alerts/2026-12-02/0801_buffett-dies.json"
-   ],
-   "sources": [
-    "버크셔 성명(Business Wire, StockTitan) https://www.stocktitan.net/news/BRK/berkshire-hathaway-announces-the-passing-of-warren-e-buffett-its-1djkl9xw2plc.html",
-    "Investing.com https://www.investing.com/news/company-news/legendary-investor-and-former-berkshire-hathaway-ceo-warren-buffett-dies-at-96-5059991",
-    "연합뉴스 https://www.yna.co.kr/view/AKR20261202028651009 (제목)"
-   ]
-  },
-  {
-   "time": "2026-12-02T10:13+09:00",
-   "title": "코스피 5,383.17(+1.87%) 출발 후 9시20분 5,420대(+2.5%대), 11월 13일 이후 13거래일 만에 5,400선 회복·5거래일 연속 상승, 美 필라델피아 반도체 +4.71%, 외국인 순매수, SK하이닉스 5% 안팎·삼성전자 3% 안팎",
-   "files": [
-    "alerts/2026-12-02/0920_kospi-5400-reclaim.jpg",
-    "alerts/2026-12-02/0920_kospi-5400-reclaim.txt",
-    "alerts/2026-12-02/0920_kospi-5400-reclaim.json"
-   ],
-   "sources": [
-    "이투데이 https://www.etoday.co.kr/news/view/2655649",
-    "강원도민일보 https://www.kado.net/news/articleView.html?idxno=2088654",
-    "파이낸셜뉴스 https://www.fnnews.com/news/202612020907458993"
-   ]
-  },
-  {
-   "time": "2026-12-02T12:13+09:00",
-   "title": "한은 잠재성장률 재추정: 2026~2028년 2.4%(2021~2025년 2.3%), 2000년 이후 첫 반등, 자본 기여 1.2→0.9%p",
-   "files": [
-    "alerts/2026-12-02/1200_potential-growth.jpg",
-    "alerts/2026-12-02/1200_potential-growth.txt",
-    "alerts/2026-12-02/1200_potential-growth.json"
-   ],
-   "sources": [
-    "연합뉴스 https://www.yna.co.kr/view/AKR20261202090100002",
-    "디지털타임스 https://www.dt.co.kr/article/12098478",
-    "청년일보 https://www.youthdaily.co.kr/news/article.html?no=230638"
-   ]
-  },
-  {
-   "time": "2026-12-03T07:13+09:00",
-   "title": "美 ADP 11월 민간고용 +7만6천명(예상 8만), 10월 8.6만→6.7만 하향, 임금 유지 3.0%·이직 4.8%",
-   "files": [
-    "alerts/2026-12-02/2215_adp-nov-jobs.jpg",
-    "alerts/2026-12-02/2215_adp-nov-jobs.txt",
-    "alerts/2026-12-02/2215_adp-nov-jobs.json"
-   ],
-   "sources": [
-    "ADP 보도자료",
-    "폭스비즈니스",
-    "한국경제",
-    "CNBC"
-   ]
-  },
-  {
-   "time": "2026-12-03T07:13+09:00",
-   "title": "2027년도 예산 825조원 국회 통과(사상 최대, 올해 727.9조 대비 약 13%↑), 정부안 대비 4.1조 순증, 찬성 181",
-   "files": [
-    "alerts/2026-12-02/2339_budget-825t.jpg",
-    "alerts/2026-12-02/2339_budget-825t.txt",
-    "alerts/2026-12-02/2339_budget-825t.json"
-   ],
-   "sources": [
-    "연합뉴스",
-    "뉴스1",
-    "데일리안"
-   ]
-  },
-  {
-   "time": "2026-12-03T16:13+09:00",
-   "title": "코스피 5,518.27(+3.17%) 마감, 6거래일 연속 상승·11월 4일 이후 약 한 달 만에 5,500선 탈환, 외국인·기관 동반 순매수, 삼성전자 20만1천원(+2.81%)·SK하이닉스 133만7천원(+3.56%), 코스닥 756.13(+3.27%)",
-   "files": [
-    "alerts/2026-12-03/1533_kospi-5500-close.jpg",
-    "alerts/2026-12-03/1533_kospi-5500-close.txt",
-    "alerts/2026-12-03/1533_kospi-5500-close.json"
-   ],
-   "sources": [
-    "한국경제 https://www.hankyung.com/article/2026120377436",
-    "아주경제 https://www.ajunews.com/view/20261203154707345",
-    "한국경제TV https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612030157",
-    "이투데이 https://www.etoday.co.kr/news/view/2656561"
-   ]
-  },
-  {
-   "time": "2026-12-03T22:13+09:00",
-   "title": "빅테크 8곳(오픈AI·구글 등) 양자내성 암호 전환 공동성명·美 NSA 등 권고 후 비트코인 11%대 급락, 5만2천달러대, 하루 청산 17억달러 이상",
-   "files": [
-    "alerts/2026-12-03/2045_bitcoin-quantum-crash.jpg",
-    "alerts/2026-12-03/2045_bitcoin-quantum-crash.txt",
-    "alerts/2026-12-03/2045_bitcoin-quantum-crash.json"
-   ],
-   "sources": [
-    "연합뉴스 https://www.yna.co.kr/view/AKR20261203193600002",
-    "한국경제 https://www.hankyung.com/article/202612038472i",
-    "코인데스크 https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
-    "헤럴드경제(청산) https://biz.heraldcorp.com/article/10958619",
-    "bitcoin.com(청산 $1.77B)"
-   ]
-  },
-  {
-   "time": "2026-12-04T07:13+09:00",
-   "title": "美 신규 실업수당 청구 18만1천건(예상 19.6만), 1969년 5월 이후 최저·추수감사절 주간 착시 가능성, 계속청구 173만(+4.4만), 4일 밤 11월 고용보고서(예상 +9만·4.1%)",
-   "files": [
-    "alerts/2026-12-04/0416_jobless-claims-1969.jpg",
-    "alerts/2026-12-04/0416_jobless-claims-1969.txt",
-    "alerts/2026-12-04/0416_jobless-claims-1969.json"
-   ],
-   "sources": [
-    "MTN https://news.mtn.co.kr/article/2026120406001890734",
-    "서울경제 https://www.sedaily.com/article/20122618",
-    "연합뉴스 https://www.yna.co.kr/view/AKR20261204004600072",
-    "AIR News https://www.airnews.in/articles/fd53946bbd-us-jobless-claims-fall-to-181-000-as-hiring-stays-weak"
-   ]
-  },
-  {
-   "time": "2026-12-04T13:30+09:00",
-   "title": "코스피 장중 5,682.55(+2.98%) 고점 후 하락 전환, 13:05 5,364.20(-2.79%)·코스닥 725.52(-4.05%). WSJ 오픈AI 4분기 매출 내부 목표 약 20% 미달(연환산 약 500억달러) 보도 계기, 외국인 순매도 전환, 삼성전자·SK하이닉스 3%대 하락",
-   "files": [
-    "alerts/2026-12-04/1305_kospi-openai-reversal.jpg",
-    "alerts/2026-12-04/1305_kospi-openai-reversal.txt",
-    "alerts/2026-12-04/1305_kospi-openai-reversal.json"
-   ],
-   "sources": [
-    "연합뉴스 https://www.yna.co.kr/view/AKR20261204081851008 (서플 게재본으로 확인)",
-    "이투데이 https://www.etoday.co.kr/news/view/2656990",
-    "아시아경제 https://view.asiae.co.kr/article/2026120412190205323",
-    "인베스팅닷컴(WSJ 인용) https://kr.investing.com/news/stock-market-news/article-2199133"
-   ]
-  },
-  {
-   "time": "2026-12-04T15:12+09:00",
-   "title": "코스닥(14:13, 코스닥150 선물 -6.02%) 이어 코스피(14:43, 코스피200 선물 -5.13% 814.88) 매도 사이드카 발동. 코스피 -4%대 후반·고점 5,682.55 대비 7%대 중반 하락, WSJ 오픈AI 매출 미달 보도 여파",
-   "files": [
-    "alerts/2026-12-04/1443_kospi-kosdaq-sidecar.jpg",
-    "alerts/2026-12-04/1443_kospi-kosdaq-sidecar.txt",
-    "alerts/2026-12-04/1443_kospi-kosdaq-sidecar.json"
-   ],
-   "sources": [
-    "이투데이 https://www.etoday.co.kr/news/view/2657069",
-    "뉴스토마토 https://www.newstomato.com/ReadNews.aspx?no=1323056",
-    "OBC 더원방송 https://www.theonetv.kr/news/articleView.html?idxno=256733",
-    "한국경제(제목: 고점 대비 7.61%) https://www.hankyung.com/article/2026120400456"
-   ]
-  },
-  {
-   "time": "2026-12-04T16:13+09:00",
-   "title": "코스피 5,241.55(-276.72p, -5.01%) 마감, 7거래일 만에 하락·6거래일 상승분(820.76p)의 약 3분의 1 반납, 올해 26번째 5% 이상 급락. 코스닥 711.39(-5.92%). 삼성전자 18만8,800원(-6.07%)·SK하이닉스 125만3,000원(-6.28%), 외국인 9,579억 순매도",
-   "files": [
-    "alerts/2026-12-04/1533_kospi-5pct-close.jpg",
-    "alerts/2026-12-04/1533_kospi-5pct-close.txt",
-    "alerts/2026-12-04/1533_kospi-5pct-close.json"
-   ],
-   "sources": [
-    "이투데이 https://www.etoday.co.kr/news/view/2657115",
-    "EBN https://www.ebn.co.kr/news/articleView.html?idxno=1733986",
-    "아주경제 https://www.ajunews.com/view/20261204155938040",
-    "연합뉴스(목록 제목)"
-   ]
-  },
-  {
-   "time": "2026-12-04T20:25+09:00",
-   "title": "OECD 경제전망: 한국 성장률 올해 3.8%(9월 3.7%)·내년 3.1%(9월 2.6%, 0.5%p 상향)·2028년 2.8%, 물가 올해 2.7%·내년 2.3%로 하향, 잠재성장률 내년 2.2%. 반도체 호황 수출·투자가 상향 이유",
-   "files": [
-    "alerts/2026-12-04/1900_oecd-korea-growth.jpg",
-    "alerts/2026-12-04/1900_oecd-korea-growth.txt",
-    "alerts/2026-12-04/1900_oecd-korea-growth.json"
-   ],
-   "sources": [
-    "뉴스핌 https://www.newspim.com/news/view/20261204000882",
-    "뉴스토마토 https://www.newstomato.com/ReadNews.aspx?no=1323098",
-    "연합뉴스·한국경제(목록 제목)"
-   ]
-  },
-  {
-   "time": "2026-12-05T07:13+09:00",
-   "title": "美 11월 비농업 고용 -6천명(예상 +9만), 9·10월 합계 7.8만 하향, 실업률 4.1→4.0%, 임금 +0.2%(전년비 3.0%). 8~9일 FOMC 0.25%p 인상 전망 유지·0.5%p 베팅 소멸(로이터)",
-   "files": [
-    "alerts/2026-12-04/2230_nov-jobs-minus.jpg",
-    "alerts/2026-12-04/2230_nov-jobs-minus.txt",
-    "alerts/2026-12-04/2230_nov-jobs-minus.json"
-   ],
-   "sources": [
-    "BLS https://www.bls.gov/news.release/empsit.htm",
-    "야후파이낸스 https://finance.yahoo.com/economy/article/the-us-lost-jobs-last-month-unemployment-ticked-down-133629425html-140949325.html",
-    "CBS https://www.cbsnews.com/news/november-jobs-report-us-hiring-unemployment-rate/",
-    "로이터(야후 게재) https://finance.yahoo.com/economy/policy/articles/fed-rate-hike-seen-next-160753717.html"
-   ]
-  },
-  {
-   "time": "2026-12-05T07:13+09:00",
-   "title": "SK하이닉스 자회사 솔리다임, 美 뉴욕주 마시 450억달러(약 59~60조원) 낸드 공장 2곳 계획 철회(3일 부지 옵션 종료, 호컬 주지사실 확인). 다롄 장비 수출 승인 문제·낸드 수요 둔화 배경, 회사는 \"구체적 계획 미확정\"",
-   "files": [
-    "alerts/2026-12-04/2226_hynix-ny-fab-drop.jpg",
-    "alerts/2026-12-04/2226_hynix-ny-fab-drop.txt",
-    "alerts/2026-12-04/2226_hynix-ny-fab-drop.json"
-   ],
-   "sources": [
-    "로이터(Investing.com/야후) https://finance.yahoo.com/technology/articles/sk-hynix-solidigm-drops-45b-134057903.html",
-    "코리아데일리 https://en.koreadaily.com/sk-hynix-new-york-nand-plant-cancellation/",
-    "연합뉴스·한국경제(목록 제목)"
-   ]
-  },
-  {
-   "time": "2026-12-05T11:25+09:00",
-   "title": "나스닥·NYSE 아카 23시간 거래 시작: 현지 6일(일) 밤 9시부터 야간 세션(21~04시 ET = KST 11~18시), 매일 20~21시 ET 휴지, 주말 없음. 시장가 불가·기준가 ±20% 밖 거부, 8월 야간 비중 0.9%(SEC 직원)",
-   "files": [
-    "alerts/2026-12-05/1043_us-23hour-trading.jpg",
-    "alerts/2026-12-05/1043_us-23hour-trading.txt",
-    "alerts/2026-12-05/1043_us-23hour-trading.json"
-   ],
-   "sources": [
-    "나스닥 https://www.nasdaq.com/23-5-trading",
-    "유로뉴스 https://euronews.com/2026/12/01/what-23-hour-trading-of-us-stocks-means-for-european-investors",
-    "247월스트리트 https://247wallst.com/investing/2026/11/30/nasdaq-and-nyse-arca-are-set-to-launch-23-hour-stock-trading-on-dec-6/",
-    "연합뉴스(목록 제목, 원문 WebFetch 권한 대기 만료)"
-   ]
-  },
-  {
-   "time": "2026-12-06T18:25+09:00",
-   "title": "일본은행, 17~18일 회의에서 기준금리 1.25%→1.5%(0.25%p) 인상 방침 정부에 전달(교도통신 보도, 공식 발표 전). 1일 기준 OIS 인상 확률 약 93%, 3일 달러당 161.47엔(4개월 최고)",
-   "files": [
-    "alerts/2026-12-06/1657_boj-hike-1-5.jpg",
-    "alerts/2026-12-06/1657_boj-hike-1-5.txt",
-    "alerts/2026-12-06/1657_boj-hike-1-5.json"
-   ],
-   "sources": [
-    "로이터(마켓스크리너) https://www.marketscreener.com/news/boj-has-told-japan-government-it-plans-to-raise-rate-to-1-5-next-week-kyodo-reports-ce7851d2d181f421",
-    "인베스팅닷컴 https://www.investing.com/news/stock-market-news/bank-of-japan-informs-government-of-plans-to-raise-rates-to-15--kyodo-5069555",
-    "연합뉴스(목록 제목, 원문 WebFetch 권한 대기 만료)"
-   ]
-  },
-  {
-   "time": "2026-12-07T11:25+09:00",
-   "title": "LG에너지솔루션, 6일 새벽 외부 사이버 공격 확인 후 네트워크 선제 차단 → 오창 1·2공장 포함 국내외 전 공장 생산 중단(7일 공시). 순차 재개 예정, 재가동 시점 미정, 실적 영향 확인 중",
-   "files": [
-    "alerts/2026-12-07/1023_lges-cyber-shutdown.jpg",
-    "alerts/2026-12-07/1023_lges-cyber-shutdown.txt",
-    "alerts/2026-12-07/1023_lges-cyber-shutdown.json"
-   ],
-   "sources": [
-    "세계일보 https://www.segye.com/newsView/20261207505778",
-    "지디넷코리아 https://zdnet.co.kr/view/?no=20261207101851",
-    "정경뉴스 https://kpenews.com/View.aspx?No=4346122",
-    "한국경제·매일경제(목록 제목, 한경 원문 WebFetch 권한 대기 만료)"
-   ]
-  },
-  {
-   "time": "2026-12-07T17:13+09:00",
-   "title": "대만 가권지수 5.07% 급락(38,886.28, 4만 선 이탈), TSMC 동반 하락. 엔비디아가 10-Q 제출 지연과 함께 대만발 일부 수출통제 대상 선적의 미국 규정 준수 재검토 발표한 영향. 코스피 -0.34%(5,223.94), 삼전·닉스 1%대 하락",
-   "files": [
-    "alerts/2026-12-07/1548_taiwan-5pct-nvidia.jpg",
-    "alerts/2026-12-07/1548_taiwan-5pct-nvidia.txt",
-    "alerts/2026-12-07/1548_taiwan-5pct-nvidia.json"
-   ],
-   "sources": [
-    "SBS https://news.sbs.co.kr/english/article.do?news_id=N1008881443",
-    "블룸버그(제목) https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
-    "FPJ(블룸버그 인용) https://www.freepressjournal.in/business/taiwan-stock-market-crashes-5-as-nvidia-reviews-chip-shipments-over-us-regulatory-compliance",
-    "로이터(더스탠다드) https://www.thestandard.com.hk/finance/article/350521/Nvidia-delays-quarterly-filing-as-board-probes-CEO-Huang-export-control-practices",
-    "연합뉴스(목록 제목, 원문 WebFetch 권한 대기 만료)"
-   ]
-  },
-  {
-   "time": "2026-12-08T09:13+09:00",
-   "title": "10월 경상수지 503.6억달러 흑자 역대 2위(1위 9월 614.6억), 두 달 연속 500억 돌파. 상품수지 500.2억, 반도체 수출 257%↑(통관), 서비스 -29.5억, 본원소득 +40.2억",
-   "files": [
-    "alerts/2026-12-08/0800_current-account-oct.jpg",
-    "alerts/2026-12-08/0800_current-account-oct.txt",
-    "alerts/2026-12-08/0800_current-account-oct.json"
-   ],
-   "sources": [
-    "https://biz.heraldcorp.com/article/10961926",
-    "https://www.etoday.co.kr/news/view/2657979",
-    "https://www.fnnews.com/news/202612080752023018"
-   ]
-  },
-  {
-   "time": "2026-12-08T21:25+09:00",
-   "title": "신현송 한은 총재 FT 콘퍼런스 대담: '물가 2% 수렴 확신 들 때까지 긴축 유지', 한국은 'K자형 경제의 극명한 사례', 7월 이후 3차례 인상",
-   "files": [
-    "alerts/2026-12-08/2120_bok-shin-tightening.jpg",
-    "alerts/2026-12-08/2120_bok-shin-tightening.txt",
-    "alerts/2026-12-08/2120_bok-shin-tightening.json"
-   ],
-   "sources": [
-    "https://view.asiae.co.kr/article/2026120821023978036",
-    "https://www.ajunews.com/view/20261208211136968",
-    "https://www.yna.co.kr/view/AKR20261208186300002"
-   ]
-  },
-  {
-   "time": "2026-12-09T08:13+09:00",
-   "title": "삼성전자, 美 데이터센터·공조기기 업체 모덱서스 지분 100% 144.6억달러(약 19조원) 인수 계약 공시(9일). 삼성 M&A 역대 최대, 종결 내년 3분기 예정. 모덱서스 3월 결산 매출 4조1838억원(+23.1%), 순이익 -34.0%",
-   "files": [
-    "alerts/2026-12-09/0804_samsung-modexus.jpg",
-    "alerts/2026-12-09/0804_samsung-modexus.txt",
-    "alerts/2026-12-09/0804_samsung-modexus.json"
-   ],
-   "sources": [
-    "https://www.etoday.co.kr/news/view/2658536",
-    "https://www.news1.kr/industry/general-industry/6380475",
-    "https://biz.heraldcorp.com/article/10963293",
-    "연합뉴스·한국경제(목록 속보 제목, 연합 원문 WebFetch 권한 대기 만료)"
-   ]
-  },
-  {
-   "time": "2026-12-09T08:13+09:00",
-   "title": "3분기 국민소득(잠정): 명목 GDP 전년比 29.7%↑(1979년 2분기 이후 최고), 실질 GDP 1.1%(속보치 +0.1%p), 실질 GNI 전년比 18.7%↑(39년6개월 만 최대), 민간소비 -0.2%, GDP 디플레이터 25.3%↑",
-   "files": [
-    "alerts/2026-12-09/0800_gdp-q3-nominal.jpg",
-    "alerts/2026-12-09/0800_gdp-q3-nominal.txt",
-    "alerts/2026-12-09/0800_gdp-q3-nominal.json"
-   ],
-   "sources": [
-    "https://biz.heraldcorp.com/article/10963301",
-    "https://www.fnnews.com/news/202612090754597253",
-    "https://www.ajunews.com/view/20261209074425193",
-    "한국은행 보도자료(원문 WebFetch 권한 대기 만료)"
-   ]
-  }
- ],
- "skipped": [
-  {
-   "time": "2026-12-02T15:13+09:00",
-   "title": "저장소 수집분 updated_at 13:08(90분 초과), news.yml 재수집 요청이 실행 환경 권한에서 거부되어 웹 검색으로 14:13 이후 뉴스 확인: 코스피 5400 터치 후 상승폭 축소 오후 시황(파이낸셜뉴스 14:09), 삼성전자·SK하이닉스 특징주, ETF 분배금, 중소형 공급계약 공시",
-   "reason": "코스피·반도체주는 이미 발송한 5400 회복의 후속 시황, 나머지는 시총 상위 30 밖·상품 공지로 기준 밖. 신규 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-02T16:13+09:00",
-   "title": "15:13 이후 수집분(updated_at 15:38): 코스피 5,348.86(+1.22%) 장종료, 원/달러 1,326.2원(+0.1원), 블랙록 美주식 비중확대 상향, 한화M&S 공개매수, 매경 증권(+9시간 표기: 리포트·해설·시황), 북중 정상회담 후속 등 국제 기사",
-   "reason": "코스피는 이미 발송한 5400 회복의 후속 마감 시황, 환율 변동 미미, 블랙록은 운용사 전망, 나머지는 시총 상위 30 밖·리포트·국제로 기준 밖. 신규 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-02T17:13+09:00",
-   "title": "저장소 수집분 updated_at 15:38(90분 초과), news.yml 재수집 요청이 실행 환경 권한에서 다시 거부되어 웹 검색으로 16:13 이후 뉴스 확인: 삼성전자·SK하이닉스 반등 특징주 등 오전 반도체 랠리 후속 기사만 확인",
-   "reason": "이미 발송한 코스피 5400 회복의 후속, 금리·지표·시총 상위 30 실적·공시 신규 건 없음. 신규 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-02T18:13+09:00",
-   "title": "news.yml 재수집 성공(updated_at 18:13), 17:13 이후 수집분: 3분기 낸드 매출 25% 증가(트렌드포스), 코스닥·PEF 임원 미공개 M&A 정보 적발, 엔화 19년 최저 해설, 증권사 리포트·목표가, 퀀텀레일 지분 취득, 국제 기사",
-   "reason": "시장조사 자료·불공정거래 적발·해설·리포트로 알림 기준 밖, 금리·지표·시총 상위 30 실적·공시 신규 건 없음. 신규 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-02T19:13+09:00",
-   "title": "18:13 이후 신규 수집분 없음(updated_at 18:13, 60분 경과로 재수집 기준 90분 미만). 수집 목록의 매경 증권(+9시간 표기) 항목은 18:13 실행에서 이미 검토",
-   "reason": "새 후보 없음. 신규 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-02T20:13+09:00",
-   "title": "news.yml 재수집 성공(updated_at 20:13), 19:13 이후 신규: 하나은행장·하나카드 대표 인사, 증안펀드 위원장 인사, 한경 지면 기사(12월 근원물가 전망, 65세 정년 법안, OCI-SK실트론 폴리실리콘 계약, 버핏 추모 해설), 국제 정세 기사",
-   "reason": "인사·해시·전망 기사·시총 상위 30 밖 계약으로 알림 기준 밖, 금리·지표 발표·시장 급변 신규 건 없음. 신규 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-02T21:13+09:00",
-   "title": "21:13 실행: 뉴스 파일 updated_at 20:13(60분 전, 90분 이내라 재수집 안 함), 20:13 실행 이후 새 수집분 없음(매경 증권 +9시간 표기 항목은 20:13 실행에서 검토됨)",
-   "reason": "신규 후보 없음. 신규 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-02T22:13+09:00",
-   "title": "news.yml 재수집 성공(updated_at 22:13), 21:13 이후 신규: 젠슨황 12시간 청문회 \"칩 中 우회 반출 인정\"(종합, 16:14 기사·14:40 오후시황에서 이미 다룬 사건), 中 기업 화웨이 전환 해설, 이형일 차관 잠재성장률 3% 발언, 백화점·정년 법안·농협 인사·국제 기사, 매경 증권(+9시간 표기, 이전 실행에서 검토)",
-   "reason": "엔비디아 청문회는 기존 사건 후속, 잠재성장률은 12:13 알림 후속 발언, 나머지는 해설·인사·국제로 기준 밖. 신규 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-02T23:13+09:00",
-   "title": "23:13 실행: 뉴스 파일 updated_at 22:13(60분 전, 90분 이내라 재수집 안 함), 22:13 실행 이후 새 수집분 없음(매경 증권 +9시간 표기 항목은 이전 실행에서 검토됨)",
-   "reason": "신규 후보 없음. 신규 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-03T07:13+09:00",
-   "title": "news.yml 재수집 성공(12-03 파일 생성), 23:13 이후 신규: 11월 외환보유액 4,492.6억달러(4년7개월 만 최대), 뉴욕증시 혼조·엔비디아 3%↓(젠슨황 청문회 후속), 국제유가 소폭 상승(호르무즈 후속), 버핏 추모 기사, 자영업자 변동금리 대출, 미래에셋생명 급등, 국제·정치 기사, 매경 증권(+9시간 표기)",
-   "reason": "한 번에 최대 2건 규칙으로 ADP·예산안 2건만 발송. 외환보유액은 상대적으로 중요도 낮아 보류, 엔비디아·유가·버핏은 기존 사건 후속, 나머지는 해설·국제로 기준 밖",
-   "link": null
-  },
-  {
-   "time": "2026-12-03T08:13+09:00",
-   "title": "08:13 실행: 뉴스 파일 updated_at 07:13(60분 전, 90분 이내라 재수집 안 함), 07:13 실행 이후 새 수집분 없음(매경 증권 +9시간 표기 항목은 이전 실행에서 검토됨)",
-   "reason": "신규 후보 없음. 신규 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-03T09:13+09:00",
-   "title": "09:13 실행: 뉴스 파일 updated_at 08:50(23분 전, 재수집 안 함), 08:13 이후 신규: 증권사 리포트(SK·셀트리온·현대백화점·삼성증권·농심), 전기차 세액공제 업계 환영, 삼성E&A 신용등급, 해수부 예산(예산안 후속), 젠슨황·중국 칩(기존 사건 후속), 브라질 역성장·러 공습 등 국제, 외국인·개인 수급 분석",
-   "reason": "알림 기준(금리·주요 지표·시총 상위 실적/공시·시장 급변) 해당 없음. 신규 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-03T11:15+09:00",
-   "title": "news.yml 재수집(11:13 수집), 08:50 이후 신규: 코스피 6거래일째 상승 5,400선 등락(개장·종합), 삼전닉스 강보합, 메타 구글 AI칩 도입 추진, 美 하원·국방부 엔비디아 발언(청문회 후속), 미래기금 초과세수 39조 투입, 지역화폐 예산 확대 핀테크·코나아이 급등, 가상자산 해외이전 한은 보고, 전력기기주 강세, 증권사 리포트·해설·인사·국제, 매경 증권(+9시간 표기)",
-   "reason": "코스피는 완만한 상승으로 급변 아님, 엔비디아는 기존 청문회 사건 후속, 메타-구글 칩은 보도 단계 계약(실적 아님), 미래기금·지역화폐는 예산안 후속, 나머지 상위30 밖·해설·인사·국제. 신규 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-03T12:13+09:00",
-   "title": "12:13 실행: 뉴스 파일 updated_at 11:13(60분 전, 90분 이내라 재수집 안 함), 11:15 실행 이후 새 수집분 없음",
-   "reason": "신규 후보 없음. 신규 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-03T13:13+09:00",
-   "title": "13:13 실행: 뉴스 파일 updated_at 11:13(120분 전) → news.yml 재수집 시도했으나 이 실행 환경에서 dispatch 권한 거부됨. 기존 파일에 12:13 이후 새 수집분 없음",
-   "reason": "신규 후보 없음. 신규 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-03T16:13+09:00",
-   "title": "16:13 실행: news.yml dispatch 4회째 권한 거부, 뉴스 파일 updated_at 11:13 그대로 → WebSearch로 직접 후보 확인",
-   "reason": "코스피 3%대 급등 마감·5,500 탈환 1건 발송. 수급 금액은 매체마다 달라(한경·한경TV 외국인 7,390억 vs 아주 1조1,501억) 카드에 금액 미기재. 환율 2년 만 1,320 하회는 장중 사이드바 단일 확인이라 제외",
-   "link": null
-  },
-  {
-   "time": "2026-12-03T17:13+09:00",
-   "title": "16:13 이후 수집분(17:13 수집): 코스피 5,500 탈환 마감 종합·개미 11조 매도/외국인 5조 순매수(기존 코스피 알림 후속), 원/달러 장중 1,320원 하회(2년 2개월만)·종가 4.9원 내린 1,321.3원, 국고채 3년물 3.766%, 신한은행장·하나증권·동원 등 인사, 두나무 부회장 사의, 두산밥캣코리아 중국 계열사 967억 출자, 자본시장 대전환위 출범, S&P 성장률 전망, 매경 기사(시각 +9시간 표기 이상: 리포트·특징주·기획)",
-   "reason": "기존 알림 후속, 환율 변동폭 작음(4.9원), 인사·전망·비상위30·소규모 출자. 신규 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-03T18:13+09:00",
-   "title": "17:13 이후 수집분(17:41 수집): 신한투자證 美 람다 투자 2배 회수(단독), 하나증권 각자대표·신한은행장 등 인사, 개미 매도·외국인 반도체 매수(기존 코스피 알림 후속), ETF/인버스 ETN 거래, 청년미래적금 2차, 김정은 방중 귀국·후티 미사일 등 국제, 식약처 예산·지자체 기금 등",
-   "reason": "인사·해설·기존 알림 후속·상위30 밖·국제로 알림 기준 밖. 신규 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-03T19:13+09:00",
-   "title": "18:13 이후 WebSearch 확인분: 삼성·SK하이닉스 내년 영업익 1000조 전망(증권가 전망), D램 장기계약 비교(해설), SK하이닉스 인사, 美 선물 약세·엔비디아 CEO 상원 청문회 예정(아직 미발생)",
-   "reason": "전망·해설·인사·예정 일정으로 알림 기준 밖. 신규 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-03T20:13+09:00",
-   "title": "19:13 이후 수집분(20:13 dispatch 재수집): HD한국조선해양 LNG운반선 3척 1조 수주, 현대차 울산 전기차 신공장(30년만), 원·엔 820원 19년여만 최저, 국고채 발행 계획 해설, 자본시장 대전환위·인사·국제·생활",
-   "reason": "조선 수주·현대차 공장은 오늘자 2곳 교차확인 실패(WebFetch 권한 미응답, 검색 결과 없음), HD한국조선해양은 상위30 목록 밖. 원·엔은 수준 기사로 급변 아님. 나머지 기준 밖. 신규 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-03T21:13+09:00",
-   "title": "20:13 이후 수집분: 신규 없음. 매경 시각 이상 표기분(람다 투자 회수·하나증권 인사·코스피 5500 회복 종합·구글 앱 외부결제 허용·자본시장 대전환위 등)은 기검토 또는 기준 밖, 연합 빅테크 암호체계 공동성명(국제·기준 밖)",
-   "reason": "알림 기준 해당 건 없음. 신규 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-03T22:13+09:00",
-   "title": "20:13 이후 수집분(22:13 dispatch 재수집): 후티·폴란드·가자 등 국제, 마이크론 골드만 매수추천(해설), 금융위 인사, 신세계 AI 지분투자, 美 상무 청문회 수용, 美 중국차 규제(19:25, 해설성), 기타 생활·투자 기사",
-   "reason": "알림 기준 밖 또는 기존 후속. 비트코인 급락 1건만 알림",
-   "link": null
-  },
-  {
-   "time": "2026-12-03T23:13+09:00",
-   "title": "22:13 이후: 신규 수집분 없음. 매경 시각 이상 표기분(비보존 FDA 미팅, 골드만 AI 부채 경고, 코인거래소 지분 규제 검토, 스틱 국민성장펀드, 한양증권 금리 인하, 기존 코스피·람다·인사 후속) 검토. WebSearch로 미국 장중 이벤트 확인했으나 오늘자 확인 가능한 큰 건 없음",
-   "reason": "알림 기준 밖 또는 기존 후속. 신규 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-04T07:13+09:00",
-   "title": "23:13 이후 수집분(07:13 재수집): 美 11월 서비스업 PMI 55.8(연합 단독, 2차 확인 못 함), 트럼프-워시 통화·금리 인하 압박(정치 발언, 연준 공식 아님), 뉴욕증시 혼조(다우 8거래일 만 하락, 큰 변동 아님), 젠슨황 청문회(사생활·정치), 금 3%↑·비트코인 5만달러선(기존 알림 후속), 엔화 4개월 최저 美日 공조, 증권사 3분기 순익 급감, 매경 칼럼·버핏 기획 등",
-   "reason": "기준 밖·기존 후속·사실 확인 부족. 실업수당 1건만 알림",
-   "link": null
-  },
-  {
-   "time": "2026-12-04T08:12+09:00",
-   "title": "07:13 이후: 신규 수집분 없음(news updated_at 07:13, 59분 경과로 재수집 불필요). 매경 시각 이상 표기분(버핏 기획·신한증권 투자 등)은 지난 실행에서 검토됨",
-   "reason": "신규 후보 없음. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-04T09:13+09:00",
-   "title": "07:13 이후 수집분(09:13 재수집): 코스피 1.83% 오른 5,619.51 개장·7거래일째 상승(연합), 증권사 리포트(하나·IBK·대신·LS·신한 등 종목·환율·방산 전망), \"FOMC 인상 선반영\" IBK 의견, 美 2년만 최대 은행파산 해설(하나), LG전자 8% 급등 해설, 젠슨황 청문회·트럼프 발언, 테슬라-스페이스X 합병설, 美의회 중국차 금지 추진, 뉴욕증시 혼조·SK하닉 ADR, 매경 증권(+9시간 시각 표기: JP모간 단독·버핏 기획 등)",
-   "reason": "코스피 개장 상승은 서킷브레이커·사이드카 없는 연속 상승으로 기존 급등 알림의 후속, 증권사 전망·리포트는 예측성이라 기준 밖, 합병설·JP모간 단독은 단일 출처, 청문회·의회 추진은 정치·입법 단계, 나머지 상위30 밖·해설·국제. 신규 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-04T10:13+09:00",
-   "title": "09:13 이후: 신규 수집분 없음. 매경 +9시간 시각 표기분(JP모간 단독·버핏 기획·증권사 리포트 등)은 09:13 실행에서 검토됨",
-   "reason": "신규 후보 없음. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-04T11:13+09:00",
-   "title": "09:13 이후 수집분(11:13 재수집): 20조원대 한국판 국부펀드 내년 5천억 현금출자(연합), 앤트로픽 21일 나스닥100 편입·패시브 수요 16조(연합·한경), 한화시스템 3,350억 SAR 위성 계약, 글로벌 낸드 3분기 매출 역대 최고(트렌드포스), 양자·보안주 급등, 코스피 7거래일 상승·삼전닉스 강세, 엔화 약세, 정부-10대그룹 K-뉴딜 간담회, 수출 1조달러 포상, 매경 +9시간 시각 표기분",
-   "reason": "국부펀드는 7월 31일 이미 발표된 계획(20조+α)의 구체화 후속, 앤트로픽 지수 편입은 개별 종목 이벤트로 기준 밖(기존 판단 유지), 한화시스템은 시총 상위30 밖, 낸드 점유율은 업계 통계, 코스피·양자주는 기존 알림 후속·테마, 나머지 해설·행사·국제. 신규 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-04T12:12+09:00",
-   "title": "11:13 이후: 신규 수집분 없음. 매경 +9시간 시각 표기분(JP모간 단독·버핏 기획·증권사 리포트 등)은 이전 실행에서 검토됨",
-   "reason": "신규 후보 없음. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-04T13:12+09:00",
-   "title": "11:13 이후 수집분(13:13 재수집): 가상자산 3조 청산, 산업대출 34조 증가(한은), S&P500 자사주 최대, 앤트로픽 신고가, 테일러메이드 매각 3.8조, 국고채 혼조 등",
-   "reason": "가상자산 청산은 전일 비트코인 알림 후속, 산업대출은 기준 밖 통계, 나머지 개별·국제·해설. 코스피 급반전 1건만 알림",
-   "link": null
-  },
-  {
-   "time": "2026-12-04T14:12+09:00",
-   "title": "13:12 이후: 신규 수집분 없음(뉴스 파일 updated_at 13:13, 90분 이내라 재수집 생략). 매경 +9시간 시각 표기분은 이전 실행에서 검토됨",
-   "reason": "신규 후보 없음. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-04T15:12+09:00",
-   "title": "14:12 이후 수집분(15:12 재수집): 인도 RBI 50bp 인상, 현대건설 압구정3 5.5조 도급, 테일러메이드 매각, 美의회 칩규제 3법 NDAA 포함 접근, 억만장자 통계, 가상자산 과세 유예(매경 +9시간 표기), 수출 포상 등",
-   "reason": "RBI는 연준·한은 아님, 현대건설은 시총 상위30 밖, 칩규제는 입법 단계, 나머지 개별·해설·행사. 연합·한경 원문은 WebFetch 권한 대기 만료로 이투데이·뉴스토마토·더원방송으로 확인. 삼성전자·SK하이닉스 등락률(-5.72%·-6.21%)과 정확 지수는 단일 출처라 카드에서 제외",
-   "link": null
-  },
-  {
-   "time": "2026-12-04T16:13+09:00",
-   "title": "15:12 이후 수집분(15:56 수집): 코스피·코스닥 마감(알림), 환율 기준가, 투자자별 매매 표, TSMC 외국인 지분, 삼성증권 정보유출 보상, 코나아이 특징주, 매경 +9시간 시각 표기분(JP모간 단독·테일러메이드·가상자산 과세 유예 등)",
-   "reason": "마감은 사이드카 알림의 후속이지만 지수 확정치·7거래일 만의 하락 전환이라 기준 4로 1건 알림. 나머지 표·개별·국제·해설·이전 검토분. 아주경제 외국인 순매도 1조3,378억은 이투데이·EBN(9,579억)과 달라 2곳 일치값 사용. 연합 원문 WebFetch는 권한 대기 만료",
-   "link": null
-  },
-  {
-   "time": "2026-12-04T17:13+09:00",
-   "title": "16:13 이후: 신규 수집분 없음(updated_at 15:56). 매경 +9시간 시각 표기분은 이전 실행에서 검토됨",
-   "reason": "신규 후보 없음. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-04T18:13+09:00",
-   "title": "17:13 이후 수집분(18:13 재수집): 산업은행 퇴직연금·뱅킹 해킹 정황(속보), 정부 PQC 전환 가이드라인 준비, 조선 11월 수주 점유율 14%, 키옥시아 자사주·美상장, 디에이치 반포124 분양가, SK온 中법인 매각, 증권사 3Q 순익 60% 감소, 국고채 하락, 씨티 환율 전망, 코스피 마감 종합·해설(알림 완료), 매경 +9시간 표기분",
-   "reason": "산업은행 해킹은 조사 단계·시장 전체 영향 아님, PQC는 전일 비트코인 알림 후속, 마감 기사는 16:13 알림의 후속, 나머지 기준 밖 통계·개별·해외·해설·전망. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-04T19:12+09:00",
-   "title": "18:13 이후: 신규 수집분 없음(updated_at 18:13). 매경 +9시간 시각 표기분은 이전 실행에서 검토됨",
-   "reason": "신규 후보 없음. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-04T20:25+09:00",
-   "title": "19:12 이후 수집분(19:57 수집): 비트코인 7000만원 붕괴, 하이닉스·삼성 목표 기사, 테일러메이드 매각(F&F), 즉시연금 분쟁 종결, 쿠팡이츠, KT&G, 성장금융 출자, 양자·보안주 특징주, 매경 +9시간 표기분",
-   "reason": "비트코인은 전일 알림 후속, 나머지 기준 밖 개별·해설·이전 검토분. OECD 명목성장률 23.6%·45년만 최고는 한경 단독 표현이라 카드에서 제외. 연합·한경 원문 WebFetch는 권한 대기 만료로 뉴스핌·뉴스토마토로 확인",
-   "link": null
-  },
-  {
-   "time": "2026-12-04T21:13+09:00",
-   "title": "20:25 이후: 신규 수집분 없음(updated_at 19:57, 90분 이내라 재수집 생략). 매경 +9시간 시각 표기분은 이전 실행에서 검토됨",
-   "reason": "신규 후보 없음. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-04T22:14+09:00",
-   "title": "19:57 이후 수집분(22:13 재수집): 증권사 순익 60% 감소(매경, +9시간 시각 표기), 버핏 연재, 키옥시아 자사주 매입(한경), K반도체 중국 경고 분석, 부자아빠 경고, 국제 단신",
-   "reason": "증권사 실적은 업계 해설이며 상위30 종목 아님, 키옥시아는 코스피 종목 아님, 나머지는 칼럼·분석·국제 단신. 신규 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-04T23:13+09:00",
-   "title": "22:14 이후: 신규 수집분 없음(updated_at 22:13, 90분 이내라 재수집 안 함). 매경 +9시간 시각 표기분(가상자산 과세 유예·K-IPO 지수 등)은 22:13 수집분으로 이미 검토",
-   "reason": "신규 후보 없음. 알림 없음"
-  },
-  {
-   "time": "2026-12-05T07:13+09:00",
-   "title": "22:13 이후 수집분(07:13 재수집): 엔비디아 7~8% 급락·나스닥 2.3~2.4% 하락(오픈AI·분기보고서 지연), 트럼프 금리 인하 압박 발언, 비트코인 5만달러 붕괴, 美 소비자심리 10개월 최고, 버핏 가족장, 젠슨황 청문회·인가 박탈, TSMC 美공장, 증권사 순익 60% 감소, 테일러메이드 매각, 매경 +9시간 표기분 등",
-   "reason": "한 번 최대 2건이라 고용·하이닉스 우선. 엔비디아·나스닥 하락은 전일 오픈AI 쇼크 후속이자 빅테크 실적 아님(아침 장 마감 정리 후보), 비트코인은 기존 알림 후속, 트럼프 발언은 정치 발언, 나머지 해설·국제·개별. SK하이닉스 ADR 5%대 하락은 한경 단독이라 제외. 연합·CNBC 원문 WebFetch는 권한 대기 만료로 BLS·야후(로이터)·CBS·코리아데일리로 확인",
-   "link": null
-  },
-  {
-   "time": "2026-12-05T08:13+09:00",
-   "title": "07:13 이후: 신규 수집분 없음(updated_at 07:13, 90분 이내라 재수집 안 함). 매경 +9시간 시각 표기분(버핏100·비트코인·금은 ETF)은 07:13 수집분으로 이미 검토",
-   "reason": "신규 후보 없음. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-05T09:13+09:00",
-   "title": "07:13 이후 수집분(09:13 재수집): 엔비디아 분기보고서 연기·재무통제 중대결함(종합), 삼성전자 美 냉각업체 모딘 인수 막바지 보도, 뉴욕증시 하락 종합, 오픈AI 매출 전략, 다음주 경제 프리뷰, 수출 HBM 분석, 예탁금 90조, 한-메르코수르 협상 재개, 버핏 가족장, 中해커 AI 해킹, F-16 추락, 하이닉스 뉴욕 철회 후속(한경) 등",
-   "reason": "엔비디아는 07:13 검토한 보고서 지연의 후속, 삼성-모딘은 11월 13일 협상 보도의 후속이자 공식 발표 전 보도(연합 원문 WebFetch 권한 대기 만료), 하이닉스는 알림 완료 건 후속, 나머지 해설·프리뷰·국제 단신. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-05T10:13+09:00",
-   "title": "09:13 이후: 신규 수집분 없음(updated_at 09:13, 90분 이내라 재수집 안 함). 09:13 수집분(엔비디아 보고서 연기 종합·삼성-모딘 등)은 이전 실행에서 검토됨",
-   "reason": "신규 후보 없음. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-05T11:25+09:00",
-   "title": "10:13 이후 수집분(11:13 재수집): 젠슨황 청문회(2건), ASML 中수출 규제 완화 거부, 다음주 프리뷰, 비트코인 손실권, F-16·이란, 유튜브 광고 개방, 테슬라 中 주행보조 등",
-   "reason": "젠슨황은 엔비디아 보고서 지연 이슈 후속, ASML은 네덜란드 규제 기존 입장 후속 보도, 나머지 해설·국제 단신. 23시간 거래만 알림",
-   "link": null
-  },
-  {
-   "time": "2026-12-05T12:13+09:00",
-   "title": "11:25 이후: 신규 수집 없음(updated_at 11:13, 90분 이내라 재수집 안 함). 미검토분은 매경 [버핏100]·비트코인·원자재ETF 해설 3건뿐",
-   "reason": "칼럼·해설은 제외 대상. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-05T13:13+09:00",
-   "title": "11:13 이후 수집분(12:28 수집): 트럼프 \"美에 공장 안 지으면 300% 관세\" 발언, S&P500 주간 보합(황 리스크), 빌리 홀리데이 사면, 도쿄도지사 발언, ICE 총격, 노동장관 리노공업 방문, 다이소·청년 혜택 기사, 매경 23시간 거래 후속·버핏100 등",
-   "reason": "트럼프 300% 관세는 연설 중 위협 발언으로 구체 정책 발표 아님(이전 200% 발언과 같은 유형), S&P 주간 정리는 엔비디아 이슈 후속, 23시간 거래는 알림 완료 건 후속, 나머지 국제 단신·행사·칼럼. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-05T14:13+09:00",
-   "title": "12:28 이후 수집분(14:13 재수집): 젠슨황 청문회 종합(메시지 삭제), 왈츠 백악관 대변인 지명, 송미령 장관 화천 기본소득, 中 부패조사, 롯데百·제니, 네팔 홍수 등",
-   "reason": "젠슨황 청문회는 엔비디아 이슈 후속, 나머지 인사·국제 단신·칼럼. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-05T15:13+09:00",
-   "title": "14:13 이후 수집분(15:01 수집): 매경 美증시 낮 11시 매매(23시간 거래 후속), FAO 세계식량가격지수 2개월 연속 하락, 트럼프 김정은 발언, 혼다 사장 인선, 신차·연말소비·올리브영 기획, 젠슨황 청문회 후속 등",
-   "reason": "23시간 거래·젠슨황은 알림 완료/기존 이슈 후속, FAO 지수는 알림 기준 지표(미·한 주요 지표) 아님, 나머지 국제 단신·인사·기획기사. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-05T17:13+09:00",
-   "title": "15:01 이후 수집분(17:12 재수집): 매경 엑스게이트 급등(이주의 Bull기둥), 美증시 낮 11시 매매(23시간 거래 후속), 스타벅스 컵 리셀, 한경 ETF·엔캐리 칼럼, 中 터널 화재·파키스탄 인질극 등 국제 단신",
-   "reason": "23시간 거래는 알림 완료 건 후속, 엑스게이트는 시총 상위 30 아님·주간 정리 기사, 나머지 칼럼·국제 단신·생활 기사. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-05T18:13+09:00",
-   "title": "17:13 이후: 신규 수집 없음(updated_at 17:12, 90분 이내라 재수집 안 함). 17:12 수집분은 이전 실행에서 검토됨",
-   "reason": "신규 후보 없음. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-05T19:13+09:00",
-   "title": "17:12 이후 수집분(19:13 재수집): 호르무즈 美 전투기 추락(종합), 이란 英 중재 요청, 中 부패조사, 존 웨인 국유림, 매경 美증시 낮 11시 매매·엑스게이트 Bull기둥",
-   "reason": "호르무즈 전투기는 오전 F-16·이란 건 후속·주말 휴장 중 국제 단신, 23시간 거래는 알림 완료 건 후속, 엑스게이트는 시총 상위 30 아님, 나머지 국제 단신. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-05T20:13+09:00",
-   "title": "19:13 이후: 신규 수집 없음(updated_at 19:13). 엑스게이트·美증시 낮 매매는 이전 실행에서 검토됨",
-   "reason": "신규 후보 없음. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-05T21:13+09:00",
-   "title": "19:13 이후 수집분(21:13 재수집): 오만만 UAE 앞바다 유조선 피격, 이란 英 중재 요청, 바이낸스 양자보안 지원·비트코인 하락, 참다랑어 쿼터 확대, 웅진씽크빅 개인정보 유출, 버핏 칼럼·유통/주류 기획, 국제 사건 단신",
-   "reason": "유조선 피격·이란은 호르무즈 사태 후속(주말 휴장, 단일 출처), 비트코인은 알림 기준 밖·기존 암호 보안 이슈 후속, 나머지 단신·칼럼·기획. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-05T22:12+09:00",
-   "title": "21:13 이후: 신규 수집 없음(updated_at 21:13, 59분 경과로 재수집 불필요)",
-   "reason": "신규 후보 없음. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-05T23:13+09:00",
-   "title": "21:13 이후 수집분(23:13 재수집): M&A복덕방 기획(맘스터치·케이조선), 엑스게이트 주간 급등 기획, CNBC AI 고용 기획, 평균소득 분포 기사",
-   "reason": "칼럼·기획·주간 정리뿐, 엑스게이트는 이전 검토분. 알림 기준 해당 없음. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-06T07:13+09:00",
-   "title": "23:13 이후 수집분(07:12 재수집): 비트코인 4만달러선 급락(양자 공포), 美 연준 추가 긴축 전망, 뉴욕증시 주간전망(FOMC·CPI), 칩플레이션 컴퓨터 물가, 한은·노무라 성장 전망 비교, K방산 시총 감소, 저축은행 실적, 나스닥 23시간 거래 후속, 공매도 잔고, 엔비디아 美의회 대중 강경론 등",
-   "reason": "비트코인은 12/03 알림한 양자 암호 이슈 후속·알림 기준 밖, 연준 긴축은 전망 기사(새 발언·결정 아님), 23시간 거래·엔비디아는 기존 이슈 후속, 나머지 주말 기획·해설·프리뷰. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-06T08:13+09:00",
-   "title": "07:13 이후: 신규 수집 없음(updated_at 07:12)",
-   "reason": "신규 후보 없음. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-06T10:13+09:00",
-   "title": "09:13 이후: 신규 수집 없음(updated_at 09:13)",
-   "reason": "신규 후보 없음. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-06T11:13+09:00",
-   "title": "10:13 이후 수집분(11:13 재수집): 무협 내년 수출 1.4조달러 전망, 10억 부자 54.5만명(KB 부자보고서), 비트코인 급락 해설, 나스닥 23시간 거래, 스페이스X 지수 편입 기획, 은행 예금금리 인상, 20대 비정규직 비중, 美국방 日 방위비 압박 등",
-   "reason": "수출은 협회 전망(공식 지표 발표 아님), 비트코인·23시간 거래는 기존 이슈 후속, 나머지 기획·재테크·생활 기사. 알림 기준 해당 없음. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-06T12:13+09:00",
-   "title": "11:13 이후 수집분(updated_at 12:04): 삼전닉스 2배 ETF 해외 상장 기획, 나스닥 23시간 거래 후속, 금융자산 10억 부자(KB보고서) 후속, 배당 재테크, 스페이스X 지수 편입 기획, AI 활용기업 청년채용 축소 설문, 쿠팡이츠 도착보장, 남중국해 中·필리핀 충돌, 서울시·중기부 행사 단신 등",
-   "reason": "기존 이슈 후속·기획·설문·행사 단신뿐, 남중국해 충돌은 시장 영향 확인 안 됨(주말). 알림 기준 해당 없음. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-06T14:13+09:00",
-   "title": "13:13 이후 수집분(14:12 재수집): 나스닥 23시간 거래 후속(앤트로픽 호가·삼전닉스 해설), 센트로이드PE 골프장 인수 추진, 신한금융 AI 확대, 지구단위계획·지자체 수출협약·공모전 단신, 해외 국제 단신",
-   "reason": "기존 이슈 후속·기획·단신뿐, 시총 상위 30 공시·지표·통화정책 해당 없음. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-06T15:18+09:00",
-   "title": "14:13 이후 수집분(updated_at 14:50): 李대통령 '주가누르기 방지법' 상속세 시가 90% 상한 조항 삭제 지시(임광현 비서실장 SNS 공개), 젠슨 황 CIA 국장 비판, 中 위성 미사일 요격 시험, 에스피지 실적 전망, 에코프로비엠·삼성SDI 전망 기사, 그 외 이전 검토분",
-   "reason": "주가누르기 방지법은 이미 국회 조세소위를 통과한 조항 삭제의 뒷이야기 공개(새 정책 결정 아님, SBS·매일일보·세계일보 확인), 나머지는 국제 단신·증권사 전망·시총 상위 30 외 종목. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-06T16:13+09:00",
-   "title": "15:18 이후 수집분(16:13 재수집): 버핏 관점 한국주식 기획 4건(한국경제), 대한항공 항공우주 매출 기사, 中 해상풍력, 중남미 무역포럼, 국제 사건사고 단신, 헤드라인·날씨",
-   "reason": "기획·전망·국제 단신뿐, 지표·통화정책·시총 상위 30 공시·시장 급변 해당 없음. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-06T17:13+09:00",
-   "title": "16:13 이후 수집분(17:13 재수집): 무역의 날 수출 기업 기획 다수(한국경제), [단독] 여수 석유화학 사업재편, 로봇개 방산 경쟁, 새해 달라지는 10가지, 호르무즈 F-16 오인사격 조사(종합), 다카이치 정치자금 논란, 매경 ETF·금은 시세 주말 기획",
-   "reason": "기획·단독 단일 출처·국제 단신·기존 이슈 후속뿐, 지표·통화정책·시총 상위 30 공시·시장 급변 해당 없음. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-06T18:25+09:00",
-   "title": "17:13 이후 수집분(18:12 재수집): GS건설 1.6조 정비사업 수주, 中 중소은행 예금금리 인하, 한경 주간 전망·버핏株 기획, 매경 ETF·PEF·금은 기획, 중동 국제 단신, 이전 검토분 재등장",
-   "reason": "시총 상위 30 외 종목·기획·국제 단신. 일본은행 건만 알림",
-   "link": null
-  },
-  {
-   "time": "2026-12-06T19:13+09:00",
-   "title": "18:25 이후: 신규 수집 없음(updated_at 18:12)",
-   "reason": "신규 후보 없음. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-06T20:18+09:00",
-   "title": "19:13 이후 수집분(20:13 재수집): 포스코 잭니클라우스GC 매각 불발, 한경 주말 기획 다수(실질임금·조선 수주 전망·제약바이오 실적·증권가 선호주·금 동반 하락), 독일·캐나다 국제 단신, 기존 검토분 재등장",
-   "reason": "기획·전망·국제 단신·시총 상위 30 외 이슈. 지표·통화정책·시총 상위 30 공시·시장 급변 해당 없음. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-06T22:12+09:00",
-   "title": "21:12 이후 수집분(22:12 재수집): ETF 거래 톱10 레버리지·인버스 기획(매경), 벤츠 독일 주 35시간 폐지, 한경 주말 데이터·투자톡 기획 2건, 자이텍스 두바이 개막, 시드니 총격 1주기·이스라엘 연정·나이지리아 습격 국제 단신",
-   "reason": "기획·행사·국제 단신뿐. 지표·통화정책·시총 상위 30 공시·시장 급변 해당 없음. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-06T23:12+09:00",
-   "title": "22:12 이후: 신규 수집 없음(updated_at 22:12)",
-   "reason": "신규 후보 없음. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-07T07:15+09:00",
-   "title": "23:12 이후 수집분(07:12 재수집): 트럼프 '연준 금리 대폭 인하해야' 발언, 자산운용사 3분기 순익 94% 감소, 나스닥 23시간 거래 후속, 中企 대출 변동금리 80%, 한-아세안 FTA 협상, 젠슨 황 법무부 이슈, 이스라엘 정권교체·호르무즈 등 국제 단신, 매경·한경 주말 기획(ETF·PEF·버핏·머니캘린더)",
-   "reason": "트럼프 발언은 연준 인사 발언·결정 아님(반복된 압박), 23시간 거래는 12/05 알림 후속, 나머지는 시총 상위 30 외·기획·국제 단신. 알림 기준 해당 없음. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-07T08:13+09:00",
-   "title": "07:15 이후: 신규 수집 없음(updated_at 07:12)",
-   "reason": "신규 후보 없음. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-07T09:16+09:00",
-   "title": "08:13 이후 수집분(09:13 재수집): 코스피 1.90% 상승 출발(5,341.38)·코스닥 1.69%, 증권사 '美 고용 감소에 빅스텝 우려 완화' 해설, 비트코인 4만6천달러 진정, 내년 美금리 예측 격차, 23시간 거래 회의론, 한미약품 대표 해임안 논의(매경 단독, +9시간 표기), 증권사 목표가·전망, 국제·지역 단신",
-   "reason": "코스피는 직전 -5% 급락 뒤 1%대 반등 출발로 급변·사이드카 아님(마감 확인 대상), 고용·비트코인·23시간 거래는 기존 알림 후속, 한미약품은 시총 상위 30 외, 나머지 전망·기획·단신. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-07T11:25+09:00",
-   "title": "10:13 이후 수집분(11:13 재수집): 코스피 장중 하락 전환(5,100대), 삼성전자 20조 빅딜 임박설(한경), 현대건설 마천5구역 1.1조 수주, 한경연 내년 3.9% 성장 전망, 보안주 상한가, 비트코인 휴면 물량 이동, 젠슨 황 관련 수사, 세계 100대 방산 매출, 매경 +9시간 표기 기획·MK시그널, 국제·지역 단신",
-   "reason": "코스피는 상승분 반납 수준으로 급변 아님, 삼성 빅딜은 보도성 추정(공시 아님), 현대건설은 시총 상위 30 외, 나머지 전망·기획·단신. LG엔솔 건만 알림",
-   "link": null
-  },
-  {
-   "time": "2026-12-07T12:13+09:00",
-   "title": "11:13 이후 수집분(12:07 재수집): 트럼프 300% 관세압박에 삼성·SK 고심(연합 해설), 노무라 삼성전자·SK하이닉스 목표 하향(매경), 코스피 장중 양전·5,300선 탈환 시도, 국고채 금리 하락, 한경연 3.9% 성장(종합), 금융위·금감원 제도, 엔비디아 직원 AI서버 밀수출, 매경 +9시간 표기 기획·MK시그널, 국제·생활 단신",
-   "reason": "300% 관세는 이전에 알림 제외한 위협 발언의 후속 해설, 노무라는 증권사 목표가(금지 영역), 코스피는 장중 등락으로 급변 아님, 나머지 제도·전망·기획·단신. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-07T13:13+09:00",
-   "title": "12:13 이후 수집분(13:13 재수집, 신규 8건): 10대 그룹 회사채 순상환(연합), 고려아연 게르마늄 기대 급등(특징주), 유진증권 다올 인수조건 재검토, 가짜 주식앱 피해(매경 +9시간 표기), AI 창업, 국제 단신(네타냐후·中·스리랑카)",
-   "reason": "고려아연은 실적·계약·공시 아닌 특징주 주가 기사, 회사채·인수·사기 피해는 시장 전체 사건 아님, 나머지 국제·기획 단신. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-07T16:13+09:00",
-   "title": "14:13 이후 수집분(15:16 재수집, 신규 54건): 김진일 금통위원 \"금통위 회의 줄일 필요 없어\"(연합), SK이노-SKIET 합병 신고서 효력발생·내년 2월 합병(연합), 코스피 오후시황 5260선 강보합(한경), 키옥시아 자사주 매입 급등, 유진증권·다올 주주보호, 전남광주 수출, 마더스제약 상장 철회, 기관 협약·지역 단신·국제 단신",
-   "reason": "김진일 발언은 회의 횟수 관련으로 금리·물가 발언 아님, SK이노베이션은 시총 상위 30 외, 코스피는 강보합으로 급변 아님, 나머지 해외 개별주·지역·기획·단신. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-07T17:13+09:00",
-   "title": "16:13 이후 수집분(17:13 재수집, 신규 107건): 코스피 0.3% 하락 마감, 원/달러 1,314.4원 2년2개월 최저(8.3원↓), 국제유가 호르무즈 유조선 피습 뒤 상승 전환, LG엔솔 15곳 중 7곳 재개, 통상본부장 관세 발언, SK이노-SKIET 합병, 국고채 금리 하락, 특징주·표·지역·국제 단신",
-   "reason": "환율은 8원대 하락으로 급변 아님, 유가는 반복된 호르무즈 공격의 연장선(상승 전환 수준), LG엔솔은 기존 알림 후속, 나머지 해설·시총 30 외·단신. 대만 5% 급락만 알림",
-   "link": null
-  },
-  {
-   "time": "2026-12-07T18:16+09:00",
-   "title": "17:13 이후 수집분(18:13 재수집): 자본시장대전환위 의무공개매수 50%+1주 제동, 코오롱티슈진 TG-C 美 3상 1차 지표 미충족, 한경협 내년 3.9% 성장(반도체 제외 1.6%), 김진일 금통위원 포워드 가이던스 발언, \"연준 연속 인상\" 전망 해설, 中 내년 경제정책, LG엔솔 후속, 매경 +9시간 표기 기획·특징주, 국제·생활 단신",
-   "reason": "공개매수 제도는 입법 논의 단계, 코오롱티슈진은 시총 상위 30 외, 성장 전망은 민간 단체 전망(이전 제외), 김진일 발언은 가이던스 제도 관련으로 금리·물가 발언 아님, 연준 전망은 해설, LG엔솔은 기존 알림 후속. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-07T19:16+09:00",
-   "title": "18:13 이후 수집분(19:13 재수집, 신규 16건): 中 CXMT HBM3E 양산 시작·수율 40%(한경·연합), 코오롱티슈진 인보사 3상 2건 실패, 나스닥 23시간 개장 첫날, 국민소득 5만弗 해설, 코스피 전망·ETF·금값·해외주식 이월공제 기획, 우박 피해·국제 단신",
-   "reason": "CXMT는 업계 전언 보도로 시총 상위 30 종목의 실적·계약·공시 아님, 코오롱티슈진은 시총 30 외·기존 제외 건 후속, 나스닥 23시간 거래는 예고된 제도 시행 해설, 나머지 기획·해설·단신. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-07T20:13+09:00",
-   "title": "19:13 이후 수집분(20:13 재수집): 노무라 삼전·닉스 목표 하향(매경), 해킹 여파 보안주 8개 상한가, 자본시장대전환위 다올증권 지분 거래 지적, 코오롱티슈진 후속, 자산운용사 순익 급감, 이번주 美금리·브로드컴 예고, 가짜 주식앱·절세 기획, 국제·인사 단신",
-   "reason": "노무라는 증권사 전망으로 기업 실적·공시 아님, 보안주는 특징주, 대전환위·코오롱티슈진·LG엔솔은 기존 제외/알림 후속, 나머지 기획·예고·단신. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-07T21:13+09:00",
-   "title": "20:13 이후 수집분(21:13 재수집, 신규 5건): 다이먼 빅테크 AI 보안 비판(연합), 수익 인증 사기 채팅방, 버핏식 종목선정 분석, 기업 소송·제재 기획, 美 23시간 거래 해설(한경)",
-   "reason": "발언은 연준·한은 금리·물가 발언 아님, 나머지 기획·해설·사기 피해 기사. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-07T22:13+09:00",
-   "title": "21:13 이후 수집분(22:13 재수집): 테슬라·스페이스X 합병 협상 종료(연합·한경), 삼성전자 21조 분석기사(한경), 한미 경영권 분쟁, 은퇴 생활비 기획, 골든글로브·中 인사 등 국제 단신, 매경 증권(+9시간 시각 표기, 이미 검토)",
-   "reason": "테슬라·스페이스X는 빅테크 실적·시총 30 공시 아닌 기업 협상 종료 소식(앞서 합병설도 제외), 삼성 21조는 [분석+] 해설로 원문 확인 실패(한경 WebFetch 권한 대기 만료), 나머지 기획·단신. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-07T23:13+09:00",
-   "title": "22:13 이후 수집분(23:13 재수집, 신규 9건): 이란 원자력청장 핵협상 발언, LG엔솔 재가동 수순(종합3보), 실물 금괴 기획(한경), 골든글로브 후보·크로아티아 공항·EU 외교대표·해리포터 등 국제·문화 단신",
-   "reason": "LG엔솔은 기존 알림 후속, 금괴는 기획, 이란 발언은 시장 급변 없는 국제 단신, 나머지 문화·국제 단신. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-08T07:19+09:00",
-   "title": "23:13 이후 수집분(07:13 재수집): 뉴욕증시 하락 마감(다우 -0.67% 50,420.61, S&P -1.02% 7,222.54, 나스닥 -1.49% 23,826.04, 필라델피아 반도체 -3.96%, 서울경제 영문·마켓스크리너 확인), 테슬라 -10%(스페이스X 합병 무산), 엔비디아 -5.7%, 번스타인 메모리 정점론, 美 대미투자금 76억달러 추가 송금 요구(한경), 비트코인 김프, 국제유가 -1.9%, 기획·국제 단신",
-   "reason": "나스닥 1.5%는 통상 범위(12/02 1.3% 제외 기준 유지), 엔비디아·반도체 약세는 12/07 대만 급락 알림 후속, 테슬라·스페이스X는 기존 제외 건 후속(실적 아님), 번스타인은 증권사 전망, 대미투자 송금 요구는 단일 출처, 나머지 기획·단신. 연합 원문 WebFetch 권한 대기 만료. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-08T09:13+09:00",
-   "title": "07:13 이후 수집분(09:13 재수집, 신규 106건): 코스피 2.11% 하락 출발(5,113.64)·코스닥 700 하회, 외국인 삼전닉스 1.5조 매도(매경), LG엔솔 13곳 재가동, 경제학자 84% 연준 인상(한경), 증권사 목표가·전망, 테슬라·스페이스X 후속, 기획·지역·국제 단신(매경 +9시간 표기)",
-   "reason": "코스피는 2%대 하락 출발 후 낙폭 축소·5200선 회복(이투데이·이데일리)으로 급변 아님, LG엔솔·테슬라는 기존 건 후속, 증권사 목표가·설문·전망 제외, 나머지 기획·단신. 경상수지만 알림. 연합·한경·한은 WebFetch 권한 대기 만료로 헤럴드·이투데이로 확인",
-   "link": null
-  },
-  {
-   "time": "2026-12-08T11:13+09:00",
-   "title": "09:13 이후 수집분(11:13 재수집): 日 3분기 GDP -0.2%, 차기 ECB 총재 발언, 트럼프 셧다운 발언, 젠슨황·법무총괄 증언(엔비디아 후속), 비트코인 30% 급락 언급(디지털엑스), 코오롱티슈진 하한가, 한미약품 CEO 사퇴, 번스타인·노무라 목표가, LG엔솔 보고서, OECD 30년 평가, 은행·지역 단신(매경 +9시간 표기)",
-   "reason": "일본·ECB는 기준 밖 해외 지표·발언, 엔비디아·비트코인·LG엔솔은 기존 알림 후속, 트럼프는 정치 발언, 코오롱티슈진·한미는 시총 30 밖, 목표가·전망 제외, 코스피 장중 급변 신호(사이드카 등) 없음. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-08T12:13+09:00",
-   "title": "11:13 이후 신규 수집분 없음(updated_at 11:13, 90분 이내라 재수집 생략)",
-   "reason": "새 후보 기사 없음. 신규 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-08T13:13+09:00",
-   "title": "11:13 이후 수집분(13:12 재수집): KDI 경제동향(AI 인프라 확장·소비 약화), 中 1~11월 무역흑자·11월 수입 41.8%↑, 내년 세출 75% 상반기 배정, 국고채 금리 하락, 코스피 상승 전환·5200 회복, 中 베네수 원유 수입, 공정위·보험공시·ELS 등 제도 단신, 매경 증권 기획·목표가(+9시간 표기)",
-   "reason": "KDI는 연구기관 진단(공식 지표 발표 아님), 중국 무역은 기준 밖 해외 지표, 예산 배정은 기존 예산의 집행 계획, 코스피는 낙폭 회복으로 급변 아님, 나머지 기획·제도·국제 단신·증권사 전망. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-08T14:13+09:00",
-   "title": "13:13 이후 신규 수집분 없음(updated_at 13:12, 90분 이내라 재수집 생략)",
-   "reason": "새 후보 기사 없음. 신규 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-08T15:13+09:00",
-   "title": "13:13 이후 수집분(15:12 재수집): 관세청 예산, 이형일 차관 국채 발언, AI 회사채 보고서, 테슬라·스페이스X 합병 후속, 젠슨황 증여세 NYT 보도(엔비디아 후속), 대한항공·HD현대중공업 무인기 협약, 삼양식품·대웅제약 수출, 지역·게시판·국제 단신, 매경 인사·M&A 통계·기획(+9시간 표기)",
-   "reason": "금리 결정·주요 지표·시총 30 실적/대형계약·시장 급변 해당 없음. 엔비디아·테슬라는 기존 알림·제외 건 후속, 나머지 정책 발언·기획·단신. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-08T16:13+09:00",
-   "title": "15:13 이후 신규 수집분 없음(updated_at 15:12, 90분 이내라 재수집 생략)",
-   "reason": "새 후보 기사 없음. 신규 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-08T17:13+09:00",
-   "title": "15:12 이후 수집분(16:28 수집): 코스피 +2.00% 5,328.41·코스닥 +3.15% 729.53 마감, 원/달러 1,320.2원(+5.8), 정부 대미투자 1호 76억달러 추가 송금 검토(연합), 카카오 인적분할 3월 연기, 제인스트리트 코어위브 투자, 워시 연준의장 기획, 테슬라·스페이스X·엔비디아 후속, 게시판·지역·국제 단신, 매경 증권 기획·목표가(+9시간 표기)",
-   "reason": "코스피·코스닥은 오전 하락분 만회한 반등 마감으로 사이드카 등 급변 신호 없음, 환율 변동 통상 범위, 대미투자 송금은 정부 \"검토\" 단계(확정 발표 아님), 카카오 분할 일정 연기는 실적·대형계약 아님, 나머지 기존 건 후속·기획·단신. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-08T18:13+09:00",
-   "title": "16:28 이후 수집분(18:12 재수집, 신규 139건): 카타르 LNG선(Umm Salal) 이란 피격·카타르 규탄, 예탁결제원 해킹·개인정보 유출, 中 미국행 갈륨 선적 승인, 소비자물가 품목 개편, 11월 중기대출 6조 증가, 코스피 +2% 마감 시황, 대미투자 76억불 송금 검토(후속), 금융투자 세제 개편 착수(단독), 공시·지역·국제 단신, 매경 증권 기획(+9시간 표기)",
-   "reason": "LNG선 피격은 진행 중인 이란 사태 후속으로 유가 수치 급변 확인 안 됨(브레코더: 가격 변동 수치 없음), 예탁원 해킹은 시총 30·지표·정책 아님, 갈륨·물가 품목 개편·중기대출은 기준 밖, 세제 개편은 단독 단일 출처·착수 단계, 나머지 후속·기획·단신. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-08T19:13+09:00",
-   "title": "18:12 이후 수집분(18:50 수집): 현대카드 해킹 가맹점주 80만명 정보 유출, 美 \"韓 대미투자 76억불 추가 송금\"(후속), 이형일 차관 국채 발언(종합), 대동 비상경영, 한미약품·한미사이언스 장중 8%대 급락(CEO 사임), 코스피 반등 마감 시황, 테슬라·엔비디아 후속, 인사·행사·지역·국제 단신, 매경 증권 기획·영상(+9시간 표기)",
-   "reason": "현대카드는 비상장·시총 30 아님, 대미투자 송금은 기존 제외 건 후속, 한미약품은 시총 30 밖, 나머지 시황·후속·기획·단신. 금리·주요 지표·시장 급변 해당 없음. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-08T21:25+09:00",
-   "title": "18:50 이후 수집분(21:13 재수집): CNBC 연준 서베이(12월 인상 후 봄 추가 인상 전망), JP모건 코스피 전망 12,500→7,200 하향, 내년 국고채 219.8조 발행, EU 아마존·MS 게이트키퍼, 카드사 해킹 종합, 대동 비상경영, 테슬라-스페이스X 합병 결렬(매경), 국제·기획 단신(매경 +9시간 표기)",
-   "reason": "연준 서베이는 이코노미스트 설문(결정·발언 아님), JP모건은 증권사 전망, 국채 발행 계획·EU 규제·해킹·대동은 기준 밖, 테슬라는 기존 후속. 한은총재 발언 1건만 알림. 연합 원문은 WebFetch 권한 대기 만료로 아시아경제·아주경제·연합 미러로 확인",
-   "link": null
-  },
-  {
-   "time": "2026-12-08T22:13+09:00",
-   "title": "21:25 이후 신규 수집분 없음(updated_at 21:13, 90분 이내라 재수집 생략)",
-   "reason": "새 후보 기사 없음(21:13 수집분은 직전 실행에서 검토 완료). 신규 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-08T23:13+09:00",
-   "title": "21:13 이후 수집분(23:12 재수집, 신규 9건): 주가누르기 방지법 국회통과·지주사 강세(매경, +9시간 표기), 트럼프 젠슨황 관련 발언, 독일 AfD 주정부 집권, 이란 난방 휴업, 日 이중용도 수출관리, 연말정산·양자암호 기획, 국제 단신",
-   "reason": "주가누르기 방지법은 매경 원문 WebFetch 권한 대기 만료로 열지 못했고, 검색에서 8일 국회 통과를 확인한 다른 주요 언론 없음(같은 날 매경 \"의무공개매수제 여야 재논의\" 기사와도 범위 불명확) → 확인 불가로 제외. 나머지는 기준 밖·후속·기획. 알림 없음",
-   "link": "https://www.mk.co.kr/news/stock/12229304"
-  },
-  {
-   "time": "2026-12-09T07:13+09:00",
-   "title": "23:13 이후 수집분(06:45 수집): 美 10월 무역적자 15%↑ 19개월 최대(연합), 뉴욕증시 나스닥 0.84%↑, 美반도체지수 0.65%↓, 월가 12월 25bp 인상 전망(한경 Fed 워치), 美5개주 앤트로픽 지수편입 연기요청, 美 임시예산안, 기업 달러예금 역대 최대, 국제·기획 단신",
-   "reason": "美 무역수지는 기준 지표(CPI·고용) 밖이고 19개월 최대 흐름은 11/27 상품수지 속보치로 이미 보도된 후속, 연합 원문 WebFetch 권한 대기 만료. 뉴욕증시는 평범한 등락, 12월 인상 전망은 결정 전 전망 기사. 나머지 기준 밖. 알림 없음",
-   "link": "https://www.yna.co.kr/view/AKR20261208192800072"
-  },
-  {
-   "time": "2026-12-09T08:13+09:00",
-   "title": "06:45 이후 수집분(08:12 재수집): FOMC 발표 앞둔 프리뷰·마켓뷰, 정부 16.4조 기업투자 지원, 엔비디아 닷새째 하락, 비트코인 68% 하락, 美검찰 엔비디아칩 밀반출 기소, 뉴욕증시 브리핑, 증권사 리포트·기획·단신",
-   "reason": "FOMC는 결정 전 프리뷰, 기업투자 지원은 정책 패키지 규모 작음, 나머지 후속·시황·리포트·기획. 삼성전자 모덱서스 인수·3분기 국민소득 2건만 알림",
-   "link": null
-  }
- ],
- "last_attempt_at": "2026-12-09T08:13+09:00",
- "last_run_note": "08:13 실행: news.yml 재수집(08:12) 후 신규 약 35건 검토, 2건 알림(삼성 모덱서스 인수, 3분기 국민소득)",
- "last_error_resolved": {
-  "time": "2026-12-03T20:13+09:00",
-  "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
-  "note": "20:13 news.yml dispatch 성공, 재수집 정상화"
- },
- "last_error": null
+    "https://www.etnews.com/20261127000197",
+    "https://www.yna.co.kr/view/AKR20261128004800072",
+    "https://www.yna.co.kr/view/AKR20261128004851072",
+    "https://www.mk.co.kr/news/stock/12220603",
+    "https://www.yna.co.kr/view/AKR20261128008900009",
+    "https://www.yna.co.kr/view/AKR20261129026200008",
+    "https://www.yna.co.kr/view/AKR20261129026700008",
+    "https://www.hankyung.com/article/2026112968037",
+    "https://view.asiae.co.kr/article/2026112912472658020",
+    "https://www.yna.co.kr/view/AKR20261129058852002",
+    "https://www.yna.co.kr/view/AKR20261129058851002",
+    "https://www.hankyung.com/article/2026113077927",
+    "https://www.yna.co.kr/view/AKR20261130037700008",
+    "https://www.yna.co.kr/view/AKR20261130030900008",
+    "https://www.hankyung.com/article/2026113079806",
+    "https://www.yna.co.kr/view/AKR20261130030300008",
+    "https://www.yna.co.kr/view/AKR20261130029900008",
+    "https://www.mk.co.kr/news/stock/12221336",
+    "https://www.yna.co.kr/view/AKR20261130033200008",
+    "https://www.yna.co.kr/view/AKR20261130033800008",
+    "https://www.mk.co.kr/news/stock/12221277",
+    "https://www.yna.co.kr/view/AKR20261130070300002",
+    "https://www.yna.co.kr/view/AKR20261130070700002",
+    "https://www.mk.co.kr/news/economy/12221471",
+    "https://www.yna.co.kr/view/AKR20261130089500008",
+    "https://www.yna.co.kr/view/AKR20261130090000008",
+    "https://www.mk.co.kr/news/stock/12221563",
+    "https://www.fnnews.com/news/202612010903219420",
+    "https://www.dailian.co.kr/news/view/1721663",
+    "https://www.yna.co.kr/view/AKR20261202009100072",
+    "https://www.newspim.com/news/view/20261202000020",
+    "https://biz.heraldcorp.com/article/10955971",
+    "https://www.hankyung.com/article/2026120233647",
+    "https://www.yna.co.kr/view/AKR20261202023700002",
+    "https://www.yna.co.kr/view/AKR20261202020500002",
+    "https://www.yna.co.kr/view/AKR20261202028500064",
+    "https://www.yna.co.kr/view/AKR20261202027100051",
+    "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+    "https://www.yna.co.kr/view/AKR20261202028651009",
+    "https://www.yna.co.kr/view/AKR20261202028600009",
+    "https://www.fnnews.com/news/202612020907458993",
+    "https://www.etoday.co.kr/news/view/2655649",
+    "https://www.kado.net/news/articleView.html?idxno=2088654",
+    "https://www.yna.co.kr/view/AKR20261202090100002",
+    "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+    "https://www.hankyung.com/article/202612025804i",
+    "https://www.yna.co.kr/view/AKR20261202182600001",
+    "https://www.yna.co.kr/view/AKR20261202186200001",
+    "https://www.hankyung.com/article/2026120377436",
+    "https://www.ajunews.com/view/20261203154707345",
+    "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612030157",
+    "https://www.etoday.co.kr/news/view/2656561",
+    "https://www.yna.co.kr/view/AKR20261203193600002",
+    "https://www.hankyung.com/article/202612038472i",
+    "https://www.yna.co.kr/view/AKR20261203192900009",
+    "https://www.yna.co.kr/view/AKR20261204004600072",
+    "https://news.mtn.co.kr/article/2026120406001890734",
+    "https://www.sedaily.com/article/20122618",
+    "https://www.yna.co.kr/view/AKR20261204081851008",
+    "https://www.yna.co.kr/view/AKR20261204081800008",
+    "https://www.yna.co.kr/view/AKR20261204081200008",
+    "https://www.yna.co.kr/view/AKR20261204106451008",
+    "https://www.hankyung.com/article/2026120400456",
+    "https://www.hankyung.com/article/2026120400207",
+    "https://www.hankyung.com/article/2026120400176",
+    "https://www.yna.co.kr/view/AKR20261204110800008",
+    "https://www.yna.co.kr/view/AKR20261204106400008",
+    "https://www.hankyung.com/article/2026120499306",
+    "https://www.hankyung.com/article/2026120498977",
+    "https://www.yna.co.kr/view/AKR20261204104300008",
+    "https://www.mk.co.kr/news/stock/12226166",
+    "https://www.mk.co.kr/news/stock/12226141",
+    "https://www.etoday.co.kr/news/view/2657069",
+    "https://www.newstomato.com/ReadNews.aspx?no=1323056",
+    "https://www.yna.co.kr/view/AKR20261204125300008",
+    "https://www.yna.co.kr/view/AKR20261204124100008",
+    "https://www.yna.co.kr/view/AKR20261204123700008",
+    "https://www.yna.co.kr/view/AKR20261204123800008",
+    "https://www.yna.co.kr/view/AKR20261204130700002",
+    "https://www.hankyung.com/article/2026120407437",
+    "https://www.hankyung.com/article/2026120406081",
+    "https://www.yna.co.kr/view/AKR20261204006200082",
+    "https://www.yna.co.kr/view/AKR20261204176051072",
+    "https://www.yna.co.kr/view/AKR20261204176000072",
+    "https://www.yna.co.kr/view/AKR20261204175600072",
+    "https://www.hankyung.com/article/2026120408737",
+    "https://www.hankyung.com/article/2026120408851",
+    "https://www.hankyung.com/article/202612050906i",
+    "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+    "https://www.yna.co.kr/view/AKR20261204175000072",
+    "https://www.yna.co.kr/view/AKR20261204175051072",
+    "https://www.hankyung.com/article/2026120408677",
+    "https://www.hankyung.com/article/2026120408861",
+    "https://www.hankyung.com/article/202612040890i",
+    "https://www.mk.co.kr/news/stock/12226648",
+    "https://www.yna.co.kr/view/AKR20261205027400009",
+    "https://www.yna.co.kr/view/AKR20261206041800073",
+    "https://www.hankyung.com/article/2026120734827",
+    "https://www.mk.co.kr/news/it/12227521",
+    "https://www.yna.co.kr/view/AKR20261207119000089",
+    "https://www.hankyung.com/article/202612074116i",
+    "https://www.yna.co.kr/view/AKR20261208018400002",
+    "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11067545&menuNo=201264",
+    "https://www.hankyung.com/article/2026120855257",
+    "https://www.yna.co.kr/view/AKR20261208186300002",
+    "https://www.yna.co.kr/view/AKR20261209022700003",
+    "https://www.yna.co.kr/view/AKR20261209022000003",
+    "https://www.hankyung.com/article/2026120979927",
+    "https://www.yna.co.kr/view/AKR20261209019500002",
+    "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11067596&menuNo=201264"
+  ],
+  "alerts": [
+    {
+      "time": "2026-11-19T11:13+09:00",
+      "title": "앤트로픽 공모가 $83 확정, 역대 최대 IPO",
+      "files": [
+        "alerts/2026-11-19/0724_anthropic-ipo.jpg",
+        "alerts/2026-11-19/0724_anthropic-ipo.txt",
+        "alerts/2026-11-19/0724_anthropic-ipo.json"
+      ],
+      "sources": [
+        "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html",
+        "https://finance.yahoo.com/markets/stocks/articles/anthropic-prices-ipo-83-per-222443646.html",
+        "https://www.fool.com/investing/2026/11/18/it-s-official-anthropic-prices-its-ipo-at-usd83-a-share-here-s-what-we-know-and-what-we-don-t/"
+      ]
+    },
+    {
+      "time": "2026-11-19T12:15+09:00",
+      "title": "한중 FTA 서비스·투자 협상 8년 8개월 만에 타결, 엔터주 급등",
+      "files": [
+        "alerts/2026-11-19/1215_korea-china-fta.jpg",
+        "alerts/2026-11-19/1215_korea-china-fta.txt",
+        "alerts/2026-11-19/1215_korea-china-fta.json"
+      ],
+      "sources": [
+        "https://www.ddaily.co.kr/page/view/2026111819455714632",
+        "https://www.fnnews.com/news/202611181658459544",
+        "https://www.ajunews.com/view/20261119100443319"
+      ]
+    },
+    {
+      "time": "2026-11-19T15:12+09:00",
+      "title": "한국 수출 1조 달러 돌파, 세계 4번째",
+      "files": [
+        "alerts/2026-11-19/1512_export-1-trillion.jpg",
+        "alerts/2026-11-19/1512_export-1-trillion.txt",
+        "alerts/2026-11-19/1512_export-1-trillion.json"
+      ],
+      "sources": [
+        "https://view.asiae.co.kr/article/2026111914222961475",
+        "https://biz.heraldcorp.com/article/10942813",
+        "https://news.tf.co.kr/read/economy/2390985.htm",
+        "https://www.segye.com/newsView/20261119511982"
+      ]
+    },
+    {
+      "time": "2026-11-20T07:13+09:00",
+      "title": "앤트로픽 상장 첫날 +17%(종가 $97.17), 뉴욕증시 2%대 급락·다우 5만선 아래",
+      "files": [
+        "alerts/2026-11-20/0600_anthropic-debut-selloff.jpg",
+        "alerts/2026-11-20/0600_anthropic-debut-selloff.txt",
+        "alerts/2026-11-20/0600_anthropic-debut-selloff.json"
+      ],
+      "sources": [
+        "https://finance.yahoo.com/markets/live/stock-market-today-thursday-november-19-dow-sp-500-nasdaq-anthropic-ipo-live-141306032.html",
+        "https://www.yna.co.kr/view/AKR20261120010700072",
+        "https://www.hankyung.com/article/202611208779i",
+        "https://newspim.com/news/view/20261120000052"
+      ]
+    },
+    {
+      "time": "2026-11-20T10:13+09:00",
+      "title": "코스피 4.08% 급락 출발(시가 4,928.51), 5,000선 붕괴",
+      "files": [
+        "alerts/2026-11-20/0900_kospi-5000-break.jpg",
+        "alerts/2026-11-20/0900_kospi-5000-break.txt",
+        "alerts/2026-11-20/0900_kospi-5000-break.json"
+      ],
+      "sources": [
+        "https://m.sedaily.com/article/20116783",
+        "https://www.ajunews.com/view/20261120093431097",
+        "https://www.inews24.com/view/2028498",
+        "https://www.ebn.co.kr/news/articleView.html?idxno=1732421"
+      ]
+    },
+    {
+      "time": "2026-11-21T07:25+09:00",
+      "title": "나스닥 -5.28%(22,617.73) 폭락, 엔비디아 -14%(SEC 회계 검토 보도), 다우·S&P500 조정 진입",
+      "files": [
+        "alerts/2026-11-21/0600_nasdaq-plunge-correction.jpg",
+        "alerts/2026-11-21/0600_nasdaq-plunge-correction.txt",
+        "alerts/2026-11-21/0600_nasdaq-plunge-correction.json"
+      ],
+      "sources": [
+        "https://www.fnnews.com/news/202611210627335528",
+        "https://www.yna.co.kr/view/AKR20261121009251072",
+        "https://www.tradingkey.com/analysis/stocks/us-stocks/262316111-nasdaq-falls-ai-stock-selloff-nvidia-sec-probe-tradingkey",
+        "https://www.dt.co.kr/article/12096377"
+      ]
+    },
+    {
+      "time": "2026-11-22T20:13+09:00",
+      "title": "F4 긴급회의: 증안펀드 즉시 가동 준비, 자사주 매수한도 3개월 완화, 불법 공매도 3개월 특별감시",
+      "files": [
+        "alerts/2026-11-22/1822_f4-stabilization-fund.jpg",
+        "alerts/2026-11-22/1822_f4-stabilization-fund.txt",
+        "alerts/2026-11-22/1822_f4-stabilization-fund.json"
+      ],
+      "sources": [
+        "https://www.seoul.co.kr/news/economy/2026/11/22/20261122500096",
+        "https://www.etoday.co.kr/news/view/2651358",
+        "https://news1.kr/economy/trend/6362116"
+      ]
+    },
+    {
+      "time": "2026-11-23T10:13+09:00",
+      "title": "11월 1~20일 수출 774억 달러(+101.5%) 역대 최대, 반도체 384.7억 달러(+294.4%)·비중 49.7%",
+      "files": [
+        "alerts/2026-11-23/0919_export-nov20.jpg",
+        "alerts/2026-11-23/0919_export-nov20.txt",
+        "alerts/2026-11-23/0919_export-nov20.json"
+      ],
+      "sources": [
+        "https://www.ajunews.com/view/20261123092143955",
+        "https://view.asiae.co.kr/article/2026112309193139916",
+        "https://www.yna.co.kr/view/AKR20261123030651002"
+      ]
+    },
+    {
+      "time": "2026-11-23T10:13+09:00",
+      "title": "코스피 -2.77% 출발(시가 4,734.90), 장중 4,709, 美 반도체 급락 여파",
+      "files": [
+        "alerts/2026-11-23/0900_kospi-4700.jpg",
+        "alerts/2026-11-23/0900_kospi-4700.txt",
+        "alerts/2026-11-23/0900_kospi-4700.json"
+      ],
+      "sources": [
+        "https://view.asiae.co.kr/article/2026112309284486130",
+        "https://www.seoul.co.kr/news/economy/securities/2026/11/23/20261123500027",
+        "https://www.yna.co.kr/view/AKR20261123032251008"
+      ]
+    },
+    {
+      "time": "2026-11-24T07:30+09:00",
+      "title": "젠슨 황 엔비디아 CEO 복귀, 엔비디아 +31%·나스닥 +6.5%",
+      "files": [
+        "alerts/2026-11-24/0715_nvidia-huang-return.jpg",
+        "alerts/2026-11-24/0715_nvidia-huang-return.txt",
+        "alerts/2026-11-24/0715_nvidia-huang-return.json"
+      ],
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm",
+        "https://www.cnn.com/2026/11/23/markets/us-stocks-rebound-intl",
+        "https://www.hankyung.com/article/2026112454807",
+        "https://www.mk.co.kr/news/stock/12216703"
+      ]
+    },
+    {
+      "time": "2026-11-24T07:30+09:00",
+      "title": "윌리엄스 뉴욕연은 총재 '할 일 남았다, 시간 두고 대응'",
+      "files": [
+        "alerts/2026-11-24/0715_fed-williams.jpg",
+        "alerts/2026-11-24/0715_fed-williams.txt",
+        "alerts/2026-11-24/0715_fed-williams.json"
+      ],
+      "sources": [
+        "https://www.cnbc.com/2026/11/23/john-williams-fed-inflation-rate-hikes.html",
+        "https://www.bloomberg.com/news/articles/2026-11-23/fed-s-williams-says-officials-must-act-over-time-on-inflation",
+        "https://www.aol.com/articles/fed-lower-inflation-williams-says-210546000.html"
+      ]
+    },
+    {
+      "time": "2026-11-24T10:13+09:00",
+      "title": "코스피 4,880.16(+3.64%) 출발·장중 5천선 회복, 09:06 매수 사이드카(코스닥도), 삼전닉스 7~8%대 급등",
+      "files": [
+        "alerts/2026-11-24/1013_kospi-buy-sidecar.jpg",
+        "alerts/2026-11-24/1013_kospi-buy-sidecar.txt",
+        "alerts/2026-11-24/1013_kospi-buy-sidecar.json"
+      ],
+      "sources": [
+        "https://www.seoul.co.kr/news/economy/securities/2026/11/24/20261124500025",
+        "https://www.news1.kr/finance/market-exr/6363736",
+        "https://www.yna.co.kr/view/AKR20261124038100008",
+        "https://www.hankyung.com/article/2026112458656"
+      ]
+    },
+    {
+      "time": "2026-11-25T07:20+09:00",
+      "title": "엔비디아 -5.86%(155.38달러) 하루 만에 반락, AMD·마이크론 급락, 나스닥 -1.48%, 다우 +0.85% 5만선 회복",
+      "files": [
+        "alerts/2026-11-25/0600_nvidia-chip-reversal.jpg",
+        "alerts/2026-11-25/0600_nvidia-chip-reversal.txt",
+        "alerts/2026-11-25/0600_nvidia-chip-reversal.json"
+      ],
+      "sources": [
+        "https://www.fool.com/coverage/stock-market-today/2026/11/24/stock-market-today-nov-24-tech-sell-off-drags-nasdaq-as-dow-gains-on-value-rotation/",
+        "https://www.tipranks.com/news/u-s-stocks-post-mixed-results-as-nvidia-rally-fades",
+        "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-november-24-dow-sp-500-nasdaq-chip-stocks-nvidia-140629923.html",
+        "https://www.yna.co.kr/view/AKR20261125011251072",
+        "https://www.yna.co.kr/view/AKR20261125012700009"
+      ]
+    },
+    {
+      "time": "2026-11-25T10:15+09:00",
+      "title": "코스피 4,809.00(-3.94%) 출발, 09:08 매도 사이드카(올해 62번째), 삼전닉스 7%대 급락",
+      "files": [
+        "alerts/2026-11-25/1015_kospi-sell-sidecar.jpg",
+        "alerts/2026-11-25/1015_kospi-sell-sidecar.txt",
+        "alerts/2026-11-25/1015_kospi-sell-sidecar.json"
+      ],
+      "sources": [
+        "https://biz.heraldcorp.com/article/10948311",
+        "https://news.jkn.co.kr/post/1120839",
+        "https://www.industrynews.co.kr/news/articleView.html?idxno=90178",
+        "https://www.ngetnews.com/news/articleView.html?idxno=556297",
+        "https://www.yna.co.kr/view/AKR20261125036751008"
+      ]
+    },
+    {
+      "time": "2026-11-25T13:15+09:00",
+      "title": "10월 예금은행 주담대 금리 4.98%(+0.10%p) 14년 7개월 만에 최고, 가계대출 5.02% 5%대 진입",
+      "files": [
+        "alerts/2026-11-25/1315_bok-mortgage-rate.jpg",
+        "alerts/2026-11-25/1315_bok-mortgage-rate.txt",
+        "alerts/2026-11-25/1315_bok-mortgage-rate.json"
+      ],
+      "sources": [
+        "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11066953&menuNo=201264",
+        "https://www.sedaily.com/article/20118749",
+        "https://www.dailian.co.kr/news/view/1719443",
+        "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611250083"
+      ]
+    },
+    {
+      "time": "2026-11-25T17:15+09:00",
+      "title": "코스피 4,697.51(-6.16%) 마감, 1월 13일 이후 최저 종가, 삼성전자 -9.87% 시총 1천조 하회, SK하이닉스 -11.05%, 외국인 약 1.9조 순매도",
+      "files": [
+        "alerts/2026-11-25/1715_kospi-close-crash.jpg",
+        "alerts/2026-11-25/1715_kospi-close-crash.txt",
+        "alerts/2026-11-25/1715_kospi-close-crash.json"
+      ],
+      "sources": [
+        "https://www.sisajournal-e.com/news/articleView.html?idxno=425321",
+        "https://seoul.co.kr/news/economy/securities/2026/11/25/20261125500206",
+        "https://www.kado.net/news/articleView.html?idxno=2087273"
+      ]
+    },
+    {
+      "time": "2026-11-25T19:13+09:00",
+      "title": "삼성전기 보유 자사주 전량(보통주 200만주·우선주 5만3,430주) 소각 결의, 24일 종가 기준 약 1조7,319억원(장부가 1,467억원의 약 12배), 12월 2일 소각",
+      "files": [
+        "alerts/2026-11-25/1913_semco-buyback-burn.jpg",
+        "alerts/2026-11-25/1913_semco-buyback-burn.txt",
+        "alerts/2026-11-25/1913_semco-buyback-burn.json"
+      ],
+      "sources": [
+        "https://www.fnnews.com/news/202611251748582259",
+        "https://view.asiae.co.kr/article/2026112518354693979",
+        "https://www.yna.co.kr/view/AKR20261125166100003"
+      ]
+    },
+    {
+      "time": "2026-11-25T23:25+09:00",
+      "title": "美 10월 근원 PCE 3.3%(예상 3.2%·9월 3.1%), 전체 PCE 3.8% 예상 부합, 3분기 GDP 4.3%로 상향(잠정 3.4%), 개인소득 +0.7%",
+      "files": [
+        "alerts/2026-11-25/2230_us-pce-gdp.jpg",
+        "alerts/2026-11-25/2230_us-pce-gdp.txt",
+        "alerts/2026-11-25/2230_us-pce-gdp.json"
+      ],
+      "sources": [
+        "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+        "https://www.newspim.com/news/view/20261125001312",
+        "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611250203"
+      ]
+    },
+    {
+      "time": "2026-11-26T07:13+09:00",
+      "title": "나스닥 장중 -4.6% → -0.62% 마감(23,585.80), S&P500 -0.25%, 엔비디아 장중 -9%대 → -3.91%, AI 투자 우려·PCE·관세",
+      "files": [
+        "alerts/2026-11-26/0600_nasdaq-rollercoaster.jpg",
+        "alerts/2026-11-26/0600_nasdaq-rollercoaster.txt",
+        "alerts/2026-11-26/0600_nasdaq-rollercoaster.json"
+      ],
+      "sources": [
+        "https://abcnews.com/Business/stocks-tumble-tech-sell-off-resumes-nvidia-falls/story?id=138442070",
+        "https://www.kmib.co.kr/article/20261126500040",
+        "https://www.yna.co.kr/view/AKR20261126001100072"
+      ]
+    },
+    {
+      "time": "2026-11-26T07:13+09:00",
+      "title": "USTR 301조 과잉생산 관세안 14개 경제주체, 한국·일본·EU·대만 15% 상한 유지, 중국 20%, 한국 불충분 시 최대 25%, 1월 공청회",
+      "files": [
+        "alerts/2026-11-26/0700_ustr-overcapacity-tariff.jpg",
+        "alerts/2026-11-26/0700_ustr-overcapacity-tariff.txt",
+        "alerts/2026-11-26/0700_ustr-overcapacity-tariff.json"
+      ],
+      "sources": [
+        "https://www.khan.co.kr/en/article/202611252257007/",
+        "https://en.sedaily.com/world/2026/11/26/us-sets-15-percent-tariff-on-korea-warns-of-25-percent-if",
+        "https://www.internationaltradeinsights.com/2026/11/ustr-announces-proposed-section-301-excess-capacity-tariffs-on-fourteen-economies/"
+      ]
+    },
+    {
+      "time": "2026-11-26T08:25+09:00",
+      "title": "美연준 11월 베이지북: 12개 지역 중 8곳 성장·4곳 보합, 임금·복리후생 '소폭'→'완만한' 상승, 물가 완만한 상승, 에너지·운송·관세 비용 압박",
+      "files": [
+        "alerts/2026-11-26/0800_fed-beige-book.jpg",
+        "alerts/2026-11-26/0800_fed-beige-book.txt",
+        "alerts/2026-11-26/0800_fed-beige-book.json"
+      ],
+      "sources": [
+        "https://www.yna.co.kr/view/AKR20261126018300072",
+        "https://www.investing.com/news/economy-news/fed-beige-book-shows-slight-growth-sticky-inflation-ahead-of-dec-meeting-5051430",
+        "https://www.newsquawk.com/headlines/fed-beige-book-eight-of-the-twelve-federal-reserve-districts-reported-growth-in-the-slight-to-moderate-range-while-four-districts-reported-no-change"
+      ]
+    },
+    {
+      "time": "2026-11-26T10:13+09:00",
+      "title": "한은 금통위 기준금리 연 3.00%→3.25% 0.25%p 인상(석 달 만), 올해 성장률 전망 3.9%, 내년 2.9%→4.1% 상향, 반도체 호황·물가 부담",
+      "files": [
+        "alerts/2026-11-26/1013_bok-rate-hike.jpg",
+        "alerts/2026-11-26/1013_bok-rate-hike.txt",
+        "alerts/2026-11-26/1013_bok-rate-hike.json"
+      ],
+      "sources": [
+        "https://www.fnnews.com/news/202611261002322163",
+        "https://www.hankyung.com/article/202611261251i",
+        "https://hankyung.com/article/202611261473i",
+        "https://newspim.com/news/view/20261126000341",
+        "https://www.yna.co.kr/view/AKR20261126054900002"
+      ]
+    },
+    {
+      "time": "2026-11-26T13:13+09:00",
+      "title": "삼성SDI 자사주 보통주 333만주·우선주 17.8만주 전량 소각 결정, 25일 종가 기준 1조4234억원(장부가 3451억원의 약 4배), 12월 3일 예정",
+      "files": [
+        "alerts/2026-11-26/1121_samsungsdi-buyback-cancel.jpg",
+        "alerts/2026-11-26/1121_samsungsdi-buyback-cancel.txt",
+        "alerts/2026-11-26/1121_samsungsdi-buyback-cancel.json"
+      ],
+      "sources": [
+        "https://www.yna.co.kr/view/AKR20261126081300003",
+        "https://m.sedaily.com/article/20119264",
+        "https://www.bloter.net/news/articleView.html?idxno=679758",
+        "https://www.chickstockfi.com/disclosures/20261126800186"
+      ]
+    },
+    {
+      "time": "2026-11-27T12:14+09:00",
+      "title": "코스닥 5%대 급등에 매수 사이드카 발동(10:22), 11시 무렵 코스닥 6%대·코스피 2% 안팎(4,800선 회복)",
+      "files": [
+        "alerts/2026-11-27/1022_kosdaq-buy-sidecar.jpg",
+        "alerts/2026-11-27/1022_kosdaq-buy-sidecar.txt",
+        "alerts/2026-11-27/1022_kosdaq-buy-sidecar.json"
+      ],
+      "sources": [
+        "https://www.yna.co.kr/view/AKR20261127056700008",
+        "https://www.yna.co.kr/view/AKR20261127058100008",
+        "https://www.hankyung.com/article/2026112742596",
+        "https://www.yna.co.kr/view/AKR20261127070800008",
+        "https://www.fnnews.com/news/202611271023506006",
+        "https://view.asiae.co.kr/article/2026112710333297907",
+        "https://www.sankyungtoday.com/news/articleView.html?idxno=64462",
+        "https://www.seoul.co.kr/news/economy/securities/2026/11/27/20261127500029"
+      ]
+    },
+    {
+      "time": "2026-11-27T18:13+09:00",
+      "title": "제3차 ESS 중앙계약시장 1,194MW(14개소), 삼성SDI 63%(751MW)·SK온 37%(443MW), LG엔솔 불참, 12월 4일 최종 확정",
+      "files": [
+        "alerts/2026-11-27/0922_samsungsdi-ess-3rd-auction.jpg",
+        "alerts/2026-11-27/0922_samsungsdi-ess-3rd-auction.txt",
+        "alerts/2026-11-27/0922_samsungsdi-ess-3rd-auction.json"
+      ],
+      "sources": [
+        "https://www.hankyung.com/article/2026112753461",
+        "https://zdnet.co.kr/view/?no=20261126190726",
+        "https://www.etnews.com/20261127000197"
+      ]
+    },
+    {
+      "time": "2026-11-28T07:20+09:00",
+      "title": "뉴욕증시 27일 조기폐장 마감: 나스닥 +2.31%(24,129.50)·S&P500 +1.60%·다우 +1.18%, 나스닥 주간 6%↑·다우 4년여 만에 최대 주간 상승, SK하이닉스 ADR +7.38%·마이크론 +7.34%·SOX +4.69%",
+      "files": [
+        "alerts/2026-11-28/0300_nasdaq-weekly-rebound.jpg",
+        "alerts/2026-11-28/0300_nasdaq-weekly-rebound.txt",
+        "alerts/2026-11-28/0300_nasdaq-weekly-rebound.json"
+      ],
+      "sources": [
+        "연합뉴스(koreatimes.com/article/11633097)",
+        "이코노미블록(WSJ 인용, economybloc.com/article/126989)",
+        "매일경제 12220603 제목"
+      ]
+    },
+    {
+      "time": "2026-11-29T13:13+09:00",
+      "title": "거래소 상장규정 개정 예고: 시총 미달이어도 세전이익 코스피 30억·코스닥 10억 초과 시 관리종목 면제(27.1.1 시행 예정)",
+      "files": [
+        "alerts/2026-11-29/1226_delisting-rule-eased.jpg",
+        "alerts/2026-11-29/1226_delisting-rule-eased.txt",
+        "alerts/2026-11-29/1226_delisting-rule-eased.json"
+      ],
+      "sources": [
+        "한국경제 https://www.hankyung.com/article/2026112968037",
+        "아시아경제 https://view.asiae.co.kr/article/2026112912472658020",
+        "연합뉴스 https://www.yna.co.kr/view/AKR20261129026200008"
+      ]
+    },
+    {
+      "time": "2026-11-30T09:13+09:00",
+      "title": "10월 산업활동동향: 전산업생산 -2.1%(1년 만에 최대 폭 감소)·소매판매 -4.2%·투자 감소, 두 달 만에 트리플 감소",
+      "files": [
+        "alerts/2026-11-30/0800_oct-triple-decline.jpg",
+        "alerts/2026-11-30/0800_oct-triple-decline.txt",
+        "alerts/2026-11-30/0800_oct-triple-decline.json"
+      ],
+      "sources": [
+        "연합뉴스 https://www.yna.co.kr/view/AKR20261129058852002",
+        "한국경제 https://www.hankyung.com/article/2026113077927",
+        "파이낸셜뉴스 https://www.fnnews.com/news/202611300816039342",
+        "뉴스1 https://www.news1.kr/economy/trend/6369772",
+        "서울경제TV https://www.sentv.co.kr/article/view/sentv202611300012"
+      ]
+    },
+    {
+      "time": "2026-11-30T10:13+09:00",
+      "title": "코스피 5,012.87(+1.98%) 개장 후 장 초반 3%대 급등, 25일 -6.16% 급락 이후 5천선 탈환, 증안펀드 기대·외국인 매수, SK하이닉스 5~7%대",
+      "files": [
+        "alerts/2026-11-30/0928_kospi-5000-reclaim.jpg",
+        "alerts/2026-11-30/0928_kospi-5000-reclaim.txt",
+        "alerts/2026-11-30/0928_kospi-5000-reclaim.json"
+      ],
+      "sources": [
+        "연합뉴스 https://www.yna.co.kr/view/AKR20261130037700008 (제목)",
+        "세계일보 https://www.segye.com/newsView/20261130504272",
+        "SBS https://news.sbs.co.kr/news/endPage.do?news_id=N1008869442",
+        "디지털데일리 https://www.ddaily.co.kr/page/view/2026113009322048321",
+        "헤럴드경제 https://biz.heraldcorp.com/article/10953444",
+        "블록미디어 https://www.blockmedia.co.kr/archives/1171967"
+      ]
+    },
+    {
+      "time": "2026-11-30T11:13+09:00",
+      "title": "금융위 긴급 점검회의: 증안펀드 기존 약정 10조7600억원 30일부터 출자금 납입 개시, 규모 추가 확대 합의(증액 규모 미확정)",
+      "files": [
+        "alerts/2026-11-30/1054_stabilization-fund-paid-in.jpg",
+        "alerts/2026-11-30/1054_stabilization-fund-paid-in.txt",
+        "alerts/2026-11-30/1054_stabilization-fund-paid-in.json"
+      ],
+      "sources": [
+        "연합뉴스 속보 https://www.yna.co.kr/view/AKR20261130070300002",
+        "헤럴드경제 https://biz.heraldcorp.com/article/10953733",
+        "아시아경제 https://view.asiae.co.kr/article/2026113010045706963",
+        "뉴스토마토 https://www.newstomato.com/ReadNews.aspx?no=1322329"
+      ]
+    },
+    {
+      "time": "2026-11-30T13:13+09:00",
+      "title": "코스피 낮 4%대 급등, 유가증권시장 매수 사이드카 발동(프로그램 매수 5분 정지), 증안펀드 납입 기대",
+      "files": [
+        "alerts/2026-11-30/1217_kospi-buy-sidecar.jpg",
+        "alerts/2026-11-30/1217_kospi-buy-sidecar.txt",
+        "alerts/2026-11-30/1217_kospi-buy-sidecar.json"
+      ],
+      "sources": [
+        "연합뉴스 속보 https://www.yna.co.kr/view/AKR20261130089500008 (제목)",
+        "세계일보 https://www.segye.com/newsView/20261130509477",
+        "브릿지경제 https://www.viva100.com/article/20261130500627",
+        "시사저널 https://www.sisajournal.com/news/articleView.html?idxno=395700",
+        "매일신문 https://www.imaeil.com/page/view/2026113012212591657"
+      ]
+    },
+    {
+      "time": "2026-12-01T09:13+09:00",
+      "title": "11월 수출 1216억4천만달러(+100.2%) 월간 역대 최대, 반도체 629억8천만달러(+264.9%, 비중 51.8%), 무역흑자 486억1천만달러, 자동차 -2.8%",
+      "files": [
+        "alerts/2026-12-01/0903_nov-exports-record.jpg",
+        "alerts/2026-12-01/0903_nov-exports-record.txt",
+        "alerts/2026-12-01/0903_nov-exports-record.json"
+      ],
+      "sources": [
+        "파이낸셜뉴스 https://www.fnnews.com/news/202612010903219420",
+        "데일리안 https://www.dailian.co.kr/news/view/1721663",
+        "서플(머니투데이) https://supple.kr/news/cmx3xxb4oa3dukwp8yvpgvjkv"
+      ]
+    },
+    {
+      "time": "2026-12-02T07:13+09:00",
+      "title": "이란 혁명수비대 \"호르무즈 유조선 3척 기뢰 피격\" 주장(독립 확인 안 됨), WTI 86.41달러(+4.87%)·브렌트 94.79달러(+4.81%), 나스닥 +1.31%",
+      "files": [
+        "alerts/2026-12-02/0537_hormuz-oil-jump.jpg",
+        "alerts/2026-12-02/0537_hormuz-oil-jump.txt",
+        "alerts/2026-12-02/0537_hormuz-oil-jump.json"
+      ],
+      "sources": [
+        "뉴스핌 https://www.newspim.com/news/view/20261202000020",
+        "헤럴드경제 https://biz.heraldcorp.com/article/10955971",
+        "The National https://www.thenationalnews.com/business/energy/2026/12/01/oil-up-nearly-5-on-supply-concerns-amid-rising-regional-tension/",
+        "디지털데일리 https://www.ddaily.co.kr/page/view/2026120206414517805",
+        "MTN https://news.mtn.co.kr/article/2026120206131727634"
+      ]
+    },
+    {
+      "time": "2026-12-02T09:13+09:00",
+      "title": "11월 소비자물가 2.7%(3개월 연속 둔화), 석유류 +11.1%(기여 0.44%p), 신선식품 -7.4%, 근원물가(식료품·에너지 제외) 2.9%",
+      "files": [
+        "alerts/2026-12-02/0800_nov-cpi.jpg",
+        "alerts/2026-12-02/0800_nov-cpi.txt",
+        "alerts/2026-12-02/0800_nov-cpi.json"
+      ],
+      "sources": [
+        "뉴스핌 https://www.newspim.com/news/view/20261202000053",
+        "이투데이 https://www.etoday.co.kr/news/view/2655603",
+        "뉴스1 https://www.news1.kr/economy/trend/6372689"
+      ]
+    },
+    {
+      "time": "2026-12-02T09:13+09:00",
+      "title": "워런 버핏 별세(향년 96세), 버크셔 해서웨이 공식 성명",
+      "files": [
+        "alerts/2026-12-02/0801_buffett-dies.jpg",
+        "alerts/2026-12-02/0801_buffett-dies.txt",
+        "alerts/2026-12-02/0801_buffett-dies.json"
+      ],
+      "sources": [
+        "버크셔 성명(Business Wire, StockTitan) https://www.stocktitan.net/news/BRK/berkshire-hathaway-announces-the-passing-of-warren-e-buffett-its-1djkl9xw2plc.html",
+        "Investing.com https://www.investing.com/news/company-news/legendary-investor-and-former-berkshire-hathaway-ceo-warren-buffett-dies-at-96-5059991",
+        "연합뉴스 https://www.yna.co.kr/view/AKR20261202028651009 (제목)"
+      ]
+    },
+    {
+      "time": "2026-12-02T10:13+09:00",
+      "title": "코스피 5,383.17(+1.87%) 출발 후 9시20분 5,420대(+2.5%대), 11월 13일 이후 13거래일 만에 5,400선 회복·5거래일 연속 상승, 美 필라델피아 반도체 +4.71%, 외국인 순매수, SK하이닉스 5% 안팎·삼성전자 3% 안팎",
+      "files": [
+        "alerts/2026-12-02/0920_kospi-5400-reclaim.jpg",
+        "alerts/2026-12-02/0920_kospi-5400-reclaim.txt",
+        "alerts/2026-12-02/0920_kospi-5400-reclaim.json"
+      ],
+      "sources": [
+        "이투데이 https://www.etoday.co.kr/news/view/2655649",
+        "강원도민일보 https://www.kado.net/news/articleView.html?idxno=2088654",
+        "파이낸셜뉴스 https://www.fnnews.com/news/202612020907458993"
+      ]
+    },
+    {
+      "time": "2026-12-02T12:13+09:00",
+      "title": "한은 잠재성장률 재추정: 2026~2028년 2.4%(2021~2025년 2.3%), 2000년 이후 첫 반등, 자본 기여 1.2→0.9%p",
+      "files": [
+        "alerts/2026-12-02/1200_potential-growth.jpg",
+        "alerts/2026-12-02/1200_potential-growth.txt",
+        "alerts/2026-12-02/1200_potential-growth.json"
+      ],
+      "sources": [
+        "연합뉴스 https://www.yna.co.kr/view/AKR20261202090100002",
+        "디지털타임스 https://www.dt.co.kr/article/12098478",
+        "청년일보 https://www.youthdaily.co.kr/news/article.html?no=230638"
+      ]
+    },
+    {
+      "time": "2026-12-03T07:13+09:00",
+      "title": "美 ADP 11월 민간고용 +7만6천명(예상 8만), 10월 8.6만→6.7만 하향, 임금 유지 3.0%·이직 4.8%",
+      "files": [
+        "alerts/2026-12-02/2215_adp-nov-jobs.jpg",
+        "alerts/2026-12-02/2215_adp-nov-jobs.txt",
+        "alerts/2026-12-02/2215_adp-nov-jobs.json"
+      ],
+      "sources": [
+        "ADP 보도자료",
+        "폭스비즈니스",
+        "한국경제",
+        "CNBC"
+      ]
+    },
+    {
+      "time": "2026-12-03T07:13+09:00",
+      "title": "2027년도 예산 825조원 국회 통과(사상 최대, 올해 727.9조 대비 약 13%↑), 정부안 대비 4.1조 순증, 찬성 181",
+      "files": [
+        "alerts/2026-12-02/2339_budget-825t.jpg",
+        "alerts/2026-12-02/2339_budget-825t.txt",
+        "alerts/2026-12-02/2339_budget-825t.json"
+      ],
+      "sources": [
+        "연합뉴스",
+        "뉴스1",
+        "데일리안"
+      ]
+    },
+    {
+      "time": "2026-12-03T16:13+09:00",
+      "title": "코스피 5,518.27(+3.17%) 마감, 6거래일 연속 상승·11월 4일 이후 약 한 달 만에 5,500선 탈환, 외국인·기관 동반 순매수, 삼성전자 20만1천원(+2.81%)·SK하이닉스 133만7천원(+3.56%), 코스닥 756.13(+3.27%)",
+      "files": [
+        "alerts/2026-12-03/1533_kospi-5500-close.jpg",
+        "alerts/2026-12-03/1533_kospi-5500-close.txt",
+        "alerts/2026-12-03/1533_kospi-5500-close.json"
+      ],
+      "sources": [
+        "한국경제 https://www.hankyung.com/article/2026120377436",
+        "아주경제 https://www.ajunews.com/view/20261203154707345",
+        "한국경제TV https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612030157",
+        "이투데이 https://www.etoday.co.kr/news/view/2656561"
+      ]
+    },
+    {
+      "time": "2026-12-03T22:13+09:00",
+      "title": "빅테크 8곳(오픈AI·구글 등) 양자내성 암호 전환 공동성명·美 NSA 등 권고 후 비트코인 11%대 급락, 5만2천달러대, 하루 청산 17억달러 이상",
+      "files": [
+        "alerts/2026-12-03/2045_bitcoin-quantum-crash.jpg",
+        "alerts/2026-12-03/2045_bitcoin-quantum-crash.txt",
+        "alerts/2026-12-03/2045_bitcoin-quantum-crash.json"
+      ],
+      "sources": [
+        "연합뉴스 https://www.yna.co.kr/view/AKR20261203193600002",
+        "한국경제 https://www.hankyung.com/article/202612038472i",
+        "코인데스크 https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
+        "헤럴드경제(청산) https://biz.heraldcorp.com/article/10958619",
+        "bitcoin.com(청산 $1.77B)"
+      ]
+    },
+    {
+      "time": "2026-12-04T07:13+09:00",
+      "title": "美 신규 실업수당 청구 18만1천건(예상 19.6만), 1969년 5월 이후 최저·추수감사절 주간 착시 가능성, 계속청구 173만(+4.4만), 4일 밤 11월 고용보고서(예상 +9만·4.1%)",
+      "files": [
+        "alerts/2026-12-04/0416_jobless-claims-1969.jpg",
+        "alerts/2026-12-04/0416_jobless-claims-1969.txt",
+        "alerts/2026-12-04/0416_jobless-claims-1969.json"
+      ],
+      "sources": [
+        "MTN https://news.mtn.co.kr/article/2026120406001890734",
+        "서울경제 https://www.sedaily.com/article/20122618",
+        "연합뉴스 https://www.yna.co.kr/view/AKR20261204004600072",
+        "AIR News https://www.airnews.in/articles/fd53946bbd-us-jobless-claims-fall-to-181-000-as-hiring-stays-weak"
+      ]
+    },
+    {
+      "time": "2026-12-04T13:30+09:00",
+      "title": "코스피 장중 5,682.55(+2.98%) 고점 후 하락 전환, 13:05 5,364.20(-2.79%)·코스닥 725.52(-4.05%). WSJ 오픈AI 4분기 매출 내부 목표 약 20% 미달(연환산 약 500억달러) 보도 계기, 외국인 순매도 전환, 삼성전자·SK하이닉스 3%대 하락",
+      "files": [
+        "alerts/2026-12-04/1305_kospi-openai-reversal.jpg",
+        "alerts/2026-12-04/1305_kospi-openai-reversal.txt",
+        "alerts/2026-12-04/1305_kospi-openai-reversal.json"
+      ],
+      "sources": [
+        "연합뉴스 https://www.yna.co.kr/view/AKR20261204081851008 (서플 게재본으로 확인)",
+        "이투데이 https://www.etoday.co.kr/news/view/2656990",
+        "아시아경제 https://view.asiae.co.kr/article/2026120412190205323",
+        "인베스팅닷컴(WSJ 인용) https://kr.investing.com/news/stock-market-news/article-2199133"
+      ]
+    },
+    {
+      "time": "2026-12-04T15:12+09:00",
+      "title": "코스닥(14:13, 코스닥150 선물 -6.02%) 이어 코스피(14:43, 코스피200 선물 -5.13% 814.88) 매도 사이드카 발동. 코스피 -4%대 후반·고점 5,682.55 대비 7%대 중반 하락, WSJ 오픈AI 매출 미달 보도 여파",
+      "files": [
+        "alerts/2026-12-04/1443_kospi-kosdaq-sidecar.jpg",
+        "alerts/2026-12-04/1443_kospi-kosdaq-sidecar.txt",
+        "alerts/2026-12-04/1443_kospi-kosdaq-sidecar.json"
+      ],
+      "sources": [
+        "이투데이 https://www.etoday.co.kr/news/view/2657069",
+        "뉴스토마토 https://www.newstomato.com/ReadNews.aspx?no=1323056",
+        "OBC 더원방송 https://www.theonetv.kr/news/articleView.html?idxno=256733",
+        "한국경제(제목: 고점 대비 7.61%) https://www.hankyung.com/article/2026120400456"
+      ]
+    },
+    {
+      "time": "2026-12-04T16:13+09:00",
+      "title": "코스피 5,241.55(-276.72p, -5.01%) 마감, 7거래일 만에 하락·6거래일 상승분(820.76p)의 약 3분의 1 반납, 올해 26번째 5% 이상 급락. 코스닥 711.39(-5.92%). 삼성전자 18만8,800원(-6.07%)·SK하이닉스 125만3,000원(-6.28%), 외국인 9,579억 순매도",
+      "files": [
+        "alerts/2026-12-04/1533_kospi-5pct-close.jpg",
+        "alerts/2026-12-04/1533_kospi-5pct-close.txt",
+        "alerts/2026-12-04/1533_kospi-5pct-close.json"
+      ],
+      "sources": [
+        "이투데이 https://www.etoday.co.kr/news/view/2657115",
+        "EBN https://www.ebn.co.kr/news/articleView.html?idxno=1733986",
+        "아주경제 https://www.ajunews.com/view/20261204155938040",
+        "연합뉴스(목록 제목)"
+      ]
+    },
+    {
+      "time": "2026-12-04T20:25+09:00",
+      "title": "OECD 경제전망: 한국 성장률 올해 3.8%(9월 3.7%)·내년 3.1%(9월 2.6%, 0.5%p 상향)·2028년 2.8%, 물가 올해 2.7%·내년 2.3%로 하향, 잠재성장률 내년 2.2%. 반도체 호황 수출·투자가 상향 이유",
+      "files": [
+        "alerts/2026-12-04/1900_oecd-korea-growth.jpg",
+        "alerts/2026-12-04/1900_oecd-korea-growth.txt",
+        "alerts/2026-12-04/1900_oecd-korea-growth.json"
+      ],
+      "sources": [
+        "뉴스핌 https://www.newspim.com/news/view/20261204000882",
+        "뉴스토마토 https://www.newstomato.com/ReadNews.aspx?no=1323098",
+        "연합뉴스·한국경제(목록 제목)"
+      ]
+    },
+    {
+      "time": "2026-12-05T07:13+09:00",
+      "title": "美 11월 비농업 고용 -6천명(예상 +9만), 9·10월 합계 7.8만 하향, 실업률 4.1→4.0%, 임금 +0.2%(전년비 3.0%). 8~9일 FOMC 0.25%p 인상 전망 유지·0.5%p 베팅 소멸(로이터)",
+      "files": [
+        "alerts/2026-12-04/2230_nov-jobs-minus.jpg",
+        "alerts/2026-12-04/2230_nov-jobs-minus.txt",
+        "alerts/2026-12-04/2230_nov-jobs-minus.json"
+      ],
+      "sources": [
+        "BLS https://www.bls.gov/news.release/empsit.htm",
+        "야후파이낸스 https://finance.yahoo.com/economy/article/the-us-lost-jobs-last-month-unemployment-ticked-down-133629425html-140949325.html",
+        "CBS https://www.cbsnews.com/news/november-jobs-report-us-hiring-unemployment-rate/",
+        "로이터(야후 게재) https://finance.yahoo.com/economy/policy/articles/fed-rate-hike-seen-next-160753717.html"
+      ]
+    },
+    {
+      "time": "2026-12-05T07:13+09:00",
+      "title": "SK하이닉스 자회사 솔리다임, 美 뉴욕주 마시 450억달러(약 59~60조원) 낸드 공장 2곳 계획 철회(3일 부지 옵션 종료, 호컬 주지사실 확인). 다롄 장비 수출 승인 문제·낸드 수요 둔화 배경, 회사는 \"구체적 계획 미확정\"",
+      "files": [
+        "alerts/2026-12-04/2226_hynix-ny-fab-drop.jpg",
+        "alerts/2026-12-04/2226_hynix-ny-fab-drop.txt",
+        "alerts/2026-12-04/2226_hynix-ny-fab-drop.json"
+      ],
+      "sources": [
+        "로이터(Investing.com/야후) https://finance.yahoo.com/technology/articles/sk-hynix-solidigm-drops-45b-134057903.html",
+        "코리아데일리 https://en.koreadaily.com/sk-hynix-new-york-nand-plant-cancellation/",
+        "연합뉴스·한국경제(목록 제목)"
+      ]
+    },
+    {
+      "time": "2026-12-05T11:25+09:00",
+      "title": "나스닥·NYSE 아카 23시간 거래 시작: 현지 6일(일) 밤 9시부터 야간 세션(21~04시 ET = KST 11~18시), 매일 20~21시 ET 휴지, 주말 없음. 시장가 불가·기준가 ±20% 밖 거부, 8월 야간 비중 0.9%(SEC 직원)",
+      "files": [
+        "alerts/2026-12-05/1043_us-23hour-trading.jpg",
+        "alerts/2026-12-05/1043_us-23hour-trading.txt",
+        "alerts/2026-12-05/1043_us-23hour-trading.json"
+      ],
+      "sources": [
+        "나스닥 https://www.nasdaq.com/23-5-trading",
+        "유로뉴스 https://euronews.com/2026/12/01/what-23-hour-trading-of-us-stocks-means-for-european-investors",
+        "247월스트리트 https://247wallst.com/investing/2026/11/30/nasdaq-and-nyse-arca-are-set-to-launch-23-hour-stock-trading-on-dec-6/",
+        "연합뉴스(목록 제목, 원문 WebFetch 권한 대기 만료)"
+      ]
+    },
+    {
+      "time": "2026-12-06T18:25+09:00",
+      "title": "일본은행, 17~18일 회의에서 기준금리 1.25%→1.5%(0.25%p) 인상 방침 정부에 전달(교도통신 보도, 공식 발표 전). 1일 기준 OIS 인상 확률 약 93%, 3일 달러당 161.47엔(4개월 최고)",
+      "files": [
+        "alerts/2026-12-06/1657_boj-hike-1-5.jpg",
+        "alerts/2026-12-06/1657_boj-hike-1-5.txt",
+        "alerts/2026-12-06/1657_boj-hike-1-5.json"
+      ],
+      "sources": [
+        "로이터(마켓스크리너) https://www.marketscreener.com/news/boj-has-told-japan-government-it-plans-to-raise-rate-to-1-5-next-week-kyodo-reports-ce7851d2d181f421",
+        "인베스팅닷컴 https://www.investing.com/news/stock-market-news/bank-of-japan-informs-government-of-plans-to-raise-rates-to-15--kyodo-5069555",
+        "연합뉴스(목록 제목, 원문 WebFetch 권한 대기 만료)"
+      ]
+    },
+    {
+      "time": "2026-12-07T11:25+09:00",
+      "title": "LG에너지솔루션, 6일 새벽 외부 사이버 공격 확인 후 네트워크 선제 차단 → 오창 1·2공장 포함 국내외 전 공장 생산 중단(7일 공시). 순차 재개 예정, 재가동 시점 미정, 실적 영향 확인 중",
+      "files": [
+        "alerts/2026-12-07/1023_lges-cyber-shutdown.jpg",
+        "alerts/2026-12-07/1023_lges-cyber-shutdown.txt",
+        "alerts/2026-12-07/1023_lges-cyber-shutdown.json"
+      ],
+      "sources": [
+        "세계일보 https://www.segye.com/newsView/20261207505778",
+        "지디넷코리아 https://zdnet.co.kr/view/?no=20261207101851",
+        "정경뉴스 https://kpenews.com/View.aspx?No=4346122",
+        "한국경제·매일경제(목록 제목, 한경 원문 WebFetch 권한 대기 만료)"
+      ]
+    },
+    {
+      "time": "2026-12-07T17:13+09:00",
+      "title": "대만 가권지수 5.07% 급락(38,886.28, 4만 선 이탈), TSMC 동반 하락. 엔비디아가 10-Q 제출 지연과 함께 대만발 일부 수출통제 대상 선적의 미국 규정 준수 재검토 발표한 영향. 코스피 -0.34%(5,223.94), 삼전·닉스 1%대 하락",
+      "files": [
+        "alerts/2026-12-07/1548_taiwan-5pct-nvidia.jpg",
+        "alerts/2026-12-07/1548_taiwan-5pct-nvidia.txt",
+        "alerts/2026-12-07/1548_taiwan-5pct-nvidia.json"
+      ],
+      "sources": [
+        "SBS https://news.sbs.co.kr/english/article.do?news_id=N1008881443",
+        "블룸버그(제목) https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
+        "FPJ(블룸버그 인용) https://www.freepressjournal.in/business/taiwan-stock-market-crashes-5-as-nvidia-reviews-chip-shipments-over-us-regulatory-compliance",
+        "로이터(더스탠다드) https://www.thestandard.com.hk/finance/article/350521/Nvidia-delays-quarterly-filing-as-board-probes-CEO-Huang-export-control-practices",
+        "연합뉴스(목록 제목, 원문 WebFetch 권한 대기 만료)"
+      ]
+    },
+    {
+      "time": "2026-12-08T09:13+09:00",
+      "title": "10월 경상수지 503.6억달러 흑자 역대 2위(1위 9월 614.6억), 두 달 연속 500억 돌파. 상품수지 500.2억, 반도체 수출 257%↑(통관), 서비스 -29.5억, 본원소득 +40.2억",
+      "files": [
+        "alerts/2026-12-08/0800_current-account-oct.jpg",
+        "alerts/2026-12-08/0800_current-account-oct.txt",
+        "alerts/2026-12-08/0800_current-account-oct.json"
+      ],
+      "sources": [
+        "https://biz.heraldcorp.com/article/10961926",
+        "https://www.etoday.co.kr/news/view/2657979",
+        "https://www.fnnews.com/news/202612080752023018"
+      ]
+    },
+    {
+      "time": "2026-12-08T21:25+09:00",
+      "title": "신현송 한은 총재 FT 콘퍼런스 대담: '물가 2% 수렴 확신 들 때까지 긴축 유지', 한국은 'K자형 경제의 극명한 사례', 7월 이후 3차례 인상",
+      "files": [
+        "alerts/2026-12-08/2120_bok-shin-tightening.jpg",
+        "alerts/2026-12-08/2120_bok-shin-tightening.txt",
+        "alerts/2026-12-08/2120_bok-shin-tightening.json"
+      ],
+      "sources": [
+        "https://view.asiae.co.kr/article/2026120821023978036",
+        "https://www.ajunews.com/view/20261208211136968",
+        "https://www.yna.co.kr/view/AKR20261208186300002"
+      ]
+    },
+    {
+      "time": "2026-12-09T08:13+09:00",
+      "title": "삼성전자, 美 데이터센터·공조기기 업체 모덱서스 지분 100% 144.6억달러(약 19조원) 인수 계약 공시(9일). 삼성 M&A 역대 최대, 종결 내년 3분기 예정. 모덱서스 3월 결산 매출 4조1838억원(+23.1%), 순이익 -34.0%",
+      "files": [
+        "alerts/2026-12-09/0804_samsung-modexus.jpg",
+        "alerts/2026-12-09/0804_samsung-modexus.txt",
+        "alerts/2026-12-09/0804_samsung-modexus.json"
+      ],
+      "sources": [
+        "https://www.etoday.co.kr/news/view/2658536",
+        "https://www.news1.kr/industry/general-industry/6380475",
+        "https://biz.heraldcorp.com/article/10963293",
+        "연합뉴스·한국경제(목록 속보 제목, 연합 원문 WebFetch 권한 대기 만료)"
+      ]
+    },
+    {
+      "time": "2026-12-09T08:13+09:00",
+      "title": "3분기 국민소득(잠정): 명목 GDP 전년比 29.7%↑(1979년 2분기 이후 최고), 실질 GDP 1.1%(속보치 +0.1%p), 실질 GNI 전년比 18.7%↑(39년6개월 만 최대), 민간소비 -0.2%, GDP 디플레이터 25.3%↑",
+      "files": [
+        "alerts/2026-12-09/0800_gdp-q3-nominal.jpg",
+        "alerts/2026-12-09/0800_gdp-q3-nominal.txt",
+        "alerts/2026-12-09/0800_gdp-q3-nominal.json"
+      ],
+      "sources": [
+        "https://biz.heraldcorp.com/article/10963301",
+        "https://www.fnnews.com/news/202612090754597253",
+        "https://www.ajunews.com/view/20261209074425193",
+        "한국은행 보도자료(원문 WebFetch 권한 대기 만료)"
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "time": "2026-12-02T16:13+09:00",
+      "title": "15:13 이후 수집분(updated_at 15:38): 코스피 5,348.86(+1.22%) 장종료, 원/달러 1,326.2원(+0.1원), 블랙록 美주식 비중확대 상향, 한화M&S 공개매수, 매경 증권(+9시간 표기: 리포트·해설·시황), 북중 정상회담 후속 등 국제 기사",
+      "reason": "코스피는 이미 발송한 5400 회복의 후속 마감 시황, 환율 변동 미미, 블랙록은 운용사 전망, 나머지는 시총 상위 30 밖·리포트·국제로 기준 밖. 신규 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-02T17:13+09:00",
+      "title": "저장소 수집분 updated_at 15:38(90분 초과), news.yml 재수집 요청이 실행 환경 권한에서 다시 거부되어 웹 검색으로 16:13 이후 뉴스 확인: 삼성전자·SK하이닉스 반등 특징주 등 오전 반도체 랠리 후속 기사만 확인",
+      "reason": "이미 발송한 코스피 5400 회복의 후속, 금리·지표·시총 상위 30 실적·공시 신규 건 없음. 신규 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-02T18:13+09:00",
+      "title": "news.yml 재수집 성공(updated_at 18:13), 17:13 이후 수집분: 3분기 낸드 매출 25% 증가(트렌드포스), 코스닥·PEF 임원 미공개 M&A 정보 적발, 엔화 19년 최저 해설, 증권사 리포트·목표가, 퀀텀레일 지분 취득, 국제 기사",
+      "reason": "시장조사 자료·불공정거래 적발·해설·리포트로 알림 기준 밖, 금리·지표·시총 상위 30 실적·공시 신규 건 없음. 신규 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-02T19:13+09:00",
+      "title": "18:13 이후 신규 수집분 없음(updated_at 18:13, 60분 경과로 재수집 기준 90분 미만). 수집 목록의 매경 증권(+9시간 표기) 항목은 18:13 실행에서 이미 검토",
+      "reason": "새 후보 없음. 신규 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-02T20:13+09:00",
+      "title": "news.yml 재수집 성공(updated_at 20:13), 19:13 이후 신규: 하나은행장·하나카드 대표 인사, 증안펀드 위원장 인사, 한경 지면 기사(12월 근원물가 전망, 65세 정년 법안, OCI-SK실트론 폴리실리콘 계약, 버핏 추모 해설), 국제 정세 기사",
+      "reason": "인사·해시·전망 기사·시총 상위 30 밖 계약으로 알림 기준 밖, 금리·지표 발표·시장 급변 신규 건 없음. 신규 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-02T21:13+09:00",
+      "title": "21:13 실행: 뉴스 파일 updated_at 20:13(60분 전, 90분 이내라 재수집 안 함), 20:13 실행 이후 새 수집분 없음(매경 증권 +9시간 표기 항목은 20:13 실행에서 검토됨)",
+      "reason": "신규 후보 없음. 신규 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-02T22:13+09:00",
+      "title": "news.yml 재수집 성공(updated_at 22:13), 21:13 이후 신규: 젠슨황 12시간 청문회 \"칩 中 우회 반출 인정\"(종합, 16:14 기사·14:40 오후시황에서 이미 다룬 사건), 中 기업 화웨이 전환 해설, 이형일 차관 잠재성장률 3% 발언, 백화점·정년 법안·농협 인사·국제 기사, 매경 증권(+9시간 표기, 이전 실행에서 검토)",
+      "reason": "엔비디아 청문회는 기존 사건 후속, 잠재성장률은 12:13 알림 후속 발언, 나머지는 해설·인사·국제로 기준 밖. 신규 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-02T23:13+09:00",
+      "title": "23:13 실행: 뉴스 파일 updated_at 22:13(60분 전, 90분 이내라 재수집 안 함), 22:13 실행 이후 새 수집분 없음(매경 증권 +9시간 표기 항목은 이전 실행에서 검토됨)",
+      "reason": "신규 후보 없음. 신규 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-03T07:13+09:00",
+      "title": "news.yml 재수집 성공(12-03 파일 생성), 23:13 이후 신규: 11월 외환보유액 4,492.6억달러(4년7개월 만 최대), 뉴욕증시 혼조·엔비디아 3%↓(젠슨황 청문회 후속), 국제유가 소폭 상승(호르무즈 후속), 버핏 추모 기사, 자영업자 변동금리 대출, 미래에셋생명 급등, 국제·정치 기사, 매경 증권(+9시간 표기)",
+      "reason": "한 번에 최대 2건 규칙으로 ADP·예산안 2건만 발송. 외환보유액은 상대적으로 중요도 낮아 보류, 엔비디아·유가·버핏은 기존 사건 후속, 나머지는 해설·국제로 기준 밖",
+      "link": null
+    },
+    {
+      "time": "2026-12-03T08:13+09:00",
+      "title": "08:13 실행: 뉴스 파일 updated_at 07:13(60분 전, 90분 이내라 재수집 안 함), 07:13 실행 이후 새 수집분 없음(매경 증권 +9시간 표기 항목은 이전 실행에서 검토됨)",
+      "reason": "신규 후보 없음. 신규 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-03T09:13+09:00",
+      "title": "09:13 실행: 뉴스 파일 updated_at 08:50(23분 전, 재수집 안 함), 08:13 이후 신규: 증권사 리포트(SK·셀트리온·현대백화점·삼성증권·농심), 전기차 세액공제 업계 환영, 삼성E&A 신용등급, 해수부 예산(예산안 후속), 젠슨황·중국 칩(기존 사건 후속), 브라질 역성장·러 공습 등 국제, 외국인·개인 수급 분석",
+      "reason": "알림 기준(금리·주요 지표·시총 상위 실적/공시·시장 급변) 해당 없음. 신규 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-03T11:15+09:00",
+      "title": "news.yml 재수집(11:13 수집), 08:50 이후 신규: 코스피 6거래일째 상승 5,400선 등락(개장·종합), 삼전닉스 강보합, 메타 구글 AI칩 도입 추진, 美 하원·국방부 엔비디아 발언(청문회 후속), 미래기금 초과세수 39조 투입, 지역화폐 예산 확대 핀테크·코나아이 급등, 가상자산 해외이전 한은 보고, 전력기기주 강세, 증권사 리포트·해설·인사·국제, 매경 증권(+9시간 표기)",
+      "reason": "코스피는 완만한 상승으로 급변 아님, 엔비디아는 기존 청문회 사건 후속, 메타-구글 칩은 보도 단계 계약(실적 아님), 미래기금·지역화폐는 예산안 후속, 나머지 상위30 밖·해설·인사·국제. 신규 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-03T12:13+09:00",
+      "title": "12:13 실행: 뉴스 파일 updated_at 11:13(60분 전, 90분 이내라 재수집 안 함), 11:15 실행 이후 새 수집분 없음",
+      "reason": "신규 후보 없음. 신규 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-03T13:13+09:00",
+      "title": "13:13 실행: 뉴스 파일 updated_at 11:13(120분 전) → news.yml 재수집 시도했으나 이 실행 환경에서 dispatch 권한 거부됨. 기존 파일에 12:13 이후 새 수집분 없음",
+      "reason": "신규 후보 없음. 신규 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-03T16:13+09:00",
+      "title": "16:13 실행: news.yml dispatch 4회째 권한 거부, 뉴스 파일 updated_at 11:13 그대로 → WebSearch로 직접 후보 확인",
+      "reason": "코스피 3%대 급등 마감·5,500 탈환 1건 발송. 수급 금액은 매체마다 달라(한경·한경TV 외국인 7,390억 vs 아주 1조1,501억) 카드에 금액 미기재. 환율 2년 만 1,320 하회는 장중 사이드바 단일 확인이라 제외",
+      "link": null
+    },
+    {
+      "time": "2026-12-03T17:13+09:00",
+      "title": "16:13 이후 수집분(17:13 수집): 코스피 5,500 탈환 마감 종합·개미 11조 매도/외국인 5조 순매수(기존 코스피 알림 후속), 원/달러 장중 1,320원 하회(2년 2개월만)·종가 4.9원 내린 1,321.3원, 국고채 3년물 3.766%, 신한은행장·하나증권·동원 등 인사, 두나무 부회장 사의, 두산밥캣코리아 중국 계열사 967억 출자, 자본시장 대전환위 출범, S&P 성장률 전망, 매경 기사(시각 +9시간 표기 이상: 리포트·특징주·기획)",
+      "reason": "기존 알림 후속, 환율 변동폭 작음(4.9원), 인사·전망·비상위30·소규모 출자. 신규 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-03T18:13+09:00",
+      "title": "17:13 이후 수집분(17:41 수집): 신한투자證 美 람다 투자 2배 회수(단독), 하나증권 각자대표·신한은행장 등 인사, 개미 매도·외국인 반도체 매수(기존 코스피 알림 후속), ETF/인버스 ETN 거래, 청년미래적금 2차, 김정은 방중 귀국·후티 미사일 등 국제, 식약처 예산·지자체 기금 등",
+      "reason": "인사·해설·기존 알림 후속·상위30 밖·국제로 알림 기준 밖. 신규 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-03T19:13+09:00",
+      "title": "18:13 이후 WebSearch 확인분: 삼성·SK하이닉스 내년 영업익 1000조 전망(증권가 전망), D램 장기계약 비교(해설), SK하이닉스 인사, 美 선물 약세·엔비디아 CEO 상원 청문회 예정(아직 미발생)",
+      "reason": "전망·해설·인사·예정 일정으로 알림 기준 밖. 신규 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-03T20:13+09:00",
+      "title": "19:13 이후 수집분(20:13 dispatch 재수집): HD한국조선해양 LNG운반선 3척 1조 수주, 현대차 울산 전기차 신공장(30년만), 원·엔 820원 19년여만 최저, 국고채 발행 계획 해설, 자본시장 대전환위·인사·국제·생활",
+      "reason": "조선 수주·현대차 공장은 오늘자 2곳 교차확인 실패(WebFetch 권한 미응답, 검색 결과 없음), HD한국조선해양은 상위30 목록 밖. 원·엔은 수준 기사로 급변 아님. 나머지 기준 밖. 신규 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-03T21:13+09:00",
+      "title": "20:13 이후 수집분: 신규 없음. 매경 시각 이상 표기분(람다 투자 회수·하나증권 인사·코스피 5500 회복 종합·구글 앱 외부결제 허용·자본시장 대전환위 등)은 기검토 또는 기준 밖, 연합 빅테크 암호체계 공동성명(국제·기준 밖)",
+      "reason": "알림 기준 해당 건 없음. 신규 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-03T22:13+09:00",
+      "title": "20:13 이후 수집분(22:13 dispatch 재수집): 후티·폴란드·가자 등 국제, 마이크론 골드만 매수추천(해설), 금융위 인사, 신세계 AI 지분투자, 美 상무 청문회 수용, 美 중국차 규제(19:25, 해설성), 기타 생활·투자 기사",
+      "reason": "알림 기준 밖 또는 기존 후속. 비트코인 급락 1건만 알림",
+      "link": null
+    },
+    {
+      "time": "2026-12-03T23:13+09:00",
+      "title": "22:13 이후: 신규 수집분 없음. 매경 시각 이상 표기분(비보존 FDA 미팅, 골드만 AI 부채 경고, 코인거래소 지분 규제 검토, 스틱 국민성장펀드, 한양증권 금리 인하, 기존 코스피·람다·인사 후속) 검토. WebSearch로 미국 장중 이벤트 확인했으나 오늘자 확인 가능한 큰 건 없음",
+      "reason": "알림 기준 밖 또는 기존 후속. 신규 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-04T07:13+09:00",
+      "title": "23:13 이후 수집분(07:13 재수집): 美 11월 서비스업 PMI 55.8(연합 단독, 2차 확인 못 함), 트럼프-워시 통화·금리 인하 압박(정치 발언, 연준 공식 아님), 뉴욕증시 혼조(다우 8거래일 만 하락, 큰 변동 아님), 젠슨황 청문회(사생활·정치), 금 3%↑·비트코인 5만달러선(기존 알림 후속), 엔화 4개월 최저 美日 공조, 증권사 3분기 순익 급감, 매경 칼럼·버핏 기획 등",
+      "reason": "기준 밖·기존 후속·사실 확인 부족. 실업수당 1건만 알림",
+      "link": null
+    },
+    {
+      "time": "2026-12-04T08:12+09:00",
+      "title": "07:13 이후: 신규 수집분 없음(news updated_at 07:13, 59분 경과로 재수집 불필요). 매경 시각 이상 표기분(버핏 기획·신한증권 투자 등)은 지난 실행에서 검토됨",
+      "reason": "신규 후보 없음. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-04T09:13+09:00",
+      "title": "07:13 이후 수집분(09:13 재수집): 코스피 1.83% 오른 5,619.51 개장·7거래일째 상승(연합), 증권사 리포트(하나·IBK·대신·LS·신한 등 종목·환율·방산 전망), \"FOMC 인상 선반영\" IBK 의견, 美 2년만 최대 은행파산 해설(하나), LG전자 8% 급등 해설, 젠슨황 청문회·트럼프 발언, 테슬라-스페이스X 합병설, 美의회 중국차 금지 추진, 뉴욕증시 혼조·SK하닉 ADR, 매경 증권(+9시간 시각 표기: JP모간 단독·버핏 기획 등)",
+      "reason": "코스피 개장 상승은 서킷브레이커·사이드카 없는 연속 상승으로 기존 급등 알림의 후속, 증권사 전망·리포트는 예측성이라 기준 밖, 합병설·JP모간 단독은 단일 출처, 청문회·의회 추진은 정치·입법 단계, 나머지 상위30 밖·해설·국제. 신규 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-04T10:13+09:00",
+      "title": "09:13 이후: 신규 수집분 없음. 매경 +9시간 시각 표기분(JP모간 단독·버핏 기획·증권사 리포트 등)은 09:13 실행에서 검토됨",
+      "reason": "신규 후보 없음. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-04T11:13+09:00",
+      "title": "09:13 이후 수집분(11:13 재수집): 20조원대 한국판 국부펀드 내년 5천억 현금출자(연합), 앤트로픽 21일 나스닥100 편입·패시브 수요 16조(연합·한경), 한화시스템 3,350억 SAR 위성 계약, 글로벌 낸드 3분기 매출 역대 최고(트렌드포스), 양자·보안주 급등, 코스피 7거래일 상승·삼전닉스 강세, 엔화 약세, 정부-10대그룹 K-뉴딜 간담회, 수출 1조달러 포상, 매경 +9시간 시각 표기분",
+      "reason": "국부펀드는 7월 31일 이미 발표된 계획(20조+α)의 구체화 후속, 앤트로픽 지수 편입은 개별 종목 이벤트로 기준 밖(기존 판단 유지), 한화시스템은 시총 상위30 밖, 낸드 점유율은 업계 통계, 코스피·양자주는 기존 알림 후속·테마, 나머지 해설·행사·국제. 신규 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-04T12:12+09:00",
+      "title": "11:13 이후: 신규 수집분 없음. 매경 +9시간 시각 표기분(JP모간 단독·버핏 기획·증권사 리포트 등)은 이전 실행에서 검토됨",
+      "reason": "신규 후보 없음. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-04T13:12+09:00",
+      "title": "11:13 이후 수집분(13:13 재수집): 가상자산 3조 청산, 산업대출 34조 증가(한은), S&P500 자사주 최대, 앤트로픽 신고가, 테일러메이드 매각 3.8조, 국고채 혼조 등",
+      "reason": "가상자산 청산은 전일 비트코인 알림 후속, 산업대출은 기준 밖 통계, 나머지 개별·국제·해설. 코스피 급반전 1건만 알림",
+      "link": null
+    },
+    {
+      "time": "2026-12-04T14:12+09:00",
+      "title": "13:12 이후: 신규 수집분 없음(뉴스 파일 updated_at 13:13, 90분 이내라 재수집 생략). 매경 +9시간 시각 표기분은 이전 실행에서 검토됨",
+      "reason": "신규 후보 없음. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-04T15:12+09:00",
+      "title": "14:12 이후 수집분(15:12 재수집): 인도 RBI 50bp 인상, 현대건설 압구정3 5.5조 도급, 테일러메이드 매각, 美의회 칩규제 3법 NDAA 포함 접근, 억만장자 통계, 가상자산 과세 유예(매경 +9시간 표기), 수출 포상 등",
+      "reason": "RBI는 연준·한은 아님, 현대건설은 시총 상위30 밖, 칩규제는 입법 단계, 나머지 개별·해설·행사. 연합·한경 원문은 WebFetch 권한 대기 만료로 이투데이·뉴스토마토·더원방송으로 확인. 삼성전자·SK하이닉스 등락률(-5.72%·-6.21%)과 정확 지수는 단일 출처라 카드에서 제외",
+      "link": null
+    },
+    {
+      "time": "2026-12-04T16:13+09:00",
+      "title": "15:12 이후 수집분(15:56 수집): 코스피·코스닥 마감(알림), 환율 기준가, 투자자별 매매 표, TSMC 외국인 지분, 삼성증권 정보유출 보상, 코나아이 특징주, 매경 +9시간 시각 표기분(JP모간 단독·테일러메이드·가상자산 과세 유예 등)",
+      "reason": "마감은 사이드카 알림의 후속이지만 지수 확정치·7거래일 만의 하락 전환이라 기준 4로 1건 알림. 나머지 표·개별·국제·해설·이전 검토분. 아주경제 외국인 순매도 1조3,378억은 이투데이·EBN(9,579억)과 달라 2곳 일치값 사용. 연합 원문 WebFetch는 권한 대기 만료",
+      "link": null
+    },
+    {
+      "time": "2026-12-04T17:13+09:00",
+      "title": "16:13 이후: 신규 수집분 없음(updated_at 15:56). 매경 +9시간 시각 표기분은 이전 실행에서 검토됨",
+      "reason": "신규 후보 없음. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-04T18:13+09:00",
+      "title": "17:13 이후 수집분(18:13 재수집): 산업은행 퇴직연금·뱅킹 해킹 정황(속보), 정부 PQC 전환 가이드라인 준비, 조선 11월 수주 점유율 14%, 키옥시아 자사주·美상장, 디에이치 반포124 분양가, SK온 中법인 매각, 증권사 3Q 순익 60% 감소, 국고채 하락, 씨티 환율 전망, 코스피 마감 종합·해설(알림 완료), 매경 +9시간 표기분",
+      "reason": "산업은행 해킹은 조사 단계·시장 전체 영향 아님, PQC는 전일 비트코인 알림 후속, 마감 기사는 16:13 알림의 후속, 나머지 기준 밖 통계·개별·해외·해설·전망. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-04T19:12+09:00",
+      "title": "18:13 이후: 신규 수집분 없음(updated_at 18:13). 매경 +9시간 시각 표기분은 이전 실행에서 검토됨",
+      "reason": "신규 후보 없음. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-04T20:25+09:00",
+      "title": "19:12 이후 수집분(19:57 수집): 비트코인 7000만원 붕괴, 하이닉스·삼성 목표 기사, 테일러메이드 매각(F&F), 즉시연금 분쟁 종결, 쿠팡이츠, KT&G, 성장금융 출자, 양자·보안주 특징주, 매경 +9시간 표기분",
+      "reason": "비트코인은 전일 알림 후속, 나머지 기준 밖 개별·해설·이전 검토분. OECD 명목성장률 23.6%·45년만 최고는 한경 단독 표현이라 카드에서 제외. 연합·한경 원문 WebFetch는 권한 대기 만료로 뉴스핌·뉴스토마토로 확인",
+      "link": null
+    },
+    {
+      "time": "2026-12-04T21:13+09:00",
+      "title": "20:25 이후: 신규 수집분 없음(updated_at 19:57, 90분 이내라 재수집 생략). 매경 +9시간 시각 표기분은 이전 실행에서 검토됨",
+      "reason": "신규 후보 없음. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-04T22:14+09:00",
+      "title": "19:57 이후 수집분(22:13 재수집): 증권사 순익 60% 감소(매경, +9시간 시각 표기), 버핏 연재, 키옥시아 자사주 매입(한경), K반도체 중국 경고 분석, 부자아빠 경고, 국제 단신",
+      "reason": "증권사 실적은 업계 해설이며 상위30 종목 아님, 키옥시아는 코스피 종목 아님, 나머지는 칼럼·분석·국제 단신. 신규 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-04T23:13+09:00",
+      "title": "22:14 이후: 신규 수집분 없음(updated_at 22:13, 90분 이내라 재수집 안 함). 매경 +9시간 시각 표기분(가상자산 과세 유예·K-IPO 지수 등)은 22:13 수집분으로 이미 검토",
+      "reason": "신규 후보 없음. 알림 없음"
+    },
+    {
+      "time": "2026-12-05T07:13+09:00",
+      "title": "22:13 이후 수집분(07:13 재수집): 엔비디아 7~8% 급락·나스닥 2.3~2.4% 하락(오픈AI·분기보고서 지연), 트럼프 금리 인하 압박 발언, 비트코인 5만달러 붕괴, 美 소비자심리 10개월 최고, 버핏 가족장, 젠슨황 청문회·인가 박탈, TSMC 美공장, 증권사 순익 60% 감소, 테일러메이드 매각, 매경 +9시간 표기분 등",
+      "reason": "한 번 최대 2건이라 고용·하이닉스 우선. 엔비디아·나스닥 하락은 전일 오픈AI 쇼크 후속이자 빅테크 실적 아님(아침 장 마감 정리 후보), 비트코인은 기존 알림 후속, 트럼프 발언은 정치 발언, 나머지 해설·국제·개별. SK하이닉스 ADR 5%대 하락은 한경 단독이라 제외. 연합·CNBC 원문 WebFetch는 권한 대기 만료로 BLS·야후(로이터)·CBS·코리아데일리로 확인",
+      "link": null
+    },
+    {
+      "time": "2026-12-05T08:13+09:00",
+      "title": "07:13 이후: 신규 수집분 없음(updated_at 07:13, 90분 이내라 재수집 안 함). 매경 +9시간 시각 표기분(버핏100·비트코인·금은 ETF)은 07:13 수집분으로 이미 검토",
+      "reason": "신규 후보 없음. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-05T09:13+09:00",
+      "title": "07:13 이후 수집분(09:13 재수집): 엔비디아 분기보고서 연기·재무통제 중대결함(종합), 삼성전자 美 냉각업체 모딘 인수 막바지 보도, 뉴욕증시 하락 종합, 오픈AI 매출 전략, 다음주 경제 프리뷰, 수출 HBM 분석, 예탁금 90조, 한-메르코수르 협상 재개, 버핏 가족장, 中해커 AI 해킹, F-16 추락, 하이닉스 뉴욕 철회 후속(한경) 등",
+      "reason": "엔비디아는 07:13 검토한 보고서 지연의 후속, 삼성-모딘은 11월 13일 협상 보도의 후속이자 공식 발표 전 보도(연합 원문 WebFetch 권한 대기 만료), 하이닉스는 알림 완료 건 후속, 나머지 해설·프리뷰·국제 단신. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-05T10:13+09:00",
+      "title": "09:13 이후: 신규 수집분 없음(updated_at 09:13, 90분 이내라 재수집 안 함). 09:13 수집분(엔비디아 보고서 연기 종합·삼성-모딘 등)은 이전 실행에서 검토됨",
+      "reason": "신규 후보 없음. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-05T11:25+09:00",
+      "title": "10:13 이후 수집분(11:13 재수집): 젠슨황 청문회(2건), ASML 中수출 규제 완화 거부, 다음주 프리뷰, 비트코인 손실권, F-16·이란, 유튜브 광고 개방, 테슬라 中 주행보조 등",
+      "reason": "젠슨황은 엔비디아 보고서 지연 이슈 후속, ASML은 네덜란드 규제 기존 입장 후속 보도, 나머지 해설·국제 단신. 23시간 거래만 알림",
+      "link": null
+    },
+    {
+      "time": "2026-12-05T12:13+09:00",
+      "title": "11:25 이후: 신규 수집 없음(updated_at 11:13, 90분 이내라 재수집 안 함). 미검토분은 매경 [버핏100]·비트코인·원자재ETF 해설 3건뿐",
+      "reason": "칼럼·해설은 제외 대상. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-05T13:13+09:00",
+      "title": "11:13 이후 수집분(12:28 수집): 트럼프 \"美에 공장 안 지으면 300% 관세\" 발언, S&P500 주간 보합(황 리스크), 빌리 홀리데이 사면, 도쿄도지사 발언, ICE 총격, 노동장관 리노공업 방문, 다이소·청년 혜택 기사, 매경 23시간 거래 후속·버핏100 등",
+      "reason": "트럼프 300% 관세는 연설 중 위협 발언으로 구체 정책 발표 아님(이전 200% 발언과 같은 유형), S&P 주간 정리는 엔비디아 이슈 후속, 23시간 거래는 알림 완료 건 후속, 나머지 국제 단신·행사·칼럼. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-05T14:13+09:00",
+      "title": "12:28 이후 수집분(14:13 재수집): 젠슨황 청문회 종합(메시지 삭제), 왈츠 백악관 대변인 지명, 송미령 장관 화천 기본소득, 中 부패조사, 롯데百·제니, 네팔 홍수 등",
+      "reason": "젠슨황 청문회는 엔비디아 이슈 후속, 나머지 인사·국제 단신·칼럼. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-05T15:13+09:00",
+      "title": "14:13 이후 수집분(15:01 수집): 매경 美증시 낮 11시 매매(23시간 거래 후속), FAO 세계식량가격지수 2개월 연속 하락, 트럼프 김정은 발언, 혼다 사장 인선, 신차·연말소비·올리브영 기획, 젠슨황 청문회 후속 등",
+      "reason": "23시간 거래·젠슨황은 알림 완료/기존 이슈 후속, FAO 지수는 알림 기준 지표(미·한 주요 지표) 아님, 나머지 국제 단신·인사·기획기사. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-05T17:13+09:00",
+      "title": "15:01 이후 수집분(17:12 재수집): 매경 엑스게이트 급등(이주의 Bull기둥), 美증시 낮 11시 매매(23시간 거래 후속), 스타벅스 컵 리셀, 한경 ETF·엔캐리 칼럼, 中 터널 화재·파키스탄 인질극 등 국제 단신",
+      "reason": "23시간 거래는 알림 완료 건 후속, 엑스게이트는 시총 상위 30 아님·주간 정리 기사, 나머지 칼럼·국제 단신·생활 기사. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-05T18:13+09:00",
+      "title": "17:13 이후: 신규 수집 없음(updated_at 17:12, 90분 이내라 재수집 안 함). 17:12 수집분은 이전 실행에서 검토됨",
+      "reason": "신규 후보 없음. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-05T19:13+09:00",
+      "title": "17:12 이후 수집분(19:13 재수집): 호르무즈 美 전투기 추락(종합), 이란 英 중재 요청, 中 부패조사, 존 웨인 국유림, 매경 美증시 낮 11시 매매·엑스게이트 Bull기둥",
+      "reason": "호르무즈 전투기는 오전 F-16·이란 건 후속·주말 휴장 중 국제 단신, 23시간 거래는 알림 완료 건 후속, 엑스게이트는 시총 상위 30 아님, 나머지 국제 단신. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-05T20:13+09:00",
+      "title": "19:13 이후: 신규 수집 없음(updated_at 19:13). 엑스게이트·美증시 낮 매매는 이전 실행에서 검토됨",
+      "reason": "신규 후보 없음. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-05T21:13+09:00",
+      "title": "19:13 이후 수집분(21:13 재수집): 오만만 UAE 앞바다 유조선 피격, 이란 英 중재 요청, 바이낸스 양자보안 지원·비트코인 하락, 참다랑어 쿼터 확대, 웅진씽크빅 개인정보 유출, 버핏 칼럼·유통/주류 기획, 국제 사건 단신",
+      "reason": "유조선 피격·이란은 호르무즈 사태 후속(주말 휴장, 단일 출처), 비트코인은 알림 기준 밖·기존 암호 보안 이슈 후속, 나머지 단신·칼럼·기획. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-05T22:12+09:00",
+      "title": "21:13 이후: 신규 수집 없음(updated_at 21:13, 59분 경과로 재수집 불필요)",
+      "reason": "신규 후보 없음. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-05T23:13+09:00",
+      "title": "21:13 이후 수집분(23:13 재수집): M&A복덕방 기획(맘스터치·케이조선), 엑스게이트 주간 급등 기획, CNBC AI 고용 기획, 평균소득 분포 기사",
+      "reason": "칼럼·기획·주간 정리뿐, 엑스게이트는 이전 검토분. 알림 기준 해당 없음. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-06T07:13+09:00",
+      "title": "23:13 이후 수집분(07:12 재수집): 비트코인 4만달러선 급락(양자 공포), 美 연준 추가 긴축 전망, 뉴욕증시 주간전망(FOMC·CPI), 칩플레이션 컴퓨터 물가, 한은·노무라 성장 전망 비교, K방산 시총 감소, 저축은행 실적, 나스닥 23시간 거래 후속, 공매도 잔고, 엔비디아 美의회 대중 강경론 등",
+      "reason": "비트코인은 12/03 알림한 양자 암호 이슈 후속·알림 기준 밖, 연준 긴축은 전망 기사(새 발언·결정 아님), 23시간 거래·엔비디아는 기존 이슈 후속, 나머지 주말 기획·해설·프리뷰. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-06T08:13+09:00",
+      "title": "07:13 이후: 신규 수집 없음(updated_at 07:12)",
+      "reason": "신규 후보 없음. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-06T10:13+09:00",
+      "title": "09:13 이후: 신규 수집 없음(updated_at 09:13)",
+      "reason": "신규 후보 없음. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-06T11:13+09:00",
+      "title": "10:13 이후 수집분(11:13 재수집): 무협 내년 수출 1.4조달러 전망, 10억 부자 54.5만명(KB 부자보고서), 비트코인 급락 해설, 나스닥 23시간 거래, 스페이스X 지수 편입 기획, 은행 예금금리 인상, 20대 비정규직 비중, 美국방 日 방위비 압박 등",
+      "reason": "수출은 협회 전망(공식 지표 발표 아님), 비트코인·23시간 거래는 기존 이슈 후속, 나머지 기획·재테크·생활 기사. 알림 기준 해당 없음. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-06T12:13+09:00",
+      "title": "11:13 이후 수집분(updated_at 12:04): 삼전닉스 2배 ETF 해외 상장 기획, 나스닥 23시간 거래 후속, 금융자산 10억 부자(KB보고서) 후속, 배당 재테크, 스페이스X 지수 편입 기획, AI 활용기업 청년채용 축소 설문, 쿠팡이츠 도착보장, 남중국해 中·필리핀 충돌, 서울시·중기부 행사 단신 등",
+      "reason": "기존 이슈 후속·기획·설문·행사 단신뿐, 남중국해 충돌은 시장 영향 확인 안 됨(주말). 알림 기준 해당 없음. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-06T14:13+09:00",
+      "title": "13:13 이후 수집분(14:12 재수집): 나스닥 23시간 거래 후속(앤트로픽 호가·삼전닉스 해설), 센트로이드PE 골프장 인수 추진, 신한금융 AI 확대, 지구단위계획·지자체 수출협약·공모전 단신, 해외 국제 단신",
+      "reason": "기존 이슈 후속·기획·단신뿐, 시총 상위 30 공시·지표·통화정책 해당 없음. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-06T15:18+09:00",
+      "title": "14:13 이후 수집분(updated_at 14:50): 李대통령 '주가누르기 방지법' 상속세 시가 90% 상한 조항 삭제 지시(임광현 비서실장 SNS 공개), 젠슨 황 CIA 국장 비판, 中 위성 미사일 요격 시험, 에스피지 실적 전망, 에코프로비엠·삼성SDI 전망 기사, 그 외 이전 검토분",
+      "reason": "주가누르기 방지법은 이미 국회 조세소위를 통과한 조항 삭제의 뒷이야기 공개(새 정책 결정 아님, SBS·매일일보·세계일보 확인), 나머지는 국제 단신·증권사 전망·시총 상위 30 외 종목. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-06T16:13+09:00",
+      "title": "15:18 이후 수집분(16:13 재수집): 버핏 관점 한국주식 기획 4건(한국경제), 대한항공 항공우주 매출 기사, 中 해상풍력, 중남미 무역포럼, 국제 사건사고 단신, 헤드라인·날씨",
+      "reason": "기획·전망·국제 단신뿐, 지표·통화정책·시총 상위 30 공시·시장 급변 해당 없음. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-06T17:13+09:00",
+      "title": "16:13 이후 수집분(17:13 재수집): 무역의 날 수출 기업 기획 다수(한국경제), [단독] 여수 석유화학 사업재편, 로봇개 방산 경쟁, 새해 달라지는 10가지, 호르무즈 F-16 오인사격 조사(종합), 다카이치 정치자금 논란, 매경 ETF·금은 시세 주말 기획",
+      "reason": "기획·단독 단일 출처·국제 단신·기존 이슈 후속뿐, 지표·통화정책·시총 상위 30 공시·시장 급변 해당 없음. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-06T18:25+09:00",
+      "title": "17:13 이후 수집분(18:12 재수집): GS건설 1.6조 정비사업 수주, 中 중소은행 예금금리 인하, 한경 주간 전망·버핏株 기획, 매경 ETF·PEF·금은 기획, 중동 국제 단신, 이전 검토분 재등장",
+      "reason": "시총 상위 30 외 종목·기획·국제 단신. 일본은행 건만 알림",
+      "link": null
+    },
+    {
+      "time": "2026-12-06T19:13+09:00",
+      "title": "18:25 이후: 신규 수집 없음(updated_at 18:12)",
+      "reason": "신규 후보 없음. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-06T20:18+09:00",
+      "title": "19:13 이후 수집분(20:13 재수집): 포스코 잭니클라우스GC 매각 불발, 한경 주말 기획 다수(실질임금·조선 수주 전망·제약바이오 실적·증권가 선호주·금 동반 하락), 독일·캐나다 국제 단신, 기존 검토분 재등장",
+      "reason": "기획·전망·국제 단신·시총 상위 30 외 이슈. 지표·통화정책·시총 상위 30 공시·시장 급변 해당 없음. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-06T22:12+09:00",
+      "title": "21:12 이후 수집분(22:12 재수집): ETF 거래 톱10 레버리지·인버스 기획(매경), 벤츠 독일 주 35시간 폐지, 한경 주말 데이터·투자톡 기획 2건, 자이텍스 두바이 개막, 시드니 총격 1주기·이스라엘 연정·나이지리아 습격 국제 단신",
+      "reason": "기획·행사·국제 단신뿐. 지표·통화정책·시총 상위 30 공시·시장 급변 해당 없음. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-06T23:12+09:00",
+      "title": "22:12 이후: 신규 수집 없음(updated_at 22:12)",
+      "reason": "신규 후보 없음. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-07T07:15+09:00",
+      "title": "23:12 이후 수집분(07:12 재수집): 트럼프 '연준 금리 대폭 인하해야' 발언, 자산운용사 3분기 순익 94% 감소, 나스닥 23시간 거래 후속, 中企 대출 변동금리 80%, 한-아세안 FTA 협상, 젠슨 황 법무부 이슈, 이스라엘 정권교체·호르무즈 등 국제 단신, 매경·한경 주말 기획(ETF·PEF·버핏·머니캘린더)",
+      "reason": "트럼프 발언은 연준 인사 발언·결정 아님(반복된 압박), 23시간 거래는 12/05 알림 후속, 나머지는 시총 상위 30 외·기획·국제 단신. 알림 기준 해당 없음. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-07T08:13+09:00",
+      "title": "07:15 이후: 신규 수집 없음(updated_at 07:12)",
+      "reason": "신규 후보 없음. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-07T09:16+09:00",
+      "title": "08:13 이후 수집분(09:13 재수집): 코스피 1.90% 상승 출발(5,341.38)·코스닥 1.69%, 증권사 '美 고용 감소에 빅스텝 우려 완화' 해설, 비트코인 4만6천달러 진정, 내년 美금리 예측 격차, 23시간 거래 회의론, 한미약품 대표 해임안 논의(매경 단독, +9시간 표기), 증권사 목표가·전망, 국제·지역 단신",
+      "reason": "코스피는 직전 -5% 급락 뒤 1%대 반등 출발로 급변·사이드카 아님(마감 확인 대상), 고용·비트코인·23시간 거래는 기존 알림 후속, 한미약품은 시총 상위 30 외, 나머지 전망·기획·단신. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-07T11:25+09:00",
+      "title": "10:13 이후 수집분(11:13 재수집): 코스피 장중 하락 전환(5,100대), 삼성전자 20조 빅딜 임박설(한경), 현대건설 마천5구역 1.1조 수주, 한경연 내년 3.9% 성장 전망, 보안주 상한가, 비트코인 휴면 물량 이동, 젠슨 황 관련 수사, 세계 100대 방산 매출, 매경 +9시간 표기 기획·MK시그널, 국제·지역 단신",
+      "reason": "코스피는 상승분 반납 수준으로 급변 아님, 삼성 빅딜은 보도성 추정(공시 아님), 현대건설은 시총 상위 30 외, 나머지 전망·기획·단신. LG엔솔 건만 알림",
+      "link": null
+    },
+    {
+      "time": "2026-12-07T12:13+09:00",
+      "title": "11:13 이후 수집분(12:07 재수집): 트럼프 300% 관세압박에 삼성·SK 고심(연합 해설), 노무라 삼성전자·SK하이닉스 목표 하향(매경), 코스피 장중 양전·5,300선 탈환 시도, 국고채 금리 하락, 한경연 3.9% 성장(종합), 금융위·금감원 제도, 엔비디아 직원 AI서버 밀수출, 매경 +9시간 표기 기획·MK시그널, 국제·생활 단신",
+      "reason": "300% 관세는 이전에 알림 제외한 위협 발언의 후속 해설, 노무라는 증권사 목표가(금지 영역), 코스피는 장중 등락으로 급변 아님, 나머지 제도·전망·기획·단신. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-07T13:13+09:00",
+      "title": "12:13 이후 수집분(13:13 재수집, 신규 8건): 10대 그룹 회사채 순상환(연합), 고려아연 게르마늄 기대 급등(특징주), 유진증권 다올 인수조건 재검토, 가짜 주식앱 피해(매경 +9시간 표기), AI 창업, 국제 단신(네타냐후·中·스리랑카)",
+      "reason": "고려아연은 실적·계약·공시 아닌 특징주 주가 기사, 회사채·인수·사기 피해는 시장 전체 사건 아님, 나머지 국제·기획 단신. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-07T16:13+09:00",
+      "title": "14:13 이후 수집분(15:16 재수집, 신규 54건): 김진일 금통위원 \"금통위 회의 줄일 필요 없어\"(연합), SK이노-SKIET 합병 신고서 효력발생·내년 2월 합병(연합), 코스피 오후시황 5260선 강보합(한경), 키옥시아 자사주 매입 급등, 유진증권·다올 주주보호, 전남광주 수출, 마더스제약 상장 철회, 기관 협약·지역 단신·국제 단신",
+      "reason": "김진일 발언은 회의 횟수 관련으로 금리·물가 발언 아님, SK이노베이션은 시총 상위 30 외, 코스피는 강보합으로 급변 아님, 나머지 해외 개별주·지역·기획·단신. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-07T17:13+09:00",
+      "title": "16:13 이후 수집분(17:13 재수집, 신규 107건): 코스피 0.3% 하락 마감, 원/달러 1,314.4원 2년2개월 최저(8.3원↓), 국제유가 호르무즈 유조선 피습 뒤 상승 전환, LG엔솔 15곳 중 7곳 재개, 통상본부장 관세 발언, SK이노-SKIET 합병, 국고채 금리 하락, 특징주·표·지역·국제 단신",
+      "reason": "환율은 8원대 하락으로 급변 아님, 유가는 반복된 호르무즈 공격의 연장선(상승 전환 수준), LG엔솔은 기존 알림 후속, 나머지 해설·시총 30 외·단신. 대만 5% 급락만 알림",
+      "link": null
+    },
+    {
+      "time": "2026-12-07T18:16+09:00",
+      "title": "17:13 이후 수집분(18:13 재수집): 자본시장대전환위 의무공개매수 50%+1주 제동, 코오롱티슈진 TG-C 美 3상 1차 지표 미충족, 한경협 내년 3.9% 성장(반도체 제외 1.6%), 김진일 금통위원 포워드 가이던스 발언, \"연준 연속 인상\" 전망 해설, 中 내년 경제정책, LG엔솔 후속, 매경 +9시간 표기 기획·특징주, 국제·생활 단신",
+      "reason": "공개매수 제도는 입법 논의 단계, 코오롱티슈진은 시총 상위 30 외, 성장 전망은 민간 단체 전망(이전 제외), 김진일 발언은 가이던스 제도 관련으로 금리·물가 발언 아님, 연준 전망은 해설, LG엔솔은 기존 알림 후속. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-07T19:16+09:00",
+      "title": "18:13 이후 수집분(19:13 재수집, 신규 16건): 中 CXMT HBM3E 양산 시작·수율 40%(한경·연합), 코오롱티슈진 인보사 3상 2건 실패, 나스닥 23시간 개장 첫날, 국민소득 5만弗 해설, 코스피 전망·ETF·금값·해외주식 이월공제 기획, 우박 피해·국제 단신",
+      "reason": "CXMT는 업계 전언 보도로 시총 상위 30 종목의 실적·계약·공시 아님, 코오롱티슈진은 시총 30 외·기존 제외 건 후속, 나스닥 23시간 거래는 예고된 제도 시행 해설, 나머지 기획·해설·단신. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-07T20:13+09:00",
+      "title": "19:13 이후 수집분(20:13 재수집): 노무라 삼전·닉스 목표 하향(매경), 해킹 여파 보안주 8개 상한가, 자본시장대전환위 다올증권 지분 거래 지적, 코오롱티슈진 후속, 자산운용사 순익 급감, 이번주 美금리·브로드컴 예고, 가짜 주식앱·절세 기획, 국제·인사 단신",
+      "reason": "노무라는 증권사 전망으로 기업 실적·공시 아님, 보안주는 특징주, 대전환위·코오롱티슈진·LG엔솔은 기존 제외/알림 후속, 나머지 기획·예고·단신. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-07T21:13+09:00",
+      "title": "20:13 이후 수집분(21:13 재수집, 신규 5건): 다이먼 빅테크 AI 보안 비판(연합), 수익 인증 사기 채팅방, 버핏식 종목선정 분석, 기업 소송·제재 기획, 美 23시간 거래 해설(한경)",
+      "reason": "발언은 연준·한은 금리·물가 발언 아님, 나머지 기획·해설·사기 피해 기사. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-07T22:13+09:00",
+      "title": "21:13 이후 수집분(22:13 재수집): 테슬라·스페이스X 합병 협상 종료(연합·한경), 삼성전자 21조 분석기사(한경), 한미 경영권 분쟁, 은퇴 생활비 기획, 골든글로브·中 인사 등 국제 단신, 매경 증권(+9시간 시각 표기, 이미 검토)",
+      "reason": "테슬라·스페이스X는 빅테크 실적·시총 30 공시 아닌 기업 협상 종료 소식(앞서 합병설도 제외), 삼성 21조는 [분석+] 해설로 원문 확인 실패(한경 WebFetch 권한 대기 만료), 나머지 기획·단신. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-07T23:13+09:00",
+      "title": "22:13 이후 수집분(23:13 재수집, 신규 9건): 이란 원자력청장 핵협상 발언, LG엔솔 재가동 수순(종합3보), 실물 금괴 기획(한경), 골든글로브 후보·크로아티아 공항·EU 외교대표·해리포터 등 국제·문화 단신",
+      "reason": "LG엔솔은 기존 알림 후속, 금괴는 기획, 이란 발언은 시장 급변 없는 국제 단신, 나머지 문화·국제 단신. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-08T07:19+09:00",
+      "title": "23:13 이후 수집분(07:13 재수집): 뉴욕증시 하락 마감(다우 -0.67% 50,420.61, S&P -1.02% 7,222.54, 나스닥 -1.49% 23,826.04, 필라델피아 반도체 -3.96%, 서울경제 영문·마켓스크리너 확인), 테슬라 -10%(스페이스X 합병 무산), 엔비디아 -5.7%, 번스타인 메모리 정점론, 美 대미투자금 76억달러 추가 송금 요구(한경), 비트코인 김프, 국제유가 -1.9%, 기획·국제 단신",
+      "reason": "나스닥 1.5%는 통상 범위(12/02 1.3% 제외 기준 유지), 엔비디아·반도체 약세는 12/07 대만 급락 알림 후속, 테슬라·스페이스X는 기존 제외 건 후속(실적 아님), 번스타인은 증권사 전망, 대미투자 송금 요구는 단일 출처, 나머지 기획·단신. 연합 원문 WebFetch 권한 대기 만료. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-08T09:13+09:00",
+      "title": "07:13 이후 수집분(09:13 재수집, 신규 106건): 코스피 2.11% 하락 출발(5,113.64)·코스닥 700 하회, 외국인 삼전닉스 1.5조 매도(매경), LG엔솔 13곳 재가동, 경제학자 84% 연준 인상(한경), 증권사 목표가·전망, 테슬라·스페이스X 후속, 기획·지역·국제 단신(매경 +9시간 표기)",
+      "reason": "코스피는 2%대 하락 출발 후 낙폭 축소·5200선 회복(이투데이·이데일리)으로 급변 아님, LG엔솔·테슬라는 기존 건 후속, 증권사 목표가·설문·전망 제외, 나머지 기획·단신. 경상수지만 알림. 연합·한경·한은 WebFetch 권한 대기 만료로 헤럴드·이투데이로 확인",
+      "link": null
+    },
+    {
+      "time": "2026-12-08T11:13+09:00",
+      "title": "09:13 이후 수집분(11:13 재수집): 日 3분기 GDP -0.2%, 차기 ECB 총재 발언, 트럼프 셧다운 발언, 젠슨황·법무총괄 증언(엔비디아 후속), 비트코인 30% 급락 언급(디지털엑스), 코오롱티슈진 하한가, 한미약품 CEO 사퇴, 번스타인·노무라 목표가, LG엔솔 보고서, OECD 30년 평가, 은행·지역 단신(매경 +9시간 표기)",
+      "reason": "일본·ECB는 기준 밖 해외 지표·발언, 엔비디아·비트코인·LG엔솔은 기존 알림 후속, 트럼프는 정치 발언, 코오롱티슈진·한미는 시총 30 밖, 목표가·전망 제외, 코스피 장중 급변 신호(사이드카 등) 없음. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-08T12:13+09:00",
+      "title": "11:13 이후 신규 수집분 없음(updated_at 11:13, 90분 이내라 재수집 생략)",
+      "reason": "새 후보 기사 없음. 신규 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-08T13:13+09:00",
+      "title": "11:13 이후 수집분(13:12 재수집): KDI 경제동향(AI 인프라 확장·소비 약화), 中 1~11월 무역흑자·11월 수입 41.8%↑, 내년 세출 75% 상반기 배정, 국고채 금리 하락, 코스피 상승 전환·5200 회복, 中 베네수 원유 수입, 공정위·보험공시·ELS 등 제도 단신, 매경 증권 기획·목표가(+9시간 표기)",
+      "reason": "KDI는 연구기관 진단(공식 지표 발표 아님), 중국 무역은 기준 밖 해외 지표, 예산 배정은 기존 예산의 집행 계획, 코스피는 낙폭 회복으로 급변 아님, 나머지 기획·제도·국제 단신·증권사 전망. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-08T14:13+09:00",
+      "title": "13:13 이후 신규 수집분 없음(updated_at 13:12, 90분 이내라 재수집 생략)",
+      "reason": "새 후보 기사 없음. 신규 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-08T15:13+09:00",
+      "title": "13:13 이후 수집분(15:12 재수집): 관세청 예산, 이형일 차관 국채 발언, AI 회사채 보고서, 테슬라·스페이스X 합병 후속, 젠슨황 증여세 NYT 보도(엔비디아 후속), 대한항공·HD현대중공업 무인기 협약, 삼양식품·대웅제약 수출, 지역·게시판·국제 단신, 매경 인사·M&A 통계·기획(+9시간 표기)",
+      "reason": "금리 결정·주요 지표·시총 30 실적/대형계약·시장 급변 해당 없음. 엔비디아·테슬라는 기존 알림·제외 건 후속, 나머지 정책 발언·기획·단신. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-08T16:13+09:00",
+      "title": "15:13 이후 신규 수집분 없음(updated_at 15:12, 90분 이내라 재수집 생략)",
+      "reason": "새 후보 기사 없음. 신규 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-08T17:13+09:00",
+      "title": "15:12 이후 수집분(16:28 수집): 코스피 +2.00% 5,328.41·코스닥 +3.15% 729.53 마감, 원/달러 1,320.2원(+5.8), 정부 대미투자 1호 76억달러 추가 송금 검토(연합), 카카오 인적분할 3월 연기, 제인스트리트 코어위브 투자, 워시 연준의장 기획, 테슬라·스페이스X·엔비디아 후속, 게시판·지역·국제 단신, 매경 증권 기획·목표가(+9시간 표기)",
+      "reason": "코스피·코스닥은 오전 하락분 만회한 반등 마감으로 사이드카 등 급변 신호 없음, 환율 변동 통상 범위, 대미투자 송금은 정부 \"검토\" 단계(확정 발표 아님), 카카오 분할 일정 연기는 실적·대형계약 아님, 나머지 기존 건 후속·기획·단신. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-08T18:13+09:00",
+      "title": "16:28 이후 수집분(18:12 재수집, 신규 139건): 카타르 LNG선(Umm Salal) 이란 피격·카타르 규탄, 예탁결제원 해킹·개인정보 유출, 中 미국행 갈륨 선적 승인, 소비자물가 품목 개편, 11월 중기대출 6조 증가, 코스피 +2% 마감 시황, 대미투자 76억불 송금 검토(후속), 금융투자 세제 개편 착수(단독), 공시·지역·국제 단신, 매경 증권 기획(+9시간 표기)",
+      "reason": "LNG선 피격은 진행 중인 이란 사태 후속으로 유가 수치 급변 확인 안 됨(브레코더: 가격 변동 수치 없음), 예탁원 해킹은 시총 30·지표·정책 아님, 갈륨·물가 품목 개편·중기대출은 기준 밖, 세제 개편은 단독 단일 출처·착수 단계, 나머지 후속·기획·단신. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-08T19:13+09:00",
+      "title": "18:12 이후 수집분(18:50 수집): 현대카드 해킹 가맹점주 80만명 정보 유출, 美 \"韓 대미투자 76억불 추가 송금\"(후속), 이형일 차관 국채 발언(종합), 대동 비상경영, 한미약품·한미사이언스 장중 8%대 급락(CEO 사임), 코스피 반등 마감 시황, 테슬라·엔비디아 후속, 인사·행사·지역·국제 단신, 매경 증권 기획·영상(+9시간 표기)",
+      "reason": "현대카드는 비상장·시총 30 아님, 대미투자 송금은 기존 제외 건 후속, 한미약품은 시총 30 밖, 나머지 시황·후속·기획·단신. 금리·주요 지표·시장 급변 해당 없음. 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-08T21:25+09:00",
+      "title": "18:50 이후 수집분(21:13 재수집): CNBC 연준 서베이(12월 인상 후 봄 추가 인상 전망), JP모건 코스피 전망 12,500→7,200 하향, 내년 국고채 219.8조 발행, EU 아마존·MS 게이트키퍼, 카드사 해킹 종합, 대동 비상경영, 테슬라-스페이스X 합병 결렬(매경), 국제·기획 단신(매경 +9시간 표기)",
+      "reason": "연준 서베이는 이코노미스트 설문(결정·발언 아님), JP모건은 증권사 전망, 국채 발행 계획·EU 규제·해킹·대동은 기준 밖, 테슬라는 기존 후속. 한은총재 발언 1건만 알림. 연합 원문은 WebFetch 권한 대기 만료로 아시아경제·아주경제·연합 미러로 확인",
+      "link": null
+    },
+    {
+      "time": "2026-12-08T22:13+09:00",
+      "title": "21:25 이후 신규 수집분 없음(updated_at 21:13, 90분 이내라 재수집 생략)",
+      "reason": "새 후보 기사 없음(21:13 수집분은 직전 실행에서 검토 완료). 신규 알림 없음",
+      "link": null
+    },
+    {
+      "time": "2026-12-08T23:13+09:00",
+      "title": "21:13 이후 수집분(23:12 재수집, 신규 9건): 주가누르기 방지법 국회통과·지주사 강세(매경, +9시간 표기), 트럼프 젠슨황 관련 발언, 독일 AfD 주정부 집권, 이란 난방 휴업, 日 이중용도 수출관리, 연말정산·양자암호 기획, 국제 단신",
+      "reason": "주가누르기 방지법은 매경 원문 WebFetch 권한 대기 만료로 열지 못했고, 검색에서 8일 국회 통과를 확인한 다른 주요 언론 없음(같은 날 매경 \"의무공개매수제 여야 재논의\" 기사와도 범위 불명확) → 확인 불가로 제외. 나머지는 기준 밖·후속·기획. 알림 없음",
+      "link": "https://www.mk.co.kr/news/stock/12229304"
+    },
+    {
+      "time": "2026-12-09T07:13+09:00",
+      "title": "23:13 이후 수집분(06:45 수집): 美 10월 무역적자 15%↑ 19개월 최대(연합), 뉴욕증시 나스닥 0.84%↑, 美반도체지수 0.65%↓, 월가 12월 25bp 인상 전망(한경 Fed 워치), 美5개주 앤트로픽 지수편입 연기요청, 美 임시예산안, 기업 달러예금 역대 최대, 국제·기획 단신",
+      "reason": "美 무역수지는 기준 지표(CPI·고용) 밖이고 19개월 최대 흐름은 11/27 상품수지 속보치로 이미 보도된 후속, 연합 원문 WebFetch 권한 대기 만료. 뉴욕증시는 평범한 등락, 12월 인상 전망은 결정 전 전망 기사. 나머지 기준 밖. 알림 없음",
+      "link": "https://www.yna.co.kr/view/AKR20261208192800072"
+    },
+    {
+      "time": "2026-12-09T08:13+09:00",
+      "title": "06:45 이후 수집분(08:12 재수집): FOMC 발표 앞둔 프리뷰·마켓뷰, 정부 16.4조 기업투자 지원, 엔비디아 닷새째 하락, 비트코인 68% 하락, 美검찰 엔비디아칩 밀반출 기소, 뉴욕증시 브리핑, 증권사 리포트·기획·단신",
+      "reason": "FOMC는 결정 전 프리뷰, 기업투자 지원은 정책 패키지 규모 작음, 나머지 후속·시황·리포트·기획. 삼성전자 모덱서스 인수·3분기 국민소득 2건만 알림",
+      "link": null
+    },
+    {
+      "time": "2026-12-09T09:13+09:00",
+      "title": "08:13 이후 신규 수집분 없음(updated_at 08:12, 90분 이내라 재수집 생략)",
+      "reason": "새 후보 기사 없음(08:12 수집분은 직전 실행에서 검토 완료). 신규 알림 없음",
+      "link": null
+    }
+  ],
+  "last_attempt_at": "2026-12-09T09:13+09:00",
+  "last_run_note": "08:12 이후 신규 수집분 없음(updated_at 08:12, 90분 이내라 재수집 생략). 알림 없음",
+  "last_error_resolved": {
+    "time": "2026-12-03T20:13+09:00",
+    "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
+    "note": "20:13 news.yml dispatch 성공, 재수집 정상화"
+  },
+  "last_error": null
 }
