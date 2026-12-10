@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-12-10T22:12+09:00",
+  "last_run_at": "2026-12-10T23:27+09:00",
   "alerted_links": [
     "https://www.yna.co.kr/view/AKR20261119010051091",
     "https://www.mk.co.kr/news/stock/12213396",
@@ -247,7 +247,12 @@
     "https://www.yna.co.kr/view/AKR20261210039200008",
     "https://www.yna.co.kr/view/AKR20261210024400008",
     "https://www.yna.co.kr/view/AKR20261210091900002",
-    "https://www.yna.co.kr/view/AKR20261210099100002"
+    "https://www.yna.co.kr/view/AKR20261210099100002",
+    "https://www.yna.co.kr/view/AKR20261210203251072",
+    "https://www.yna.co.kr/view/AKR20261210203200072",
+    "https://www.hankyung.com/article/2026121030937",
+    "https://www.hankyung.com/article/202612103087i",
+    "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
   ],
   "alerts": [
     {
@@ -1123,15 +1128,24 @@
         "뉴스1 https://www.news1.kr/finance/general-finance/6382278",
         "연합뉴스(목록 제목, 원문 WebFetch 권한 대기 만료)"
       ]
+    },
+    {
+      "time": "2026-12-10T23:27+09:00",
+      "title": "美 11월 CPI 전년比 3.7%(예상 부합, 9월과 같음), 전월比 -0.1%(휘발유 -8.6%, 에너지 -4.6%, 식품 +0.5%), 근원 전년比 2.9%(9월 2.6%)·전월比 0.2%",
+      "files": [
+        "alerts/2026-12-10/2230_us-cpi-nov.jpg",
+        "alerts/2026-12-10/2230_us-cpi-nov.txt",
+        "alerts/2026-12-10/2230_us-cpi-nov.json"
+      ],
+      "sources": [
+        "CBS https://www.cbsnews.com/news/cpi-report-inflation-november-2026/",
+        "Benzinga https://www.benzinga.com/markets/economic-data/26/12/64028873/november-inflation-cpi-data",
+        "StockAnalysis(BLS 데이터) https://stockanalysis.com/news/cpi-inflation-november-2026/",
+        "연합뉴스·한국경제·CNBC(목록 제목, 원문 WebFetch 권한 대기 만료/실패)"
+      ]
     }
   ],
   "skipped": [
-    {
-      "time": "2026-12-04T14:12+09:00",
-      "title": "13:12 이후: 신규 수집분 없음(뉴스 파일 updated_at 13:13, 90분 이내라 재수집 생략). 매경 +9시간 시각 표기분은 이전 실행에서 검토됨",
-      "reason": "신규 후보 없음. 알림 없음",
-      "link": null
-    },
     {
       "time": "2026-12-04T15:12+09:00",
       "title": "14:12 이후 수집분(15:12 재수집): 인도 RBI 50bp 인상, 현대건설 압구정3 5.5조 도급, 테일러메이드 매각, 美의회 칩규제 3법 NDAA 포함 접근, 억만장자 통계, 가상자산 과세 유예(매경 +9시간 표기), 수출 포상 등",
@@ -1723,10 +1737,16 @@
       "title": "21:12 이후 신규 수집분 없음(updated_at 21:12, 90분 이내라 재수집 생략)",
       "reason": "새 후보 기사 없음(매경 +9시간 표기 항목·21:12 수집분은 이전 실행에서 검토). 신규 알림 없음",
       "link": null
+    },
+    {
+      "time": "2026-12-10T23:27+09:00",
+      "title": "21:12 이후 수집분(23:13 재수집, 신규 17건 중 CPI 외): 美 실업수당 19.3만건, CNBC/NRF 소매판매 모니터, DL케미칼 여천NCC 지분 취득, 中 HBM 관측, 李대통령 증시 발언(기검토), 조희대 탄핵 외신, 금값·연말정산 기획, 방산·우크라 단신",
+      "reason": "실업수당은 주간 보조지표, NRF 모니터는 민간 집계, DL케미칼은 시총 상위30 밖, 나머지 기준 밖·기획·단신",
+      "link": null
     }
   ],
-  "last_attempt_at": "2026-12-10T22:12+09:00",
-  "last_run_note": "22:12 실행: updated_at 21:12(60분 경과, 90분 이내라 재수집 생략), 신규 수집분 없음, 알림 없음",
+  "last_attempt_at": "2026-12-10T23:27+09:00",
+  "last_run_note": "23:12 실행: updated_at 21:12(120분 경과)→news.yml 재수집(23:13), 美 11월 CPI 알림 1건",
   "last_error_resolved": {
     "time": "2026-12-03T20:13+09:00",
     "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
