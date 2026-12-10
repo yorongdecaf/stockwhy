@@ -2,6 +2,33 @@
  "date": "2026-12-10",
  "items": [
   {
+   "title": "“늘어나는 AI 해킹, 수혜주는 여기” [오늘 나온 보고서]",
+   "link": "https://www.mk.co.kr/news/it/12230669",
+   "published": "2026-12-10T18:07+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "듀켐바이오 파킨슨병 진단제, 대만 품목허가 신청 준비…2028년 상용화 목표",
+   "link": "https://www.mk.co.kr/news/stock/12230612",
+   "published": "2026-12-10T18:00+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "대한뉴팜, 128년 전통 프랑스 꿀 ‘라 메종 듀 미엘’ 국내 출시",
+   "link": "https://www.mk.co.kr/news/stock/12230610",
+   "published": "2026-12-10T17:55+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "제미나이, 0.39초 만에 대답 ‘뚝딱’ … AI 안경 쓰면 해외여행도 ‘돈 워리~’",
    "link": "https://www.mk.co.kr/news/world/12229950",
    "published": "2026-12-10T14:10+09:00",
@@ -18,6 +45,735 @@
    "source_id": "mk_stock",
    "tier": "press",
    "category": "kr"
+  },
+  {
+   "title": "한은 \"미국 통화정책, 당분간 물가 안정 위한 긴축 기조\"",
+   "link": "https://www.yna.co.kr/view/AKR20261210044900002",
+   "published": "2026-12-10T09:07+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "아폴로 CEO \"엔비디아 혼란, AI 투자 붐 저해\"",
+   "link": "https://www.yna.co.kr/view/AKR20261210043100009",
+   "published": "2026-12-10T09:06+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "코스피, 3% 안팎 오르며 5,400대 안착 시도…코스닥도 2%대 상승",
+   "link": "https://www.yna.co.kr/view/AKR20261210045400008",
+   "published": "2026-12-10T09:05+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[속보] 코스피, 3.1% 상승 5,424 출발…코스닥도 2.3%↑",
+   "link": "https://www.yna.co.kr/view/AKR20261210044000008",
+   "published": "2026-12-10T09:02+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "동서·동서식품, 연말 이웃돕기 성금 8억4천300만원 기탁",
+   "link": "https://www.yna.co.kr/view/AKR20261210038400030",
+   "published": "2026-12-10T09:01+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[코스닥] 16.27p(2.25%) 오른 740.90(개장)",
+   "link": "https://www.yna.co.kr/view/AKR20261210044200008",
+   "published": "2026-12-10T09:01+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[코스피] 163.35p(3.10%) 오른 5,424.23(개장)",
+   "link": "https://www.yna.co.kr/view/AKR20261210044300008",
+   "published": "2026-12-10T09:01+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "CU, 1만원대 자체 브랜드 와인 2종 출시…연말 와인 수요 공략",
+   "link": "https://www.yna.co.kr/view/AKR20261210038800030",
+   "published": "2026-12-10T09:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "신한은행, 정기예금 금리 최고 0.50%p 인상",
+   "link": "https://www.yna.co.kr/view/AKR20261210042000002",
+   "published": "2026-12-10T09:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "KGM 렉스턴 PHEV, 최대 1천191㎞ 달린다…\"한달 유지비 6만원대\"",
+   "link": "https://www.yna.co.kr/view/AKR20261209151800003",
+   "published": "2026-12-10T09:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"한국서 배워 고향서 창업\"…네팔 귀국근로자 경진대회",
+   "link": "https://www.yna.co.kr/view/AKR20261210025200371",
+   "published": "2026-12-10T09:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "생산 지원서 판로까지…코이카·케이마켓, 베트남 농가 돕는다",
+   "link": "https://www.yna.co.kr/view/AKR20261209157000371",
+   "published": "2026-12-10T09:00+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"무늬 바꾸고 가격은 두 배\"…'캠핑계 에르메스'의 가격 전략 [권용훈의 트렌드워치]",
+   "link": "https://www.hankyung.com/article/202612099598i",
+   "published": "2026-12-10T09:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "소 잃기 전에 외양간 고치자…비트코인 급락이 남긴 숙제 [타이거리서치 프리즘]",
+   "link": "https://www.hankyung.com/article/202612099248i",
+   "published": "2026-12-10T09:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "中 합작했지만 '차별화 자신감'…가성비 끝판왕 내놓은 KGM [현장+]",
+   "link": "https://www.hankyung.com/article/202612100580g",
+   "published": "2026-12-10T09:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "국제이주기구, 13일부터 '세계 이주자의 날' 기념 사진전",
+   "link": "https://www.yna.co.kr/view/AKR20261210041000371",
+   "published": "2026-12-10T08:59+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[게시판] SK어스온, 취약노인 보호 공로로 복지부 장관표창",
+   "link": "https://www.yna.co.kr/view/AKR20261210042400003",
+   "published": "2026-12-10T08:57+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "삼성물산 주거플랫폼 홈닉, 2년만에 25개 건설사에 도입",
+   "link": "https://www.yna.co.kr/view/AKR20261210041900003",
+   "published": "2026-12-10T08:56+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "젠슨황, 이젠 미국서 '비호감 인물'…52% \"AI, 인류에 해롭다\"",
+   "link": "https://www.yna.co.kr/view/AKR20261210039800009",
+   "published": "2026-12-10T08:56+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "미국 본토 정조준했다…연 400만병 팔리는 장수막걸리",
+   "link": "https://www.hankyung.com/article/202612100793g",
+   "published": "2026-12-10T08:56+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "하나증권 \"美증시 23시간 거래 도입, 유동성 분산 제한적\"",
+   "link": "https://www.yna.co.kr/view/AKR20261210040400008",
+   "published": "2026-12-10T08:51+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"빅스텝 우려 사라졌다\"…美연준 금리인상에도 증권가 '안도'",
+   "link": "https://www.yna.co.kr/view/AKR20261210039200008",
+   "published": "2026-12-10T08:50+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "다이소 신상 '고양이 단추' 뭐길래…이틀 만에 판매 중단 소동",
+   "link": "https://www.hankyung.com/article/2026121007417",
+   "published": "2026-12-10T08:49+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "중진공, 'APEC 스타트업 성장 포럼'서 기업 경쟁력 강화 논의",
+   "link": "https://www.yna.co.kr/view/AKR20261210037600030",
+   "published": "2026-12-10T08:46+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "2030년 수출 3억달러 목표…충남도, 김 산업 경쟁력 강화 박차",
+   "link": "https://www.yna.co.kr/view/AKR20261210036300063",
+   "published": "2026-12-10T08:43+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "2028년 부산 유엔 해양총회 운영 결의안 채택…준비 본격화",
+   "link": "https://www.yna.co.kr/view/AKR20261210037400051",
+   "published": "2026-12-10T08:43+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[게시판] 한국투자신탁운용, ACE ETF 고객 감사 이벤트",
+   "link": "https://www.yna.co.kr/view/AKR20261210037800008",
+   "published": "2026-12-10T08:42+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"최대 90% 상시 할인\"…롯데백화점이 아울렛보다 싸게 내놓는 비법",
+   "link": "https://www.hankyung.com/article/202612100668g",
+   "published": "2026-12-10T08:41+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "내년 중소기업·소상공인 성장격차 확대…비용·노무부담도 가중",
+   "link": "https://www.yna.co.kr/view/AKR20261210032500030",
+   "published": "2026-12-10T08:40+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "iM증권, 레인보우로보틱스 목표가↑…\"삼성전자와 협력 공고\"",
+   "link": "https://www.yna.co.kr/view/AKR20261210037200008",
+   "published": "2026-12-10T08:40+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "산업은행 해킹에 17개국 IP 동원…전날 당국 합동조사 종료",
+   "link": "https://www.yna.co.kr/view/AKR20261210036800002",
+   "published": "2026-12-10T08:38+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "다올증권 \"반도체 기판 업종, 판가 인상으로 실적 성장 기대\"",
+   "link": "https://www.yna.co.kr/view/AKR20261210036100008",
+   "published": "2026-12-10T08:38+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "트럼프 행정부, AI 활용 사이버보안 엔지니어 채용 공고",
+   "link": "https://www.yna.co.kr/view/AKR20261210036200009",
+   "published": "2026-12-10T08:37+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "대신증권 \"LG씨엔에스, 보안 투자 확대 기대\"…목표주가 상향",
+   "link": "https://www.yna.co.kr/view/AKR20261210036000008",
+   "published": "2026-12-10T08:33+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "연준 점도표 존폐 기로…\"통화정책 블랙박스 될 것\"",
+   "link": "https://www.yna.co.kr/view/AKR20261210035600009",
+   "published": "2026-12-10T08:32+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "'춤추는 대수사선' 서장역 日배우 기타무라 소이치로 별세",
+   "link": "https://www.yna.co.kr/view/AKR20261210035100073",
+   "published": "2026-12-10T08:32+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[머니톡스] 연준의 '긴축파고'…익숙한 저금리 환경은 잊어라",
+   "link": "https://www.yna.co.kr/view/AKR20261210034100546",
+   "published": "2026-12-10T08:30+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "'가능한 사랑', 美흑인영화비평가협회서 최우수 해외영화 수상",
+   "link": "https://www.yna.co.kr/view/AKR20261210033900075",
+   "published": "2026-12-10T08:30+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "메가커피서 해장까지?…일주일 만에 18만개 팔린 신메뉴",
+   "link": "https://www.hankyung.com/article/202612100688g",
+   "published": "2026-12-10T08:30+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "하나증권, 동국제약 목표가↑…\"4분기 화장품 등 매출 성장\"",
+   "link": "https://www.yna.co.kr/view/AKR20261210034800008",
+   "published": "2026-12-10T08:25+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "日 반중 정서 고조 속 요코하마서 中여성 '묻지마 폭행' 당해",
+   "link": "https://www.yna.co.kr/view/AKR20261210032400073",
+   "published": "2026-12-10T08:22+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "기술보증기금 신임 상임이사에 조희수 전 경기중기청장",
+   "link": "https://www.yna.co.kr/view/AKR20261210034000051",
+   "published": "2026-12-10T08:21+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "'불륜추문' 젠슨황 연봉 1달러…2천500억원 주식보상 박탈(종합2보)",
+   "link": "https://www.yna.co.kr/view/AKR20261210027352009",
+   "published": "2026-12-10T08:19+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[밤 사이 해외 뉴스 영상] Fed, 만장일치로 금리 인상…'내년 추가 인상' 예고",
+   "link": "https://www.hankyung.com/article/202612100709i",
+   "published": "2026-12-10T08:19+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "캐시 파텔 美FBI 국장 최근 러시아 극비 방문 …13년 만에 처음",
+   "link": "https://www.yna.co.kr/view/AKR20261210032300071",
+   "published": "2026-12-10T08:15+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "세계 최고 CEO 연봉이 1400원?…돌아온 젠슨 황의 충격 근황",
+   "link": "https://www.hankyung.com/article/2026121006277",
+   "published": "2026-12-10T08:15+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"레인보우로보틱스, 삼성전자서 배제당한 것 아냐…목표가↑\"-iM",
+   "link": "https://www.hankyung.com/article/2026121007146",
+   "published": "2026-12-10T08:11+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[오늘의 증권가 콜]AI 보안·로봇·K-뷰티 '맑음'…LG CNS, 레인보우로보틱스, 동국제약 목표주가 줄상향",
+   "link": "https://www.hankyung.com/article/202612100636i",
+   "published": "2026-12-10T08:11+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "연준 금리 인상에 성장 우려 확산…미국 국채 금리 하락",
+   "link": "https://www.yna.co.kr/view/AKR20261210031900009",
+   "published": "2026-12-10T08:09+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[마켓라이브]12월 10일 증시",
+   "link": "https://www.hankyung.com/article/202612100628i",
+   "published": "2026-12-10T08:09+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "역대급 실적 후 첫 M&A…삼성은 왜 모덱서스에 19조 베팅했나",
+   "link": "https://www.hankyung.com/article/2026121006616",
+   "published": "2026-12-10T08:09+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[밤 사이 해외 뉴스] 엔비디아 시총 반토막에도 美 증시가 버티는 이유",
+   "link": "https://www.hankyung.com/article/202612100681i",
+   "published": "2026-12-10T08:05+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[마켓뷰] 엔비디아발 최악 시나리오 피했다…코스피 상승 출발 전망",
+   "link": "https://www.yna.co.kr/view/AKR20261210024400008",
+   "published": "2026-12-10T08:03+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "부산 북항 돔 아레나 건립 추진상황 공유…환승센터 기능 논의",
+   "link": "https://www.yna.co.kr/view/AKR20261210028900051",
+   "published": "2026-12-10T08:03+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"원료는 저렴해지고 제품은 귀해져\"…전문가가 꼽은 유망주 [프리미엄9 투자스쿨]",
+   "link": "https://www.hankyung.com/article/202612087569i",
+   "published": "2026-12-10T08:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "돈 잘 벌던 알짜 방산 정리했는데…'매수' 한목소리 [종목집중탐구]",
+   "link": "https://www.hankyung.com/article/202612086426i",
+   "published": "2026-12-10T08:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+   "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+   "published": "2026-12-10T07:59+09:00",
+   "source": "CNBC Economy",
+   "source_id": "cnbc_economy",
+   "tier": "press",
+   "category": "us"
+  },
+  {
+   "title": "'불륜추문' 젠슨황 연봉 1달러…2천500억원 주식보상 포기(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261210027351009",
+   "published": "2026-12-10T07:53+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "'관악S밸리 리더스 살롱' 출범…정보공유부터 공동사업까지",
+   "link": "https://www.yna.co.kr/view/AKR20261210028400004",
+   "published": "2026-12-10T07:48+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "브로드컴, 매출 전망 시장 예상 상회…AI 반도체 약진",
+   "link": "https://www.hankyung.com/article/202612100612i",
+   "published": "2026-12-10T07:47+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "엔비디아, 마감 어겼던 분기보고서 지각 제출",
+   "link": "https://www.yna.co.kr/view/AKR20261210025700009",
+   "published": "2026-12-10T07:44+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "콜롬비아 대통령 \"날 겨냥한 드론 테러…배후 추적해 심판\"",
+   "link": "https://www.yna.co.kr/view/AKR20261210025800087",
+   "published": "2026-12-10T07:44+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "뉴욕증시, 매파 연준에 출렁…낙폭 만회하며 보합권 마감(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261210016651072",
+   "published": "2026-12-10T07:42+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"동국제약, 화장품 수출 물량 공급 부족할 정도로 호조…목표가↑\"-하나",
+   "link": "https://www.hankyung.com/article/2026121006246",
+   "published": "2026-12-10T07:42+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"LG씨엔에스, AI 해킹 확산에 보안 투자 수혜…목표가↑\"-대신",
+   "link": "https://www.hankyung.com/article/2026121006236",
+   "published": "2026-12-10T07:42+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "엔비디아, 젠슨황 연봉 1달러로 삭감…미확정 주식보상 포기",
+   "link": "https://www.yna.co.kr/view/AKR20261210027300009",
+   "published": "2026-12-10T07:39+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "트럼프, 금리 올린 Fed에 격분…\"美 경제 죽이려 한다\"",
+   "link": "https://www.hankyung.com/article/2026121005987",
+   "published": "2026-12-10T07:38+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"생후 18개월때 납북된 아버지\"…가족들이 눈물로 쏟아낸 사연",
+   "link": "https://www.yna.co.kr/view/AKR20261210023200071",
+   "published": "2026-12-10T07:37+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "지극히 매파인 Fed…그래도 반격 나선 반도체주 [오늘 아침 당신이 알아야 할 7가지]",
+   "link": "https://www.hankyung.com/article/202612100601i",
+   "published": "2026-12-10T07:35+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "브라질 올해 구글 급상승 검색어 1위는 '인간혐오'",
+   "link": "https://www.yna.co.kr/view/AKR20261210020100087",
+   "published": "2026-12-10T07:32+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[연합뉴스 이 시각 헤드라인] - 07:30",
+   "link": "https://www.yna.co.kr/view/AKR20261210022700011",
+   "published": "2026-12-10T07:30+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "양자암호 공포 완화에 비트코인 5만달러 복귀…\"당장 위협 아냐\"",
+   "link": "https://www.yna.co.kr/view/AKR20261210025100091",
+   "published": "2026-12-10T07:30+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "카페 사장님들 돈 들여 장만했는데…\"1년 뒤 퇴출\" 날벼락 [박종관의 정책관통]",
+   "link": "https://www.hankyung.com/article/202612099143i",
+   "published": "2026-12-10T07:29+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "美국무, 트럼프 비판한 젤렌스키 향해 \"감사함 몰라\" 직격",
+   "link": "https://www.yna.co.kr/view/AKR20261210021800071",
+   "published": "2026-12-10T07:24+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "트럼프 \"연준, 美경제 강하다고 죽이려 한다\" 금리인상 맹비난",
+   "link": "https://www.yna.co.kr/view/AKR20261210022100071",
+   "published": "2026-12-10T07:19+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "엔비디아, 분기보고서 지연 일단락…美 정부, 내부통제 조사 본격화",
+   "link": "https://www.hankyung.com/article/202612100591i",
+   "published": "2026-12-10T07:18+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "LH, 부천시 상대 '160억대 부당이득금 반환' 소송 패소",
+   "link": "https://www.yna.co.kr/view/AKR20261209126000065",
+   "published": "2026-12-10T07:17+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "워시 \"물가 여전히 높아…인플레 상황 악화했다 보진 않아\"(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261210011851072",
+   "published": "2026-12-10T07:14+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "삼성 품은 모덱서스 23%↑…냉각주 동반 강세",
+   "link": "https://www.yna.co.kr/view/AKR20261210020300009",
+   "published": "2026-12-10T07:13+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "금리 인상에도 버텼다…뉴욕증시 '혼조 마감'",
+   "link": "https://www.hankyung.com/article/2026121005667",
+   "published": "2026-12-10T07:12+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+   "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+   "published": "2026-12-10T07:10+09:00",
+   "source": "CNBC Finance",
+   "source_id": "cnbc_finance",
+   "tier": "press",
+   "category": "us"
   },
   {
    "title": "美국무 \"일부 국가와 직접 소통안돼 문제…위기시 오해 초래\"(종합)",
@@ -38,11 +794,56 @@
    "category": "kr"
   },
   {
+   "title": "美 금리 인상에도 워시 발언에 낙폭 만회…반도체지수 3.29%↑ [뉴욕증시 브리핑]",
+   "link": "https://www.hankyung.com/article/2026121005576",
+   "published": "2026-12-10T07:03+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "[우분투칼럼] 아프리카 소비자의 일상으로 들어가는 K―소비재",
    "link": "https://www.yna.co.kr/view/AKR20261207152400898",
    "published": "2026-12-10T07:00+09:00",
    "source": "연합뉴스 경제",
    "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "한 달 앞으로 다가온 CES…선투자할 만한 종목 꼽아보니",
+   "link": "https://www.hankyung.com/article/202612099740i",
+   "published": "2026-12-10T07:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "연일 급등하는 지주사株…'주가누르기 방지법' 속 트로이 목마는?",
+   "link": "https://www.hankyung.com/article/202612099357i",
+   "published": "2026-12-10T07:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"한국보다 50만원 싸다고?\"…요즘 뜨는 '일본 특산품'",
+   "link": "https://www.hankyung.com/article/2026120900681",
+   "published": "2026-12-10T07:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[단독] 무탠다드 실적 6000억 육박…K-SPA 2위 굳혔다",
+   "link": "https://www.hankyung.com/article/202612099247i",
+   "published": "2026-12-10T07:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -88,6 +889,24 @@
    "published": "2026-12-10T06:30+09:00",
    "source": "연합뉴스 마켓+",
    "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "12일 내내 올랐다…주가 57% 뛴 '뜻밖의 수혜주' [종목+]",
+   "link": "https://www.hankyung.com/article/2026120995996",
+   "published": "2026-12-10T06:30+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "삼성전자 19조 빅딜 소식에…3분 만에 상한가 찍은 '이 회사' [종목+]",
+   "link": "https://www.hankyung.com/article/2026120996096",
+   "published": "2026-12-10T06:30+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
    "tier": "press",
    "category": "kr"
   },
@@ -2234,20 +3053,20 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-10T07:13+09:00",
+ "updated_at": "2026-12-10T09:12+09:00",
  "last_run": {
   "added": {
-   "fed_press": 2,
+   "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 40,
-   "yna_market": 33,
-   "yna_world": 38,
-   "hk_finance": 40,
-   "hk_economy": 40,
-   "mk_stock": 40,
-   "cnbc_economy": 8,
-   "cnbc_finance": 5,
-   "bok": 2
+   "yna_economy": 27,
+   "yna_market": 13,
+   "yna_world": 15,
+   "hk_finance": 16,
+   "hk_economy": 15,
+   "mk_stock": 3,
+   "cnbc_economy": 1,
+   "cnbc_finance": 1,
+   "bok": 0
   },
   "errors": {
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
