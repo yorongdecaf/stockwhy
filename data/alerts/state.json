@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-12-10T23:27+09:00",
+  "last_run_at": "2026-12-11T07:25+09:00",
   "alerted_links": [
     "https://www.yna.co.kr/view/AKR20261119010051091",
     "https://www.mk.co.kr/news/stock/12213396",
@@ -252,7 +252,13 @@
     "https://www.yna.co.kr/view/AKR20261210203200072",
     "https://www.hankyung.com/article/2026121030937",
     "https://www.hankyung.com/article/202612103087i",
-    "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+    "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+    "https://www.yna.co.kr/view/AKR20261211009251072",
+    "https://www.yna.co.kr/view/AKR20261211009200072",
+    "https://www.hankyung.com/article/2026121132207",
+    "https://www.mk.co.kr/news/world/12231566",
+    "https://www.yna.co.kr/view/AKR20261211006300072",
+    "https://www.hankyung.com/article/202612113170i"
   ],
   "alerts": [
     {
@@ -1143,6 +1149,21 @@
         "StockAnalysis(BLS 데이터) https://stockanalysis.com/news/cpi-inflation-november-2026/",
         "연합뉴스·한국경제·CNBC(목록 제목, 원문 WebFetch 권한 대기 만료/실패)"
       ]
+    },
+    {
+      "time": "2026-12-11T07:25+09:00",
+      "title": "뉴욕증시 10일 일제히 급락: 다우 -1,586.58p(-3.1%) 49,148.59, S&P500 -2.9% 7,046.57, 나스닥 -3.0% 23,334.34. 연준 추가 긴축 우려 + 엔스케일 데이터센터 중단發 AI 투자 불안",
+      "files": [
+        "alerts/2026-12-11/0600_us-stocks-drop-3pct.jpg",
+        "alerts/2026-12-11/0600_us-stocks-drop-3pct.txt",
+        "alerts/2026-12-11/0600_us-stocks-drop-3pct.json"
+      ],
+      "sources": [
+        "AP(야후) https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html",
+        "뉴스1 https://www.news1.kr/world/international-economy/6383338",
+        "파이낸셜뉴스 https://www.fnnews.com/news/202612110622285157",
+        "연합뉴스(목록) https://www.yna.co.kr/view/AKR20261211009251072"
+      ]
     }
   ],
   "skipped": [
@@ -1745,8 +1766,8 @@
       "link": null
     }
   ],
-  "last_attempt_at": "2026-12-10T23:27+09:00",
-  "last_run_note": "23:12 실행: updated_at 21:12(120분 경과)→news.yml 재수집(23:13), 美 11월 CPI 알림 1건",
+  "last_attempt_at": "2026-12-11T07:25+09:00",
+  "last_run_note": "07:12 실행: updated_at 00:02(오래됨)→news.yml 재수집(07:13). 뉴욕증시 3% 급락 알림 1건. 그 외(李대통령 증시 발언, 위성락 핵잠 협의, 이스라엘 정권교체, 美재정적자 등)는 기준 밖",
   "last_error_resolved": {
     "time": "2026-12-03T20:13+09:00",
     "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
