@@ -6797,17 +6797,17 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-10T19:12+09:00",
+ "updated_at": "2026-12-10T19:15+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 10,
-   "yna_market": 3,
-   "yna_world": 7,
-   "hk_finance": 9,
-   "hk_economy": 38,
-   "mk_stock": 10,
+   "yna_economy": 0,
+   "yna_market": 0,
+   "yna_world": 0,
+   "hk_finance": 0,
+   "hk_economy": 0,
+   "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
