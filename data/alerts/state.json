@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-10T08:12+09:00",
+ "last_run_at": "2026-12-10T09:13+09:00",
  "alerted_links": [
   "https://www.yna.co.kr/view/AKR20261119010051091",
   "https://www.mk.co.kr/news/stock/12213396",
@@ -239,7 +239,13 @@
   "https://www.hankyung.com/article/202612100461i",
   "https://www.hankyung.com/article/202612100463i",
   "https://www.hankyung.com/article/202612100464i",
-  "https://www.yna.co.kr/view/AKR20261210018900002"
+  "https://www.yna.co.kr/view/AKR20261210018900002",
+  "https://www.yna.co.kr/view/AKR20261210044000008",
+  "https://www.yna.co.kr/view/AKR20261210044300008",
+  "https://www.yna.co.kr/view/AKR20261210044200008",
+  "https://www.yna.co.kr/view/AKR20261210045400008",
+  "https://www.yna.co.kr/view/AKR20261210039200008",
+  "https://www.yna.co.kr/view/AKR20261210024400008"
  ],
  "alerts": [
   {
@@ -1085,15 +1091,24 @@
     "ABC https://abcnews.com/Business/federal-reserve-expected-raise-interest-rates-ratcheting-inflation/story?id=138750377",
     "연합뉴스·한국경제(목록 제목, 연합 원문 WebFetch 권한 대기 만료)"
    ]
+  },
+  {
+   "time": "2026-12-10T09:13+09:00",
+   "title": "코스피 3.10% 오른 5,424.23 출발(전날 -1.27%, 5,260.88), 코스닥 2.25%↑ 740.90. 연준 0.25%p 인상 다음 날, 반도체 대형주 강세",
+   "files": [
+    "alerts/2026-12-10/0901_kospi-open-3pct.jpg",
+    "alerts/2026-12-10/0901_kospi-open-3pct.txt",
+    "alerts/2026-12-10/0901_kospi-open-3pct.json"
+   ],
+   "sources": [
+    "https://www.dailian.co.kr/news/view/1725482",
+    "https://wikitree.co.kr/articles/1181961",
+    "https://www.ajunews.com/view/20261210085810775",
+    "https://www.yna.co.kr/view/AKR20261210044000008"
+   ]
   }
  ],
  "skipped": [
-  {
-   "time": "2026-12-03T17:13+09:00",
-   "title": "16:13 이후 수집분(17:13 수집): 코스피 5,500 탈환 마감 종합·개미 11조 매도/외국인 5조 순매수(기존 코스피 알림 후속), 원/달러 장중 1,320원 하회(2년 2개월만)·종가 4.9원 내린 1,321.3원, 국고채 3년물 3.766%, 신한은행장·하나증권·동원 등 인사, 두나무 부회장 사의, 두산밥캣코리아 중국 계열사 967억 출자, 자본시장 대전환위 출범, S&P 성장률 전망, 매경 기사(시각 +9시간 표기 이상: 리포트·특징주·기획)",
-   "reason": "기존 알림 후속, 환율 변동폭 작음(4.9원), 인사·전망·비상위30·소규모 출자. 신규 알림 없음",
-   "link": null
-  },
   {
    "time": "2026-12-03T18:13+09:00",
    "title": "17:13 이후 수집분(17:41 수집): 신한투자證 美 람다 투자 2배 회수(단독), 하나증권 각자대표·신한은행장 등 인사, 개미 매도·외국인 반도체 매수(기존 코스피 알림 후속), ETF/인버스 ETN 거래, 청년미래적금 2차, 김정은 방중 귀국·후티 미사일 등 국제, 식약처 예산·지자체 기금 등",
@@ -1686,10 +1701,16 @@
    "title": "07:13 이후 신규 수집분 없음(updated_at 07:13, 90분 이내라 재수집 생략)",
    "reason": "새 후보 기사 없음(매경 +9시간 표기 항목과 07시대 연합 단신·칼럼은 이전 실행에서 검토). 신규 알림 없음",
    "link": null
+  },
+  {
+   "time": "2026-12-10T09:13+09:00",
+   "title": "07:13 이후 수집분(09:12 재수집): 한은 美통화정책 보고서, 연준 점도표 존폐 해설, 젠슨황 보상 박탈·여론조사, 아폴로 CEO 발언, 산은 해킹 조사, 증권사 목표가 상향(레인보우·LG CNS·동국제약), 신한은행 예금금리, 생활·국제·행사 단신, 매경 +9시간 표기 항목",
+   "reason": "한은 보고서·점도표는 연준 알림 후속, 젠슨황·아폴로는 인물·발언 기사, 목표가 리포트·예금금리·단신은 기준 밖. 코스피 3% 출발 1건만 알림",
+   "link": null
   }
  ],
- "last_attempt_at": "2026-12-10T08:12+09:00",
- "last_run_note": "08:12 실행: updated_at 07:13(90분 이내)라 재수집 생략. 신규 수집분 없음, 알림 없음",
+ "last_attempt_at": "2026-12-10T09:13+09:00",
+ "last_run_note": "09:12 실행: news.yml 재수집(09:12) 후 코스피 3.10% 상승 출발 1건 알림",
  "last_error_resolved": {
   "time": "2026-12-03T20:13+09:00",
   "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
