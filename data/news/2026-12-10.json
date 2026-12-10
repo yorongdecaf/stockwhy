@@ -2,6 +2,24 @@
  "date": "2026-12-10",
  "items": [
   {
+   "title": "삼성, 역대 최대 19조 현금 베팅…9년만에 올인한 ‘회사’ 정체는?",
+   "link": "https://www.mk.co.kr/news/stock/12230684",
+   "published": "2026-12-10T18:21+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "초강력 매파 연준... 시장은 왜 겁먹지 않았나",
+   "link": "https://www.mk.co.kr/news/stock/12230672",
+   "published": "2026-12-10T18:13+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "“늘어나는 AI 해킹, 수혜주는 여기” [오늘 나온 보고서]",
    "link": "https://www.mk.co.kr/news/it/12230669",
    "published": "2026-12-10T18:07+09:00",
@@ -47,6 +65,150 @@
    "category": "kr"
   },
   {
+   "title": "캐나다, 새 외교정책 발표…美의존 낮추고 유럽·중국 관계 강화",
+   "link": "https://www.yna.co.kr/view/AKR20261210048500009",
+   "published": "2026-12-10T09:30+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "DL이앤씨, 기후변화 대응 평가 최고 A등급 획득",
+   "link": "https://www.yna.co.kr/view/AKR20261210053000003",
+   "published": "2026-12-10T09:29+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "금호건설, 바닥충격음 차단 성능 최고등급 인정 획득",
+   "link": "https://www.yna.co.kr/view/AKR20261210052000003",
+   "published": "2026-12-10T09:28+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[경제스냅] 필리핀 중앙은행·세계은행, 빗썸서 자금세탁방지 사례 연수",
+   "link": "https://www.yna.co.kr/view/AKR20261210052500002",
+   "published": "2026-12-10T09:27+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "현대건설 힐스테이트 이천역, 조경 부문 우수디자인 선정",
+   "link": "https://www.yna.co.kr/view/AKR20261210043600003",
+   "published": "2026-12-10T09:27+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "그릴 없애고 길어졌다…제네시스, '더 뉴 G90' 디자인 공개",
+   "link": "https://www.yna.co.kr/view/AKR20261210043800003",
+   "published": "2026-12-10T09:25+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "세계의 날씨(12월10일)",
+   "link": "https://www.yna.co.kr/view/AKR20261210043400009",
+   "published": "2026-12-10T09:23+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "디앤디파마텍, 멧세라와 비만약 계약 해지 소식에 급락",
+   "link": "https://www.hankyung.com/article/2026121009636",
+   "published": "2026-12-10T09:22+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[개장시황] 삼성전자 4%·SK하이닉스6% 강세…코스피 5400선 터치",
+   "link": "https://www.hankyung.com/article/202612100820i",
+   "published": "2026-12-10T09:21+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[건강포커스] \"초가공 동물성 식품·가당 음료, 생물학적 노화 가속과 연관\"",
+   "link": "https://www.yna.co.kr/view/AKR20261209148500009",
+   "published": "2026-12-10T09:20+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "'트럼프의 남자' 워시마저…이번에도 연준 입김 안 통했다",
+   "link": "https://www.yna.co.kr/view/AKR20261210043000009",
+   "published": "2026-12-10T09:19+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[특징주] 美반도체주 강세에 삼전 장초반 5%·하닉 6% 급등",
+   "link": "https://www.yna.co.kr/view/AKR20261210049900008",
+   "published": "2026-12-10T09:18+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "금리 올린 Fed 의장의 시장 달래기…코스피 3%대 급등 출발",
+   "link": "https://www.hankyung.com/article/2026121009426",
+   "published": "2026-12-10T09:18+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "한숨 돌린 개미들…삼성전자 4%·SK하이닉스 6% 동반 급등",
+   "link": "https://www.hankyung.com/article/2026121009376",
+   "published": "2026-12-10T09:18+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "펜스 전 미국 부통령 \"젠슨황 복귀 말았어야\"…트럼프 직격",
+   "link": "https://www.yna.co.kr/view/AKR20261210047100009",
+   "published": "2026-12-10T09:14+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[속보] 5호선 지하철 광나루역 양방향 운행 재개",
+   "link": "https://www.yna.co.kr/view/AKR20261210047700004",
+   "published": "2026-12-10T09:11+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "한은 \"미국 통화정책, 당분간 물가 안정 위한 긴축 기조\"",
    "link": "https://www.yna.co.kr/view/AKR20261210044900002",
    "published": "2026-12-10T09:07+09:00",
@@ -79,6 +241,15 @@
    "published": "2026-12-10T09:02+09:00",
    "source": "연합뉴스 경제",
    "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[속보] 코스피 3.10% 오른 5424.35 개장",
+   "link": "https://www.hankyung.com/article/2026121008706",
+   "published": "2026-12-10T09:02+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
    "tier": "press",
    "category": "kr"
   },
@@ -182,6 +353,24 @@
    "category": "kr"
   },
   {
+   "title": "점도표는 슈퍼 매파, 워시 이 말에 상승 전환…'자사주 매입' 마이크론 폭등 [김현석의 월스트리트나우]",
+   "link": "https://www.hankyung.com/article/202612100836i",
+   "published": "2026-12-10T09:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "알짜 자회사 지분가치만 20조원인데...'몸값 12조' HD현대",
+   "link": "https://www.hankyung.com/article/202612099699i",
+   "published": "2026-12-10T09:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "국제이주기구, 13일부터 '세계 이주자의 날' 기념 사진전",
    "link": "https://www.yna.co.kr/view/AKR20261210041000371",
    "published": "2026-12-10T08:59+09:00",
@@ -227,6 +416,15 @@
    "category": "kr"
   },
   {
+   "title": "'줄줄이 죽 쑤는데도 너만 믿었다'…40% 폭등에 '환호' [종목+]",
+   "link": "https://www.hankyung.com/article/2026121007736",
+   "published": "2026-12-10T08:54+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "하나증권 \"美증시 23시간 거래 도입, 유동성 분산 제한적\"",
    "link": "https://www.yna.co.kr/view/AKR20261210040400008",
    "published": "2026-12-10T08:51+09:00",
@@ -250,6 +448,15 @@
    "published": "2026-12-10T08:49+09:00",
    "source": "한국경제 경제",
    "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"예상범위 안의 매파\"…Fed 금리인상에도 뉴욕증시 안도한 이유 [12월 FOMC 종합분석]",
+   "link": "https://www.hankyung.com/article/202612100804i",
+   "published": "2026-12-10T08:49+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
    "tier": "press",
    "category": "kr"
   },
@@ -394,6 +601,15 @@
    "published": "2026-12-10T08:30+09:00",
    "source": "한국경제 경제",
    "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "초고수들, 삼성전자 쓸어담아…SK하이닉스·코스피 인버스는 매도",
+   "link": "https://www.hankyung.com/article/202612100740i",
+   "published": "2026-12-10T08:30+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
    "tier": "press",
    "category": "kr"
   },
@@ -3053,19 +3269,19 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-10T09:12+09:00",
+ "updated_at": "2026-12-10T09:36+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 27,
-   "yna_market": 13,
-   "yna_world": 15,
-   "hk_finance": 16,
-   "hk_economy": 15,
-   "mk_stock": 3,
-   "cnbc_economy": 1,
-   "cnbc_finance": 1,
+   "yna_economy": 7,
+   "yna_market": 1,
+   "yna_world": 4,
+   "hk_finance": 10,
+   "hk_economy": 0,
+   "mk_stock": 2,
+   "cnbc_economy": 0,
+   "cnbc_finance": 0,
    "bok": 0
   },
   "errors": {
