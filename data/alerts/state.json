@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-12-11T16:12+09:00",
+  "last_run_at": "2026-12-11T17:25+09:00",
   "alerted_links": [
     "https://www.yna.co.kr/view/AKR20261119010051091",
     "https://www.mk.co.kr/news/stock/12213396",
@@ -268,7 +268,15 @@
     "https://www.mk.co.kr/news/stock/12231677",
     "https://www.yna.co.kr/view/AKR20261211047051002",
     "https://www.yna.co.kr/view/AKR20261211047000002",
-    "https://www.hankyung.com/article/2026121137637"
+    "https://www.hankyung.com/article/2026121137637",
+    "https://www.yna.co.kr/view/AKR20261211125051008",
+    "https://www.yna.co.kr/view/AKR20261211124400008",
+    "https://www.hankyung.com/article/2026121147206",
+    "https://www.hankyung.com/article/2026121146746",
+    "https://www.yna.co.kr/view/AKR20261211125000008",
+    "https://www.mk.co.kr/news/stock/12232020",
+    "https://www.yna.co.kr/view/AKR20261211124300008",
+    "https://www.hankyung.com/article/202612114744i"
   ],
   "alerts": [
     {
@@ -1204,14 +1212,24 @@
         "뉴데일리 https://biz.newdaily.co.kr/site/data/html/2026/12/11/2026121150068.html",
         "연합뉴스(목록, WebFetch 권한 대기 만료) https://www.yna.co.kr/view/AKR20261211047051002"
       ]
+    },
+    {
+      "time": "2026-12-11T17:25+09:00",
+      "title": "코스피 11일 286.77p(5.36%) 내린 5,064.32 마감(또 검은 금요일), 코스닥 -3.53% 707.88, 삼성전자 -5.89%·SK하이닉스 -8.12%, 외국인 3조원 안팎 순매도(잠정), 원/달러 1,327.7원(+6.5). 09:07 사이드카 알림의 종가 확정분",
+      "files": [
+        "alerts/2026-12-11/1532_kospi-close-5pct.jpg",
+        "alerts/2026-12-11/1532_kospi-close-5pct.txt",
+        "alerts/2026-12-11/1532_kospi-close-5pct.json"
+      ],
+      "sources": [
+        "이투데이 https://www.etoday.co.kr/news/view/2659943",
+        "뉴스1 https://www.news1.kr/finance/general-stock/6384191",
+        "라이센스뉴스 https://www.lcnews.co.kr/news/articleView.html?idxno=212981",
+        "연합뉴스(목록, WebFetch 권한 대기 만료)"
+      ]
     }
   ],
   "skipped": [
-    {
-      "time": "2026-12-04T23:13+09:00",
-      "title": "22:14 이후: 신규 수집분 없음(updated_at 22:13, 90분 이내라 재수집 안 함). 매경 +9시간 시각 표기분(가상자산 과세 유예·K-IPO 지수 등)은 22:13 수집분으로 이미 검토",
-      "reason": "신규 후보 없음. 알림 없음"
-    },
     {
       "time": "2026-12-05T07:13+09:00",
       "title": "22:13 이후 수집분(07:13 재수집): 엔비디아 7~8% 급락·나스닥 2.3~2.4% 하락(오픈AI·분기보고서 지연), 트럼프 금리 인하 압박 발언, 비트코인 5만달러 붕괴, 美 소비자심리 10개월 최고, 버핏 가족장, 젠슨황 청문회·인가 박탈, TSMC 美공장, 증권사 순익 60% 감소, 테일러메이드 매각, 매경 +9시간 표기분 등",
@@ -1804,10 +1822,16 @@
       "title": "15:13 재수집분: 한투금융지주 카디프생명 인수, 엔화 4개월 최저·日당국 개입 경고, 한은 AI기업 자금순환 위험 낮음, 달러 7주 연속 상승 눈앞, 한화모멘텀 유증, 외국인 237조 이탈, 예탁원 유출, 특징주·리포트·칼럼·지역 단신. 매경 +9시간 표기 오류 지속",
       "reason": "시총 상위 30 밖이거나 기존 알림 후속·해설·기준 밖(금리 결정·주요 지표·시장 급변 신규 사건 아님)",
       "link": null
+    },
+    {
+      "time": "2026-12-11T17:25+09:00",
+      "title": "17:13 재수집분 중 코스피 마감 외: 신현송 총재 \"집무실에 호미\" 발언(최태원 질문, 8월 비유 반복), 국고채 금리 하락(3년물 3.555%), 아시아·대만 증시 급락, 시진핑 방미·G20, 우리은행 대출금리 인하, 예탁원·현대카드 현장점검, 특징주·리포트·칼럼·지역 단신, 매경 +9시간 표기 오류 지속",
+      "reason": "신현송 발언은 원문 확인 불가(연합 WebFetch 권한 만료)·새 금리 신호 확인 안 됨, 나머지는 시총 30 밖·후속·기준 밖",
+      "link": "https://www.yna.co.kr/view/AKR20261211142800002"
     }
   ],
-  "last_attempt_at": "2026-12-11T16:12+09:00",
-  "last_run_note": "16:12 실행: updated_at 15:13(59분, 90분 이내)라 재수집 안 함. 지난 실행 이후 신규 수집분 없음, 알림 없음",
+  "last_attempt_at": "2026-12-11T17:25+09:00",
+  "last_run_note": "17:12 실행: updated_at 15:13(2시간 경과)라 news.yml 재수집(17:13). 코스피 -5.36% 마감 1건 알림",
   "last_error_resolved": {
     "time": "2026-12-03T20:13+09:00",
     "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
