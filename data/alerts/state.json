@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-12-11T23:13+09:00",
+  "last_run_at": "2026-12-12T07:35+09:00",
   "alerted_links": [
     "https://www.yna.co.kr/view/AKR20261119010051091",
     "https://www.mk.co.kr/news/stock/12213396",
@@ -276,7 +276,11 @@
     "https://www.yna.co.kr/view/AKR20261211125000008",
     "https://www.mk.co.kr/news/stock/12232020",
     "https://www.yna.co.kr/view/AKR20261211124300008",
-    "https://www.hankyung.com/article/202612114744i"
+    "https://www.hankyung.com/article/202612114744i",
+    "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+    "https://www.yna.co.kr/view/AKR20261212004000072",
+    "https://www.yna.co.kr/view/AKR20261212009000072",
+    "https://www.hankyung.com/article/202612125431i"
   ],
   "alerts": [
     {
@@ -1227,15 +1231,40 @@
         "라이센스뉴스 https://www.lcnews.co.kr/news/articleView.html?idxno=212981",
         "연합뉴스(목록, WebFetch 권한 대기 만료)"
       ]
+    },
+    {
+      "time": "2026-12-12T07:35+09:00",
+      "title": "국제유가 11일 급락: 브렌트 -6.00% 84.77달러(8월 이후 최저), WTI -5.75% 77.20달러. 네타냐후 퇴진·아이젠코트 취임, 美하원 이란 전쟁 중단 결의(근소한 표차)",
+      "files": [
+        "alerts/2026-12-12/0430_oil-plunge-6pct.jpg",
+        "alerts/2026-12-12/0430_oil-plunge-6pct.txt",
+        "alerts/2026-12-12/0430_oil-plunge-6pct.json"
+      ],
+      "sources": [
+        "머니투데이(서플 게재) https://supple.kr/news/cmxji1umhixs8vrxhomkx2iwy",
+        "이투데이(서플 게재) https://supple.kr/news/cmxji1s6gixqdvrxhil5st4am",
+        "로이터(BOE Report) https://boereport.com/2026/12/11/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster/",
+        "BBC(야후) https://finance.yahoo.com/energy/articles/oil-price-falls-lowest-since-131902587.html",
+        "연합뉴스(목록, WebFetch 권한 대기 만료)"
+      ]
+    },
+    {
+      "time": "2026-12-12T07:35+09:00",
+      "title": "연준 인상 이틀 뒤 매파 발언: 월러 \"매우 매파적 신호, 원하던 것\"·\"어느 시점엔 더 공격적이어야\", 굴스비 \"여러 지표에서 물가 악화\"(서비스 거의 우려스러운). 현재 4.00~4.25%, 다음 FOMC 1월 26~27일",
+      "files": [
+        "alerts/2026-12-12/0525_fed-hawkish-talk.jpg",
+        "alerts/2026-12-12/0525_fed-hawkish-talk.txt",
+        "alerts/2026-12-12/0525_fed-hawkish-talk.json"
+      ],
+      "sources": [
+        "로이터(야후) https://finance.yahoo.com/economy/policy/articles/feds-waller-says-supported-quarter-202558530.html",
+        "IBT(야후) https://finance.yahoo.com/economy/policy/articles/chicago-fed-chief-warns-inflation-185151248.html",
+        "CNBC(목록 제목, WebFetch 권한 대기 만료)",
+        "연합뉴스(목록 제목)"
+      ]
     }
   ],
   "skipped": [
-    {
-      "time": "2026-12-05T13:13+09:00",
-      "title": "11:13 이후 수집분(12:28 수집): 트럼프 \"美에 공장 안 지으면 300% 관세\" 발언, S&P500 주간 보합(황 리스크), 빌리 홀리데이 사면, 도쿄도지사 발언, ICE 총격, 노동장관 리노공업 방문, 다이소·청년 혜택 기사, 매경 23시간 거래 후속·버핏100 등",
-      "reason": "트럼프 300% 관세는 연설 중 위협 발언으로 구체 정책 발표 아님(이전 200% 발언과 같은 유형), S&P 주간 정리는 엔비디아 이슈 후속, 23시간 거래는 알림 완료 건 후속, 나머지 국제 단신·행사·칼럼. 알림 없음",
-      "link": null
-    },
     {
       "time": "2026-12-05T14:13+09:00",
       "title": "12:28 이후 수집분(14:13 재수집): 젠슨황 청문회 종합(메시지 삭제), 왈츠 백악관 대변인 지명, 송미령 장관 화천 기본소득, 中 부패조사, 롯데百·제니, 네팔 홍수 등",
@@ -1828,10 +1857,16 @@
       "title": "22:43 수집분: CNBC 美 여론조사(의원 주식거래 금지 지지), 상하이 한지 공예 전시, 신규상장 첫날 239% 급등 종목",
       "reason": "기준 밖(여론조사·문화 단신·시총 30 밖 개별 종목). 신규 알림 없음",
       "link": null
+    },
+    {
+      "time": "2026-12-12T07:35+09:00",
+      "title": "23:13 이후 수집분 기타: 뉴욕증시 나스닥 +1.1% 반등(전날 급락 알림 후속), 마이크론 +6.6%(빅테크 실적 아님), 美상무부 양자·반도체 수출허가, 쿡 이사 금융안정 연설·\"2~3회 추가 인상\"(유료 요약만 확인), 칼럼·국제 단신",
+      "reason": "기준 밖·후속·출처 부족. 쿡 발언은 원문 미확인이라 카드에서 제외",
+      "link": null
     }
   ],
-  "last_attempt_at": "2026-12-11T23:13+09:00",
-  "last_run_note": "23:13 실행: updated_at 22:43(30분)이라 재수집 생략. 신규 3건 검토, 알림 없음",
+  "last_attempt_at": "2026-12-12T07:35+09:00",
+  "last_run_note": "07:12 실행: 오늘자 뉴스 파일 없어 news.yml dispatch 후 07:13 수집분 사용. 알림 2건(유가 급락, 연준 매파 발언)",
   "last_error_resolved": {
     "time": "2026-12-03T20:13+09:00",
     "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
