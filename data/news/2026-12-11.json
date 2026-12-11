@@ -155,11 +155,38 @@
    "category": "kr"
   },
   {
+   "title": "Support for government stock-trading ban and corruption concerns grip post-election America, CNBC survey finds",
+   "link": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+   "published": "2026-12-11T22:41+09:00",
+   "source": "CNBC Economy",
+   "source_id": "cnbc_economy",
+   "tier": "press",
+   "category": "us"
+  },
+  {
    "title": "KB증권, 퇴직연금 수수료 낮춘다…장기고객 할인 혜택도 확대",
    "link": "https://www.mk.co.kr/news/stock/12231842",
    "published": "2026-12-11T22:30+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "상하이서 '유네스코 등재' 한지 공예 전시…한복 패션쇼도",
+   "link": "https://www.yna.co.kr/view/AKR20261211178600089",
+   "published": "2026-12-11T22:22+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "상장 첫날부터 일냈다…폭락장 뚫고 239% 폭등 [종목+]",
+   "link": "https://www.hankyung.com/article/2026121145866",
+   "published": "2026-12-11T22:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
    "tier": "press",
    "category": "kr"
   },
@@ -6878,18 +6905,18 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-11T22:13+09:00",
+ "updated_at": "2026-12-11T22:43+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
    "yna_economy": 0,
    "yna_market": 0,
-   "yna_world": 3,
-   "hk_finance": 0,
-   "hk_economy": 1,
+   "yna_world": 1,
+   "hk_finance": 1,
+   "hk_economy": 0,
    "mk_stock": 0,
-   "cnbc_economy": 0,
+   "cnbc_economy": 1,
    "cnbc_finance": 0,
    "bok": 0
   },
