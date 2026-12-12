@@ -11,6 +11,24 @@
    "category": "kr"
   },
   {
+   "title": "세르비아 폭발물 공장서 대규모 폭발로 700여명 사상(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261212038951009",
+   "published": "2026-12-12T20:01+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "10년 계획 내놓는 英버넘 \"국민 생활에 실질적 혜택 줄 것\"",
+   "link": "https://www.yna.co.kr/view/AKR20261212046300085",
+   "published": "2026-12-12T19:50+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "반도체·레버리지 ETF ‘뭉칫돈’…美 야간거래 첫주 53조원",
    "link": "https://www.mk.co.kr/news/stock/12232543",
    "published": "2026-12-12T19:29+09:00",
@@ -27,6 +45,24 @@
    "source_id": "mk_stock",
    "tier": "press",
    "category": "kr"
+  },
+  {
+   "title": "개발협력학회 동계학술대회…\"지역 주체성·현장 중심 연대로\"",
+   "link": "https://www.yna.co.kr/view/AKR20261212043500371",
+   "published": "2026-12-12T18:32+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "러·우크라, 서로 다른 성탄일에 휴전 주장…분쟁 불씨",
+   "link": "https://www.yna.co.kr/view/AKR20261212043000109",
+   "published": "2026-12-12T18:19+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
   },
   {
    "title": "中왕이, 英 안보사령탑 면담…\"세계 다극화 추진 힘써야\"",
@@ -2918,22 +2954,22 @@
    "category": "kr_policy"
   }
  ],
- "updated_at": "2026-12-12T18:12+09:00",
+ "updated_at": "2026-12-12T20:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 0,
+   "yna_economy": 1,
    "yna_market": 0,
-   "yna_world": 6,
-   "hk_finance": 2,
-   "hk_economy": 4,
+   "yna_world": 3,
    "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
   },
   "errors": {
+   "hk_finance": "HTTPError: HTTP Error 403: Forbidden",
+   "hk_economy": "HTTPError: HTTP Error 403: Forbidden",
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
   }
  }
