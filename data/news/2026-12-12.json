@@ -29,6 +29,24 @@
    "category": "kr"
   },
   {
+   "title": "중국軍, 난징대학살 추모일 앞두고 日 비판…\"피해자 행세\"",
+   "link": "https://www.yna.co.kr/view/AKR20261212036700083",
+   "published": "2026-12-12T15:37+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "전북대, '서울대 10개 만들기' 추가 선정 촉구 서명운동 나선다",
+   "link": "https://www.yna.co.kr/view/AKR20261212036100055",
+   "published": "2026-12-12T15:22+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "“1만피 간다더니 이젠 4000피라고?”…내년 코스피 운명 가를 세가지 변수",
    "link": "https://www.mk.co.kr/news/stock/12232450",
    "published": "2026-12-12T15:12+09:00",
@@ -2792,22 +2810,22 @@
    "category": "kr_policy"
   }
  ],
- "updated_at": "2026-12-12T15:13+09:00",
+ "updated_at": "2026-12-12T15:56+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 0,
+   "yna_economy": 1,
    "yna_market": 0,
-   "yna_world": 6,
-   "hk_finance": 1,
-   "hk_economy": 2,
+   "yna_world": 1,
    "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
   },
   "errors": {
+   "hk_finance": "HTTPError: HTTP Error 403: Forbidden",
+   "hk_economy": "HTTPError: HTTP Error 403: Forbidden",
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
   }
  }
