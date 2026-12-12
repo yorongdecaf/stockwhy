@@ -2,11 +2,47 @@
  "date": "2026-12-12",
  "items": [
   {
+   "title": "파타야 콘도서 한국인 여성 사망…도주했던 20대 한국인 체포",
+   "link": "https://www.yna.co.kr/view/AKR20261212048500104",
+   "published": "2026-12-12T22:45+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "北, 日 홋카이도 장사정미사일 배치에 \"무력 목표 추가\" 위협",
+   "link": "https://www.yna.co.kr/view/AKR20261212047900504",
+   "published": "2026-12-12T22:22+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "“AI 할아버지가 와도 이건 못 뚫잖아”…해킹 위협 속 실물 金 관심 급증",
    "link": "https://www.mk.co.kr/news/world/12232593",
    "published": "2026-12-12T21:51+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "빅테크 덕에 국고 넘치지만…아일랜드 인프라·주택난 고심",
+   "link": "https://www.yna.co.kr/view/AKR20261212047400085",
+   "published": "2026-12-12T21:36+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "'손님이 눈치채면 안 돼요'…비즈니스석 커튼 뒤 승무원들의 비밀",
+   "link": "https://www.hankyung.com/article/202612113730g",
+   "published": "2026-12-12T21:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -2990,16 +3026,16 @@
    "category": "kr_policy"
   }
  ],
- "updated_at": "2026-12-12T20:45+09:00",
+ "updated_at": "2026-12-12T23:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
    "yna_economy": 0,
    "yna_market": 0,
-   "yna_world": 0,
+   "yna_world": 3,
    "hk_finance": 0,
-   "hk_economy": 4,
+   "hk_economy": 1,
    "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
