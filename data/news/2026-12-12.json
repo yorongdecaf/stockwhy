@@ -2,6 +2,24 @@
  "date": "2026-12-12",
  "items": [
   {
+   "title": "반도체·레버리지 ETF ‘뭉칫돈’…美 야간거래 첫주 53조원",
+   "link": "https://www.mk.co.kr/news/stock/12232543",
+   "published": "2026-12-12T19:29+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "“산타할아버지, 제 계좌도 들러주세요”…지난 연말 가장 많이 오른 업종은?",
+   "link": "https://www.mk.co.kr/news/stock/12232534",
+   "published": "2026-12-12T19:04+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "“1만피 간다더니 이젠 4000피라고?”…내년 코스피 운명 가를 세가지 변수",
    "link": "https://www.mk.co.kr/news/stock/12232450",
    "published": "2026-12-12T15:12+09:00",
@@ -20,11 +38,155 @@
    "category": "kr"
   },
   {
+   "title": "\"앤트로픽이 막으면 중국이 멈추겠나\" 암호학자들 공개서한",
+   "link": "https://www.yna.co.kr/view/AKR20261212027700009",
+   "published": "2026-12-12T11:10+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "美, 수입배터리 등 국가안보 조사 착수…對중국 추가관세 포석",
+   "link": "https://www.yna.co.kr/view/AKR20261212027400009",
+   "published": "2026-12-12T11:09+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "日, 2027년부터 5년간 방위비 66.3조엔…법인세 증세 검토",
+   "link": "https://www.yna.co.kr/view/AKR20261212027100073",
+   "published": "2026-12-12T11:00+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "트럼프 관세에 공장 떠날라…캐나다, 車업체에 1천400억원 지원",
+   "link": "https://www.yna.co.kr/view/AKR20261212025800009",
+   "published": "2026-12-12T10:48+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "트럼프, 빈살만에 약속한 원전 지원 보류…\"이스라엘 수교부터\"",
+   "link": "https://www.yna.co.kr/view/AKR20261212025200009",
+   "published": "2026-12-12T10:39+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "中반도체업계 원로 \"5년뒤 AI칩 스타트업 두세곳만 살아남을 것\"",
+   "link": "https://www.yna.co.kr/view/AKR20261212026000083",
+   "published": "2026-12-12T10:38+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "AI '연성 국유화' 노리는 미국…연구진 보안인가부터 걸림돌",
+   "link": "https://www.yna.co.kr/view/AKR20261212025400075",
+   "published": "2026-12-12T10:31+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+   "link": "https://www.yna.co.kr/view/AKR20261212025000011",
+   "published": "2026-12-12T10:30+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"비트코인 3만달러 초반 하락도 가능\"",
+   "link": "https://www.yna.co.kr/view/AKR20261212024900009",
+   "published": "2026-12-12T10:30+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "앤트로픽, 러셀 지수 편입…3.3조원 잠재 매수 추정",
+   "link": "https://www.yna.co.kr/view/AKR20261212024800009",
+   "published": "2026-12-12T10:19+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "인니 새 부통령에 농업부 장관 만장일치 선출…대통령 측근 제쳐",
+   "link": "https://www.yna.co.kr/view/AKR20261212023900104",
+   "published": "2026-12-12T10:01+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "아이들 장난감까지 싹쓸이…어른들의 씁쓸한 '해피밀 쟁탈전' [권용훈의 트렌드워치]",
+   "link": "https://www.hankyung.com/article/202612114005i",
+   "published": "2026-12-12T10:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "美 야간거래 첫주 53조원…반도체·레버리지 ETF 쏠림",
+   "link": "https://www.yna.co.kr/view/AKR20261212023500009",
+   "published": "2026-12-12T09:45+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "정의선 '아틀라스' 숨은 주역…\"주가 2배 뛴다\" 파격 전망 [강경주의 테크X]",
+   "link": "https://www.hankyung.com/article/2026121144446",
+   "published": "2026-12-12T09:30+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "글로벌 방산 전문가들 서울 집결…“유럽 재무장에 K방산 역할 커질 것”",
+   "link": "https://www.hankyung.com/article/202612125628i",
+   "published": "2026-12-12T09:14+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "원전수출진흥법 이달 발의…팀코리아 균열 재발 막을까",
    "link": "https://www.yna.co.kr/view/AKR20261211175600003",
    "published": "2026-12-12T09:05+09:00",
    "source": "연합뉴스 경제",
    "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "유가 폭락에 나스닥 1% 반등…월가 \"두 번 인상, 침체 없다\" [김현석의 월스트리트나우]",
+   "link": "https://www.hankyung.com/article/202612125609i",
+   "published": "2026-12-12T09:02+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
    "tier": "press",
    "category": "kr"
   },
@@ -54,6 +216,24 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "코인 해킹당하면 거래소가 물어준다?…무과실 배상책임의 범위[디지털자산법 대해부⑧]",
+   "link": "https://www.hankyung.com/article/202612113542i",
+   "published": "2026-12-12T09:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"AI도 공장에서 찍어낸다\"…75개 공정 돌리는 中 AI 공장",
+   "link": "https://www.hankyung.com/article/202610189113i",
+   "published": "2026-12-12T09:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "세계 최고령자 117세로 사망…생전에 \"긍정적 마음 가져야\"",
@@ -2441,17 +2621,17 @@
    "category": "kr_policy"
   }
  ],
- "updated_at": "2026-12-12T09:12+09:00",
+ "updated_at": "2026-12-12T11:12+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 6,
-   "yna_market": 3,
-   "yna_world": 12,
-   "hk_finance": 3,
-   "hk_economy": 1,
-   "mk_stock": 0,
+   "yna_economy": 1,
+   "yna_market": 4,
+   "yna_world": 7,
+   "hk_finance": 1,
+   "hk_economy": 5,
+   "mk_stock": 2,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
