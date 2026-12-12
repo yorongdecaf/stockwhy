@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-12-12T09:12+09:00",
+  "last_run_at": "2026-12-12T10:12+09:00",
   "alerted_links": [
     "https://www.yna.co.kr/view/AKR20261119010051091",
     "https://www.mk.co.kr/news/stock/12213396",
@@ -1865,8 +1865,8 @@
       "link": null
     }
   ],
-  "last_attempt_at": "2026-12-12T09:12+09:00",
-  "last_run_note": "09:12 실행: 뉴스 파일 07:13(90분 초과)이라 news.yml dispatch → 09:12 수집분 검토. 신규 알림 없음",
+  "last_attempt_at": "2026-12-12T10:12+09:00",
+  "last_run_note": "10:12 실행: 뉴스 파일 09:12 수집분(60분 경과, 90분 이내라 dispatch 생략) — 지난 실행 이후 새로 수집된 항목 없음. 신규 알림 없음",
   "last_error_resolved": {
     "time": "2026-12-03T20:13+09:00",
     "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
