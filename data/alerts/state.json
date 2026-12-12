@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-12T12:12+09:00",
+ "last_run_at": "2026-12-12T13:12+09:00",
  "alerted_links": [
   "https://www.yna.co.kr/view/AKR20261119010051091",
   "https://www.mk.co.kr/news/stock/12213396",
@@ -280,7 +280,9 @@
   "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
   "https://www.yna.co.kr/view/AKR20261212004000072",
   "https://www.yna.co.kr/view/AKR20261212009000072",
-  "https://www.hankyung.com/article/202612125431i"
+  "https://www.hankyung.com/article/202612125431i",
+  "https://www.yna.co.kr/view/AKR20261212028351009",
+  "https://www.yna.co.kr/view/AKR20261212028300009"
  ],
  "alerts": [
   {
@@ -1262,15 +1264,23 @@
     "CNBC(목록 제목, WebFetch 권한 대기 만료)",
     "연합뉴스(목록 제목)"
    ]
+  },
+  {
+   "time": "2026-12-12T13:12+09:00",
+   "title": "美 셧다운 막판 모면: 상원 11일(현지) 임시예산안 82:14 통과(하원 9일 344:74), 대부분 기관 3월 19일까지 연장, 보훈·군건설·의회 1년치, 트럼프 서명 의사",
+   "files": [
+    "alerts/2026-12-12/1119_us-shutdown-averted.jpg",
+    "alerts/2026-12-12/1119_us-shutdown-averted.txt",
+    "alerts/2026-12-12/1119_us-shutdown-averted.json"
+   ],
+   "sources": [
+    "AP(CP24·야후) https://www.cp24.com/news/world/2026/12/12/us-senate-passes-stopgap-bill-to-keep-government-open-sends-to-trumps-desk-for-signature/",
+    "NPR(WUNC) https://www.wunc.org/news/2026-12-11/senate-passes-stopgap-bill-to-extend-government-funding-averting-a-shutdown",
+    "연합뉴스(목록 제목, WebFetch 권한 대기 만료)"
+   ]
   }
  ],
  "skipped": [
-  {
-   "time": "2026-12-05T19:13+09:00",
-   "title": "17:12 이후 수집분(19:13 재수집): 호르무즈 美 전투기 추락(종합), 이란 英 중재 요청, 中 부패조사, 존 웨인 국유림, 매경 美증시 낮 11시 매매·엑스게이트 Bull기둥",
-   "reason": "호르무즈 전투기는 오전 F-16·이란 건 후속·주말 휴장 중 국제 단신, 23시간 거래는 알림 완료 건 후속, 엑스게이트는 시총 상위 30 아님, 나머지 국제 단신. 알림 없음",
-   "link": null
-  },
   {
    "time": "2026-12-05T20:13+09:00",
    "title": "19:13 이후: 신규 수집 없음(updated_at 19:13). 엑스게이트·美증시 낮 매매는 이전 실행에서 검토됨",
@@ -1863,10 +1873,16 @@
    "title": "11:12 이후 신규 수집분 없음(updated_at 11:12, 90분 이내라 재수집 생략)",
    "reason": "새 후보 기사 없음(11:12 수집분은 11:12 실행에서 검토 완료). 신규 알림 없음",
    "link": null
+  },
+  {
+   "time": "2026-12-12T13:12+09:00",
+   "title": "13:12 재수집분 기타: 실물 금 관심, 코인프리즘, 中 희토류 매장량 주장, BNK 자회사 대표 후보, 스페이스X 방음벽, 미얀마 양귀비, 이원주 구글 입사, 생활 단신",
+   "reason": "기준 밖(전망·인사·국제 단신·시총 30 밖)",
+   "link": null
   }
  ],
- "last_attempt_at": "2026-12-12T12:12+09:00",
- "last_run_note": "12:12 실행: 신규 수집분 없음, 알림 없음",
+ "last_attempt_at": "2026-12-12T13:12+09:00",
+ "last_run_note": "13:12 실행: news.yml 재수집 후 美 셧다운 모면 1건 알림",
  "last_error_resolved": {
   "time": "2026-12-03T20:13+09:00",
   "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
