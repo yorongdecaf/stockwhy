@@ -2,6 +2,15 @@
  "date": "2026-12-12",
  "items": [
   {
+   "title": "“AI 할아버지가 와도 이건 못 뚫잖아”…해킹 위협 속 실물 金 관심 급증",
+   "link": "https://www.mk.co.kr/news/world/12232593",
+   "published": "2026-12-12T21:51+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "반도체·레버리지 ETF ‘뭉칫돈’…美 야간거래 첫주 53조원",
    "link": "https://www.mk.co.kr/news/stock/12232543",
    "published": "2026-12-12T19:29+09:00",
@@ -38,6 +47,78 @@
    "category": "kr"
   },
   {
+   "title": "美 정부 셧다운 위기 모면…임시 예산안 막판 통과(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261212028351009",
+   "published": "2026-12-12T13:03+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[코인프리즘] 가상자산 시장에 눈 돌리는 핀테크·은행·증권사",
+   "link": "https://www.yna.co.kr/view/AKR20261211175700002",
+   "published": "2026-12-12T13:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "영화 '업' 현실로…美 풍선 600개 달고 '하늘 나는 집' 도전",
+   "link": "https://www.yna.co.kr/view/AKR20261212030800009",
+   "published": "2026-12-12T12:38+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "中연구진 \"中희토류 매장량 전 세계 90%\"…美추정치 웃돌아",
+   "link": "https://www.yna.co.kr/view/AKR20261212030600083",
+   "published": "2026-12-12T12:25+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "BNK금융그룹, 자회사 5곳 대표이사 최종 후보 선정",
+   "link": "https://www.yna.co.kr/view/AKR20261212030700051",
+   "published": "2026-12-12T12:22+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "스페이스X, 데이터센터에 19ｍ 방음벽…만리장성보다 높아",
+   "link": "https://www.yna.co.kr/view/AKR20261212029400075",
+   "published": "2026-12-12T11:44+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "'아편 생산 1위' 미얀마, 양귀비 재배 면적 21년 만에 최대 규모",
+   "link": "https://www.yna.co.kr/view/AKR20261212029200104",
+   "published": "2026-12-12T11:38+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "美셧다운 막을 임시 예산안 상원 통과…트럼프 서명만 남아",
+   "link": "https://www.yna.co.kr/view/AKR20261212028300009",
+   "published": "2026-12-12T11:19+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "\"앤트로픽이 막으면 중국이 멈추겠나\" 암호학자들 공개서한",
    "link": "https://www.yna.co.kr/view/AKR20261212027700009",
    "published": "2026-12-12T11:10+09:00",
@@ -63,6 +144,15 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "'이재용 장녀' 이원주, 구글 입사…실리콘밸리 본사 근무",
+   "link": "https://www.hankyung.com/article/2026121257037",
+   "published": "2026-12-12T10:58+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "트럼프 관세에 공장 떠날라…캐나다, 車업체에 1천400억원 지원",
@@ -2621,17 +2711,17 @@
    "category": "kr_policy"
   }
  ],
- "updated_at": "2026-12-12T11:12+09:00",
+ "updated_at": "2026-12-12T13:12+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 1,
-   "yna_market": 4,
-   "yna_world": 7,
-   "hk_finance": 1,
-   "hk_economy": 5,
-   "mk_stock": 2,
+   "yna_economy": 2,
+   "yna_market": 0,
+   "yna_world": 6,
+   "hk_finance": 0,
+   "hk_economy": 1,
+   "mk_stock": 1,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
