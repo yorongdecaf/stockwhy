@@ -47,6 +47,60 @@
    "category": "kr"
   },
   {
+   "title": "세계의 날씨(12월12일)",
+   "link": "https://www.yna.co.kr/view/AKR20261212034500009",
+   "published": "2026-12-12T15:01+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "'오랑우탄 인형 엄마' 의지하던 日아기원숭이 '펀치' 하늘나라로",
+   "link": "https://www.yna.co.kr/view/AKR20261212034300073",
+   "published": "2026-12-12T14:54+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "中, 미중 정상회담 앞두고 미국산 수수 구매재개…11개월來 최대",
+   "link": "https://www.yna.co.kr/view/AKR20261212033900083",
+   "published": "2026-12-12T14:34+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "美밀워키 모스크 앞에서 총기 난사로 2명 사상…증오범죄 추정",
+   "link": "https://www.yna.co.kr/view/AKR20261212033600009",
+   "published": "2026-12-12T14:26+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "日소비세 감세법안 상원 특위서 부결…여당, 본회의서 가결 추진",
+   "link": "https://www.yna.co.kr/view/AKR20261212033700073",
+   "published": "2026-12-12T14:23+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "'가능한 사랑', BBC 올해 최고의 영화 26편 선정",
+   "link": "https://www.yna.co.kr/view/AKR20261212032100009",
+   "published": "2026-12-12T13:13+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "美 정부 셧다운 위기 모면…임시 예산안 막판 통과(종합)",
    "link": "https://www.yna.co.kr/view/AKR20261212028351009",
    "published": "2026-12-12T13:03+09:00",
@@ -61,6 +115,33 @@
    "published": "2026-12-12T13:00+09:00",
    "source": "연합뉴스 경제",
    "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"이게 된다고?\" 열일 영상 찍었을 뿐인데…4년차 알바의 '기적' [김소연의 얼굴전략]",
+   "link": "https://www.hankyung.com/article/202612114294g",
+   "published": "2026-12-12T13:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "무역전쟁이 기업의 미래를 빼앗는 방식 [경제학 산책]﻿",
+   "link": "https://www.hankyung.com/article/202612099722i",
+   "published": "2026-12-12T13:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "트럼프·시진핑 만남부터 오라클·마이크론 실적발표[다음주 주요변수 미리보기]",
+   "link": "https://www.hankyung.com/article/202612125758i",
+   "published": "2026-12-12T12:57+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
    "tier": "press",
    "category": "kr"
   },
@@ -2711,17 +2792,17 @@
    "category": "kr_policy"
   }
  ],
- "updated_at": "2026-12-12T13:12+09:00",
+ "updated_at": "2026-12-12T15:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 2,
+   "yna_economy": 0,
    "yna_market": 0,
    "yna_world": 6,
-   "hk_finance": 0,
-   "hk_economy": 1,
-   "mk_stock": 1,
+   "hk_finance": 1,
+   "hk_economy": 2,
+   "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
