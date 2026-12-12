@@ -11,6 +11,24 @@
    "category": "kr"
   },
   {
+   "title": "\"일본은 신입 채용 선호\"…취업난에 눈돌리는 한국 청년들",
+   "link": "https://www.yna.co.kr/view/AKR20261212046600004",
+   "published": "2026-12-13T07:15+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "부산시민공원 인근 재개발구역서 문화재 정밀 발굴조사",
+   "link": "https://www.yna.co.kr/view/AKR20261211108300051",
+   "published": "2026-12-13T07:10+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "[특파원 시선] 3달러의 자유, 뉴욕 지하철의 불안",
    "link": "https://www.yna.co.kr/view/AKR20261213001100072",
    "published": "2026-12-13T07:07+09:00",
@@ -79,6 +97,15 @@
    "published": "2026-12-13T07:00+09:00",
    "source": "연합뉴스 마켓+",
    "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "12월 1~10일 잠정수출 실적 공개…업종별 투자전략은",
+   "link": "https://www.hankyung.com/article/202612114837i",
+   "published": "2026-12-13T07:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
    "tier": "press",
    "category": "kr"
   },
@@ -2153,20 +2180,20 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-13T07:12+09:00",
+ "updated_at": "2026-12-13T07:56+09:00",
  "last_run": {
   "added": {
-   "fed_press": 2,
-   "fed_speech": 1,
-   "yna_economy": 40,
-   "yna_market": 24,
-   "yna_world": 38,
-   "hk_finance": 40,
-   "hk_economy": 40,
-   "mk_stock": 40,
-   "cnbc_economy": 6,
-   "cnbc_finance": 7,
-   "bok": 1
+   "fed_press": 0,
+   "fed_speech": 0,
+   "yna_economy": 2,
+   "yna_market": 0,
+   "yna_world": 0,
+   "hk_finance": 1,
+   "hk_economy": 0,
+   "mk_stock": 0,
+   "cnbc_economy": 0,
+   "cnbc_finance": 0,
+   "bok": 0
   },
   "errors": {
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
