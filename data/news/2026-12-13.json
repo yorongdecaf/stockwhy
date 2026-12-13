@@ -2,6 +2,51 @@
  "date": "2026-12-13",
  "items": [
   {
+   "title": "“올 한해, 믿었던 금에 뒤통수 맞았습니다”…내년엔 반등 가능할까",
+   "link": "https://www.mk.co.kr/news/stock/12233076",
+   "published": "2026-12-14T02:39+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "“반도체 아니에요”…요즘 월가가 찜한 ‘개밥’, 실적발표 후 28% 폭등 [매일뉴욕]",
+   "link": "https://www.mk.co.kr/news/stock/12233035",
+   "published": "2026-12-14T02:27+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "쏙 사라진 내년 1만피 전망 … 그래도 '바·로·반·전' 주목",
+   "link": "https://www.mk.co.kr/news/stock/12233034",
+   "published": "2026-12-14T02:27+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"S&P500 내년 8500 간다\"… 견조한 실적에 월가는 낙관론 우세",
+   "link": "https://www.mk.co.kr/news/stock/12233033",
+   "published": "2026-12-14T02:27+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "IB·자산관리 강자 한투…토큰증권 주도권 총력전",
+   "link": "https://www.mk.co.kr/news/stock/12233008",
+   "published": "2026-12-14T02:22+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "이번주 머니 캘린더",
    "link": "https://www.mk.co.kr/news/stock/12232896",
    "published": "2026-12-14T01:03+09:00",
@@ -43,6 +88,105 @@
    "published": "2026-12-13T17:52+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"전력망 포화\"에 한국 등진 MS, 日 가나",
+   "link": "https://www.hankyung.com/article/2026121367721",
+   "published": "2026-12-13T17:41+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "美, 수입 배터리 추가 관세 검토",
+   "link": "https://www.hankyung.com/article/2026121367551",
+   "published": "2026-12-13T17:41+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "AI 시대 전력난에…美 신형 '인공태양' 띄운다",
+   "link": "https://www.hankyung.com/article/2026121367521",
+   "published": "2026-12-13T17:41+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "AI 덕에 일감 넘쳐나는데…韓 기업들 '출혈경쟁' 무슨 일?",
+   "link": "https://www.hankyung.com/article/2026121367241",
+   "published": "2026-12-13T17:35+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "한공회 '올해의 기자상'에 한경 최석철 기자",
+   "link": "https://www.hankyung.com/article/2026121366871",
+   "published": "2026-12-13T17:17+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "이재용 회장 장녀 이원주 씨, 구글 본사 입사",
+   "link": "https://www.hankyung.com/article/2026121366861",
+   "published": "2026-12-13T17:17+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "또 금감원 출신이 회장 맡나…농협금융 '낙하산' 논란",
+   "link": "https://www.hankyung.com/article/202612136557i",
+   "published": "2026-12-13T17:05+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "시드니 축제 참석한 2명 사망·3명 중태…마약 혐의 14명 체포",
+   "link": "https://www.yna.co.kr/view/AKR20261213039100104",
+   "published": "2026-12-13T16:43+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "AI 전력 수요 감당못하는 한국…\"데이터센터 건설 여건 최하위권\"",
+   "link": "https://www.hankyung.com/article/202612136620i",
+   "published": "2026-12-13T16:17+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "국민의힘 경남도당 \"부산·경남은행 합병반대…독립성 보장해야\"",
+   "link": "https://www.yna.co.kr/view/AKR20261213038000052",
+   "published": "2026-12-13T16:11+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"1만피는 간다더니 왜 이래\"…갑자기 말 바꾼 증권가 [투자톡]",
+   "link": "https://www.hankyung.com/article/2026121151936",
+   "published": "2026-12-13T16:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
    "tier": "press",
    "category": "kr"
   },
@@ -3125,17 +3269,17 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-13T16:13+09:00",
+ "updated_at": "2026-12-13T18:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 3,
+   "yna_economy": 1,
    "yna_market": 0,
-   "yna_world": 7,
+   "yna_world": 1,
    "hk_finance": 2,
-   "hk_economy": 6,
-   "mk_stock": 3,
+   "hk_economy": 7,
+   "mk_stock": 5,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
