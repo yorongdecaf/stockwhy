@@ -2,6 +2,15 @@
  "date": "2026-12-13",
  "items": [
   {
+   "title": "[매플 인뎁스] AI 쓰면 사람 늘린다고? 월가 답은 달랐다",
+   "link": "https://www.mk.co.kr/news/business/12233091",
+   "published": "2026-12-14T03:40+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "“올 한해, 믿었던 금에 뒤통수 맞았습니다”…내년엔 반등 가능할까",
    "link": "https://www.mk.co.kr/news/stock/12233076",
    "published": "2026-12-14T02:39+09:00",
@@ -83,6 +92,141 @@
    "category": "kr"
   },
   {
+   "title": "[부고] 김대경(쥬비스다이어트 대표이사)씨 부친상(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261213044551030",
+   "published": "2026-12-13T19:12+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "세르비아 폭발 부상자 1천700여명으로 늘어…사흘간 국가 애도",
+   "link": "https://www.yna.co.kr/view/AKR20261213045600108",
+   "published": "2026-12-13T19:05+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"앨리스 별명은 '보스 황'…메가스피드 퇴사후에도 '막후 지휘'\"",
+   "link": "https://www.yna.co.kr/view/AKR20261213045500009",
+   "published": "2026-12-13T18:58+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[부고] 김대경(쥬비스다이어트 대표이사)씨 부친상",
+   "link": "https://www.yna.co.kr/view/AKR20261213044500030",
+   "published": "2026-12-13T18:42+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"韓 데이터센터 건설 환경 꼴찌…큰손 MS 떠나면 산업계 피해\"",
+   "link": "https://www.hankyung.com/article/2026121367791",
+   "published": "2026-12-13T18:27+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"美 추가 긴축, 채권값에 이미 반영…지금은 5년물 투자 적기\"",
+   "link": "https://www.hankyung.com/article/2026121367211",
+   "published": "2026-12-13T18:26+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"韓 중동 건설 신화 잘 알아…AI·로봇·방산으로 협력 이어가자\"",
+   "link": "https://www.hankyung.com/article/2026121367221",
+   "published": "2026-12-13T18:25+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[포토] 삼성, CES서 '비스포크 AI 냉장고' 공개",
+   "link": "https://www.hankyung.com/article/2026121367961",
+   "published": "2026-12-13T18:24+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "韓 재산 세수 비중, 3년째 OECD 1위",
+   "link": "https://www.hankyung.com/article/2026121367891",
+   "published": "2026-12-13T18:19+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "미래기금, '국채 조달금리' 웃도는 수익률 정조준",
+   "link": "https://www.hankyung.com/article/2026121367861",
+   "published": "2026-12-13T18:19+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "'수도권 일극 체제' 심화…국가 GDP 年 8% 증발",
+   "link": "https://www.hankyung.com/article/2026121367871",
+   "published": "2026-12-13T18:18+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "국회 묶인 '국부펀드'…투자 골든타임 놓친다",
+   "link": "https://www.hankyung.com/article/2026121367881",
+   "published": "2026-12-13T18:18+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "개편된 소비자물가 촉각…금통위 의사록도 공개",
+   "link": "https://www.hankyung.com/article/2026121368031",
+   "published": "2026-12-13T18:18+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "환율·채권, \"원·달러 환율 들썩…추가 상승 제한적\"",
+   "link": "https://www.hankyung.com/article/2026121368051",
+   "published": "2026-12-13T18:14+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "뉴욕·상하이 증시, 오라클·마이크론·나이키 실적 '관심'",
+   "link": "https://www.hankyung.com/article/2026121368041",
+   "published": "2026-12-13T18:13+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "中, 중일갈등 속 난징대학살 추모…\"日군국주의 부활 용납 못해\"(종합)",
    "link": "https://www.yna.co.kr/view/AKR20261213033051083",
    "published": "2026-12-13T18:12+09:00",
@@ -92,11 +236,173 @@
    "category": "world"
   },
   {
+   "title": "로봇 양산 경쟁 본격화…휴머노이드 ETF '질주'",
+   "link": "https://www.hankyung.com/article/2026121368081",
+   "published": "2026-12-13T18:12+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "연회비 내고 발품까지 파는데…한국서 '8조 대박' 난 이유",
+   "link": "https://www.hankyung.com/article/2026121367291",
+   "published": "2026-12-13T18:11+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "롯데마트 'AI 소믈리에' 매장 재고 기반 와인 추천",
+   "link": "https://www.hankyung.com/article/2026121367301",
+   "published": "2026-12-13T18:10+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"딸기값 왜 이래?\"…1만8000원 주고 사 먹었는데 '대반전'",
+   "link": "https://www.hankyung.com/article/2026121367311",
+   "published": "2026-12-13T18:08+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "삼익·콜텍 '악기 위탁생산'…K팝 덕에 수출 60% 뛰었다",
+   "link": "https://www.hankyung.com/article/2026121368111",
+   "published": "2026-12-13T18:08+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "韓 완구 '팜팔스', 구글 검색량 급증",
+   "link": "https://www.hankyung.com/article/2026121368131",
+   "published": "2026-12-13T18:04+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "불협화음 낸 영창…신사업 하모니 맞춘 삼익",
+   "link": "https://www.hankyung.com/article/2026121368121",
+   "published": "2026-12-13T18:04+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "BNK증권 대표 김기형…운용 대표 김홍곤",
+   "link": "https://www.hankyung.com/article/2026121367921",
+   "published": "2026-12-13T18:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "삼성, 16일 글로벌 전략회의…내년 사업 계획 집중 점검",
+   "link": "https://www.hankyung.com/article/2026121367951",
+   "published": "2026-12-13T18:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "HD현대중공업, 美 방산 사이버보안 조선업 첫 인증",
+   "link": "https://www.hankyung.com/article/2026121367971",
+   "published": "2026-12-13T18:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"채팅방이 이전됩니다\" 무심코 눌렀다간…기업들 '초비상'",
+   "link": "https://www.hankyung.com/article/2026121367931",
+   "published": "2026-12-13T17:59+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "삼성전자, 토종 AI칩 기업 '리벨리온'에 3000억 지분 투자",
+   "link": "https://www.hankyung.com/article/2026121367991",
+   "published": "2026-12-13T17:57+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "규제합리화위 이례적 참석한 이소영 장관…'비대면 문턱' 더 낮춰지나",
+   "link": "https://www.hankyung.com/article/2026121367481",
+   "published": "2026-12-13T17:56+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "2년 미룬 LNG 열병합발전소 본입찰 시작",
+   "link": "https://www.hankyung.com/article/2026121367771",
+   "published": "2026-12-13T17:55+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "중고도 아닌데 \"LG 가전이 20만원대?\"…깜짝 승부수 통했다",
+   "link": "https://www.hankyung.com/article/2026121367981",
+   "published": "2026-12-13T17:54+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "네덜란드서 바라본 아시아 증시…“내년 신고가 경신 어려워” [여의도란도란]",
    "link": "https://www.mk.co.kr/news/stock/12232760",
    "published": "2026-12-13T17:52+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "美 레버리지 3배 ETF 88% 폭락에도…\"월급 타면 물타기\"",
+   "link": "https://www.hankyung.com/article/2026121367841",
+   "published": "2026-12-13T17:49+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[포토] 1700원대 얼마만이냐…기름값 30주째 하락",
+   "link": "https://www.hankyung.com/article/2026121367761",
+   "published": "2026-12-13T17:49+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "11조 날리고도 \"월급 타면 또 물타기\"…개미들의 아찔한 베팅",
+   "link": "https://www.hankyung.com/article/2026121367711",
+   "published": "2026-12-13T17:48+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
    "tier": "press",
    "category": "kr"
   },
@@ -3278,17 +3584,17 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-13T18:30+09:00",
+ "updated_at": "2026-12-13T20:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 0,
+   "yna_economy": 2,
    "yna_market": 0,
-   "yna_world": 1,
-   "hk_finance": 0,
-   "hk_economy": 0,
-   "mk_stock": 0,
+   "yna_world": 2,
+   "hk_finance": 8,
+   "hk_economy": 21,
+   "mk_stock": 1,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
