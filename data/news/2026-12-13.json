@@ -29,6 +29,51 @@
    "category": "kr"
   },
   {
+   "title": "강원도·일본 나가노현 '우호 교류 10년'…산림 분야 협력 확대",
+   "link": "https://www.yna.co.kr/view/AKR20261213017000062",
+   "published": "2026-12-13T14:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "주북 中대사, 김정은 방중 후 北중국군 묘역 잇따라 참배",
+   "link": "https://www.yna.co.kr/view/AKR20261213029400083",
+   "published": "2026-12-13T13:05+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"1500원 넘던 게 엊그제인데\"…환율 전망 '대반전' [노정동의 어쩌다 투자자]",
+   "link": "https://www.hankyung.com/article/2026121144836",
+   "published": "2026-12-13T13:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[인사] 고용노동부",
+   "link": "https://www.yna.co.kr/view/AKR20261213028600530",
+   "published": "2026-12-13T12:35+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "트럼프 \"푸틴, 美 G20 정상회의에 화상으로 참석\"(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261213021951009",
+   "published": "2026-12-13T12:34+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "[쇼츠] '어미 대신 오랑우탄 인형' 日아기원숭이 '펀치' 하늘나라로",
    "link": "https://www.yna.co.kr/view/AKR20261213027000704",
    "published": "2026-12-13T12:05+09:00",
@@ -117,6 +162,24 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "\"오피스텔 비상\"…카리프트 지하 전기차 충전 막는다",
+   "link": "https://www.hankyung.com/article/202612136344i",
+   "published": "2026-12-13T12:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "일회용컵 규제 포기한 정부…다회용기에 200억 푼다",
+   "link": "https://www.hankyung.com/article/202612136331i",
+   "published": "2026-12-13T12:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "시진핑, G20 정상회의 참석차 미국행…트럼프와 올해 4번째 회동",
@@ -2873,17 +2936,17 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-13T12:13+09:00",
+ "updated_at": "2026-12-13T14:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 21,
+   "yna_economy": 2,
    "yna_market": 0,
-   "yna_world": 13,
-   "hk_finance": 3,
-   "hk_economy": 5,
-   "mk_stock": 1,
+   "yna_world": 2,
+   "hk_finance": 1,
+   "hk_economy": 2,
+   "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
