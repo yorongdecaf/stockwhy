@@ -83,6 +83,15 @@
    "category": "kr"
   },
   {
+   "title": "中, 중일갈등 속 난징대학살 추모…\"日군국주의 부활 용납 못해\"(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261213033051083",
+   "published": "2026-12-13T18:12+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "네덜란드서 바라본 아시아 증시…“내년 신고가 경신 어려워” [여의도란도란]",
    "link": "https://www.mk.co.kr/news/stock/12232760",
    "published": "2026-12-13T17:52+09:00",
@@ -3269,17 +3278,17 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-13T18:13+09:00",
+ "updated_at": "2026-12-13T18:30+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 1,
+   "yna_economy": 0,
    "yna_market": 0,
    "yna_world": 1,
-   "hk_finance": 2,
-   "hk_economy": 7,
-   "mk_stock": 5,
+   "hk_finance": 0,
+   "hk_economy": 0,
+   "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
