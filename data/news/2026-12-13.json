@@ -83,6 +83,33 @@
    "category": "kr"
   },
   {
+   "title": "푸틴 \"신형 ICBM 사르마트 실전 배치\" 공개",
+   "link": "https://www.yna.co.kr/view/AKR20261213049100108",
+   "published": "2026-12-13T20:29+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"에너지난 이란 최대 쇼핑몰 가스 끊겼다\"…학교도 온라인 수업",
+   "link": "https://www.yna.co.kr/view/AKR20261213047400108",
+   "published": "2026-12-13T20:17+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "美, G20 앞두고 멕시코에 301조 카드…\"구조적 과잉생산\"",
+   "link": "https://www.yna.co.kr/view/AKR20261213048700009",
+   "published": "2026-12-13T20:11+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "삼성 갤럭시, 16년 연속 브랜드 가치 1위",
    "link": "https://www.mk.co.kr/news/stock/12232797",
    "published": "2026-12-13T19:39+09:00",
@@ -3584,22 +3611,22 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-13T20:13+09:00",
+ "updated_at": "2026-12-13T20:42+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 2,
+   "yna_economy": 0,
    "yna_market": 0,
-   "yna_world": 2,
-   "hk_finance": 8,
-   "hk_economy": 21,
-   "mk_stock": 1,
+   "yna_world": 3,
+   "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
   },
   "errors": {
+   "hk_finance": "HTTPError: HTTP Error 403: Forbidden",
+   "hk_economy": "HTTPError: HTTP Error 403: Forbidden",
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
   }
  }
