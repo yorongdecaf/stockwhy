@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-15T07:12+09:00",
+ "last_run_at": "2026-12-15T08:12+09:00",
  "alerted_links": [
   "https://www.yna.co.kr/view/AKR20261119010051091",
   "https://www.mk.co.kr/news/stock/12213396",
@@ -1899,8 +1899,8 @@
    "link": null
   }
  ],
- "last_attempt_at": "2026-12-15T07:12+09:00",
- "last_run_note": "07:12 실행: 뉴스 파일 04:52(140분 전)이라 news.yml 재수집 → 07:13 갱신. 엔비디아·반도체 급락 알림 1건",
+ "last_attempt_at": "2026-12-15T08:12+09:00",
+ "last_run_note": "08:12 실행: 뉴스 파일 07:13(60분 전, 90분 기준 내)이라 재수집 안 함. 07:13 이후 새 수집분 없음(전부 07:12 실행에서 검토). 알림 0건",
  "last_error_resolved": {
   "time": "2026-12-03T20:13+09:00",
   "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
