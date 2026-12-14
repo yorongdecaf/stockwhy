@@ -137,6 +137,96 @@
    "category": "kr"
   },
   {
+   "title": "경찰 지휘자에서 물대포 표적으로…네타냐후 정권 실세들 거리로",
+   "link": "https://www.yna.co.kr/view/AKR20261214176500079",
+   "published": "2026-12-14T22:53+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "월가 IB 8곳, 앤트로픽에 매수·비중확대…씨티 “185달러 간다”[월가 업&다운]",
+   "link": "https://www.hankyung.com/article/202612149586i",
+   "published": "2026-12-14T22:26+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "월가, 앤스로픽 \"사라\"…상승 전망에도 주가 하락한 이유는",
+   "link": "https://www.hankyung.com/article/202612149585i",
+   "published": "2026-12-14T22:24+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "'10월의 악몽' 다시 재현되나…SK하닉 개미들 '초긴장' [분석+]",
+   "link": "https://www.hankyung.com/article/2026121490836",
+   "published": "2026-12-14T22:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "젤렌스키 \"美 패트리엇 이어 나삼스도 공급 지연…수용 어려워\"",
+   "link": "https://www.yna.co.kr/view/AKR20261214175000109",
+   "published": "2026-12-14T21:52+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "고팍스, 입출금 재개 위해 가상자산 지갑 교체 작업 착수",
+   "link": "https://www.yna.co.kr/view/AKR20261214175300002",
+   "published": "2026-12-14T21:43+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "영국으로 돌아왔지만…경호 강화 또 거부당한 해리왕자",
+   "link": "https://www.yna.co.kr/view/AKR20261214175100085",
+   "published": "2026-12-14T21:35+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "韓청년, 베를린서 선로 추락 시민 구해…현지경찰 \"용기에 감사\"",
+   "link": "https://www.yna.co.kr/view/AKR20261214174500098",
+   "published": "2026-12-14T21:18+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "GC녹십자, '임직원에 폭언' 계열사 대표 직무정지…공식 사과(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261214163051017",
+   "published": "2026-12-14T21:09+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "통합 대한항공 '빈틈' 노리는 LCC들…노선 늘리고 공간 넓히고 마일리지 쌓아준다",
+   "link": "https://www.hankyung.com/article/202612148856g",
+   "published": "2026-12-14T21:05+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "앤트로픽 CEO \"AI가 인류 멸종시킬 위험 10%보다 훨씬 낮아\"",
    "link": "https://www.yna.co.kr/view/AKR20261214173300009",
    "published": "2026-12-14T20:37+09:00",
@@ -6743,18 +6833,18 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-14T21:13+09:00",
+ "updated_at": "2026-12-14T23:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 0,
+   "yna_economy": 2,
    "yna_market": 0,
-   "yna_world": 6,
-   "hk_finance": 4,
-   "hk_economy": 8,
+   "yna_world": 4,
+   "hk_finance": 2,
+   "hk_economy": 2,
    "mk_stock": 0,
-   "cnbc_economy": 2,
+   "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
   },
