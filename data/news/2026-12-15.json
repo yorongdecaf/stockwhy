@@ -2,6 +2,15 @@
  "date": "2026-12-15",
  "items": [
   {
+   "title": "작년 1257억서 올해 5166억으로 폭등…안철수, 안랩 주가 뛰자 재산도 급증",
+   "link": "https://www.mk.co.kr/news/it/12235043",
+   "published": "2026-12-16T06:50+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "주가 빠져야 목표가 내리기 ‘뒷북’…시총 100대 기업 75% 한 달새 뚝",
    "link": "https://www.mk.co.kr/news/stock/12234982",
    "published": "2026-12-16T04:08+09:00",
@@ -236,11 +245,83 @@
    "category": "kr"
   },
   {
+   "title": "Bowman, Introductory Remarks",
+   "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
+   "published": "2026-12-15T21:00+09:00",
+   "source": "미국 연준 연설",
+   "source_id": "fed_speech",
+   "tier": "official",
+   "category": "us_policy"
+  },
+  {
+   "title": "너도나도 '유니클로' 입더니 해냈다…한국서 세운 '대기록'",
+   "link": "https://www.hankyung.com/article/202612150944g",
+   "published": "2026-12-15T21:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "강호동 농협중앙회장, 한국협동조합협의회장 취임",
+   "link": "https://www.yna.co.kr/view/AKR20261215181400030",
+   "published": "2026-12-15T20:48+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "'비상경영' 대동, 서울사무소·임직원용 사택 매각 추진",
+   "link": "https://www.yna.co.kr/view/AKR20261215181600030",
+   "published": "2026-12-15T20:48+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "이스라엘·EU 외교 수장 회동…\"새 출발·가자상황 개선해야\"",
+   "link": "https://www.yna.co.kr/view/AKR20261215183900079",
+   "published": "2026-12-15T20:46+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "하이닉스 자사주 매입 약발 끝 … 18일 日 금리인상도 추가 악재",
    "link": "https://www.mk.co.kr/news/stock/12234493",
    "published": "2026-12-15T20:32+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "中, '미중정상 만남' G20 와중에 \"美, 대만 위해 희생 않을 것\"",
+   "link": "https://www.yna.co.kr/view/AKR20261215183600089",
+   "published": "2026-12-15T20:32+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "서초 롯데캐슬 아트팰리스 1순위 청약 경쟁률 24.5대 1",
+   "link": "https://www.yna.co.kr/view/AKR20261215183000003",
+   "published": "2026-12-15T20:20+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"나보다 세금 더 낸다\"던 비서에게 40억 유산…주변 챙기고 떠난 버핏",
+   "link": "https://www.hankyung.com/article/202612152153i",
+   "published": "2026-12-15T20:20+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -252,6 +333,15 @@
    "source_id": "mk_stock",
    "tier": "press",
    "category": "kr"
+  },
+  {
+   "title": "사우디, 2030년 G20 정상회의 개최 유력…\"폐막성명서 발표\"",
+   "link": "https://www.yna.co.kr/view/AKR20261215182800079",
+   "published": "2026-12-15T20:12+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
   },
   {
    "title": "베토벤·다빈치 제치고 유럽 토종새·강, 유로화 지폐 새 주인공",
@@ -268,6 +358,15 @@
    "published": "2026-12-15T20:03+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "'5천피' 간신히 지켜냈는데…개미들 술렁이게 한 보고서 [분석+]",
+   "link": "https://www.hankyung.com/article/2026121515366",
+   "published": "2026-12-15T20:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
    "tier": "press",
    "category": "kr"
   },
@@ -7706,17 +7805,17 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-15T20:13+09:00",
+ "updated_at": "2026-12-15T22:12+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
-   "fed_speech": 0,
-   "yna_economy": 1,
-   "yna_market": 2,
-   "yna_world": 8,
-   "hk_finance": 10,
-   "hk_economy": 38,
-   "mk_stock": 2,
+   "fed_speech": 1,
+   "yna_economy": 3,
+   "yna_market": 0,
+   "yna_world": 3,
+   "hk_finance": 1,
+   "hk_economy": 2,
+   "mk_stock": 1,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
