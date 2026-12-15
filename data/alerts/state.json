@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-15T16:13+09:00",
+ "last_run_at": "2026-12-15T17:13+09:00",
  "alerted_links": [
   "https://www.yna.co.kr/view/AKR20261119010051091",
   "https://www.mk.co.kr/news/stock/12213396",
@@ -305,7 +305,11 @@
   "https://www.hankyung.com/article/2026121510927",
   "https://www.hankyung.com/article/2026121510897",
   "https://www.yna.co.kr/view/AKR20261215113700002",
-  "https://www.yna.co.kr/view/AKR20261215114600002"
+  "https://www.yna.co.kr/view/AKR20261215114600002",
+  "https://www.yna.co.kr/view/AKR20261215148500002",
+  "https://www.yna.co.kr/view/AKR20261215138900002",
+  "https://www.yna.co.kr/view/AKR20261215140400002",
+  "https://www.yna.co.kr/view/AKR20261215161400002"
  ],
  "alerts": [
   {
@@ -1361,21 +1365,37 @@
     "헤럴드경제 https://biz.heraldcorp.com/article/10970068",
     "뉴스1 https://www.news1.kr/economy/trend/6387467"
    ]
+  },
+  {
+   "time": "2026-12-15T17:27+09:00",
+   "title": "원/달러 15일 15:30 기준가 1,344.4원(+22.1원, +1.67%), 11월 23일(1,345.9원) 이후 최고. 외국인 코스피 약 2.8조원 순매도(8거래일째), 달러인덱스 106선, 코스피 종가 5,010.04(-2.36%)",
+   "files": [
+    "alerts/2026-12-15/1530_krw-jumps-22won.jpg",
+    "alerts/2026-12-15/1530_krw-jumps-22won.txt",
+    "alerts/2026-12-15/1530_krw-jumps-22won.json"
+   ],
+   "sources": [
+    "이데일리 https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04149206645678848",
+    "SBS Biz(서플 게재) https://supple.kr/news/cmxodt8y9meehvrxha708s46y",
+    "서울파이낸스 https://www.seoulfn.com/news/articleView.html?idxno=645887"
+   ]
+  },
+  {
+   "time": "2026-12-15T17:27+09:00",
+   "title": "한은 11월 26일 금통위 의사록 공개: 3.25% 인상 5명·동결 2명(황건일·이수형), 동결 쪽도 인상 방향엔 동의, 속도는 AI 투자·내수 보고 신중히",
+   "files": [
+    "alerts/2026-12-15/1657_bok-minutes-nov.jpg",
+    "alerts/2026-12-15/1657_bok-minutes-nov.txt",
+    "alerts/2026-12-15/1657_bok-minutes-nov.json"
+   ],
+   "sources": [
+    "연합뉴스(한민족센터 게재) https://www.koreancenter.or.kr/news/articleView.html?idxno=1454565",
+    "로이터(야후) https://finance.yahoo.com/economy/policy/articles/bank-korea-sees-lingering-inflation-075516749.html",
+    "이투데이(표결) https://www.etoday.co.kr/news/view/2653329"
+   ]
   }
  ],
  "skipped": [
-  {
-   "time": "2026-12-09T07:13+09:00",
-   "title": "23:13 이후 수집분(06:45 수집): 美 10월 무역적자 15%↑ 19개월 최대(연합), 뉴욕증시 나스닥 0.84%↑, 美반도체지수 0.65%↓, 월가 12월 25bp 인상 전망(한경 Fed 워치), 美5개주 앤트로픽 지수편입 연기요청, 美 임시예산안, 기업 달러예금 역대 최대, 국제·기획 단신",
-   "reason": "美 무역수지는 기준 지표(CPI·고용) 밖이고 19개월 최대 흐름은 11/27 상품수지 속보치로 이미 보도된 후속, 연합 원문 WebFetch 권한 대기 만료. 뉴욕증시는 평범한 등락, 12월 인상 전망은 결정 전 전망 기사. 나머지 기준 밖. 알림 없음",
-   "link": "https://www.yna.co.kr/view/AKR20261208192800072"
-  },
-  {
-   "time": "2026-12-09T08:13+09:00",
-   "title": "06:45 이후 수집분(08:12 재수집): FOMC 발표 앞둔 프리뷰·마켓뷰, 정부 16.4조 기업투자 지원, 엔비디아 닷새째 하락, 비트코인 68% 하락, 美검찰 엔비디아칩 밀반출 기소, 뉴욕증시 브리핑, 증권사 리포트·기획·단신",
-   "reason": "FOMC는 결정 전 프리뷰, 기업투자 지원은 정책 패키지 규모 작음, 나머지 후속·시황·리포트·기획. 삼성전자 모덱서스 인수·3분기 국민소득 2건만 알림",
-   "link": null
-  },
   {
    "time": "2026-12-09T09:13+09:00",
    "title": "08:13 이후 신규 수집분 없음(updated_at 08:12, 90분 이내라 재수집 생략)",
@@ -1962,10 +1982,22 @@
    "title": "코스피 15일 마감 -2.36%, 5,010선(장중 4,900선 이탈 후 5,000선 회복)",
    "reason": "11:12 알림(장중 5,000선 이탈)과 같은 사건의 후속. 종가는 5,000선을 지켰고 낙폭도 장중보다 줄어 별도 급변 사건 아님. 검색 결과 제목으로만 확인",
    "link": "https://view.asiae.co.kr/article/2026121515433880620"
+  },
+  {
+   "time": "2026-12-15T17:27+09:00",
+   "title": "11월 코픽스 2년 11개월 만에 최고, 주담대 금리 상승",
+   "reason": "기준금리 결정·주요 지표(물가·성장률·수출) 아님. 실행당 최대 2건",
+   "link": "https://www.yna.co.kr/view/AKR20261215144300002"
+  },
+  {
+   "time": "2026-12-15T17:27+09:00",
+   "title": "17:13 수집분 나머지 신규 약 110건(코스피 마감 종합, 국고채 금리 하락, 하이닉스 자사주 종료 임박, 현대차·GM 공동개발 중단, 엔비디아 외상 공급 보도, 기획·행사·국제 일반)",
+   "reason": "코스피 마감은 환율 카드에 종가로 포함, 나머지는 이전 알림 후속·보도 단계·기획. 알림 기준 해당 없음",
+   "link": null
   }
  ],
- "last_attempt_at": "2026-12-15T16:13+09:00",
- "last_run_note": "16:13 실행: 뉴스 파일 15:13 수집분(1시간 경과, 90분 이내)이라 재수집 안 함. 새 수집분 없음, 알림 없음",
+ "last_attempt_at": "2026-12-15T17:27+09:00",
+ "last_run_note": "17:13 실행: 뉴스 재수집 후 알림 2건(환율 급등, 11월 금통위 의사록)",
  "last_error_resolved": {
   "time": "2026-12-03T20:13+09:00",
   "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
