@@ -236,11 +236,110 @@
    "category": "kr"
   },
   {
+   "title": "The economy isn't doing Main Street many favors",
+   "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
+   "published": "2026-12-15T23:11+09:00",
+   "source": "CNBC Economy",
+   "source_id": "cnbc_economy",
+   "tier": "press",
+   "category": "us"
+  },
+  {
+   "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+   "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+   "published": "2026-12-15T23:06+09:00",
+   "source": "CNBC Economy",
+   "source_id": "cnbc_economy",
+   "tier": "press",
+   "category": "us"
+  },
+  {
+   "title": "美 11월 생산자물가 전월 대비 0.1%↓…예상치 부합",
+   "link": "https://www.yna.co.kr/view/AKR20261215188900072",
+   "published": "2026-12-15T23:02+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "해리스 전 주한미국대사, 워싱턴 한미연구소 '자유의 상' 수상",
+   "link": "https://www.yna.co.kr/view/AKR20261215188600071",
+   "published": "2026-12-15T22:43+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "美 G20서 잇따라 무역협정…베트남 관세 0%·튀르키예 F-35 승인(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261215076351009",
+   "published": "2026-12-15T22:40+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "李대통령 \"3대메가 과감히 투자…규제혁신으로 도전문턱 낮춰야\"(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261214177751001",
+   "published": "2026-12-15T22:36+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"수단군 드론 공습에 반군 캠프서 160명 사망…내전 격화\"",
+   "link": "https://www.yna.co.kr/view/AKR20261215187400079",
+   "published": "2026-12-15T22:33+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "“폭락장에 용돈 털어 샀는데”…검은 금요일 개미들 성적표 보니",
    "link": "https://www.mk.co.kr/news/stock/12234549",
    "published": "2026-12-15T22:32+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "테슬라, EU서 자율주행 돌파구…27개 회원국서 핸즈프리 승인",
+   "link": "https://www.hankyung.com/article/202612152207i",
+   "published": "2026-12-15T22:21+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "'AI 무장해제' 역설한 교황, AI·핵무기 결합 가능성에 우려",
+   "link": "https://www.yna.co.kr/view/AKR20261215186000109",
+   "published": "2026-12-15T22:17+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"中기업, 美데이터센터도 못쓰게 해야\"…對中 통제수위 높이는 美의회",
+   "link": "https://www.hankyung.com/article/202612152164i",
+   "published": "2026-12-15T22:07+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "'악명 높은 침체 신호' 가동 직전…'무서운 경고' 나왔다 [분석+]",
+   "link": "https://www.hankyung.com/article/2026121512286",
+   "published": "2026-12-15T22:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
    "tier": "press",
    "category": "kr"
   },
@@ -7805,18 +7904,18 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-15T22:12+09:00",
+ "updated_at": "2026-12-15T23:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
-   "fed_speech": 1,
-   "yna_economy": 3,
+   "fed_speech": 0,
+   "yna_economy": 0,
    "yna_market": 0,
-   "yna_world": 3,
+   "yna_world": 6,
    "hk_finance": 1,
    "hk_economy": 2,
-   "mk_stock": 1,
-   "cnbc_economy": 0,
+   "mk_stock": 0,
+   "cnbc_economy": 2,
    "cnbc_finance": 0,
    "bok": 0
   },
