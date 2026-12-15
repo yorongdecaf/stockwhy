@@ -1,0 +1,4614 @@
+{
+ "market": "us",
+ "date": "2026-12-14",
+ "status": "ok",
+ "source": "yahoo chart API (일봉 종가)",
+ "fetched_at": "2026-12-16T00:39:38+09:00",
+ "universe": "S&P 500 구성 종목 503개 (wikipedia)",
+ "index": {
+  "SPX": {
+   "close": 6984.58,
+   "chg": -1.15,
+   "chg_str": "-1.15%",
+   "src": "yahoo"
+  },
+  "IXIC": {
+   "close": 23308.75,
+   "chg": -1.18,
+   "chg_str": "-1.18%",
+   "src": "yahoo"
+  }
+ },
+ "cover_sub": "S&P 500 -1.15% · 나스닥 -1.18%",
+ "rising_count": 142,
+ "up_label": "상승",
+ "up_top3": [
+  {
+   "name": "Skydance",
+   "code": "SKYD",
+   "sector": "Communication Services",
+   "close": 7.74,
+   "prev_close": 7.06,
+   "chg": 9.6317,
+   "chg_str": "+9.63%"
+  },
+  {
+   "name": "Datadog",
+   "code": "DDOG",
+   "sector": "Information Technology",
+   "close": 176.0,
+   "prev_close": 165.35,
+   "chg": 6.4409,
+   "chg_str": "+6.44%"
+  },
+  {
+   "name": "PG&E Corporation",
+   "code": "PCG",
+   "sector": "Utilities",
+   "close": 14.43,
+   "prev_close": 13.59,
+   "chg": 6.181,
+   "chg_str": "+6.18%"
+  }
+ ],
+ "down_top3": [
+  {
+   "name": "Take-Two Interactive",
+   "code": "TTWO",
+   "sector": "Communication Services",
+   "close": 210.15,
+   "prev_close": 231.96,
+   "chg": -9.4025,
+   "chg_str": "-9.40%"
+  },
+  {
+   "name": "Bristol Myers Squibb",
+   "code": "BMY",
+   "sector": "Health Care",
+   "close": 54.87,
+   "prev_close": 59.9,
+   "chg": -8.3973,
+   "chg_str": "-8.40%"
+  },
+  {
+   "name": "Expedia Group",
+   "code": "EXPE",
+   "sector": "Consumer Discretionary",
+   "close": 240.74,
+   "prev_close": 256.17,
+   "chg": -6.0233,
+   "chg_str": "-6.02%"
+  }
+ ],
+ "cross_check": {},
+ "missing": [],
+ "all": [
+  {
+   "name": "Skydance",
+   "code": "SKYD",
+   "sector": "Communication Services",
+   "close": 7.74,
+   "prev_close": 7.06,
+   "chg": 9.6317,
+   "chg_str": "+9.63%"
+  },
+  {
+   "name": "Datadog",
+   "code": "DDOG",
+   "sector": "Information Technology",
+   "close": 176.0,
+   "prev_close": 165.35,
+   "chg": 6.4409,
+   "chg_str": "+6.44%"
+  },
+  {
+   "name": "PG&E Corporation",
+   "code": "PCG",
+   "sector": "Utilities",
+   "close": 14.43,
+   "prev_close": 13.59,
+   "chg": 6.181,
+   "chg_str": "+6.18%"
+  },
+  {
+   "name": "Incyte",
+   "code": "INCY",
+   "sector": "Health Care",
+   "close": 123.46,
+   "prev_close": 116.58,
+   "chg": 5.9015,
+   "chg_str": "+5.90%"
+  },
+  {
+   "name": "Principal Financial Group",
+   "code": "PFG",
+   "sector": "Financials",
+   "close": 94.12,
+   "prev_close": 89.64,
+   "chg": 4.9978,
+   "chg_str": "+5.00%"
+  },
+  {
+   "name": "Constellation Energy",
+   "code": "CEG",
+   "sector": "Utilities",
+   "close": 235.7,
+   "prev_close": 225.93,
+   "chg": 4.3244,
+   "chg_str": "+4.32%"
+  },
+  {
+   "name": "Synopsys",
+   "code": "SNPS",
+   "sector": "Information Technology",
+   "close": 453.55,
+   "prev_close": 435.0,
+   "chg": 4.2644,
+   "chg_str": "+4.26%"
+  },
+  {
+   "name": "Tesla, Inc.",
+   "code": "TSLA",
+   "sector": "Consumer Discretionary",
+   "close": 362.57,
+   "prev_close": 349.17,
+   "chg": 3.8377,
+   "chg_str": "+3.84%"
+  },
+  {
+   "name": "Western Digital",
+   "code": "WDC",
+   "sector": "Information Technology",
+   "close": 315.35,
+   "prev_close": 303.89,
+   "chg": 3.7711,
+   "chg_str": "+3.77%"
+  },
+  {
+   "name": "Edison International",
+   "code": "EIX",
+   "sector": "Utilities",
+   "close": 62.88,
+   "prev_close": 60.62,
+   "chg": 3.7281,
+   "chg_str": "+3.73%"
+  },
+  {
+   "name": "PepsiCo",
+   "code": "PEP",
+   "sector": "Consumer Staples",
+   "close": 138.81,
+   "prev_close": 133.97,
+   "chg": 3.6127,
+   "chg_str": "+3.61%"
+  },
+  {
+   "name": "Texas Pacific Land Corporation",
+   "code": "TPL",
+   "sector": "Energy",
+   "close": 264.02,
+   "prev_close": 254.99,
+   "chg": 3.5413,
+   "chg_str": "+3.54%"
+  },
+  {
+   "name": "Alexandria Real Estate Equities",
+   "code": "ARE",
+   "sector": "Real Estate",
+   "close": 38.88,
+   "prev_close": 37.63,
+   "chg": 3.3218,
+   "chg_str": "+3.32%"
+  },
+  {
+   "name": "ServiceNow",
+   "code": "NOW",
+   "sector": "Information Technology",
+   "close": 77.99,
+   "prev_close": 75.55,
+   "chg": 3.2296,
+   "chg_str": "+3.23%"
+  },
+  {
+   "name": "NRG Energy",
+   "code": "NRG",
+   "sector": "Utilities",
+   "close": 99.85,
+   "prev_close": 96.77,
+   "chg": 3.1828,
+   "chg_str": "+3.18%"
+  },
+  {
+   "name": "Seagate Technology",
+   "code": "STX",
+   "sector": "Information Technology",
+   "close": 525.71,
+   "prev_close": 509.54,
+   "chg": 3.1735,
+   "chg_str": "+3.17%"
+  },
+  {
+   "name": "Ciena",
+   "code": "CIEN",
+   "sector": "Information Technology",
+   "close": 249.96,
+   "prev_close": 243.01,
+   "chg": 2.86,
+   "chg_str": "+2.86%"
+  },
+  {
+   "name": "Boston Scientific",
+   "code": "BSX",
+   "sector": "Health Care",
+   "close": 45.16,
+   "prev_close": 43.96,
+   "chg": 2.7298,
+   "chg_str": "+2.73%"
+  },
+  {
+   "name": "GE Vernova",
+   "code": "GEV",
+   "sector": "Industrials",
+   "close": 703.58,
+   "prev_close": 684.93,
+   "chg": 2.7229,
+   "chg_str": "+2.72%"
+  },
+  {
+   "name": "Keysight Technologies",
+   "code": "KEYS",
+   "sector": "Information Technology",
+   "close": 303.38,
+   "prev_close": 295.84,
+   "chg": 2.5487,
+   "chg_str": "+2.55%"
+  },
+  {
+   "name": "TJX Companies",
+   "code": "TJX",
+   "sector": "Consumer Discretionary",
+   "close": 138.39,
+   "prev_close": 135.14,
+   "chg": 2.4049,
+   "chg_str": "+2.40%"
+  },
+  {
+   "name": "Casey's",
+   "code": "CASY",
+   "sector": "Consumer Staples",
+   "close": 757.4,
+   "prev_close": 739.94,
+   "chg": 2.3597,
+   "chg_str": "+2.36%"
+  },
+  {
+   "name": "Twilio",
+   "code": "TWLO",
+   "sector": "Information Technology",
+   "close": 169.37,
+   "prev_close": 165.49,
+   "chg": 2.3445,
+   "chg_str": "+2.34%"
+  },
+  {
+   "name": "Medtronic",
+   "code": "MDT",
+   "sector": "Health Care",
+   "close": 93.36,
+   "prev_close": 91.3,
+   "chg": 2.2563,
+   "chg_str": "+2.26%"
+  },
+  {
+   "name": "Copart",
+   "code": "CPRT",
+   "sector": "Industrials",
+   "close": 32.72,
+   "prev_close": 32.02,
+   "chg": 2.1861,
+   "chg_str": "+2.19%"
+  },
+  {
+   "name": "Viatris",
+   "code": "VTRS",
+   "sector": "Health Care",
+   "close": 19.61,
+   "prev_close": 19.2,
+   "chg": 2.1354,
+   "chg_str": "+2.14%"
+  },
+  {
+   "name": "Kroger",
+   "code": "KR",
+   "sector": "Consumer Staples",
+   "close": 68.34,
+   "prev_close": 66.92,
+   "chg": 2.1219,
+   "chg_str": "+2.12%"
+  },
+  {
+   "name": "TKO Group Holdings",
+   "code": "TKO",
+   "sector": "Communication Services",
+   "close": 218.98,
+   "prev_close": 214.55,
+   "chg": 2.0648,
+   "chg_str": "+2.06%"
+  },
+  {
+   "name": "Mid-America Apartment Communities",
+   "code": "MAA",
+   "sector": "Real Estate",
+   "close": 117.51,
+   "prev_close": 115.14,
+   "chg": 2.0584,
+   "chg_str": "+2.06%"
+  },
+  {
+   "name": "Essex Property Trust",
+   "code": "ESS",
+   "sector": "Real Estate",
+   "close": 273.74,
+   "prev_close": 268.45,
+   "chg": 1.9706,
+   "chg_str": "+1.97%"
+  },
+  {
+   "name": "Xcel Energy",
+   "code": "XEL",
+   "sector": "Utilities",
+   "close": 76.98,
+   "prev_close": 75.51,
+   "chg": 1.9468,
+   "chg_str": "+1.95%"
+  },
+  {
+   "name": "Solventum",
+   "code": "SOLV",
+   "sector": "Health Care",
+   "close": 85.27,
+   "prev_close": 83.65,
+   "chg": 1.9366,
+   "chg_str": "+1.94%"
+  },
+  {
+   "name": "Fair Isaac",
+   "code": "FICO",
+   "sector": "Information Technology",
+   "close": 623.3,
+   "prev_close": 611.59,
+   "chg": 1.9147,
+   "chg_str": "+1.91%"
+  },
+  {
+   "name": "Intuitive Surgical",
+   "code": "ISRG",
+   "sector": "Health Care",
+   "close": 410.35,
+   "prev_close": 402.67,
+   "chg": 1.9073,
+   "chg_str": "+1.91%"
+  },
+  {
+   "name": "Everpure",
+   "code": "P",
+   "sector": "Information Technology",
+   "close": 107.22,
+   "prev_close": 105.23,
+   "chg": 1.8911,
+   "chg_str": "+1.89%"
+  },
+  {
+   "name": "Cadence Design Systems",
+   "code": "CDNS",
+   "sector": "Information Technology",
+   "close": 305.74,
+   "prev_close": 300.29,
+   "chg": 1.8149,
+   "chg_str": "+1.81%"
+  },
+  {
+   "name": "Insulet Corporation",
+   "code": "PODD",
+   "sector": "Health Care",
+   "close": 137.24,
+   "prev_close": 134.8,
+   "chg": 1.8101,
+   "chg_str": "+1.81%"
+  },
+  {
+   "name": "Sempra",
+   "code": "SRE",
+   "sector": "Utilities",
+   "close": 78.02,
+   "prev_close": 76.66,
+   "chg": 1.7741,
+   "chg_str": "+1.77%"
+  },
+  {
+   "name": "Vistra Corp.",
+   "code": "VST",
+   "sector": "Utilities",
+   "close": 127.6,
+   "prev_close": 125.45,
+   "chg": 1.7138,
+   "chg_str": "+1.71%"
+  },
+  {
+   "name": "Starbucks",
+   "code": "SBUX",
+   "sector": "Consumer Discretionary",
+   "close": 104.43,
+   "prev_close": 102.76,
+   "chg": 1.6251,
+   "chg_str": "+1.63%"
+  },
+  {
+   "name": "Camden Property Trust",
+   "code": "CPT",
+   "sector": "Real Estate",
+   "close": 98.19,
+   "prev_close": 96.65,
+   "chg": 1.5934,
+   "chg_str": "+1.59%"
+  },
+  {
+   "name": "Vylor",
+   "code": "VYLR",
+   "sector": "Consumer Staples",
+   "close": 68.08,
+   "prev_close": 67.03,
+   "chg": 1.5665,
+   "chg_str": "+1.57%"
+  },
+  {
+   "name": "Vertex Pharmaceuticals",
+   "code": "VRTX",
+   "sector": "Health Care",
+   "close": 529.5,
+   "prev_close": 521.38,
+   "chg": 1.5574,
+   "chg_str": "+1.56%"
+  },
+  {
+   "name": "UDR, Inc.",
+   "code": "UDR",
+   "sector": "Real Estate",
+   "close": 37.09,
+   "prev_close": 36.53,
+   "chg": 1.533,
+   "chg_str": "+1.53%"
+  },
+  {
+   "name": "Huntington Bancshares",
+   "code": "HBAN",
+   "sector": "Financials",
+   "close": 12.83,
+   "prev_close": 12.64,
+   "chg": 1.5032,
+   "chg_str": "+1.50%"
+  },
+  {
+   "name": "Prologis",
+   "code": "PLD",
+   "sector": "Real Estate",
+   "close": 127.13,
+   "prev_close": 125.28,
+   "chg": 1.4767,
+   "chg_str": "+1.48%"
+  },
+  {
+   "name": "Oracle Corporation",
+   "code": "ORCL",
+   "sector": "Information Technology",
+   "close": 98.6,
+   "prev_close": 97.18,
+   "chg": 1.4612,
+   "chg_str": "+1.46%"
+  },
+  {
+   "name": "Targa Resources",
+   "code": "TRGP",
+   "sector": "Energy",
+   "close": 294.98,
+   "prev_close": 290.82,
+   "chg": 1.4304,
+   "chg_str": "+1.43%"
+  },
+  {
+   "name": "Howmet Aerospace",
+   "code": "HWM",
+   "sector": "Industrials",
+   "close": 237.61,
+   "prev_close": 234.27,
+   "chg": 1.4257,
+   "chg_str": "+1.43%"
+  },
+  {
+   "name": "Rollins, Inc.",
+   "code": "ROL",
+   "sector": "Industrials",
+   "close": 37.79,
+   "prev_close": 37.26,
+   "chg": 1.4224,
+   "chg_str": "+1.42%"
+  },
+  {
+   "name": "Philip Morris International",
+   "code": "PM",
+   "sector": "Consumer Staples",
+   "close": 181.98,
+   "prev_close": 179.46,
+   "chg": 1.4042,
+   "chg_str": "+1.40%"
+  },
+  {
+   "name": "Williams Companies",
+   "code": "WMB",
+   "sector": "Energy",
+   "close": 69.6,
+   "prev_close": 68.64,
+   "chg": 1.3986,
+   "chg_str": "+1.40%"
+  },
+  {
+   "name": "Ross Stores",
+   "code": "ROST",
+   "sector": "Consumer Discretionary",
+   "close": 192.96,
+   "prev_close": 190.33,
+   "chg": 1.3818,
+   "chg_str": "+1.38%"
+  },
+  {
+   "name": "American Electric Power",
+   "code": "AEP",
+   "sector": "Utilities",
+   "close": 122.81,
+   "prev_close": 121.17,
+   "chg": 1.3535,
+   "chg_str": "+1.35%"
+  },
+  {
+   "name": "McDonald's",
+   "code": "MCD",
+   "sector": "Consumer Discretionary",
+   "close": 287.52,
+   "prev_close": 283.78,
+   "chg": 1.3179,
+   "chg_str": "+1.32%"
+  },
+  {
+   "name": "Verizon",
+   "code": "VZ",
+   "sector": "Communication Services",
+   "close": 48.54,
+   "prev_close": 47.93,
+   "chg": 1.2727,
+   "chg_str": "+1.27%"
+  },
+  {
+   "name": "Cisco",
+   "code": "CSCO",
+   "sector": "Information Technology",
+   "close": 119.01,
+   "prev_close": 117.58,
+   "chg": 1.2162,
+   "chg_str": "+1.22%"
+  },
+  {
+   "name": "DTE Energy",
+   "code": "DTE",
+   "sector": "Utilities",
+   "close": 133.76,
+   "prev_close": 132.18,
+   "chg": 1.1953,
+   "chg_str": "+1.20%"
+  },
+  {
+   "name": "CF Industries",
+   "code": "CF",
+   "sector": "Materials",
+   "close": 108.24,
+   "prev_close": 107.03,
+   "chg": 1.1305,
+   "chg_str": "+1.13%"
+  },
+  {
+   "name": "Illumina, Inc.",
+   "code": "ILMN",
+   "sector": "Health Care",
+   "close": 200.84,
+   "prev_close": 198.65,
+   "chg": 1.1024,
+   "chg_str": "+1.10%"
+  },
+  {
+   "name": "Interactive Brokers",
+   "code": "IBKR",
+   "sector": "Financials",
+   "close": 77.97,
+   "prev_close": 77.12,
+   "chg": 1.1022,
+   "chg_str": "+1.10%"
+  },
+  {
+   "name": "Rocket Companies",
+   "code": "RKT",
+   "sector": "Financials",
+   "close": 15.71,
+   "prev_close": 15.54,
+   "chg": 1.094,
+   "chg_str": "+1.09%"
+  },
+  {
+   "name": "Verisign",
+   "code": "VRSN",
+   "sector": "Information Technology",
+   "close": 328.19,
+   "prev_close": 324.75,
+   "chg": 1.0593,
+   "chg_str": "+1.06%"
+  },
+  {
+   "name": "Northrop Grumman",
+   "code": "NOC",
+   "sector": "Industrials",
+   "close": 574.49,
+   "prev_close": 568.49,
+   "chg": 1.0554,
+   "chg_str": "+1.06%"
+  },
+  {
+   "name": "Nike, Inc.",
+   "code": "NKE",
+   "sector": "Consumer Discretionary",
+   "close": 34.52,
+   "prev_close": 34.16,
+   "chg": 1.0539,
+   "chg_str": "+1.05%"
+  },
+  {
+   "name": "Vici Properties",
+   "code": "VICI",
+   "sector": "Real Estate",
+   "close": 24.09,
+   "prev_close": 23.84,
+   "chg": 1.0487,
+   "chg_str": "+1.05%"
+  },
+  {
+   "name": "Ventas",
+   "code": "VTR",
+   "sector": "Real Estate",
+   "close": 89.61,
+   "prev_close": 88.69,
+   "chg": 1.0373,
+   "chg_str": "+1.04%"
+  },
+  {
+   "name": "ResMed",
+   "code": "RMD",
+   "sector": "Health Care",
+   "close": 239.58,
+   "prev_close": 237.14,
+   "chg": 1.0289,
+   "chg_str": "+1.03%"
+  },
+  {
+   "name": "Hormel Foods",
+   "code": "HRL",
+   "sector": "Consumer Staples",
+   "close": 18.81,
+   "prev_close": 18.62,
+   "chg": 1.0204,
+   "chg_str": "+1.02%"
+  },
+  {
+   "name": "Motorola Solutions",
+   "code": "MSI",
+   "sector": "Information Technology",
+   "close": 554.59,
+   "prev_close": 549.02,
+   "chg": 1.0145,
+   "chg_str": "+1.01%"
+  },
+  {
+   "name": "Public Service Enterprise Group",
+   "code": "PEG",
+   "sector": "Utilities",
+   "close": 72.64,
+   "prev_close": 71.92,
+   "chg": 1.0011,
+   "chg_str": "+1.00%"
+  },
+  {
+   "name": "Welltower",
+   "code": "WELL",
+   "sector": "Real Estate",
+   "close": 253.83,
+   "prev_close": 251.32,
+   "chg": 0.9987,
+   "chg_str": "+1.00%"
+  },
+  {
+   "name": "Mosaic Company (The)",
+   "code": "MOS",
+   "sector": "Materials",
+   "close": 20.87,
+   "prev_close": 20.67,
+   "chg": 0.9676,
+   "chg_str": "+0.97%"
+  },
+  {
+   "name": "Flex Ltd.",
+   "code": "FLEX",
+   "sector": "Information Technology",
+   "close": 71.54,
+   "prev_close": 70.91,
+   "chg": 0.8884,
+   "chg_str": "+0.89%"
+  },
+  {
+   "name": "International Paper",
+   "code": "IP",
+   "sector": "Materials",
+   "close": 30.56,
+   "prev_close": 30.31,
+   "chg": 0.8248,
+   "chg_str": "+0.82%"
+  },
+  {
+   "name": "Yum! Brands",
+   "code": "YUM",
+   "sector": "Consumer Discretionary",
+   "close": 170.5,
+   "prev_close": 169.13,
+   "chg": 0.81,
+   "chg_str": "+0.81%"
+  },
+  {
+   "name": "Atmos Energy",
+   "code": "ATO",
+   "sector": "Utilities",
+   "close": 165.84,
+   "prev_close": 164.54,
+   "chg": 0.7901,
+   "chg_str": "+0.79%"
+  },
+  {
+   "name": "Veralto",
+   "code": "VLTO",
+   "sector": "Industrials",
+   "close": 116.52,
+   "prev_close": 115.61,
+   "chg": 0.7871,
+   "chg_str": "+0.79%"
+  },
+  {
+   "name": "Trimble Inc.",
+   "code": "TRMB",
+   "sector": "Information Technology",
+   "close": 53.3,
+   "prev_close": 52.9,
+   "chg": 0.7561,
+   "chg_str": "+0.76%"
+  },
+  {
+   "name": "Charles Schwab Corporation",
+   "code": "SCHW",
+   "sector": "Financials",
+   "close": 91.04,
+   "prev_close": 90.36,
+   "chg": 0.7525,
+   "chg_str": "+0.75%"
+  },
+  {
+   "name": "Sandisk",
+   "code": "SNDK",
+   "sector": "Information Technology",
+   "close": 86.2,
+   "prev_close": 85.59,
+   "chg": 0.7127,
+   "chg_str": "+0.71%"
+  },
+  {
+   "name": "CMS Energy",
+   "code": "CMS",
+   "sector": "Utilities",
+   "close": 69.67,
+   "prev_close": 69.19,
+   "chg": 0.6937,
+   "chg_str": "+0.69%"
+  },
+  {
+   "name": "CenterPoint Energy",
+   "code": "CNP",
+   "sector": "Utilities",
+   "close": 39.81,
+   "prev_close": 39.54,
+   "chg": 0.6829,
+   "chg_str": "+0.68%"
+  },
+  {
+   "name": "Oneok",
+   "code": "OKE",
+   "sector": "Energy",
+   "close": 87.82,
+   "prev_close": 87.23,
+   "chg": 0.6764,
+   "chg_str": "+0.68%"
+  },
+  {
+   "name": "Dollar General",
+   "code": "DG",
+   "sector": "Consumer Staples",
+   "close": 139.17,
+   "prev_close": 138.26,
+   "chg": 0.6582,
+   "chg_str": "+0.66%"
+  },
+  {
+   "name": "Altria",
+   "code": "MO",
+   "sector": "Consumer Staples",
+   "close": 75.9,
+   "prev_close": 75.41,
+   "chg": 0.6498,
+   "chg_str": "+0.65%"
+  },
+  {
+   "name": "Realty Income",
+   "code": "O",
+   "sector": "Real Estate",
+   "close": 59.14,
+   "prev_close": 58.79,
+   "chg": 0.5953,
+   "chg_str": "+0.60%"
+  },
+  {
+   "name": "Carrier Global",
+   "code": "CARR",
+   "sector": "Industrials",
+   "close": 50.45,
+   "prev_close": 50.17,
+   "chg": 0.5581,
+   "chg_str": "+0.56%"
+  },
+  {
+   "name": "Invitation Homes",
+   "code": "INVH",
+   "sector": "Real Estate",
+   "close": 27.39,
+   "prev_close": 27.24,
+   "chg": 0.5507,
+   "chg_str": "+0.55%"
+  },
+  {
+   "name": "Danaher Corporation",
+   "code": "DHR",
+   "sector": "Health Care",
+   "close": 223.59,
+   "prev_close": 222.37,
+   "chg": 0.5486,
+   "chg_str": "+0.55%"
+  },
+  {
+   "name": "Ameren",
+   "code": "AEE",
+   "sector": "Utilities",
+   "close": 105.78,
+   "prev_close": 105.22,
+   "chg": 0.5322,
+   "chg_str": "+0.53%"
+  },
+  {
+   "name": "Amgen",
+   "code": "AMGN",
+   "sector": "Health Care",
+   "close": 474.83,
+   "prev_close": 472.32,
+   "chg": 0.5314,
+   "chg_str": "+0.53%"
+  },
+  {
+   "name": "Deckers Brands",
+   "code": "DECK",
+   "sector": "Consumer Discretionary",
+   "close": 76.06,
+   "prev_close": 75.66,
+   "chg": 0.5287,
+   "chg_str": "+0.53%"
+  },
+  {
+   "name": "NiSource",
+   "code": "NI",
+   "sector": "Utilities",
+   "close": 42.24,
+   "prev_close": 42.02,
+   "chg": 0.5236,
+   "chg_str": "+0.52%"
+  },
+  {
+   "name": "McCormick & Company",
+   "code": "MKC",
+   "sector": "Consumer Staples",
+   "close": 48.71,
+   "prev_close": 48.46,
+   "chg": 0.5159,
+   "chg_str": "+0.52%"
+  },
+  {
+   "name": "Pfizer",
+   "code": "PFE",
+   "sector": "Health Care",
+   "close": 27.96,
+   "prev_close": 27.82,
+   "chg": 0.5032,
+   "chg_str": "+0.50%"
+  },
+  {
+   "name": "NetApp",
+   "code": "NTAP",
+   "sector": "Information Technology",
+   "close": 164.91,
+   "prev_close": 164.13,
+   "chg": 0.4752,
+   "chg_str": "+0.48%"
+  },
+  {
+   "name": "Monster Beverage",
+   "code": "MNST",
+   "sector": "Consumer Staples",
+   "close": 42.93,
+   "prev_close": 42.74,
+   "chg": 0.4445,
+   "chg_str": "+0.44%"
+  },
+  {
+   "name": "Okta, Inc.",
+   "code": "OKTA",
+   "sector": "Information Technology",
+   "close": 196.33,
+   "prev_close": 195.5,
+   "chg": 0.4246,
+   "chg_str": "+0.42%"
+  },
+  {
+   "name": "Caterpillar Inc.",
+   "code": "CAT",
+   "sector": "Industrials",
+   "close": 532.2,
+   "prev_close": 530.0,
+   "chg": 0.4151,
+   "chg_str": "+0.42%"
+  },
+  {
+   "name": "Johnson & Johnson",
+   "code": "JNJ",
+   "sector": "Health Care",
+   "close": 259.54,
+   "prev_close": 258.48,
+   "chg": 0.4101,
+   "chg_str": "+0.41%"
+  },
+  {
+   "name": "Bloom Energy",
+   "code": "BE",
+   "sector": "Industrials",
+   "close": 176.65,
+   "prev_close": 175.94,
+   "chg": 0.4035,
+   "chg_str": "+0.40%"
+  },
+  {
+   "name": "Fidelity National Information Services",
+   "code": "FIS",
+   "sector": "Financials",
+   "close": 23.0,
+   "prev_close": 22.91,
+   "chg": 0.3928,
+   "chg_str": "+0.39%"
+  },
+  {
+   "name": "Walt Disney Company (The)",
+   "code": "DIS",
+   "sector": "Communication Services",
+   "close": 132.21,
+   "prev_close": 131.7,
+   "chg": 0.3873,
+   "chg_str": "+0.39%"
+  },
+  {
+   "name": "DaVita",
+   "code": "DVA",
+   "sector": "Health Care",
+   "close": 161.13,
+   "prev_close": 160.51,
+   "chg": 0.3863,
+   "chg_str": "+0.39%"
+  },
+  {
+   "name": "Verisk Analytics",
+   "code": "VRSK",
+   "sector": "Industrials",
+   "close": 211.84,
+   "prev_close": 211.05,
+   "chg": 0.3743,
+   "chg_str": "+0.37%"
+  },
+  {
+   "name": "Amazon",
+   "code": "AMZN",
+   "sector": "Consumer Discretionary",
+   "close": 253.28,
+   "prev_close": 252.39,
+   "chg": 0.3526,
+   "chg_str": "+0.35%"
+  },
+  {
+   "name": "Federal Realty Investment Trust",
+   "code": "FRT",
+   "sector": "Real Estate",
+   "close": 110.05,
+   "prev_close": 109.67,
+   "chg": 0.3465,
+   "chg_str": "+0.35%"
+  },
+  {
+   "name": "IQVIA",
+   "code": "IQV",
+   "sector": "Health Care",
+   "close": 256.59,
+   "prev_close": 255.74,
+   "chg": 0.3324,
+   "chg_str": "+0.33%"
+  },
+  {
+   "name": "Carvana",
+   "code": "CVNA",
+   "sector": "Consumer Discretionary",
+   "close": 78.21,
+   "prev_close": 77.97,
+   "chg": 0.3078,
+   "chg_str": "+0.31%"
+  },
+  {
+   "name": "Prudential Financial",
+   "code": "PRU",
+   "sector": "Financials",
+   "close": 106.26,
+   "prev_close": 105.94,
+   "chg": 0.3021,
+   "chg_str": "+0.30%"
+  },
+  {
+   "name": "NextEra Energy",
+   "code": "NEE",
+   "sector": "Utilities",
+   "close": 80.28,
+   "prev_close": 80.04,
+   "chg": 0.2998,
+   "chg_str": "+0.30%"
+  },
+  {
+   "name": "Darden Restaurants",
+   "code": "DRI",
+   "sector": "Consumer Discretionary",
+   "close": 232.57,
+   "prev_close": 231.92,
+   "chg": 0.2803,
+   "chg_str": "+0.28%"
+  },
+  {
+   "name": "Vivmark Residential",
+   "code": "VMRK",
+   "sector": "Real Estate",
+   "close": 66.34,
+   "prev_close": 66.17,
+   "chg": 0.2569,
+   "chg_str": "+0.26%"
+  },
+  {
+   "name": "Tapestry, Inc.",
+   "code": "TPR",
+   "sector": "Consumer Discretionary",
+   "close": 121.22,
+   "prev_close": 120.92,
+   "chg": 0.2481,
+   "chg_str": "+0.25%"
+  },
+  {
+   "name": "Regency Centers",
+   "code": "REG",
+   "sector": "Real Estate",
+   "close": 74.18,
+   "prev_close": 74.0,
+   "chg": 0.2432,
+   "chg_str": "+0.24%"
+  },
+  {
+   "name": "Alliant Energy",
+   "code": "LNT",
+   "sector": "Utilities",
+   "close": 69.82,
+   "prev_close": 69.66,
+   "chg": 0.2297,
+   "chg_str": "+0.23%"
+  },
+  {
+   "name": "Veeva Systems",
+   "code": "VEEV",
+   "sector": "Health Care",
+   "close": 265.19,
+   "prev_close": 264.62,
+   "chg": 0.2154,
+   "chg_str": "+0.22%"
+  },
+  {
+   "name": "Assurant",
+   "code": "AIZ",
+   "sector": "Financials",
+   "close": 300.73,
+   "prev_close": 300.1,
+   "chg": 0.2099,
+   "chg_str": "+0.21%"
+  },
+  {
+   "name": "American Water Works",
+   "code": "AWK",
+   "sector": "Utilities",
+   "close": 158.21,
+   "prev_close": 157.89,
+   "chg": 0.2027,
+   "chg_str": "+0.20%"
+  },
+  {
+   "name": "Jabil",
+   "code": "JBL",
+   "sector": "Information Technology",
+   "close": 233.47,
+   "prev_close": 233.01,
+   "chg": 0.1974,
+   "chg_str": "+0.20%"
+  },
+  {
+   "name": "Arch Capital Group",
+   "code": "ACGL",
+   "sector": "Financials",
+   "close": 100.36,
+   "prev_close": 100.17,
+   "chg": 0.1897,
+   "chg_str": "+0.19%"
+  },
+  {
+   "name": "General Dynamics",
+   "code": "GD",
+   "sector": "Industrials",
+   "close": 372.88,
+   "prev_close": 372.24,
+   "chg": 0.1719,
+   "chg_str": "+0.17%"
+  },
+  {
+   "name": "American Tower",
+   "code": "AMT",
+   "sector": "Real Estate",
+   "close": 189.51,
+   "prev_close": 189.2,
+   "chg": 0.1638,
+   "chg_str": "+0.16%"
+  },
+  {
+   "name": "Thermo Fisher Scientific",
+   "code": "TMO",
+   "sector": "Health Care",
+   "close": 672.39,
+   "prev_close": 671.34,
+   "chg": 0.1564,
+   "chg_str": "+0.16%"
+  },
+  {
+   "name": "PTC Inc.",
+   "code": "PTC",
+   "sector": "Information Technology",
+   "close": 196.45,
+   "prev_close": 196.2,
+   "chg": 0.1274,
+   "chg_str": "+0.13%"
+  },
+  {
+   "name": "CME Group",
+   "code": "CME",
+   "sector": "Financials",
+   "close": 315.01,
+   "prev_close": 314.63,
+   "chg": 0.1208,
+   "chg_str": "+0.12%"
+  },
+  {
+   "name": "Berkshire Hathaway",
+   "code": "BRK.B",
+   "sector": "Financials",
+   "close": 561.38,
+   "prev_close": 560.72,
+   "chg": 0.1177,
+   "chg_str": "+0.12%"
+  },
+  {
+   "name": "WEC Energy Group",
+   "code": "WEC",
+   "sector": "Utilities",
+   "close": 115.17,
+   "prev_close": 115.05,
+   "chg": 0.1043,
+   "chg_str": "+0.10%"
+  },
+  {
+   "name": "Expand Energy",
+   "code": "EXE",
+   "sector": "Energy",
+   "close": 81.69,
+   "prev_close": 81.61,
+   "chg": 0.098,
+   "chg_str": "+0.10%"
+  },
+  {
+   "name": "Keurig Dr Pepper",
+   "code": "KDP",
+   "sector": "Consumer Staples",
+   "close": 32.97,
+   "prev_close": 32.94,
+   "chg": 0.0911,
+   "chg_str": "+0.09%"
+  },
+  {
+   "name": "AT&T",
+   "code": "T",
+   "sector": "Communication Services",
+   "close": 22.55,
+   "prev_close": 22.53,
+   "chg": 0.0888,
+   "chg_str": "+0.09%"
+  },
+  {
+   "name": "Honeywell Aerospace",
+   "code": "HONA",
+   "sector": "Industrials",
+   "close": 162.15,
+   "prev_close": 162.01,
+   "chg": 0.0864,
+   "chg_str": "+0.09%"
+  },
+  {
+   "name": "Garmin",
+   "code": "GRMN",
+   "sector": "Consumer Discretionary",
+   "close": 275.68,
+   "prev_close": 275.48,
+   "chg": 0.0726,
+   "chg_str": "+0.07%"
+  },
+  {
+   "name": "L3Harris",
+   "code": "LHX",
+   "sector": "Industrials",
+   "close": 266.07,
+   "prev_close": 265.89,
+   "chg": 0.0677,
+   "chg_str": "+0.07%"
+  },
+  {
+   "name": "C.H. Robinson",
+   "code": "CHRW",
+   "sector": "Industrials",
+   "close": 143.02,
+   "prev_close": 142.94,
+   "chg": 0.056,
+   "chg_str": "+0.06%"
+  },
+  {
+   "name": "Lumentum",
+   "code": "LITE",
+   "sector": "Information Technology",
+   "close": 575.05,
+   "prev_close": 574.78,
+   "chg": 0.047,
+   "chg_str": "+0.05%"
+  },
+  {
+   "name": "Crown Castle",
+   "code": "CCI",
+   "sector": "Real Estate",
+   "close": 85.64,
+   "prev_close": 85.61,
+   "chg": 0.035,
+   "chg_str": "+0.04%"
+  },
+  {
+   "name": "Emerson Electric",
+   "code": "EMR",
+   "sector": "Industrials",
+   "close": 154.41,
+   "prev_close": 154.38,
+   "chg": 0.0194,
+   "chg_str": "+0.02%"
+  },
+  {
+   "name": "DoorDash",
+   "code": "DASH",
+   "sector": "Consumer Discretionary",
+   "close": 172.4,
+   "prev_close": 172.37,
+   "chg": 0.0174,
+   "chg_str": "+0.02%"
+  },
+  {
+   "name": "Everest Group",
+   "code": "EG",
+   "sector": "Financials",
+   "close": 388.36,
+   "prev_close": 388.3,
+   "chg": 0.0155,
+   "chg_str": "+0.02%"
+  },
+  {
+   "name": "Universal Health Services",
+   "code": "UHS",
+   "sector": "Health Care",
+   "close": 178.03,
+   "prev_close": 178.02,
+   "chg": 0.0056,
+   "chg_str": "+0.01%"
+  },
+  {
+   "name": "Entergy",
+   "code": "ETR",
+   "sector": "Utilities",
+   "close": 100.44,
+   "prev_close": 100.44,
+   "chg": 0.0,
+   "chg_str": "+0.00%"
+  },
+  {
+   "name": "Kinder Morgan",
+   "code": "KMI",
+   "sector": "Energy",
+   "close": 31.03,
+   "prev_close": 31.03,
+   "chg": 0.0,
+   "chg_str": "+0.00%"
+  },
+  {
+   "name": "Lockheed Martin",
+   "code": "LMT",
+   "sector": "Industrials",
+   "close": 610.31,
+   "prev_close": 610.34,
+   "chg": -0.0049,
+   "chg_str": "-0.00%"
+  },
+  {
+   "name": "Salesforce",
+   "code": "CRM",
+   "sector": "Information Technology",
+   "close": 164.5,
+   "prev_close": 164.55,
+   "chg": -0.0304,
+   "chg_str": "-0.03%"
+  },
+  {
+   "name": "Cincinnati Financial",
+   "code": "CINF",
+   "sector": "Financials",
+   "close": 176.36,
+   "prev_close": 176.46,
+   "chg": -0.0567,
+   "chg_str": "-0.06%"
+  },
+  {
+   "name": "Southern Company",
+   "code": "SO",
+   "sector": "Utilities",
+   "close": 92.4,
+   "prev_close": 92.47,
+   "chg": -0.0757,
+   "chg_str": "-0.08%"
+  },
+  {
+   "name": "Dominion Energy",
+   "code": "D",
+   "sector": "Utilities",
+   "close": 63.65,
+   "prev_close": 63.72,
+   "chg": -0.1099,
+   "chg_str": "-0.11%"
+  },
+  {
+   "name": "Pinnacle West Capital",
+   "code": "PNW",
+   "sector": "Utilities",
+   "close": 96.83,
+   "prev_close": 96.95,
+   "chg": -0.1238,
+   "chg_str": "-0.12%"
+  },
+  {
+   "name": "Dexcom",
+   "code": "DXCM",
+   "sector": "Health Care",
+   "close": 77.54,
+   "prev_close": 77.64,
+   "chg": -0.1288,
+   "chg_str": "-0.13%"
+  },
+  {
+   "name": "Merck & Co.",
+   "code": "MRK",
+   "sector": "Health Care",
+   "close": 138.99,
+   "prev_close": 139.17,
+   "chg": -0.1293,
+   "chg_str": "-0.13%"
+  },
+  {
+   "name": "American Express",
+   "code": "AXP",
+   "sector": "Financials",
+   "close": 300.11,
+   "prev_close": 300.52,
+   "chg": -0.1364,
+   "chg_str": "-0.14%"
+  },
+  {
+   "name": "Jack Henry & Associates",
+   "code": "JKHY",
+   "sector": "Financials",
+   "close": 153.24,
+   "prev_close": 153.46,
+   "chg": -0.1434,
+   "chg_str": "-0.14%"
+  },
+  {
+   "name": "Healthpeak Properties",
+   "code": "DOC",
+   "sector": "Real Estate",
+   "close": 20.01,
+   "prev_close": 20.04,
+   "chg": -0.1497,
+   "chg_str": "-0.15%"
+  },
+  {
+   "name": "Duke Energy",
+   "code": "DUK",
+   "sector": "Utilities",
+   "close": 126.66,
+   "prev_close": 126.85,
+   "chg": -0.1498,
+   "chg_str": "-0.15%"
+  },
+  {
+   "name": "Visa Inc.",
+   "code": "V",
+   "sector": "Financials",
+   "close": 428.69,
+   "prev_close": 429.4,
+   "chg": -0.1653,
+   "chg_str": "-0.17%"
+  },
+  {
+   "name": "Waters Corporation",
+   "code": "WAT",
+   "sector": "Health Care",
+   "close": 460.01,
+   "prev_close": 460.78,
+   "chg": -0.1671,
+   "chg_str": "-0.17%"
+  },
+  {
+   "name": "Emcor",
+   "code": "EME",
+   "sector": "Industrials",
+   "close": 638.39,
+   "prev_close": 639.48,
+   "chg": -0.1704,
+   "chg_str": "-0.17%"
+  },
+  {
+   "name": "Kimberly-Clark",
+   "code": "KMB",
+   "sector": "Consumer Staples",
+   "close": 104.47,
+   "prev_close": 104.65,
+   "chg": -0.172,
+   "chg_str": "-0.17%"
+  },
+  {
+   "name": "Arista Networks",
+   "code": "ANET",
+   "sector": "Information Technology",
+   "close": 189.23,
+   "prev_close": 189.56,
+   "chg": -0.1741,
+   "chg_str": "-0.17%"
+  },
+  {
+   "name": "Martin Marietta Materials",
+   "code": "MLM",
+   "sector": "Materials",
+   "close": 560.0,
+   "prev_close": 561.0,
+   "chg": -0.1783,
+   "chg_str": "-0.18%"
+  },
+  {
+   "name": "Procter & Gamble",
+   "code": "PG",
+   "sector": "Consumer Staples",
+   "close": 172.72,
+   "prev_close": 173.06,
+   "chg": -0.1965,
+   "chg_str": "-0.20%"
+  },
+  {
+   "name": "Kimco Realty",
+   "code": "KIM",
+   "sector": "Real Estate",
+   "close": 24.86,
+   "prev_close": 24.91,
+   "chg": -0.2007,
+   "chg_str": "-0.20%"
+  },
+  {
+   "name": "Tyson Foods",
+   "code": "TSN",
+   "sector": "Consumer Staples",
+   "close": 62.61,
+   "prev_close": 62.74,
+   "chg": -0.2072,
+   "chg_str": "-0.21%"
+  },
+  {
+   "name": "Evergy",
+   "code": "EVRG",
+   "sector": "Utilities",
+   "close": 81.31,
+   "prev_close": 81.48,
+   "chg": -0.2086,
+   "chg_str": "-0.21%"
+  },
+  {
+   "name": "Parker Hannifin",
+   "code": "PH",
+   "sector": "Industrials",
+   "close": 933.47,
+   "prev_close": 935.62,
+   "chg": -0.2298,
+   "chg_str": "-0.23%"
+  },
+  {
+   "name": "Uber",
+   "code": "UBER",
+   "sector": "Industrials",
+   "close": 60.23,
+   "prev_close": 60.37,
+   "chg": -0.2319,
+   "chg_str": "-0.23%"
+  },
+  {
+   "name": "Omnicom Group",
+   "code": "OMC",
+   "sector": "Communication Services",
+   "close": 89.74,
+   "prev_close": 89.95,
+   "chg": -0.2335,
+   "chg_str": "-0.23%"
+  },
+  {
+   "name": "Johnson Controls",
+   "code": "JCI",
+   "sector": "Industrials",
+   "close": 133.87,
+   "prev_close": 134.19,
+   "chg": -0.2385,
+   "chg_str": "-0.24%"
+  },
+  {
+   "name": "Robinhood Markets",
+   "code": "HOOD",
+   "sector": "Financials",
+   "close": 66.95,
+   "prev_close": 67.13,
+   "chg": -0.2681,
+   "chg_str": "-0.27%"
+  },
+  {
+   "name": "W. W. Grainger",
+   "code": "GWW",
+   "sector": "Industrials",
+   "close": 1421.24,
+   "prev_close": 1425.41,
+   "chg": -0.2926,
+   "chg_str": "-0.29%"
+  },
+  {
+   "name": "West Pharmaceutical Services",
+   "code": "WST",
+   "sector": "Health Care",
+   "close": 365.44,
+   "prev_close": 366.52,
+   "chg": -0.2947,
+   "chg_str": "-0.29%"
+  },
+  {
+   "name": "Corpay",
+   "code": "CPAY",
+   "sector": "Financials",
+   "close": 434.78,
+   "prev_close": 436.07,
+   "chg": -0.2958,
+   "chg_str": "-0.30%"
+  },
+  {
+   "name": "Edwards Lifesciences",
+   "code": "EW",
+   "sector": "Health Care",
+   "close": 105.5,
+   "prev_close": 105.83,
+   "chg": -0.3118,
+   "chg_str": "-0.31%"
+  },
+  {
+   "name": "Zimmer Biomet",
+   "code": "ZBH",
+   "sector": "Health Care",
+   "close": 106.33,
+   "prev_close": 106.69,
+   "chg": -0.3374,
+   "chg_str": "-0.34%"
+  },
+  {
+   "name": "Mettler Toledo",
+   "code": "MTD",
+   "sector": "Health Care",
+   "close": 1663.4399,
+   "prev_close": 1669.49,
+   "chg": -0.3624,
+   "chg_str": "-0.36%"
+  },
+  {
+   "name": "HCA Healthcare",
+   "code": "HCA",
+   "sector": "Health Care",
+   "close": 479.54,
+   "prev_close": 481.3,
+   "chg": -0.3657,
+   "chg_str": "-0.37%"
+  },
+  {
+   "name": "T-Mobile US",
+   "code": "TMUS",
+   "sector": "Communication Services",
+   "close": 157.69,
+   "prev_close": 158.27,
+   "chg": -0.3665,
+   "chg_str": "-0.37%"
+  },
+  {
+   "name": "Chubb Limited",
+   "code": "CB",
+   "sector": "Financials",
+   "close": 354.91,
+   "prev_close": 356.23,
+   "chg": -0.3705,
+   "chg_str": "-0.37%"
+  },
+  {
+   "name": "Ecolab",
+   "code": "ECL",
+   "sector": "Materials",
+   "close": 301.91,
+   "prev_close": 303.04,
+   "chg": -0.3729,
+   "chg_str": "-0.37%"
+  },
+  {
+   "name": "General Mills",
+   "code": "GIS",
+   "sector": "Consumer Staples",
+   "close": 31.42,
+   "prev_close": 31.54,
+   "chg": -0.3805,
+   "chg_str": "-0.38%"
+  },
+  {
+   "name": "Sysco",
+   "code": "SYY",
+   "sector": "Consumer Staples",
+   "close": 77.85,
+   "prev_close": 78.15,
+   "chg": -0.3839,
+   "chg_str": "-0.38%"
+  },
+  {
+   "name": "Ball Corporation",
+   "code": "BALL",
+   "sector": "Materials",
+   "close": 64.49,
+   "prev_close": 64.75,
+   "chg": -0.4015,
+   "chg_str": "-0.40%"
+  },
+  {
+   "name": "Textron",
+   "code": "TXT",
+   "sector": "Industrials",
+   "close": 80.73,
+   "prev_close": 81.06,
+   "chg": -0.4071,
+   "chg_str": "-0.41%"
+  },
+  {
+   "name": "News Corp (Class B)",
+   "code": "NWS",
+   "sector": "Communication Services",
+   "close": 29.2,
+   "prev_close": 29.32,
+   "chg": -0.4093,
+   "chg_str": "-0.41%"
+  },
+  {
+   "name": "Valero Energy",
+   "code": "VLO",
+   "sector": "Energy",
+   "close": 331.09,
+   "prev_close": 332.46,
+   "chg": -0.4121,
+   "chg_str": "-0.41%"
+  },
+  {
+   "name": "Abbott Laboratories",
+   "code": "ABT",
+   "sector": "Health Care",
+   "close": 103.67,
+   "prev_close": 104.1,
+   "chg": -0.4131,
+   "chg_str": "-0.41%"
+  },
+  {
+   "name": "Cummins",
+   "code": "CMI",
+   "sector": "Industrials",
+   "close": 423.73,
+   "prev_close": 425.55,
+   "chg": -0.4277,
+   "chg_str": "-0.43%"
+  },
+  {
+   "name": "Fiserv",
+   "code": "FISV",
+   "sector": "Financials",
+   "close": 48.45,
+   "prev_close": 48.66,
+   "chg": -0.4316,
+   "chg_str": "-0.43%"
+  },
+  {
+   "name": "RTX Corporation",
+   "code": "RTX",
+   "sector": "Industrials",
+   "close": 205.13,
+   "prev_close": 206.04,
+   "chg": -0.4417,
+   "chg_str": "-0.44%"
+  },
+  {
+   "name": "Nordson Corporation",
+   "code": "NDSN",
+   "sector": "Industrials",
+   "close": 324.52,
+   "prev_close": 325.99,
+   "chg": -0.4509,
+   "chg_str": "-0.45%"
+  },
+  {
+   "name": "EchoStar",
+   "code": "ECHO",
+   "sector": "Communication Services",
+   "close": 93.71,
+   "prev_close": 94.14,
+   "chg": -0.4568,
+   "chg_str": "-0.46%"
+  },
+  {
+   "name": "Tractor Supply",
+   "code": "TSCO",
+   "sector": "Consumer Discretionary",
+   "close": 35.24,
+   "prev_close": 35.41,
+   "chg": -0.4801,
+   "chg_str": "-0.48%"
+  },
+  {
+   "name": "Deere & Company",
+   "code": "DE",
+   "sector": "Industrials",
+   "close": 626.12,
+   "prev_close": 629.22,
+   "chg": -0.4927,
+   "chg_str": "-0.49%"
+  },
+  {
+   "name": "Allstate",
+   "code": "ALL",
+   "sector": "Financials",
+   "close": 249.8,
+   "prev_close": 251.04,
+   "chg": -0.4939,
+   "chg_str": "-0.49%"
+  },
+  {
+   "name": "Biogen",
+   "code": "BIIB",
+   "sector": "Health Care",
+   "close": 300.32,
+   "prev_close": 301.84,
+   "chg": -0.5036,
+   "chg_str": "-0.50%"
+  },
+  {
+   "name": "Axon Enterprise",
+   "code": "AXON",
+   "sector": "Industrials",
+   "close": 392.09,
+   "prev_close": 394.08,
+   "chg": -0.505,
+   "chg_str": "-0.50%"
+  },
+  {
+   "name": "Dow Inc.",
+   "code": "DOW",
+   "sector": "Materials",
+   "close": 25.48,
+   "prev_close": 25.61,
+   "chg": -0.5076,
+   "chg_str": "-0.51%"
+  },
+  {
+   "name": "Intuit",
+   "code": "INTU",
+   "sector": "Information Technology",
+   "close": 276.06,
+   "prev_close": 277.49,
+   "chg": -0.5153,
+   "chg_str": "-0.52%"
+  },
+  {
+   "name": "Workday, Inc.",
+   "code": "WDAY",
+   "sector": "Information Technology",
+   "close": 163.14,
+   "prev_close": 163.99,
+   "chg": -0.5183,
+   "chg_str": "-0.52%"
+  },
+  {
+   "name": "Iron Mountain",
+   "code": "IRM",
+   "sector": "Real Estate",
+   "close": 101.91,
+   "prev_close": 102.46,
+   "chg": -0.5368,
+   "chg_str": "-0.54%"
+  },
+  {
+   "name": "Albemarle Corporation",
+   "code": "ALB",
+   "sector": "Materials",
+   "close": 78.18,
+   "prev_close": 78.61,
+   "chg": -0.547,
+   "chg_str": "-0.55%"
+  },
+  {
+   "name": "UnitedHealth Group",
+   "code": "UNH",
+   "sector": "Health Care",
+   "close": 339.82,
+   "prev_close": 341.69,
+   "chg": -0.5473,
+   "chg_str": "-0.55%"
+  },
+  {
+   "name": "Ametek",
+   "code": "AME",
+   "sector": "Industrials",
+   "close": 227.7,
+   "prev_close": 228.97,
+   "chg": -0.5547,
+   "chg_str": "-0.55%"
+  },
+  {
+   "name": "Republic Services",
+   "code": "RSG",
+   "sector": "Industrials",
+   "close": 244.44,
+   "prev_close": 245.81,
+   "chg": -0.5573,
+   "chg_str": "-0.56%"
+  },
+  {
+   "name": "Akamai Technologies",
+   "code": "AKAM",
+   "sector": "Information Technology",
+   "close": 108.72,
+   "prev_close": 109.33,
+   "chg": -0.5579,
+   "chg_str": "-0.56%"
+  },
+  {
+   "name": "CVS Health",
+   "code": "CVS",
+   "sector": "Health Care",
+   "close": 79.7,
+   "prev_close": 80.16,
+   "chg": -0.5739,
+   "chg_str": "-0.57%"
+  },
+  {
+   "name": "Global Payments",
+   "code": "GPN",
+   "sector": "Financials",
+   "close": 86.28,
+   "prev_close": 86.78,
+   "chg": -0.5762,
+   "chg_str": "-0.58%"
+  },
+  {
+   "name": "Estée Lauder Companies (The)",
+   "code": "EL",
+   "sector": "Consumer Staples",
+   "close": 108.53,
+   "prev_close": 109.16,
+   "chg": -0.5771,
+   "chg_str": "-0.58%"
+  },
+  {
+   "name": "Baxter International",
+   "code": "BAX",
+   "sector": "Health Care",
+   "close": 25.44,
+   "prev_close": 25.59,
+   "chg": -0.5862,
+   "chg_str": "-0.59%"
+  },
+  {
+   "name": "Tyler Technologies",
+   "code": "TYL",
+   "sector": "Information Technology",
+   "close": 411.16,
+   "prev_close": 413.63,
+   "chg": -0.5972,
+   "chg_str": "-0.60%"
+  },
+  {
+   "name": "Waste Management",
+   "code": "WM",
+   "sector": "Industrials",
+   "close": 239.09,
+   "prev_close": 240.53,
+   "chg": -0.5987,
+   "chg_str": "-0.60%"
+  },
+  {
+   "name": "Comfort Systems USA",
+   "code": "FIX",
+   "sector": "Industrials",
+   "close": 1091.75,
+   "prev_close": 1098.47,
+   "chg": -0.6118,
+   "chg_str": "-0.61%"
+  },
+  {
+   "name": "News Corp (Class A)",
+   "code": "NWSA",
+   "sector": "Communication Services",
+   "close": 25.96,
+   "prev_close": 26.12,
+   "chg": -0.6126,
+   "chg_str": "-0.61%"
+  },
+  {
+   "name": "Eversource Energy",
+   "code": "ES",
+   "sector": "Utilities",
+   "close": 68.61,
+   "prev_close": 69.04,
+   "chg": -0.6228,
+   "chg_str": "-0.62%"
+  },
+  {
+   "name": "Archer Daniels Midland",
+   "code": "ADM",
+   "sector": "Consumer Staples",
+   "close": 61.47,
+   "prev_close": 61.86,
+   "chg": -0.6305,
+   "chg_str": "-0.63%"
+  },
+  {
+   "name": "Ameriprise Financial",
+   "code": "AMP",
+   "sector": "Financials",
+   "close": 463.87,
+   "prev_close": 466.84,
+   "chg": -0.6362,
+   "chg_str": "-0.64%"
+  },
+  {
+   "name": "Regeneron Pharmaceuticals",
+   "code": "REGN",
+   "sector": "Health Care",
+   "close": 1034.47,
+   "prev_close": 1041.1,
+   "chg": -0.6368,
+   "chg_str": "-0.64%"
+  },
+  {
+   "name": "Bunge Global",
+   "code": "BG",
+   "sector": "Consumer Staples",
+   "close": 87.3,
+   "prev_close": 87.86,
+   "chg": -0.6374,
+   "chg_str": "-0.64%"
+  },
+  {
+   "name": "Becton Dickinson",
+   "code": "BDX",
+   "sector": "Health Care",
+   "close": 208.38,
+   "prev_close": 209.73,
+   "chg": -0.6437,
+   "chg_str": "-0.64%"
+  },
+  {
+   "name": "Paccar",
+   "code": "PCAR",
+   "sector": "Industrials",
+   "close": 106.37,
+   "prev_close": 107.06,
+   "chg": -0.6445,
+   "chg_str": "-0.64%"
+  },
+  {
+   "name": "FirstEnergy",
+   "code": "FE",
+   "sector": "Utilities",
+   "close": 44.35,
+   "prev_close": 44.64,
+   "chg": -0.6496,
+   "chg_str": "-0.65%"
+  },
+  {
+   "name": "Revvity",
+   "code": "RVTY",
+   "sector": "Health Care",
+   "close": 146.6,
+   "prev_close": 147.57,
+   "chg": -0.6573,
+   "chg_str": "-0.66%"
+  },
+  {
+   "name": "Consolidated Edison",
+   "code": "ED",
+   "sector": "Utilities",
+   "close": 115.79,
+   "prev_close": 116.56,
+   "chg": -0.6606,
+   "chg_str": "-0.66%"
+  },
+  {
+   "name": "Alphabet Inc. (Class C)",
+   "code": "GOOG",
+   "sector": "Communication Services",
+   "close": 263.04,
+   "prev_close": 264.8,
+   "chg": -0.6646,
+   "chg_str": "-0.66%"
+  },
+  {
+   "name": "GoDaddy",
+   "code": "GDDY",
+   "sector": "Information Technology",
+   "close": 102.16,
+   "prev_close": 102.85,
+   "chg": -0.6709,
+   "chg_str": "-0.67%"
+  },
+  {
+   "name": "PPL Corporation",
+   "code": "PPL",
+   "sector": "Utilities",
+   "close": 32.56,
+   "prev_close": 32.78,
+   "chg": -0.6711,
+   "chg_str": "-0.67%"
+  },
+  {
+   "name": "Generac",
+   "code": "GNRC",
+   "sector": "Industrials",
+   "close": 204.16,
+   "prev_close": 205.56,
+   "chg": -0.6811,
+   "chg_str": "-0.68%"
+  },
+  {
+   "name": "W. R. Berkley Corporation",
+   "code": "WRB",
+   "sector": "Financials",
+   "close": 72.78,
+   "prev_close": 73.28,
+   "chg": -0.6823,
+   "chg_str": "-0.68%"
+  },
+  {
+   "name": "O'Reilly Automotive",
+   "code": "ORLY",
+   "sector": "Consumer Discretionary",
+   "close": 89.97,
+   "prev_close": 90.59,
+   "chg": -0.6844,
+   "chg_str": "-0.68%"
+  },
+  {
+   "name": "Charter Communications",
+   "code": "CHTR",
+   "sector": "Communication Services",
+   "close": 174.55,
+   "prev_close": 175.76,
+   "chg": -0.6884,
+   "chg_str": "-0.69%"
+  },
+  {
+   "name": "Kraft Heinz",
+   "code": "KHC",
+   "sector": "Consumer Staples",
+   "close": 24.4,
+   "prev_close": 24.57,
+   "chg": -0.6919,
+   "chg_str": "-0.69%"
+  },
+  {
+   "name": "Labcorp",
+   "code": "LH",
+   "sector": "Health Care",
+   "close": 375.32,
+   "prev_close": 377.94,
+   "chg": -0.6932,
+   "chg_str": "-0.69%"
+  },
+  {
+   "name": "IDEX Corporation",
+   "code": "IEX",
+   "sector": "Industrials",
+   "close": 224.47,
+   "prev_close": 226.04,
+   "chg": -0.6946,
+   "chg_str": "-0.69%"
+  },
+  {
+   "name": "Domino's",
+   "code": "DPZ",
+   "sector": "Consumer Discretionary",
+   "close": 366.1,
+   "prev_close": 368.7,
+   "chg": -0.7052,
+   "chg_str": "-0.71%"
+  },
+  {
+   "name": "Reddit",
+   "code": "RDDT",
+   "sector": "Communication Services",
+   "close": 94.11,
+   "prev_close": 94.78,
+   "chg": -0.7069,
+   "chg_str": "-0.71%"
+  },
+  {
+   "name": "Mastercard",
+   "code": "MA",
+   "sector": "Financials",
+   "close": 656.65,
+   "prev_close": 661.33,
+   "chg": -0.7077,
+   "chg_str": "-0.71%"
+  },
+  {
+   "name": "CDW Corporation",
+   "code": "CDW",
+   "sector": "Information Technology",
+   "close": 166.6,
+   "prev_close": 167.82,
+   "chg": -0.727,
+   "chg_str": "-0.73%"
+  },
+  {
+   "name": "Dell Technologies",
+   "code": "DELL",
+   "sector": "Information Technology",
+   "close": 298.61,
+   "prev_close": 300.8,
+   "chg": -0.7281,
+   "chg_str": "-0.73%"
+  },
+  {
+   "name": "Quest Diagnostics",
+   "code": "DGX",
+   "sector": "Health Care",
+   "close": 262.49,
+   "prev_close": 264.44,
+   "chg": -0.7374,
+   "chg_str": "-0.74%"
+  },
+  {
+   "name": "American International Group",
+   "code": "AIG",
+   "sector": "Financials",
+   "close": 73.95,
+   "prev_close": 74.5,
+   "chg": -0.7383,
+   "chg_str": "-0.74%"
+  },
+  {
+   "name": "Weyerhaeuser",
+   "code": "WY",
+   "sector": "Real Estate",
+   "close": 20.14,
+   "prev_close": 20.29,
+   "chg": -0.7393,
+   "chg_str": "-0.74%"
+  },
+  {
+   "name": "Equinix",
+   "code": "EQIX",
+   "sector": "Real Estate",
+   "close": 978.43,
+   "prev_close": 985.81,
+   "chg": -0.7486,
+   "chg_str": "-0.75%"
+  },
+  {
+   "name": "Hershey Company (The)",
+   "code": "HSY",
+   "sector": "Consumer Staples",
+   "close": 178.29,
+   "prev_close": 179.65,
+   "chg": -0.757,
+   "chg_str": "-0.76%"
+  },
+  {
+   "name": "Broadcom",
+   "code": "AVGO",
+   "sector": "Information Technology",
+   "close": 348.12,
+   "prev_close": 350.8,
+   "chg": -0.764,
+   "chg_str": "-0.76%"
+  },
+  {
+   "name": "Linde plc",
+   "code": "LIN",
+   "sector": "Materials",
+   "close": 500.69,
+   "prev_close": 504.56,
+   "chg": -0.767,
+   "chg_str": "-0.77%"
+  },
+  {
+   "name": "International Flavors & Fragrances",
+   "code": "IFF",
+   "sector": "Materials",
+   "close": 81.07,
+   "prev_close": 81.7,
+   "chg": -0.7711,
+   "chg_str": "-0.77%"
+  },
+  {
+   "name": "Ford Motor Company",
+   "code": "F",
+   "sector": "Consumer Discretionary",
+   "close": 11.58,
+   "prev_close": 11.67,
+   "chg": -0.7712,
+   "chg_str": "-0.77%"
+  },
+  {
+   "name": "MetLife",
+   "code": "MET",
+   "sector": "Financials",
+   "close": 88.03,
+   "prev_close": 88.72,
+   "chg": -0.7777,
+   "chg_str": "-0.78%"
+  },
+  {
+   "name": "Exelon",
+   "code": "EXC",
+   "sector": "Utilities",
+   "close": 43.26,
+   "prev_close": 43.6,
+   "chg": -0.7798,
+   "chg_str": "-0.78%"
+  },
+  {
+   "name": "Colgate-Palmolive",
+   "code": "CL",
+   "sector": "Consumer Staples",
+   "close": 95.89,
+   "prev_close": 96.65,
+   "chg": -0.7863,
+   "chg_str": "-0.79%"
+  },
+  {
+   "name": "Las Vegas Sands",
+   "code": "LVS",
+   "sector": "Consumer Discretionary",
+   "close": 37.55,
+   "prev_close": 37.85,
+   "chg": -0.7926,
+   "chg_str": "-0.79%"
+  },
+  {
+   "name": "Coca-Cola Company (The)",
+   "code": "KO",
+   "sector": "Consumer Staples",
+   "close": 93.43,
+   "prev_close": 94.18,
+   "chg": -0.7963,
+   "chg_str": "-0.80%"
+  },
+  {
+   "name": "Air Products",
+   "code": "APD",
+   "sector": "Materials",
+   "close": 291.97,
+   "prev_close": 294.32,
+   "chg": -0.7985,
+   "chg_str": "-0.80%"
+  },
+  {
+   "name": "Simon Property Group",
+   "code": "SPG",
+   "sector": "Real Estate",
+   "close": 225.96,
+   "prev_close": 227.78,
+   "chg": -0.799,
+   "chg_str": "-0.80%"
+  },
+  {
+   "name": "Chevron Corporation",
+   "code": "CVX",
+   "sector": "Energy",
+   "close": 196.88,
+   "prev_close": 198.47,
+   "chg": -0.8011,
+   "chg_str": "-0.80%"
+  },
+  {
+   "name": "Agilent Technologies",
+   "code": "A",
+   "sector": "Health Care",
+   "close": 174.7,
+   "prev_close": 176.13,
+   "chg": -0.8119,
+   "chg_str": "-0.81%"
+  },
+  {
+   "name": "SharkNinja",
+   "code": "SN",
+   "sector": "Consumer Discretionary",
+   "close": 239.26,
+   "prev_close": 241.23,
+   "chg": -0.8166,
+   "chg_str": "-0.82%"
+  },
+  {
+   "name": "First Solar",
+   "code": "FSLR",
+   "sector": "Information Technology",
+   "close": 143.36,
+   "prev_close": 144.56,
+   "chg": -0.8301,
+   "chg_str": "-0.83%"
+  },
+  {
+   "name": "Lilly (Eli)",
+   "code": "LLY",
+   "sector": "Health Care",
+   "close": 1363.35,
+   "prev_close": 1374.86,
+   "chg": -0.8372,
+   "chg_str": "-0.84%"
+  },
+  {
+   "name": "Union Pacific Corporation",
+   "code": "UNP",
+   "sector": "Industrials",
+   "close": 284.2,
+   "prev_close": 286.6,
+   "chg": -0.8374,
+   "chg_str": "-0.84%"
+  },
+  {
+   "name": "Alphabet Inc. (Class A)",
+   "code": "GOOGL",
+   "sector": "Communication Services",
+   "close": 266.59,
+   "prev_close": 268.85,
+   "chg": -0.8406,
+   "chg_str": "-0.84%"
+  },
+  {
+   "name": "Cardinal Health",
+   "code": "CAH",
+   "sector": "Health Care",
+   "close": 265.02,
+   "prev_close": 267.29,
+   "chg": -0.8493,
+   "chg_str": "-0.85%"
+  },
+  {
+   "name": "ExxonMobil",
+   "code": "XOM",
+   "sector": "Energy",
+   "close": 151.23,
+   "prev_close": 152.54,
+   "chg": -0.8588,
+   "chg_str": "-0.86%"
+  },
+  {
+   "name": "Ulta Beauty",
+   "code": "ULTA",
+   "sector": "Consumer Discretionary",
+   "close": 631.53,
+   "prev_close": 637.04,
+   "chg": -0.8649,
+   "chg_str": "-0.86%"
+  },
+  {
+   "name": "Rockwell Automation",
+   "code": "ROK",
+   "sector": "Industrials",
+   "close": 382.8,
+   "prev_close": 386.16,
+   "chg": -0.8701,
+   "chg_str": "-0.87%"
+  },
+  {
+   "name": "Target Corporation",
+   "code": "TGT",
+   "sector": "Consumer Staples",
+   "close": 162.87,
+   "prev_close": 164.3,
+   "chg": -0.8704,
+   "chg_str": "-0.87%"
+  },
+  {
+   "name": "Raymond James Financial",
+   "code": "RJF",
+   "sector": "Financials",
+   "close": 150.59,
+   "prev_close": 151.92,
+   "chg": -0.8755,
+   "chg_str": "-0.88%"
+  },
+  {
+   "name": "Huntington Ingalls Industries",
+   "code": "HII",
+   "sector": "Industrials",
+   "close": 305.96,
+   "prev_close": 308.67,
+   "chg": -0.878,
+   "chg_str": "-0.88%"
+  },
+  {
+   "name": "Phillips 66",
+   "code": "PSX",
+   "sector": "Energy",
+   "close": 234.33,
+   "prev_close": 236.42,
+   "chg": -0.884,
+   "chg_str": "-0.88%"
+  },
+  {
+   "name": "Lennox International",
+   "code": "LII",
+   "sector": "Industrials",
+   "close": 355.37,
+   "prev_close": 358.58,
+   "chg": -0.8952,
+   "chg_str": "-0.90%"
+  },
+  {
+   "name": "Packaging Corporation of America",
+   "code": "PKG",
+   "sector": "Materials",
+   "close": 238.82,
+   "prev_close": 240.99,
+   "chg": -0.9005,
+   "chg_str": "-0.90%"
+  },
+  {
+   "name": "Capital One",
+   "code": "COF",
+   "sector": "Financials",
+   "close": 168.14,
+   "prev_close": 169.67,
+   "chg": -0.9017,
+   "chg_str": "-0.90%"
+  },
+  {
+   "name": "Brown & Brown",
+   "code": "BRO",
+   "sector": "Financials",
+   "close": 72.44,
+   "prev_close": 73.1,
+   "chg": -0.9029,
+   "chg_str": "-0.90%"
+  },
+  {
+   "name": "Marvell Technology",
+   "code": "MRVL",
+   "sector": "Information Technology",
+   "close": 147.51,
+   "prev_close": 148.86,
+   "chg": -0.9069,
+   "chg_str": "-0.91%"
+  },
+  {
+   "name": "Eaton Corporation",
+   "code": "ETN",
+   "sector": "Industrials",
+   "close": 317.45,
+   "prev_close": 320.37,
+   "chg": -0.9114,
+   "chg_str": "-0.91%"
+  },
+  {
+   "name": "State Street Corporation",
+   "code": "STT",
+   "sector": "Financials",
+   "close": 153.62,
+   "prev_close": 155.05,
+   "chg": -0.9223,
+   "chg_str": "-0.92%"
+  },
+  {
+   "name": "Expeditors International",
+   "code": "EXPD",
+   "sector": "Industrials",
+   "close": 199.36,
+   "prev_close": 201.22,
+   "chg": -0.9244,
+   "chg_str": "-0.92%"
+  },
+  {
+   "name": "APA Corporation",
+   "code": "APA",
+   "sector": "Energy",
+   "close": 39.61,
+   "prev_close": 39.98,
+   "chg": -0.9255,
+   "chg_str": "-0.93%"
+  },
+  {
+   "name": "Automatic Data Processing",
+   "code": "ADP",
+   "sector": "Industrials",
+   "close": 308.4,
+   "prev_close": 311.3,
+   "chg": -0.9316,
+   "chg_str": "-0.93%"
+  },
+  {
+   "name": "Brown–Forman",
+   "code": "BF.B",
+   "sector": "Consumer Staples",
+   "close": 28.57,
+   "prev_close": 28.84,
+   "chg": -0.9362,
+   "chg_str": "-0.94%"
+  },
+  {
+   "name": "Hasbro",
+   "code": "HAS",
+   "sector": "Consumer Discretionary",
+   "close": 117.73,
+   "prev_close": 118.85,
+   "chg": -0.9424,
+   "chg_str": "-0.94%"
+  },
+  {
+   "name": "United Parcel Service",
+   "code": "UPS",
+   "sector": "Industrials",
+   "close": 108.59,
+   "prev_close": 109.63,
+   "chg": -0.9486,
+   "chg_str": "-0.95%"
+  },
+  {
+   "name": "BXP, Inc.",
+   "code": "BXP",
+   "sector": "Real Estate",
+   "close": 62.41,
+   "prev_close": 63.02,
+   "chg": -0.9679,
+   "chg_str": "-0.97%"
+  },
+  {
+   "name": "Vertiv",
+   "code": "VRT",
+   "sector": "Industrials",
+   "close": 170.58,
+   "prev_close": 172.29,
+   "chg": -0.9925,
+   "chg_str": "-0.99%"
+  },
+  {
+   "name": "Devon Energy",
+   "code": "DVN",
+   "sector": "Energy",
+   "close": 40.5,
+   "prev_close": 40.91,
+   "chg": -1.0022,
+   "chg_str": "-1.00%"
+  },
+  {
+   "name": "Marathon Petroleum",
+   "code": "MPC",
+   "sector": "Energy",
+   "close": 344.2,
+   "prev_close": 347.71,
+   "chg": -1.0095,
+   "chg_str": "-1.01%"
+  },
+  {
+   "name": "Trane Technologies",
+   "code": "TT",
+   "sector": "Industrials",
+   "close": 396.24,
+   "prev_close": 400.31,
+   "chg": -1.0167,
+   "chg_str": "-1.02%"
+  },
+  {
+   "name": "Gen Digital",
+   "code": "GEN",
+   "sector": "Information Technology",
+   "close": 31.0,
+   "prev_close": 31.32,
+   "chg": -1.0217,
+   "chg_str": "-1.02%"
+  },
+  {
+   "name": "Comcast",
+   "code": "CMCSA",
+   "sector": "Communication Services",
+   "close": 26.11,
+   "prev_close": 26.38,
+   "chg": -1.0235,
+   "chg_str": "-1.02%"
+  },
+  {
+   "name": "CSX Corporation",
+   "code": "CSX",
+   "sector": "Industrials",
+   "close": 47.87,
+   "prev_close": 48.37,
+   "chg": -1.0337,
+   "chg_str": "-1.03%"
+  },
+  {
+   "name": "AutoZone",
+   "code": "AZO",
+   "sector": "Consumer Discretionary",
+   "close": 3132.8101,
+   "prev_close": 3165.5901,
+   "chg": -1.0355,
+   "chg_str": "-1.04%"
+  },
+  {
+   "name": "Steris",
+   "code": "STE",
+   "sector": "Health Care",
+   "close": 248.69,
+   "prev_close": 251.33,
+   "chg": -1.0504,
+   "chg_str": "-1.05%"
+  },
+  {
+   "name": "Leidos",
+   "code": "LDOS",
+   "sector": "Industrials",
+   "close": 140.07,
+   "prev_close": 141.58,
+   "chg": -1.0665,
+   "chg_str": "-1.07%"
+  },
+  {
+   "name": "Morgan Stanley",
+   "code": "MS",
+   "sector": "Financials",
+   "close": 160.43,
+   "prev_close": 162.16,
+   "chg": -1.0669,
+   "chg_str": "-1.07%"
+  },
+  {
+   "name": "EOG Resources",
+   "code": "EOG",
+   "sector": "Energy",
+   "close": 138.49,
+   "prev_close": 140.0,
+   "chg": -1.0786,
+   "chg_str": "-1.08%"
+  },
+  {
+   "name": "Hartford (The)",
+   "code": "HIG",
+   "sector": "Financials",
+   "close": 124.66,
+   "prev_close": 126.02,
+   "chg": -1.0792,
+   "chg_str": "-1.08%"
+  },
+  {
+   "name": "Digital Realty",
+   "code": "DLR",
+   "sector": "Real Estate",
+   "close": 160.88,
+   "prev_close": 162.65,
+   "chg": -1.0882,
+   "chg_str": "-1.09%"
+  },
+  {
+   "name": "Cencora",
+   "code": "COR",
+   "sector": "Health Care",
+   "close": 357.74,
+   "prev_close": 361.72,
+   "chg": -1.1003,
+   "chg_str": "-1.10%"
+  },
+  {
+   "name": "General Motors",
+   "code": "GM",
+   "sector": "Consumer Discretionary",
+   "close": 83.2,
+   "prev_close": 84.13,
+   "chg": -1.1054,
+   "chg_str": "-1.11%"
+  },
+  {
+   "name": "Fastenal",
+   "code": "FAST",
+   "sector": "Industrials",
+   "close": 51.83,
+   "prev_close": 52.41,
+   "chg": -1.1067,
+   "chg_str": "-1.11%"
+  },
+  {
+   "name": "Zebra Technologies",
+   "code": "ZBRA",
+   "sector": "Information Technology",
+   "close": 304.14,
+   "prev_close": 307.62,
+   "chg": -1.1313,
+   "chg_str": "-1.13%"
+  },
+  {
+   "name": "Cintas",
+   "code": "CTAS",
+   "sector": "Industrials",
+   "close": 220.56,
+   "prev_close": 223.09,
+   "chg": -1.1341,
+   "chg_str": "-1.13%"
+  },
+  {
+   "name": "MGM Resorts",
+   "code": "MGM",
+   "sector": "Consumer Discretionary",
+   "close": 32.88,
+   "prev_close": 33.26,
+   "chg": -1.1425,
+   "chg_str": "-1.14%"
+  },
+  {
+   "name": "Aon plc",
+   "code": "AON",
+   "sector": "Financials",
+   "close": 317.92,
+   "prev_close": 321.61,
+   "chg": -1.1473,
+   "chg_str": "-1.15%"
+  },
+  {
+   "name": "Norfolk Southern",
+   "code": "NSC",
+   "sector": "Industrials",
+   "close": 316.89,
+   "prev_close": 320.57,
+   "chg": -1.148,
+   "chg_str": "-1.15%"
+  },
+  {
+   "name": "Steel Dynamics",
+   "code": "STLD",
+   "sector": "Materials",
+   "close": 206.47,
+   "prev_close": 208.88,
+   "chg": -1.1538,
+   "chg_str": "-1.15%"
+  },
+  {
+   "name": "Quanta Services",
+   "code": "PWR",
+   "sector": "Industrials",
+   "close": 589.16,
+   "prev_close": 596.07,
+   "chg": -1.1593,
+   "chg_str": "-1.16%"
+  },
+  {
+   "name": "Arthur J. Gallagher & Co.",
+   "code": "AJG",
+   "sector": "Financials",
+   "close": 273.03,
+   "prev_close": 276.24,
+   "chg": -1.162,
+   "chg_str": "-1.16%"
+  },
+  {
+   "name": "Costco",
+   "code": "COST",
+   "sector": "Consumer Staples",
+   "close": 1036.5601,
+   "prev_close": 1048.88,
+   "chg": -1.1746,
+   "chg_str": "-1.17%"
+  },
+  {
+   "name": "Live Nation Entertainment",
+   "code": "LYV",
+   "sector": "Communication Services",
+   "close": 193.62,
+   "prev_close": 195.93,
+   "chg": -1.179,
+   "chg_str": "-1.18%"
+  },
+  {
+   "name": "FedEx",
+   "code": "FDX",
+   "sector": "Industrials",
+   "close": 294.15,
+   "prev_close": 297.66,
+   "chg": -1.1792,
+   "chg_str": "-1.18%"
+  },
+  {
+   "name": "F5, Inc.",
+   "code": "FFIV",
+   "sector": "Information Technology",
+   "close": 394.22,
+   "prev_close": 398.95,
+   "chg": -1.1856,
+   "chg_str": "-1.19%"
+  },
+  {
+   "name": "Hilton Worldwide",
+   "code": "HLT",
+   "sector": "Consumer Discretionary",
+   "close": 360.79,
+   "prev_close": 365.18,
+   "chg": -1.2021,
+   "chg_str": "-1.20%"
+  },
+  {
+   "name": "Paychex",
+   "code": "PAYX",
+   "sector": "Industrials",
+   "close": 109.28,
+   "prev_close": 110.62,
+   "chg": -1.2114,
+   "chg_str": "-1.21%"
+  },
+  {
+   "name": "EQT Corporation",
+   "code": "EQT",
+   "sector": "Energy",
+   "close": 48.63,
+   "prev_close": 49.23,
+   "chg": -1.2188,
+   "chg_str": "-1.22%"
+  },
+  {
+   "name": "Marsh McLennan",
+   "code": "MRSH",
+   "sector": "Financials",
+   "close": 208.08,
+   "prev_close": 210.65,
+   "chg": -1.22,
+   "chg_str": "-1.22%"
+  },
+  {
+   "name": "Northern Trust",
+   "code": "NTRS",
+   "sector": "Financials",
+   "close": 152.49,
+   "prev_close": 154.38,
+   "chg": -1.2243,
+   "chg_str": "-1.22%"
+  },
+  {
+   "name": "Illinois Tool Works",
+   "code": "ITW",
+   "sector": "Industrials",
+   "close": 271.08,
+   "prev_close": 274.45,
+   "chg": -1.2279,
+   "chg_str": "-1.23%"
+  },
+  {
+   "name": "Travelers Companies (The)",
+   "code": "TRV",
+   "sector": "Financials",
+   "close": 374.94,
+   "prev_close": 379.68,
+   "chg": -1.2484,
+   "chg_str": "-1.25%"
+  },
+  {
+   "name": "Fox Corporation (Class A)",
+   "code": "FOXA",
+   "sector": "Communication Services",
+   "close": 69.59,
+   "prev_close": 70.47,
+   "chg": -1.2488,
+   "chg_str": "-1.25%"
+  },
+  {
+   "name": "MSCI",
+   "code": "MSCI",
+   "sector": "Financials",
+   "close": 632.39,
+   "prev_close": 640.46,
+   "chg": -1.26,
+   "chg_str": "-1.26%"
+  },
+  {
+   "name": "Citigroup",
+   "code": "C",
+   "sector": "Financials",
+   "close": 106.32,
+   "prev_close": 107.68,
+   "chg": -1.263,
+   "chg_str": "-1.26%"
+  },
+  {
+   "name": "Walmart",
+   "code": "WMT",
+   "sector": "Consumer Staples",
+   "close": 122.6,
+   "prev_close": 124.17,
+   "chg": -1.2644,
+   "chg_str": "-1.26%"
+  },
+  {
+   "name": "Elevance Health",
+   "code": "ELV",
+   "sector": "Health Care",
+   "close": 364.97,
+   "prev_close": 369.68,
+   "chg": -1.2741,
+   "chg_str": "-1.27%"
+  },
+  {
+   "name": "Zoetis",
+   "code": "ZTS",
+   "sector": "Health Care",
+   "close": 80.36,
+   "prev_close": 81.4,
+   "chg": -1.2776,
+   "chg_str": "-1.28%"
+  },
+  {
+   "name": "Snap-on",
+   "code": "SNA",
+   "sector": "Industrials",
+   "close": 340.61,
+   "prev_close": 345.05,
+   "chg": -1.2868,
+   "chg_str": "-1.29%"
+  },
+  {
+   "name": "Extra Space Storage",
+   "code": "EXR",
+   "sector": "Real Estate",
+   "close": 155.56,
+   "prev_close": 157.63,
+   "chg": -1.3132,
+   "chg_str": "-1.31%"
+  },
+  {
+   "name": "Dollar Tree",
+   "code": "DLTR",
+   "sector": "Consumer Staples",
+   "close": 145.93,
+   "prev_close": 147.88,
+   "chg": -1.3186,
+   "chg_str": "-1.32%"
+  },
+  {
+   "name": "Hubbell Incorporated",
+   "code": "HUBB",
+   "sector": "Industrials",
+   "close": 423.76,
+   "prev_close": 429.44,
+   "chg": -1.3227,
+   "chg_str": "-1.32%"
+  },
+  {
+   "name": "Centene Corporation",
+   "code": "CNC",
+   "sector": "Health Care",
+   "close": 60.08,
+   "prev_close": 60.89,
+   "chg": -1.3303,
+   "chg_str": "-1.33%"
+  },
+  {
+   "name": "Cognizant",
+   "code": "CTSH",
+   "sector": "Information Technology",
+   "close": 60.6,
+   "prev_close": 61.42,
+   "chg": -1.3351,
+   "chg_str": "-1.34%"
+  },
+  {
+   "name": "SBA Communications",
+   "code": "SBAC",
+   "sector": "Real Estate",
+   "close": 177.89,
+   "prev_close": 180.3,
+   "chg": -1.3367,
+   "chg_str": "-1.34%"
+  },
+  {
+   "name": "T. Rowe Price",
+   "code": "TROW",
+   "sector": "Financials",
+   "close": 94.91,
+   "prev_close": 96.2,
+   "chg": -1.3409,
+   "chg_str": "-1.34%"
+  },
+  {
+   "name": "Fox Corporation (Class B)",
+   "code": "FOX",
+   "sector": "Communication Services",
+   "close": 62.34,
+   "prev_close": 63.19,
+   "chg": -1.3451,
+   "chg_str": "-1.35%"
+  },
+  {
+   "name": "Church & Dwight",
+   "code": "CHD",
+   "sector": "Consumer Staples",
+   "close": 110.07,
+   "prev_close": 111.59,
+   "chg": -1.3621,
+   "chg_str": "-1.36%"
+  },
+  {
+   "name": "Cigna",
+   "code": "CI",
+   "sector": "Health Care",
+   "close": 255.42,
+   "prev_close": 258.95,
+   "chg": -1.3632,
+   "chg_str": "-1.36%"
+  },
+  {
+   "name": "Xylem Inc.",
+   "code": "XYL",
+   "sector": "Industrials",
+   "close": 94.78,
+   "prev_close": 96.09,
+   "chg": -1.3633,
+   "chg_str": "-1.36%"
+  },
+  {
+   "name": "BlackRock",
+   "code": "BLK",
+   "sector": "Financials",
+   "close": 1072.26,
+   "prev_close": 1087.12,
+   "chg": -1.3669,
+   "chg_str": "-1.37%"
+  },
+  {
+   "name": "Jacobs Solutions",
+   "code": "J",
+   "sector": "Industrials",
+   "close": 147.7,
+   "prev_close": 149.75,
+   "chg": -1.369,
+   "chg_str": "-1.37%"
+  },
+  {
+   "name": "Teledyne Technologies",
+   "code": "TDY",
+   "sector": "Information Technology",
+   "close": 647.15,
+   "prev_close": 656.27,
+   "chg": -1.3897,
+   "chg_str": "-1.39%"
+  },
+  {
+   "name": "Progressive Corporation",
+   "code": "PGR",
+   "sector": "Financials",
+   "close": 220.11,
+   "prev_close": 223.23,
+   "chg": -1.3977,
+   "chg_str": "-1.40%"
+  },
+  {
+   "name": "Fifth Third Bancorp",
+   "code": "FITB",
+   "sector": "Financials",
+   "close": 45.67,
+   "prev_close": 46.32,
+   "chg": -1.4033,
+   "chg_str": "-1.40%"
+  },
+  {
+   "name": "Amcor",
+   "code": "AMCR",
+   "sector": "Materials",
+   "close": 42.09,
+   "prev_close": 42.69,
+   "chg": -1.4055,
+   "chg_str": "-1.41%"
+  },
+  {
+   "name": "BNY Mellon",
+   "code": "BNY",
+   "sector": "Financials",
+   "close": 136.26,
+   "prev_close": 138.22,
+   "chg": -1.418,
+   "chg_str": "-1.42%"
+  },
+  {
+   "name": "Skyworks Solutions",
+   "code": "SWKS",
+   "sector": "Information Technology",
+   "close": 77.1,
+   "prev_close": 78.21,
+   "chg": -1.4193,
+   "chg_str": "-1.42%"
+  },
+  {
+   "name": "Adobe Inc.",
+   "code": "ADBE",
+   "sector": "Information Technology",
+   "close": 204.93,
+   "prev_close": 207.89,
+   "chg": -1.4238,
+   "chg_str": "-1.42%"
+  },
+  {
+   "name": "Ralph Lauren Corporation",
+   "code": "RL",
+   "sector": "Consumer Discretionary",
+   "close": 385.06,
+   "prev_close": 390.64,
+   "chg": -1.4284,
+   "chg_str": "-1.43%"
+  },
+  {
+   "name": "Humana",
+   "code": "HUM",
+   "sector": "Health Care",
+   "close": 408.82,
+   "prev_close": 414.77,
+   "chg": -1.4345,
+   "chg_str": "-1.43%"
+  },
+  {
+   "name": "Wynn Resorts",
+   "code": "WYNN",
+   "sector": "Consumer Discretionary",
+   "close": 83.48,
+   "prev_close": 84.7,
+   "chg": -1.4404,
+   "chg_str": "-1.44%"
+  },
+  {
+   "name": "AbbVie",
+   "code": "ABBV",
+   "sector": "Health Care",
+   "close": 286.58,
+   "prev_close": 290.78,
+   "chg": -1.4444,
+   "chg_str": "-1.44%"
+  },
+  {
+   "name": "A. O. Smith",
+   "code": "AOS",
+   "sector": "Industrials",
+   "close": 63.35,
+   "prev_close": 64.28,
+   "chg": -1.4468,
+   "chg_str": "-1.45%"
+  },
+  {
+   "name": "Intercontinental Exchange",
+   "code": "ICE",
+   "sector": "Financials",
+   "close": 177.43,
+   "prev_close": 180.04,
+   "chg": -1.4497,
+   "chg_str": "-1.45%"
+  },
+  {
+   "name": "Coherent Corp.",
+   "code": "COHR",
+   "sector": "Information Technology",
+   "close": 252.12,
+   "prev_close": 255.83,
+   "chg": -1.4502,
+   "chg_str": "-1.45%"
+  },
+  {
+   "name": "M&T Bank",
+   "code": "MTB",
+   "sector": "Financials",
+   "close": 188.04,
+   "prev_close": 190.81,
+   "chg": -1.4517,
+   "chg_str": "-1.45%"
+  },
+  {
+   "name": "Moody's Corporation",
+   "code": "MCO",
+   "sector": "Financials",
+   "close": 468.08,
+   "prev_close": 474.99,
+   "chg": -1.4548,
+   "chg_str": "-1.45%"
+  },
+  {
+   "name": "Henry Schein",
+   "code": "HSIC",
+   "sector": "Health Care",
+   "close": 85.41,
+   "prev_close": 86.68,
+   "chg": -1.4652,
+   "chg_str": "-1.47%"
+  },
+  {
+   "name": "Synchrony Financial",
+   "code": "SYF",
+   "sector": "Financials",
+   "close": 61.55,
+   "prev_close": 62.47,
+   "chg": -1.4727,
+   "chg_str": "-1.47%"
+  },
+  {
+   "name": "McKesson",
+   "code": "MCK",
+   "sector": "Health Care",
+   "close": 1054.8101,
+   "prev_close": 1071.0,
+   "chg": -1.5117,
+   "chg_str": "-1.51%"
+  },
+  {
+   "name": "LyondellBasell",
+   "code": "LYB",
+   "sector": "Materials",
+   "close": 46.69,
+   "prev_close": 47.41,
+   "chg": -1.5187,
+   "chg_str": "-1.52%"
+  },
+  {
+   "name": "Williams-Sonoma, Inc.",
+   "code": "WSM",
+   "sector": "Consumer Discretionary",
+   "close": 179.6,
+   "prev_close": 182.39,
+   "chg": -1.5297,
+   "chg_str": "-1.53%"
+  },
+  {
+   "name": "Lowe's",
+   "code": "LOW",
+   "sector": "Consumer Discretionary",
+   "close": 225.07,
+   "prev_close": 228.63,
+   "chg": -1.5571,
+   "chg_str": "-1.56%"
+  },
+  {
+   "name": "Honeywell Technologies",
+   "code": "HON",
+   "sector": "Industrials",
+   "close": 224.17,
+   "prev_close": 227.76,
+   "chg": -1.5762,
+   "chg_str": "-1.58%"
+  },
+  {
+   "name": "Autodesk",
+   "code": "ADSK",
+   "sector": "Information Technology",
+   "close": 225.81,
+   "prev_close": 229.44,
+   "chg": -1.5821,
+   "chg_str": "-1.58%"
+  },
+  {
+   "name": "Otis Worldwide",
+   "code": "OTIS",
+   "sector": "Industrials",
+   "close": 69.82,
+   "prev_close": 70.95,
+   "chg": -1.5927,
+   "chg_str": "-1.59%"
+  },
+  {
+   "name": "Broadridge Financial Solutions",
+   "code": "BR",
+   "sector": "Industrials",
+   "close": 193.83,
+   "prev_close": 196.97,
+   "chg": -1.5942,
+   "chg_str": "-1.59%"
+  },
+  {
+   "name": "Cooper Companies (The)",
+   "code": "COO",
+   "sector": "Health Care",
+   "close": 59.77,
+   "prev_close": 60.74,
+   "chg": -1.597,
+   "chg_str": "-1.60%"
+  },
+  {
+   "name": "Corning Inc.",
+   "code": "GLW",
+   "sector": "Information Technology",
+   "close": 100.25,
+   "prev_close": 101.88,
+   "chg": -1.5999,
+   "chg_str": "-1.60%"
+  },
+  {
+   "name": "Charles River Laboratories",
+   "code": "CRL",
+   "sector": "Health Care",
+   "close": 321.46,
+   "prev_close": 326.71,
+   "chg": -1.6069,
+   "chg_str": "-1.61%"
+  },
+  {
+   "name": "Hewlett Packard Enterprise",
+   "code": "HPE",
+   "sector": "Information Technology",
+   "close": 41.45,
+   "prev_close": 42.14,
+   "chg": -1.6374,
+   "chg_str": "-1.64%"
+  },
+  {
+   "name": "IBM",
+   "code": "IBM",
+   "sector": "Information Technology",
+   "close": 270.75,
+   "prev_close": 275.3,
+   "chg": -1.6527,
+   "chg_str": "-1.65%"
+  },
+  {
+   "name": "Gartner",
+   "code": "IT",
+   "sector": "Information Technology",
+   "close": 176.02,
+   "prev_close": 178.99,
+   "chg": -1.6593,
+   "chg_str": "-1.66%"
+  },
+  {
+   "name": "Pentair",
+   "code": "PNR",
+   "sector": "Industrials",
+   "close": 67.54,
+   "prev_close": 68.68,
+   "chg": -1.6599,
+   "chg_str": "-1.66%"
+  },
+  {
+   "name": "Fortive",
+   "code": "FTV",
+   "sector": "Industrials",
+   "close": 62.84,
+   "prev_close": 63.91,
+   "chg": -1.6742,
+   "chg_str": "-1.67%"
+  },
+  {
+   "name": "Block, Inc.",
+   "code": "XYZ",
+   "sector": "Financials",
+   "close": 73.38,
+   "prev_close": 74.63,
+   "chg": -1.6749,
+   "chg_str": "-1.67%"
+  },
+  {
+   "name": "TE Connectivity",
+   "code": "TEL",
+   "sector": "Information Technology",
+   "close": 202.7,
+   "prev_close": 206.2,
+   "chg": -1.6974,
+   "chg_str": "-1.70%"
+  },
+  {
+   "name": "FedEx Freight",
+   "code": "FDXF",
+   "sector": "Industrials",
+   "close": 119.09,
+   "prev_close": 121.21,
+   "chg": -1.749,
+   "chg_str": "-1.75%"
+  },
+  {
+   "name": "CrowdStrike",
+   "code": "CRWD",
+   "sector": "Information Technology",
+   "close": 227.34,
+   "prev_close": 231.4,
+   "chg": -1.7545,
+   "chg_str": "-1.75%"
+  },
+  {
+   "name": "Nasdaq, Inc.",
+   "code": "NDAQ",
+   "sector": "Financials",
+   "close": 109.37,
+   "prev_close": 111.33,
+   "chg": -1.7605,
+   "chg_str": "-1.76%"
+  },
+  {
+   "name": "Supermicro",
+   "code": "SMCI",
+   "sector": "Information Technology",
+   "close": 21.2,
+   "prev_close": 21.58,
+   "chg": -1.7609,
+   "chg_str": "-1.76%"
+  },
+  {
+   "name": "Aptiv",
+   "code": "APTV",
+   "sector": "Consumer Discretionary",
+   "close": 35.7,
+   "prev_close": 36.34,
+   "chg": -1.7611,
+   "chg_str": "-1.76%"
+  },
+  {
+   "name": "Apple Inc.",
+   "code": "AAPL",
+   "sector": "Information Technology",
+   "close": 332.67,
+   "prev_close": 338.65,
+   "chg": -1.7658,
+   "chg_str": "-1.77%"
+  },
+  {
+   "name": "Public Storage",
+   "code": "PSA",
+   "sector": "Real Estate",
+   "close": 324.66,
+   "prev_close": 330.56,
+   "chg": -1.7848,
+   "chg_str": "-1.78%"
+  },
+  {
+   "name": "KeyCorp",
+   "code": "KEY",
+   "sector": "Financials",
+   "close": 17.59,
+   "prev_close": 17.91,
+   "chg": -1.7867,
+   "chg_str": "-1.79%"
+  },
+  {
+   "name": "Citizens Financial Group",
+   "code": "CFG",
+   "sector": "Financials",
+   "close": 53.77,
+   "prev_close": 54.75,
+   "chg": -1.79,
+   "chg_str": "-1.79%"
+  },
+  {
+   "name": "Old Dominion",
+   "code": "ODFL",
+   "sector": "Industrials",
+   "close": 166.1,
+   "prev_close": 169.13,
+   "chg": -1.7915,
+   "chg_str": "-1.79%"
+  },
+  {
+   "name": "Goldman Sachs",
+   "code": "GS",
+   "sector": "Financials",
+   "close": 778.32,
+   "prev_close": 792.53,
+   "chg": -1.793,
+   "chg_str": "-1.79%"
+  },
+  {
+   "name": "Loews Corporation",
+   "code": "L",
+   "sector": "Financials",
+   "close": 103.43,
+   "prev_close": 105.33,
+   "chg": -1.8039,
+   "chg_str": "-1.80%"
+  },
+  {
+   "name": "Home Depot (The)",
+   "code": "HD",
+   "sector": "Consumer Discretionary",
+   "close": 339.63,
+   "prev_close": 346.02,
+   "chg": -1.8467,
+   "chg_str": "-1.85%"
+  },
+  {
+   "name": "Cboe Global Markets",
+   "code": "CBOE",
+   "sector": "Financials",
+   "close": 367.36,
+   "prev_close": 374.47,
+   "chg": -1.8987,
+   "chg_str": "-1.90%"
+  },
+  {
+   "name": "Vulcan Materials Company",
+   "code": "VMC",
+   "sector": "Materials",
+   "close": 282.61,
+   "prev_close": 288.11,
+   "chg": -1.909,
+   "chg_str": "-1.91%"
+  },
+  {
+   "name": "Regions Financial Corporation",
+   "code": "RF",
+   "sector": "Financials",
+   "close": 23.93,
+   "prev_close": 24.4,
+   "chg": -1.9262,
+   "chg_str": "-1.93%"
+  },
+  {
+   "name": "Erie Indemnity",
+   "code": "ERIE",
+   "sector": "Financials",
+   "close": 262.71,
+   "prev_close": 267.88,
+   "chg": -1.93,
+   "chg_str": "-1.93%"
+  },
+  {
+   "name": "Clorox",
+   "code": "CLX",
+   "sector": "Consumer Staples",
+   "close": 111.18,
+   "prev_close": 113.39,
+   "chg": -1.949,
+   "chg_str": "-1.95%"
+  },
+  {
+   "name": "Allegion",
+   "code": "ALLE",
+   "sector": "Industrials",
+   "close": 182.51,
+   "prev_close": 186.15,
+   "chg": -1.9554,
+   "chg_str": "-1.96%"
+  },
+  {
+   "name": "Occidental Petroleum",
+   "code": "OXY",
+   "sector": "Energy",
+   "close": 49.13,
+   "prev_close": 50.11,
+   "chg": -1.9557,
+   "chg_str": "-1.96%"
+  },
+  {
+   "name": "eBay Inc.",
+   "code": "EBAY",
+   "sector": "Consumer Discretionary",
+   "close": 103.54,
+   "prev_close": 105.62,
+   "chg": -1.9693,
+   "chg_str": "-1.97%"
+  },
+  {
+   "name": "PayPal",
+   "code": "PYPL",
+   "sector": "Financials",
+   "close": 54.39,
+   "prev_close": 55.49,
+   "chg": -1.9823,
+   "chg_str": "-1.98%"
+  },
+  {
+   "name": "PNC Financial Services",
+   "code": "PNC",
+   "sector": "Financials",
+   "close": 193.5,
+   "prev_close": 197.44,
+   "chg": -1.9955,
+   "chg_str": "-2.00%"
+  },
+  {
+   "name": "Marriott International",
+   "code": "MAR",
+   "sector": "Consumer Discretionary",
+   "close": 409.43,
+   "prev_close": 417.82,
+   "chg": -2.008,
+   "chg_str": "-2.01%"
+  },
+  {
+   "name": "Airbnb",
+   "code": "ABNB",
+   "sector": "Consumer Discretionary",
+   "close": 185.78,
+   "prev_close": 189.61,
+   "chg": -2.0199,
+   "chg_str": "-2.02%"
+  },
+  {
+   "name": "Wabtec",
+   "code": "WAB",
+   "sector": "Industrials",
+   "close": 280.11,
+   "prev_close": 285.99,
+   "chg": -2.056,
+   "chg_str": "-2.06%"
+  },
+  {
+   "name": "Accenture",
+   "code": "ACN",
+   "sector": "Information Technology",
+   "close": 233.94,
+   "prev_close": 238.93,
+   "chg": -2.0885,
+   "chg_str": "-2.09%"
+  },
+  {
+   "name": "U.S. Bancorp",
+   "code": "USB",
+   "sector": "Financials",
+   "close": 51.39,
+   "prev_close": 52.49,
+   "chg": -2.0956,
+   "chg_str": "-2.10%"
+  },
+  {
+   "name": "J.M. Smucker Company (The)",
+   "code": "SJM",
+   "sector": "Consumer Staples",
+   "close": 127.48,
+   "prev_close": 130.23,
+   "chg": -2.1116,
+   "chg_str": "-2.11%"
+  },
+  {
+   "name": "Blackstone Inc.",
+   "code": "BX",
+   "sector": "Financials",
+   "close": 110.78,
+   "prev_close": 113.25,
+   "chg": -2.181,
+   "chg_str": "-2.18%"
+  },
+  {
+   "name": "Palantir Technologies",
+   "code": "PLTR",
+   "sector": "Information Technology",
+   "close": 175.89,
+   "prev_close": 179.83,
+   "chg": -2.191,
+   "chg_str": "-2.19%"
+  },
+  {
+   "name": "Lululemon Athletica",
+   "code": "LULU",
+   "sector": "Consumer Discretionary",
+   "close": 93.58,
+   "prev_close": 95.68,
+   "chg": -2.1948,
+   "chg_str": "-2.19%"
+  },
+  {
+   "name": "NVR, Inc.",
+   "code": "NVR",
+   "sector": "Consumer Discretionary",
+   "close": 5201.7402,
+   "prev_close": 5318.7798,
+   "chg": -2.2005,
+   "chg_str": "-2.20%"
+  },
+  {
+   "name": "Palo Alto Networks",
+   "code": "PANW",
+   "sector": "Information Technology",
+   "close": 430.13,
+   "prev_close": 439.82,
+   "chg": -2.2032,
+   "chg_str": "-2.20%"
+  },
+  {
+   "name": "TransDigm Group",
+   "code": "TDG",
+   "sector": "Industrials",
+   "close": 1257.28,
+   "prev_close": 1285.67,
+   "chg": -2.2082,
+   "chg_str": "-2.21%"
+  },
+  {
+   "name": "Wells Fargo",
+   "code": "WFC",
+   "sector": "Financials",
+   "close": 73.94,
+   "prev_close": 75.61,
+   "chg": -2.2087,
+   "chg_str": "-2.21%"
+  },
+  {
+   "name": "Dover Corporation",
+   "code": "DOV",
+   "sector": "Industrials",
+   "close": 191.23,
+   "prev_close": 195.6,
+   "chg": -2.2342,
+   "chg_str": "-2.23%"
+  },
+  {
+   "name": "GE Aerospace",
+   "code": "GE",
+   "sector": "Industrials",
+   "close": 338.4,
+   "prev_close": 346.19,
+   "chg": -2.2502,
+   "chg_str": "-2.25%"
+  },
+  {
+   "name": "Micron Technology",
+   "code": "MU",
+   "sector": "Information Technology",
+   "close": 739.65,
+   "prev_close": 756.75,
+   "chg": -2.2597,
+   "chg_str": "-2.26%"
+  },
+  {
+   "name": "Roper Technologies",
+   "code": "ROP",
+   "sector": "Information Technology",
+   "close": 456.88,
+   "prev_close": 467.47,
+   "chg": -2.2654,
+   "chg_str": "-2.27%"
+  },
+  {
+   "name": "DuPont",
+   "code": "DD",
+   "sector": "Industrials",
+   "close": 151.24,
+   "prev_close": 154.78,
+   "chg": -2.2871,
+   "chg_str": "-2.29%"
+  },
+  {
+   "name": "Host Hotels & Resorts",
+   "code": "HST",
+   "sector": "Real Estate",
+   "close": 24.48,
+   "prev_close": 25.06,
+   "chg": -2.3144,
+   "chg_str": "-2.31%"
+  },
+  {
+   "name": "Truist Financial",
+   "code": "TFC",
+   "sector": "Financials",
+   "close": 41.16,
+   "prev_close": 42.15,
+   "chg": -2.3488,
+   "chg_str": "-2.35%"
+  },
+  {
+   "name": "CBRE Group",
+   "code": "CBRE",
+   "sector": "Real Estate",
+   "close": 131.84,
+   "prev_close": 135.02,
+   "chg": -2.3552,
+   "chg_str": "-2.36%"
+  },
+  {
+   "name": "Avery Dennison",
+   "code": "AVY",
+   "sector": "Materials",
+   "close": 177.42,
+   "prev_close": 181.7,
+   "chg": -2.3555,
+   "chg_str": "-2.36%"
+  },
+  {
+   "name": "Bank of America",
+   "code": "BAC",
+   "sector": "Financials",
+   "close": 44.26,
+   "prev_close": 45.33,
+   "chg": -2.3605,
+   "chg_str": "-2.36%"
+  },
+  {
+   "name": "GE HealthCare",
+   "code": "GEHC",
+   "sector": "Health Care",
+   "close": 76.54,
+   "prev_close": 78.41,
+   "chg": -2.3849,
+   "chg_str": "-2.38%"
+  },
+  {
+   "name": "Amphenol",
+   "code": "APH",
+   "sector": "Information Technology",
+   "close": 72.75,
+   "prev_close": 74.54,
+   "chg": -2.4014,
+   "chg_str": "-2.40%"
+  },
+  {
+   "name": "ConocoPhillips",
+   "code": "COP",
+   "sector": "Energy",
+   "close": 125.27,
+   "prev_close": 128.37,
+   "chg": -2.4149,
+   "chg_str": "-2.41%"
+  },
+  {
+   "name": "Sherwin-Williams",
+   "code": "SHW",
+   "sector": "Materials",
+   "close": 343.46,
+   "prev_close": 351.96,
+   "chg": -2.415,
+   "chg_str": "-2.42%"
+  },
+  {
+   "name": "CRH plc",
+   "code": "CRH",
+   "sector": "Materials",
+   "close": 88.22,
+   "prev_close": 90.43,
+   "chg": -2.4439,
+   "chg_str": "-2.44%"
+  },
+  {
+   "name": "Diamondback Energy",
+   "code": "FANG",
+   "sector": "Energy",
+   "close": 165.83,
+   "prev_close": 170.04,
+   "chg": -2.4759,
+   "chg_str": "-2.48%"
+  },
+  {
+   "name": "Equifax",
+   "code": "EFX",
+   "sector": "Industrials",
+   "close": 171.47,
+   "prev_close": 175.83,
+   "chg": -2.4797,
+   "chg_str": "-2.48%"
+  },
+  {
+   "name": "Constellation Brands",
+   "code": "STZ",
+   "sector": "Consumer Staples",
+   "close": 140.0,
+   "prev_close": 143.57,
+   "chg": -2.4866,
+   "chg_str": "-2.49%"
+  },
+  {
+   "name": "Mondelez International",
+   "code": "MDLZ",
+   "sector": "Consumer Staples",
+   "close": 62.98,
+   "prev_close": 64.59,
+   "chg": -2.4926,
+   "chg_str": "-2.49%"
+  },
+  {
+   "name": "Idexx Laboratories",
+   "code": "IDXX",
+   "sector": "Health Care",
+   "close": 692.53,
+   "prev_close": 710.58,
+   "chg": -2.5402,
+   "chg_str": "-2.54%"
+  },
+  {
+   "name": "Teradyne",
+   "code": "TER",
+   "sector": "Information Technology",
+   "close": 220.03,
+   "prev_close": 225.77,
+   "chg": -2.5424,
+   "chg_str": "-2.54%"
+  },
+  {
+   "name": "Stryker Corporation",
+   "code": "SYK",
+   "sector": "Health Care",
+   "close": 292.94,
+   "prev_close": 300.61,
+   "chg": -2.5515,
+   "chg_str": "-2.55%"
+  },
+  {
+   "name": "Nucor",
+   "code": "NUE",
+   "sector": "Materials",
+   "close": 244.86,
+   "prev_close": 251.41,
+   "chg": -2.6053,
+   "chg_str": "-2.61%"
+  },
+  {
+   "name": "Booking Holdings",
+   "code": "BKNG",
+   "sector": "Consumer Discretionary",
+   "close": 151.4,
+   "prev_close": 155.47,
+   "chg": -2.6179,
+   "chg_str": "-2.62%"
+  },
+  {
+   "name": "FactSet",
+   "code": "FDS",
+   "sector": "Financials",
+   "close": 299.97,
+   "prev_close": 308.14,
+   "chg": -2.6514,
+   "chg_str": "-2.65%"
+  },
+  {
+   "name": "Microsoft",
+   "code": "MSFT",
+   "sector": "Information Technology",
+   "close": 428.19,
+   "prev_close": 439.91,
+   "chg": -2.6642,
+   "chg_str": "-2.66%"
+  },
+  {
+   "name": "3M",
+   "code": "MMM",
+   "sector": "Industrials",
+   "close": 181.51,
+   "prev_close": 186.55,
+   "chg": -2.7017,
+   "chg_str": "-2.70%"
+  },
+  {
+   "name": "Fortinet",
+   "code": "FTNT",
+   "sector": "Information Technology",
+   "close": 168.37,
+   "prev_close": 173.11,
+   "chg": -2.7381,
+   "chg_str": "-2.74%"
+  },
+  {
+   "name": "Smurfit Westrock",
+   "code": "SW",
+   "sector": "Materials",
+   "close": 38.43,
+   "prev_close": 39.52,
+   "chg": -2.7581,
+   "chg_str": "-2.76%"
+  },
+  {
+   "name": "Globe Life",
+   "code": "GL",
+   "sector": "Financials",
+   "close": 143.27,
+   "prev_close": 147.35,
+   "chg": -2.7689,
+   "chg_str": "-2.77%"
+  },
+  {
+   "name": "Ingersoll Rand",
+   "code": "IR",
+   "sector": "Industrials",
+   "close": 82.68,
+   "prev_close": 85.06,
+   "chg": -2.798,
+   "chg_str": "-2.80%"
+  },
+  {
+   "name": "Ferguson Enterprises",
+   "code": "FERG",
+   "sector": "Industrials",
+   "close": 241.37,
+   "prev_close": 248.33,
+   "chg": -2.8027,
+   "chg_str": "-2.80%"
+  },
+  {
+   "name": "Advanced Micro Devices",
+   "code": "AMD",
+   "sector": "Information Technology",
+   "close": 408.5,
+   "prev_close": 420.28,
+   "chg": -2.8029,
+   "chg_str": "-2.80%"
+  },
+  {
+   "name": "PPG Industries",
+   "code": "PPG",
+   "sector": "Materials",
+   "close": 117.12,
+   "prev_close": 120.52,
+   "chg": -2.8211,
+   "chg_str": "-2.82%"
+  },
+  {
+   "name": "United Rentals",
+   "code": "URI",
+   "sector": "Industrials",
+   "close": 1027.01,
+   "prev_close": 1056.86,
+   "chg": -2.8244,
+   "chg_str": "-2.82%"
+  },
+  {
+   "name": "S&P Global",
+   "code": "SPGI",
+   "sector": "Financials",
+   "close": 446.66,
+   "prev_close": 459.89,
+   "chg": -2.8768,
+   "chg_str": "-2.88%"
+  },
+  {
+   "name": "JPMorgan Chase",
+   "code": "JPM",
+   "sector": "Financials",
+   "close": 294.09,
+   "prev_close": 302.9,
+   "chg": -2.9085,
+   "chg_str": "-2.91%"
+  },
+  {
+   "name": "Coinbase",
+   "code": "COIN",
+   "sector": "Financials",
+   "close": 94.69,
+   "prev_close": 97.53,
+   "chg": -2.9119,
+   "chg_str": "-2.91%"
+  },
+  {
+   "name": "J.B. Hunt",
+   "code": "JBHT",
+   "sector": "Industrials",
+   "close": 215.24,
+   "prev_close": 221.88,
+   "chg": -2.9926,
+   "chg_str": "-2.99%"
+  },
+  {
+   "name": "Willis Towers Watson",
+   "code": "WTW",
+   "sector": "Financials",
+   "close": 339.57,
+   "prev_close": 350.25,
+   "chg": -3.0492,
+   "chg_str": "-3.05%"
+  },
+  {
+   "name": "Genuine Parts Company",
+   "code": "GPC",
+   "sector": "Consumer Discretionary",
+   "close": 118.18,
+   "prev_close": 121.91,
+   "chg": -3.0596,
+   "chg_str": "-3.06%"
+  },
+  {
+   "name": "HP Inc.",
+   "code": "HPQ",
+   "sector": "Information Technology",
+   "close": 27.52,
+   "prev_close": 28.39,
+   "chg": -3.0645,
+   "chg_str": "-3.06%"
+  },
+  {
+   "name": "Nvidia",
+   "code": "NVDA",
+   "sector": "Information Technology",
+   "close": 123.62,
+   "prev_close": 127.53,
+   "chg": -3.0659,
+   "chg_str": "-3.07%"
+  },
+  {
+   "name": "D. R. Horton",
+   "code": "DHI",
+   "sector": "Consumer Discretionary",
+   "close": 139.17,
+   "prev_close": 143.67,
+   "chg": -3.1322,
+   "chg_str": "-3.13%"
+  },
+  {
+   "name": "Align Technology",
+   "code": "ALGN",
+   "sector": "Health Care",
+   "close": 142.94,
+   "prev_close": 147.63,
+   "chg": -3.1769,
+   "chg_str": "-3.18%"
+  },
+  {
+   "name": "KKR & Co.",
+   "code": "KKR",
+   "sector": "Financials",
+   "close": 87.19,
+   "prev_close": 90.1,
+   "chg": -3.2297,
+   "chg_str": "-3.23%"
+  },
+  {
+   "name": "Schlumberger",
+   "code": "SLB",
+   "sector": "Energy",
+   "close": 42.68,
+   "prev_close": 44.11,
+   "chg": -3.2419,
+   "chg_str": "-3.24%"
+  },
+  {
+   "name": "Qnity Electronics",
+   "code": "Q",
+   "sector": "Information Technology",
+   "close": 102.77,
+   "prev_close": 106.23,
+   "chg": -3.2571,
+   "chg_str": "-3.26%"
+  },
+  {
+   "name": "PulteGroup",
+   "code": "PHM",
+   "sector": "Consumer Discretionary",
+   "close": 119.87,
+   "prev_close": 123.96,
+   "chg": -3.2994,
+   "chg_str": "-3.30%"
+  },
+  {
+   "name": "Masco",
+   "code": "MAS",
+   "sector": "Industrials",
+   "close": 80.33,
+   "prev_close": 83.09,
+   "chg": -3.3217,
+   "chg_str": "-3.32%"
+  },
+  {
+   "name": "Moderna",
+   "code": "MRNA",
+   "sector": "Health Care",
+   "close": 227.175,
+   "prev_close": 235.11,
+   "chg": -3.375,
+   "chg_str": "-3.38%"
+  },
+  {
+   "name": "Best Buy",
+   "code": "BBY",
+   "sector": "Consumer Discretionary",
+   "close": 94.23,
+   "prev_close": 97.54,
+   "chg": -3.3935,
+   "chg_str": "-3.39%"
+  },
+  {
+   "name": "Analog Devices",
+   "code": "ADI",
+   "sector": "Information Technology",
+   "close": 326.83,
+   "prev_close": 338.61,
+   "chg": -3.4789,
+   "chg_str": "-3.48%"
+  },
+  {
+   "name": "Stanley Black & Decker",
+   "code": "SWK",
+   "sector": "Industrials",
+   "close": 98.14,
+   "prev_close": 101.71,
+   "chg": -3.51,
+   "chg_str": "-3.51%"
+  },
+  {
+   "name": "Carnival Corporation",
+   "code": "CCL",
+   "sector": "Consumer Discretionary",
+   "close": 28.42,
+   "prev_close": 29.46,
+   "chg": -3.5302,
+   "chg_str": "-3.53%"
+  },
+  {
+   "name": "Southwest Airlines",
+   "code": "LUV",
+   "sector": "Industrials",
+   "close": 42.17,
+   "prev_close": 43.74,
+   "chg": -3.5894,
+   "chg_str": "-3.59%"
+  },
+  {
+   "name": "AppLovin",
+   "code": "APP",
+   "sector": "Communication Services",
+   "close": 431.93,
+   "prev_close": 448.53,
+   "chg": -3.701,
+   "chg_str": "-3.70%"
+  },
+  {
+   "name": "Halliburton",
+   "code": "HAL",
+   "sector": "Energy",
+   "close": 26.79,
+   "prev_close": 27.82,
+   "chg": -3.7024,
+   "chg_str": "-3.70%"
+  },
+  {
+   "name": "Baker Hughes",
+   "code": "BKR",
+   "sector": "Energy",
+   "close": 44.62,
+   "prev_close": 46.39,
+   "chg": -3.8155,
+   "chg_str": "-3.82%"
+  },
+  {
+   "name": "United Airlines Holdings",
+   "code": "UAL",
+   "sector": "Industrials",
+   "close": 108.84,
+   "prev_close": 113.19,
+   "chg": -3.8431,
+   "chg_str": "-3.84%"
+  },
+  {
+   "name": "Ares Management",
+   "code": "ARES",
+   "sector": "Financials",
+   "close": 124.64,
+   "prev_close": 129.74,
+   "chg": -3.9309,
+   "chg_str": "-3.93%"
+  },
+  {
+   "name": "Apollo Global Management",
+   "code": "APO",
+   "sector": "Financials",
+   "close": 106.49,
+   "prev_close": 110.85,
+   "chg": -3.9332,
+   "chg_str": "-3.93%"
+  },
+  {
+   "name": "Invesco",
+   "code": "IVZ",
+   "sector": "Financials",
+   "close": 26.65,
+   "prev_close": 27.75,
+   "chg": -3.964,
+   "chg_str": "-3.96%"
+  },
+  {
+   "name": "Gilead Sciences",
+   "code": "GILD",
+   "sector": "Health Care",
+   "close": 159.62,
+   "prev_close": 166.23,
+   "chg": -3.9764,
+   "chg_str": "-3.98%"
+  },
+  {
+   "name": "Lennar",
+   "code": "LEN",
+   "sector": "Consumer Discretionary",
+   "close": 72.88,
+   "prev_close": 75.91,
+   "chg": -3.9916,
+   "chg_str": "-3.99%"
+  },
+  {
+   "name": "Franklin Resources",
+   "code": "BEN",
+   "sector": "Financials",
+   "close": 30.45,
+   "prev_close": 31.72,
+   "chg": -4.0038,
+   "chg_str": "-4.00%"
+  },
+  {
+   "name": "Netflix",
+   "code": "NFLX",
+   "sector": "Communication Services",
+   "close": 59.41,
+   "prev_close": 61.89,
+   "chg": -4.0071,
+   "chg_str": "-4.01%"
+  },
+  {
+   "name": "Applied Materials",
+   "code": "AMAT",
+   "sector": "Information Technology",
+   "close": 297.27,
+   "prev_close": 309.87,
+   "chg": -4.0662,
+   "chg_str": "-4.07%"
+  },
+  {
+   "name": "Meta Platforms",
+   "code": "META",
+   "sector": "Communication Services",
+   "close": 659.14,
+   "prev_close": 687.34,
+   "chg": -4.1028,
+   "chg_str": "-4.10%"
+  },
+  {
+   "name": "Aflac",
+   "code": "AFL",
+   "sector": "Financials",
+   "close": 112.19,
+   "prev_close": 117.03,
+   "chg": -4.1357,
+   "chg_str": "-4.14%"
+  },
+  {
+   "name": "Lam Research",
+   "code": "LRCX",
+   "sector": "Information Technology",
+   "close": 174.49,
+   "prev_close": 182.15,
+   "chg": -4.2053,
+   "chg_str": "-4.21%"
+  },
+  {
+   "name": "ON Semiconductor",
+   "code": "ON",
+   "sector": "Information Technology",
+   "close": 61.0,
+   "prev_close": 63.77,
+   "chg": -4.3437,
+   "chg_str": "-4.34%"
+  },
+  {
+   "name": "Newmont",
+   "code": "NEM",
+   "sector": "Materials",
+   "close": 103.45,
+   "prev_close": 108.16,
+   "chg": -4.3547,
+   "chg_str": "-4.35%"
+  },
+  {
+   "name": "CoStar Group",
+   "code": "CSGP",
+   "sector": "Real Estate",
+   "close": 31.14,
+   "prev_close": 32.58,
+   "chg": -4.4199,
+   "chg_str": "-4.42%"
+  },
+  {
+   "name": "Freeport-McMoRan",
+   "code": "FCX",
+   "sector": "Materials",
+   "close": 48.78,
+   "prev_close": 51.04,
+   "chg": -4.4279,
+   "chg_str": "-4.43%"
+  },
+  {
+   "name": "Delta Air Lines",
+   "code": "DAL",
+   "sector": "Industrials",
+   "close": 81.72,
+   "prev_close": 85.58,
+   "chg": -4.5104,
+   "chg_str": "-4.51%"
+  },
+  {
+   "name": "Royal Caribbean Group",
+   "code": "RCL",
+   "sector": "Consumer Discretionary",
+   "close": 316.0,
+   "prev_close": 330.94,
+   "chg": -4.5144,
+   "chg_str": "-4.51%"
+  },
+  {
+   "name": "NXP Semiconductors",
+   "code": "NXPI",
+   "sector": "Information Technology",
+   "close": 240.55,
+   "prev_close": 252.0,
+   "chg": -4.5436,
+   "chg_str": "-4.54%"
+  },
+  {
+   "name": "Qualcomm",
+   "code": "QCOM",
+   "sector": "Information Technology",
+   "close": 148.35,
+   "prev_close": 155.65,
+   "chg": -4.69,
+   "chg_str": "-4.69%"
+  },
+  {
+   "name": "Norwegian Cruise Line Holdings",
+   "code": "NCLH",
+   "sector": "Consumer Discretionary",
+   "close": 18.19,
+   "prev_close": 19.09,
+   "chg": -4.7145,
+   "chg_str": "-4.71%"
+  },
+  {
+   "name": "Microchip Technology",
+   "code": "MCHP",
+   "sector": "Information Technology",
+   "close": 56.66,
+   "prev_close": 59.5,
+   "chg": -4.7731,
+   "chg_str": "-4.77%"
+  },
+  {
+   "name": "KLA Corporation",
+   "code": "KLAC",
+   "sector": "Information Technology",
+   "close": 135.3,
+   "prev_close": 142.1,
+   "chg": -4.7854,
+   "chg_str": "-4.79%"
+  },
+  {
+   "name": "Texas Instruments",
+   "code": "TXN",
+   "sector": "Information Technology",
+   "close": 261.85,
+   "prev_close": 275.85,
+   "chg": -5.0752,
+   "chg_str": "-5.08%"
+  },
+  {
+   "name": "Intel",
+   "code": "INTC",
+   "sector": "Information Technology",
+   "close": 51.86,
+   "prev_close": 54.65,
+   "chg": -5.1052,
+   "chg_str": "-5.11%"
+  },
+  {
+   "name": "Monolithic Power Systems",
+   "code": "MPWR",
+   "sector": "Information Technology",
+   "close": 1288.3,
+   "prev_close": 1361.21,
+   "chg": -5.3563,
+   "chg_str": "-5.36%"
+  },
+  {
+   "name": "Boeing",
+   "code": "BA",
+   "sector": "Industrials",
+   "close": 151.17,
+   "prev_close": 159.87,
+   "chg": -5.4419,
+   "chg_str": "-5.44%"
+  },
+  {
+   "name": "Chipotle Mexican Grill",
+   "code": "CMG",
+   "sector": "Consumer Discretionary",
+   "close": 37.69,
+   "prev_close": 40.01,
+   "chg": -5.7985,
+   "chg_str": "-5.80%"
+  },
+  {
+   "name": "Expedia Group",
+   "code": "EXPE",
+   "sector": "Consumer Discretionary",
+   "close": 240.74,
+   "prev_close": 256.17,
+   "chg": -6.0233,
+   "chg_str": "-6.02%"
+  },
+  {
+   "name": "Bristol Myers Squibb",
+   "code": "BMY",
+   "sector": "Health Care",
+   "close": 54.87,
+   "prev_close": 59.9,
+   "chg": -8.3973,
+   "chg_str": "-8.40%"
+  },
+  {
+   "name": "Take-Two Interactive",
+   "code": "TTWO",
+   "sector": "Communication Services",
+   "close": 210.15,
+   "prev_close": 231.96,
+   "chg": -9.4025,
+   "chg_str": "-9.40%"
+  }
+ ]
+}
