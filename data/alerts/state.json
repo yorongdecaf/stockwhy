@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-15T22:12+09:00",
+ "last_run_at": "2026-12-15T23:13+09:00",
  "alerted_links": [
   "https://www.yna.co.kr/view/AKR20261119010051091",
   "https://www.mk.co.kr/news/stock/12213396",
@@ -309,7 +309,9 @@
   "https://www.yna.co.kr/view/AKR20261215148500002",
   "https://www.yna.co.kr/view/AKR20261215138900002",
   "https://www.yna.co.kr/view/AKR20261215140400002",
-  "https://www.yna.co.kr/view/AKR20261215161400002"
+  "https://www.yna.co.kr/view/AKR20261215161400002",
+  "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+  "https://www.yna.co.kr/view/AKR20261215188900072"
  ],
  "alerts": [
   {
@@ -1393,15 +1395,23 @@
     "로이터(야후) https://finance.yahoo.com/economy/policy/articles/bank-korea-sees-lingering-inflation-075516749.html",
     "이투데이(표결) https://www.etoday.co.kr/news/view/2653329"
    ]
+  },
+  {
+   "time": "2026-12-15T23:13+09:00",
+   "title": "美 11월 PPI 전월比 -0.1%·전년比 5.7%, 휘발유 -15.6%·에너지 -6.8%, 서비스 +0.5%, 근원(식품·에너지·유통마진 제외) +0.4%·전년比 4.9%",
+   "files": [
+    "alerts/2026-12-15/2230_us-ppi-nov.jpg",
+    "alerts/2026-12-15/2230_us-ppi-nov.txt",
+    "alerts/2026-12-15/2230_us-ppi-nov.json"
+   ],
+   "sources": [
+    "미 노동통계국 https://www.bls.gov/news.release/ppi.nr0.htm",
+    "Premarket Daily(본문 대조) https://premarketdaily.com/2026/12/15/november-ppi-falls-0-1-as-gasoline-slides-but-core-producer-prices-rise-0-4/",
+    "CNBC·연합뉴스(제목의 -0.1%·근원 0.4%만 확인, 본문 열지 못함)"
+   ]
   }
  ],
  "skipped": [
-  {
-   "time": "2026-12-09T17:13+09:00",
-   "title": "15:32 이후 수집분(17:12 재수집): KT&G 자사주 3,600억 소각·2030년까지 5조 주주환원, 코스피 1%대 하락 5,260(슈퍼 목요일 경계), 환율 1,319.9원 소폭 하락, 국고채 3년물 3.640% 하락, 정부 보조금→지분투자 4.7조, 삼전 2.5%·닉스 3.2% 하락 특징주, 한미약품 북경한미 감사, 美 의회 주한미군 감독, 北 탄도미사일 가능성, 매경 단신(+9시간 표기)",
-   "reason": "KT&G는 시총 상위30 밖, 코스피·환율·금리는 급변 수준 아님, 지분투자 전환은 사업 규모 발표(시장 흔드는 정책 아님), 나머지 기준 밖. 알림 없음",
-   "link": null
-  },
   {
    "time": "2026-12-09T19:12+09:00",
    "title": "17:12 이후 수집분(18:41 수집): 공정위 증권사 6곳 퇴직연금 담합 현장조사, IBK연금·KDB생명 합병(단독), 한화오션 LNG선 3.2조 수주(기검토), 삼성 모덱서스 후속 분석, 소프트뱅크 신용위험, 日 대미투자 항의서한, 베트남 美무역협상 마무리 발언, 창업·사회공헌·행사 단신",
@@ -1994,10 +2004,16 @@
    "title": "22:12 수집분 나머지 신규 10건(버핏 유산, 5천피 보고서 분석, 청약 경쟁률, 농협 인사, 대동 비상경영, 국제 일반)",
    "reason": "이전 알림 후속·기획·인사·국제 일반. 알림 기준 해당 없음",
    "link": null
+  },
+  {
+   "time": "2026-12-15T23:13+09:00",
+   "title": "23:13 수집분 나머지 신규 9건(美 G20 무역협정, 테슬라 EU 자율주행 승인, 美 의회 대중 통제 논의, 침체 신호 분석, 국제 일반)",
+   "reason": "실적·대형 계약·지수 급변 아님, 논의 단계·기획. 알림 기준 해당 없음",
+   "link": null
   }
  ],
- "last_attempt_at": "2026-12-15T22:12+09:00",
- "last_run_note": "22:12 실행: 뉴스 22:12 재수집, 신규 11건 중 알림 기준 해당 없음",
+ "last_attempt_at": "2026-12-15T23:13+09:00",
+ "last_run_note": "23:13 실행: 뉴스 재수집, 신규 11건 중 미국 11월 PPI 1건 알림",
  "last_error_resolved": {
   "time": "2026-12-03T20:13+09:00",
   "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
