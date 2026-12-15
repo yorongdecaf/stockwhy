@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-15T23:13+09:00",
+ "last_run_at": "2026-12-16T07:12+09:00",
  "alerted_links": [
   "https://www.yna.co.kr/view/AKR20261119010051091",
   "https://www.mk.co.kr/news/stock/12213396",
@@ -311,7 +311,12 @@
   "https://www.yna.co.kr/view/AKR20261215140400002",
   "https://www.yna.co.kr/view/AKR20261215161400002",
   "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-  "https://www.yna.co.kr/view/AKR20261215188900072"
+  "https://www.yna.co.kr/view/AKR20261215188900072",
+  "https://www.hankyung.com/article/202612162296i",
+  "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+  "https://www.yna.co.kr/view/AKR20261216007300072",
+  "https://www.yna.co.kr/view/AKR20261216011200072",
+  "https://www.yna.co.kr/view/AKR20261216011251072"
  ],
  "alerts": [
   {
@@ -1409,27 +1414,25 @@
     "Premarket Daily(본문 대조) https://premarketdaily.com/2026/12/15/november-ppi-falls-0-1-as-gasoline-slides-but-core-producer-prices-rise-0-4/",
     "CNBC·연합뉴스(제목의 -0.1%·근원 0.4%만 확인, 본문 열지 못함)"
    ]
+  },
+  {
+   "time": "2026-12-16T07:25+09:00",
+   "title": "윌리엄스 뉴욕 연은 총재 15일(현지) GIC 심포지엄: AI 붐이 지속적 물가 요인, 내년 추가 긴축 적절 가능성, 물가 2% 복귀 2029년. 같은 날 다우 -1.62% S&P -1.30% 나스닥 -0.87%, 엔비디아 -3.56%(119.22달러)",
+   "files": [
+    "alerts/2026-12-16/0453_williams-ai-inflation.jpg",
+    "alerts/2026-12-16/0453_williams-ai-inflation.txt",
+    "alerts/2026-12-16/0453_williams-ai-inflation.json"
+   ],
+   "sources": [
+    "파이낸셜뉴스 https://www.fnnews.com/news/202612160415591451",
+    "한국경제 https://www.hankyung.com/article/202612162296i",
+    "Roic https://www.roic.ai/news/williams-ai-buildout-to-remain-a-major-growth-driver-but-also-a-persistent-inflation-source-12-15-2026",
+    "서울신문(지수·엔비디아) https://seoul.co.kr/news/economy/securities/2026/12/16/20261216500012",
+    "뉴욕 연은 원문·CNBC(WebFetch 권한 대기 만료로 못 엶)"
+   ]
   }
  ],
  "skipped": [
-  {
-   "time": "2026-12-09T19:12+09:00",
-   "title": "17:12 이후 수집분(18:41 수집): 공정위 증권사 6곳 퇴직연금 담합 현장조사, IBK연금·KDB생명 합병(단독), 한화오션 LNG선 3.2조 수주(기검토), 삼성 모덱서스 후속 분석, 소프트뱅크 신용위험, 日 대미투자 항의서한, 베트남 美무역협상 마무리 발언, 창업·사회공헌·행사 단신",
-   "reason": "공정위 조사·보험사 합병은 기준 밖(단독 단일출처 포함), 한화오션은 상위30 밖·이미 검토, 삼성은 기존 알림 후속, 나머지 분석·해외·단신. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-09T20:12+09:00",
-   "title": "18:41 이후 수집분(20:13 재수집, 신규 14건): 현대모비스 9.1% 급등(CES 기대), 반도체 ETF 출시, 증선위 회계위반 5곳 제재, 산은 KDB생명·IBK연금 합병 검토, 월가 내년 S&P500 전망, 日 치과 총격·국제·문화 단신",
-   "reason": "모비스는 특징주(실적·계약·공시 아님), 증선위 제재 대상은 시총 30 외, 월가 전망·ETF는 해설·상품 소식, 나머지 국제·문화 단신. 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-09T21:12+09:00",
-   "title": "20:13 이후 신규 수집분 없음(updated_at 20:13, 90분 이내라 재수집 생략)",
-   "reason": "새 후보 기사 없음(매경 +9시간 표기 항목은 이전 실행에서 검토). 신규 알림 없음",
-   "link": null
-  },
   {
    "time": "2026-12-09T22:12+09:00",
    "title": "20:13 이후 수집분(22:12 재수집, 신규 10건): CNBC 리스먼 '워시, 금리에서 트럼프에 또 맞설 것'(FOMC 결정 전 해설), 트럼프 연준 이사들에 금리인하 직접 이메일(연합 종합), 美 반도체 3법 삼성·SK 예외(기검토), 李대통령 재개발 발언, 北 탄도미사일 2발, 이스라엘·유럽·日 국제 단신, 삼성전자 12월 주가 분석, 생활 기획",
@@ -2010,10 +2013,28 @@
    "title": "23:13 수집분 나머지 신규 9건(美 G20 무역협정, 테슬라 EU 자율주행 승인, 美 의회 대중 통제 논의, 침체 신호 분석, 국제 일반)",
    "reason": "실적·대형 계약·지수 급변 아님, 논의 단계·기획. 알림 기준 해당 없음",
    "link": null
+  },
+  {
+   "time": "2026-12-16T07:12+09:00",
+   "title": "뉴욕증시 15일 하락 마감, 엔비디아 52주 최저",
+   "reason": "12/15 07:12 알림(엔비디아 19개월 최저)의 연장, 지수 낙폭 1%대. 윌리엄스 카드·캡션에 종가로 포함",
+   "link": "https://www.yna.co.kr/view/AKR20261216011200072"
+  },
+  {
+   "time": "2026-12-16T07:12+09:00",
+   "title": "국제유가 2% 가까이 하락, 4개월 만에 최저",
+   "reason": "12/12 유가 급락 알림의 후속, 낙폭 2% 미만으로 급변 아님",
+   "link": "https://www.yna.co.kr/view/AKR20261216010100072"
+  },
+  {
+   "time": "2026-12-16T07:12+09:00",
+   "title": "07:12 수집분 나머지 신규 약 90건(11월 PPI 후속, G20, JP모간 S&P 전망 하향, 현대차·GM 공동개발, 저축은행·보험 규제, 기획·국제 일반)",
+   "reason": "이전 알림 후속·증권사 전망·기획. 알림 기준 해당 없음",
+   "link": null
   }
  ],
- "last_attempt_at": "2026-12-15T23:13+09:00",
- "last_run_note": "23:13 실행: 뉴스 재수집, 신규 11건 중 미국 11월 PPI 1건 알림",
+ "last_attempt_at": "2026-12-16T07:12+09:00",
+ "last_run_note": "07:12 실행: 뉴스 재수집, 신규 약 99건 중 윌리엄스 뉴욕 연은 총재 발언 1건 알림",
  "last_error_resolved": {
   "time": "2026-12-03T20:13+09:00",
   "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
