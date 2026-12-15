@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-15T08:12+09:00",
+ "last_run_at": "2026-12-15T09:13+09:00",
  "alerted_links": [
   "https://www.yna.co.kr/view/AKR20261119010051091",
   "https://www.mk.co.kr/news/stock/12213396",
@@ -285,7 +285,12 @@
   "https://www.yna.co.kr/view/AKR20261212028300009",
   "https://www.yna.co.kr/view/AKR20261215012700009",
   "https://www.yna.co.kr/view/AKR20261215011100072",
-  "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
+  "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+  "https://www.yna.co.kr/view/AKR20261215020451009",
+  "https://www.yna.co.kr/view/AKR20261215025500008",
+  "https://www.yna.co.kr/view/AKR20261215020400009",
+  "https://www.hankyung.com/article/2026121597406",
+  "https://www.hankyung.com/article/202612159721i"
  ],
  "alerts": [
   {
@@ -1296,15 +1301,24 @@
     "로이터(야후) https://finance.yahoo.com/economy/policy/articles/feds-musalem-tells-cnbc-interest-144016582.html",
     "연합뉴스(목록 제목, WebFetch 권한 대기 만료)"
    ]
+  },
+  {
+   "time": "2026-12-15T09:13+09:00",
+   "title": "오라클 회계 2분기(9~11월): 매출 221억달러(+38%, 전망 약 10억달러 상회), 클라우드 인프라 100억달러(+146%), 수주잔고 6,640억→6,380억달러 감소, 설비투자 308억달러, 잉여현금흐름 -244억달러, 시간외 상승 후 일부 반납",
+   "files": [
+    "alerts/2026-12-15/0736_oracle-q2-backlog.jpg",
+    "alerts/2026-12-15/0736_oracle-q2-backlog.txt",
+    "alerts/2026-12-15/0736_oracle-q2-backlog.json"
+   ],
+   "sources": [
+    "오라클 IR https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
+    "StockAnalysis https://stockanalysis.com/news/orcl-q2-fy2027-earnings-beat/",
+    "investingLive https://investinglive.com/stocks/oracle-s-ai-cloud-tops-10-billion-a-quarter-but-its-backlog-slips-to-638-billion/",
+    "연합뉴스·한국경제(목록 제목, 연합 WebFetch 권한 대기 만료)"
+   ]
   }
  ],
  "skipped": [
-  {
-   "time": "2026-12-08T13:13+09:00",
-   "title": "11:13 이후 수집분(13:12 재수집): KDI 경제동향(AI 인프라 확장·소비 약화), 中 1~11월 무역흑자·11월 수입 41.8%↑, 내년 세출 75% 상반기 배정, 국고채 금리 하락, 코스피 상승 전환·5200 회복, 中 베네수 원유 수입, 공정위·보험공시·ELS 등 제도 단신, 매경 증권 기획·목표가(+9시간 표기)",
-   "reason": "KDI는 연구기관 진단(공식 지표 발표 아님), 중국 무역은 기준 밖 해외 지표, 예산 배정은 기존 예산의 집행 계획, 코스피는 낙폭 회복으로 급변 아님, 나머지 기획·제도·국제 단신·증권사 전망. 알림 없음",
-   "link": null
-  },
   {
    "time": "2026-12-08T14:13+09:00",
    "title": "13:13 이후 신규 수집분 없음(updated_at 13:12, 90분 이내라 재수집 생략)",
@@ -1897,10 +1911,16 @@
    "title": "07:13 수집분 신규(한은 11월 수입물가 -4.1%, 국제유가 강보합, G20 기사, 사할린-2 제재 예외, 공개매수 양도세 완화 추진, 금감원 보안국, 서울 아파트 거래, 기획·칼럼)",
    "reason": "수입물가는 유가 급락(이전 알림)의 후속 성격, 나머지 국제 일반·정책 추진 단계·기획. 알림 기준 미달",
    "link": null
+  },
+  {
+   "time": "2026-12-15T09:13+09:00",
+   "title": "09:14 수집분 신규 약 80건(SK하이닉스 日 미야기 후공정 공장 계획(닛케이 보도), 달러 21개월 최고, 코스피 개장 -0.51% 5,105, 美-인도 G20 무역협정, 美여야 엔비디아 동남아 판매허가 철회 요구, 트럼프 대중 수출통제 발언, 증권사 목표가·ETF 출시·기획·국제 일반)",
+   "reason": "SK하이닉스 공장은 외신 보도 단계(회사 공시·공식 발표 아님, 8월부터 검토 보도 이어짐), 달러·엔비디아 수출허가는 연준 인상·07:12 알림 후속, 지수 개장은 급변 아님, 나머지 리포트·기획·국제 일반. 매경 증권 일부 항목 시각이 18:00 등 미래로 표기돼 링크 중복만 판단",
+   "link": null
   }
  ],
- "last_attempt_at": "2026-12-15T08:12+09:00",
- "last_run_note": "08:12 실행: 뉴스 파일 07:13(60분 전, 90분 기준 내)이라 재수집 안 함. 07:13 이후 새 수집분 없음(전부 07:12 실행에서 검토). 알림 0건",
+ "last_attempt_at": "2026-12-15T09:13+09:00",
+ "last_run_note": "09:13 실행: 뉴스 파일 07:13(2시간 전)이라 news.yml 재수집(09:14). 신규 약 80건 중 오라클 실적 1건 알림",
  "last_error_resolved": {
   "time": "2026-12-03T20:13+09:00",
   "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
