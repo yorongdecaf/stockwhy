@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-15T09:13+09:00",
+ "last_run_at": "2026-12-15T10:12+09:00",
  "alerted_links": [
   "https://www.yna.co.kr/view/AKR20261119010051091",
   "https://www.mk.co.kr/news/stock/12213396",
@@ -1919,8 +1919,8 @@
    "link": null
   }
  ],
- "last_attempt_at": "2026-12-15T09:13+09:00",
- "last_run_note": "09:13 실행: 뉴스 파일 07:13(2시간 전)이라 news.yml 재수집(09:14). 신규 약 80건 중 오라클 실적 1건 알림",
+ "last_attempt_at": "2026-12-15T10:12+09:00",
+ "last_run_note": "10:12 실행: 뉴스 파일 09:14(58분 전, 90분 기준 내)이라 재수집 안 함. 09:14 이후 새 수집분 없음(전부 09:13 실행에서 검토). 알림 0건",
  "last_error_resolved": {
   "time": "2026-12-03T20:13+09:00",
   "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
