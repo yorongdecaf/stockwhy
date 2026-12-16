@@ -2107,8 +2107,8 @@
    "link": null
   }
  ],
- "last_attempt_at": "2026-12-16T20:15+09:00",
- "last_run_note": "20:12 실행: 19:59 수집분 신규 40건 확인, 알림 없음. last_run_at은 수집 시각 기준으로 유지",
+ "last_attempt_at": "2026-12-16T21:13+09:00",
+ "last_run_note": "21:12 실행: 최신 수집분이 19:59(73분 전, 90분 기준 이내)이라 재수집 안 함. 20:12 실행 이후 새 수집 항목 없음, 알림 없음. last_run_at은 수집 시각 기준으로 유지",
  "last_error_resolved": {
   "time": "2026-12-03T20:13+09:00",
   "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
