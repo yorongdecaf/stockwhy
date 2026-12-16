@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-16T22:13+09:00",
+ "last_run_at": "2026-12-16T23:18+09:00",
  "alerted_links": [
   "https://www.yna.co.kr/view/AKR20261119010051091",
   "https://www.mk.co.kr/news/stock/12213396",
@@ -328,7 +328,10 @@
   "https://www.yna.co.kr/view/AKR20261216101300083",
   "https://biz.heraldcorp.com/article/10971366",
   "https://m.sedaily.com/article/20127381",
-  "https://www.yna.co.kr/view/AKR20261216117800009"
+  "https://www.yna.co.kr/view/AKR20261216117800009",
+  "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=05018406645679176",
+  "https://kfgo.com/2026/12/16/us-retail-sales-unchanged-in-november-as-expected/",
+  "https://www.newspim.com/news/view/20261216001235"
  ],
  "alerts": [
   {
@@ -1503,6 +1506,22 @@
     "뉴스핌 https://www.newspim.com/news/view/20261216000927",
     "이투데이 https://etoday.co.kr/news/view/2661361"
    ]
+  },
+  {
+   "time": "2026-12-16T23:18+09:00",
+   "title": "美 11월 소매판매 전월比 0.0%(예상 부합)·전년比 6.2%, 주유소 -5.3%, 주유소 제외 +0.5%, 핵심(컨트롤그룹) +0.7%(예상 +0.4%), 10월 핵심 0.6→0.4% 하향",
+   "files": [
+    "alerts/2026-12-16/2230_us-retail-sales-nov.jpg",
+    "alerts/2026-12-16/2230_us-retail-sales-nov.txt",
+    "alerts/2026-12-16/2230_us-retail-sales-nov.json"
+   ],
+   "sources": [
+    "로이터(KFGO 게재) https://kfgo.com/2026/12/16/us-retail-sales-unchanged-in-november-as-expected/",
+    "이데일리 https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=05018406645679176",
+    "The Company Chronicle(업종별 대조) https://thecompanychronicle.com/story/retail-sales-november-2026-flat-gas-stations-down-5-3-percent",
+    "ZeroHedge(핵심 수치·예상·수정치 대조). Breitbart는 핵심을 +0.6%로 표기",
+    "미 인구조사국 원문(WebFetch 권한 대기 만료로 못 엶)"
+   ]
   }
  ],
  "skipped": [
@@ -2107,8 +2126,8 @@
    "link": null
   }
  ],
- "last_attempt_at": "2026-12-16T21:13+09:00",
- "last_run_note": "21:12 실행: 최신 수집분이 19:59(73분 전, 90분 기준 이내)이라 재수집 안 함. 20:12 실행 이후 새 수집 항목 없음, 알림 없음. last_run_at은 수집 시각 기준으로 유지",
+ "last_attempt_at": "2026-12-16T23:18+09:00",
+ "last_run_note": "23:12 실행: 최신 수집분 22:13(60분 전, 90분 기준 이내)이라 재수집 안 함, 새 수집 항목 없음. 22:30 발표된 미국 소매판매는 수집분에 없어 웹 검색으로 찾아 알림 1건",
  "last_error_resolved": {
   "time": "2026-12-03T20:13+09:00",
   "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
