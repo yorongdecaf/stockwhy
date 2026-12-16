@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-16T13:13+09:00",
+ "last_run_at": "2026-12-16T14:13+09:00",
  "alerted_links": [
   "https://www.yna.co.kr/view/AKR20261119010051091",
   "https://www.mk.co.kr/news/stock/12213396",
@@ -320,7 +320,14 @@
   "https://www.yna.co.kr/view/AKR20261216020700002",
   "https://www.yna.co.kr/view/AKR20261216020751002",
   "https://www.yna.co.kr/view/AKR20261216087800002",
-  "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11067855&menuNo=201264"
+  "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11067855&menuNo=201264",
+  "https://www.yna.co.kr/view/AKR20261216101500083",
+  "https://www.yna.co.kr/view/AKR20261216101900083",
+  "https://www.yna.co.kr/view/AKR20261216104500083",
+  "https://www.yna.co.kr/view/AKR20261216093052071",
+  "https://www.yna.co.kr/view/AKR20261216101300083",
+  "https://biz.heraldcorp.com/article/10971366",
+  "https://m.sedaily.com/article/20127381"
  ],
  "alerts": [
   {
@@ -1465,15 +1472,24 @@
     "아시아투데이(제외 수치만 5.3%로 표기) https://www.asiatoday.co.kr/kn/view.php?key=20261216010006654",
     "한은 원문·연합뉴스(WebFetch 권한 대기 만료로 못 엶)"
    ]
+  },
+  {
+   "time": "2026-12-16T14:25+09:00",
+   "title": "미중 정상 만찬 회담(15일 마이애미): 신화통신, 트럼프 \"중국에 더 많은 반도체 수출 용의\". 품목·규모 비공개, 무역휴전 연장 언급 없음, 미국 측 발표 확인 안 됨. 코스피 13:30 5,042.71(+0.65%)",
+   "files": [
+    "alerts/2026-12-16/1311_trump-xi-chips.jpg",
+    "alerts/2026-12-16/1311_trump-xi-chips.txt",
+    "alerts/2026-12-16/1311_trump-xi-chips.json"
+   ],
+   "sources": [
+    "헤럴드경제 https://biz.heraldcorp.com/article/10971366",
+    "서울경제 https://m.sedaily.com/article/20127381",
+    "뉴스1(일부만 열림) https://www.news1.kr/world/northeast-asia/6388792",
+    "연합뉴스 원문은 WebFetch 권한 대기 만료로 못 엶"
+   ]
   }
  ],
  "skipped": [
-  {
-   "time": "2026-12-10T15:12+09:00",
-   "title": "13:12 이후 수집분(15:13 재수집): 서울 아파트값 0.05%↓ 2주째 하락(주간), AMRO 내년 성장 4.0% 전망, 노무라 8천피 시점 연기, 한은 외화지준 이자 종료(기존 검토), 韓·페루 잠수함 [단독], 이마트 동서울터미널 지분인수, 핀테크 해킹 60억, 미분양 매입확약, 코스피 2%대 오후시황, KB금융 CEO 인사, 매경 +9시간 표기 항목, 국제·생활·행사 단신",
-   "reason": "주간 시세·기관 전망은 주요 지표 발표 아님, 잠수함은 단독(단일 출처)·시총 상위30 밖, 이마트도 상위30 밖, 코스피는 09:12 알림 후속, 인사·단신 제외. 알림 없음",
-   "link": null
-  },
   {
    "time": "2026-12-10T16:12+09:00",
    "title": "15:12 이후 신규 수집분 없음(updated_at 15:13, 90분 이내라 재수집 생략)",
@@ -2067,10 +2083,16 @@
    "title": "12:13 수집분 나머지 신규(일본 11월 무역수지, 국고채 금리, HD건설기계 공급계약, 부실징후기업, 저축은행 주식한도, 행사·지역·국제 일반)",
    "reason": "미·한 주요 지표 아님·시총 상위 30 외·일반. 알림 기준 해당 없음",
    "link": null
+  },
+  {
+   "time": "2026-12-16T14:25+09:00",
+   "title": "14:13 수집분 나머지 신규 약 55건(옴디아 D램 가격 전망, 홈플러스 MBK 제재 연기, 개장·오전 시황, 저축은행 주식한도, 기획·행사·국제 일반)",
+   "reason": "기관 전망·이전 알림 후속·기획. 알림 기준 해당 없음. 제목으로만 판단",
+   "link": null
   }
  ],
- "last_attempt_at": "2026-12-16T13:13+09:00",
- "last_run_note": "13:13 실행: 12:13 수집분이 90분 이내라 재수집 안 함. 이후 새 수집분 없음, 알림 없음",
+ "last_attempt_at": "2026-12-16T14:13+09:00",
+ "last_run_note": "14:13 재수집 후 실행: 알림 1건(미중 정상회담 반도체)",
  "last_error_resolved": {
   "time": "2026-12-03T20:13+09:00",
   "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
