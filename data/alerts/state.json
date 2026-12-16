@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-16T23:18+09:00",
+ "last_run_at": "2026-12-17T07:20+09:00",
  "alerted_links": [
   "https://www.yna.co.kr/view/AKR20261119010051091",
   "https://www.mk.co.kr/news/stock/12213396",
@@ -331,7 +331,16 @@
   "https://www.yna.co.kr/view/AKR20261216117800009",
   "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=05018406645679176",
   "https://kfgo.com/2026/12/16/us-retail-sales-unchanged-in-november-as-expected/",
-  "https://www.newspim.com/news/view/20261216001235"
+  "https://www.newspim.com/news/view/20261216001235",
+  "https://www.yna.co.kr/view/AKR20261217004000075",
+  "https://www.hankyung.com/article/202612174964i",
+  "https://www.hankyung.com/article/202612174959i",
+  "https://www.yna.co.kr/view/AKR20261217010100072",
+  "https://www.yna.co.kr/view/AKR20261217010151072",
+  "https://www.yna.co.kr/view/AKR20261217011500009",
+  "https://www.yna.co.kr/view/AKR20261217006500091",
+  "https://www.hankyung.com/article/202612164924i",
+  "https://www.hankyung.com/article/202612174937i"
  ],
  "alerts": [
   {
@@ -1522,33 +1531,40 @@
     "ZeroHedge(핵심 수치·예상·수정치 대조). Breitbart는 핵심을 +0.6%로 표기",
     "미 인구조사국 원문(WebFetch 권한 대기 만료로 못 엶)"
    ]
+  },
+  {
+   "time": "2026-12-17T07:20+09:00",
+   "title": "삼성전자 美 텍사스 투자 370억→최대 1,330억달러(약 181조원) 확대, 테일러 첨단 공장 3곳 추가(약 750억달러, 2나노 이하)·총 5곳, HBM 베이스 다이 생산 계획, 1공장 내년 양산·2공장 2030년",
+   "files": [
+    "alerts/2026-12-17/0341_samsung-texas-133b.jpg",
+    "alerts/2026-12-17/0341_samsung-texas-133b.txt",
+    "alerts/2026-12-17/0341_samsung-texas-133b.json"
+   ],
+   "sources": [
+    "파이낸셜뉴스 https://www.fnnews.com/news/202612170122219379",
+    "SBS Biz(서플 게재) https://supple.kr/news/cmxqn980naivod36im8xhaoum",
+    "Community Impact https://communityimpact.com/pflugerville-hutto/development/samsung-increases-semiconductor-investment-in-austin-taylor-by-37b/",
+    "ConstructConnect https://news.constructconnect.com/samsung-announces-75-billion-investment-to-build-three-more-texas-chip-fabs",
+    "연합뉴스·한국경제(제목만 확인, WebFetch 권한 대기 만료), 삼성 보도자료 원문은 직접 열지 않음"
+   ]
+  },
+  {
+   "time": "2026-12-17T07:20+09:00",
+   "title": "16일(현지) 필라델피아 반도체지수 +5.99%, 나스닥 +1.48% 23,448.50·S&P +1.17% 6,974.08·다우 +0.43% 47,916.42. 애플-마이크론 85억달러 메모리 계약(2028년 생산), 마이크론 +7.87%. 마이크론 실적 17일(현지) 장 마감 후",
+   "files": [
+    "alerts/2026-12-17/0613_us-chips-rebound.jpg",
+    "alerts/2026-12-17/0613_us-chips-rebound.txt",
+    "alerts/2026-12-17/0613_us-chips-rebound.json"
+   ],
+   "sources": [
+    "SBS https://news.sbs.co.kr/news/endPage.do?news_id=N1008896890",
+    "메가경제 https://megaeconomy.co.kr/news/newsview.php?ncode=1065562450119209",
+    "마이크론 보도자료 https://www.financialcontent.com/article/bizwire-2026-12-16-micron-and-apple-expand-partnership-with-american-made-memory",
+    "블록미디어 https://www.blockmedia.co.kr/archives/1180217"
+   ]
   }
  ],
  "skipped": [
-  {
-   "time": "2026-12-11T19:12+09:00",
-   "title": "19:12 재수집분: 조원태 한진칼 최대주주 복귀, 태광산업 케이조선 인수 포기, 홈플러스 사건심의위, 석유 최고가 60원 인하, 한투금융 카디프생명(재보도), 삼전닉스 시총 100조 증발·외국인 순매도(마감 알림 후속), 주간 수급 표, 특징주·리포트·칼럼·국제 단신. 매경 +9시간 표기 오류 지속",
-   "reason": "시총 상위 30 밖이거나 기존 알림 후속·기준 밖(금리 결정·주요 지표·시장 급변 신규 사건 아님). 신규 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-11T20:13+09:00",
-   "title": "19:12 이후 신규 수집분 없음(updated_at 19:12, 90분 이내라 재수집 생략)",
-   "reason": "새 후보 기사 없음. 신규 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-11T21:13+09:00",
-   "title": "20:27 수집분: AI 데이터센터 공사중단(엔스케일發 후속), 美의회 對中 AI칩·장비 통제 입법 예고(한경 단독 출처), 애플 2.6조 과징금(10일 기사), 외국인 3조 순매도(마감 알림 후속), 포스코홀딩스 리튬 지분 인수 완료, 현대차그룹 상생 지원, 한진칼·카디프생명·케이조선(재보도), 인사·칼럼·국제 단신",
-   "reason": "기존 알림 후속·시총 30 밖·출처 하나·기준 밖(금리 결정·주요 지표·시장 급변 신규 사건 아님). 신규 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-11T22:12+09:00",
-   "title": "22:13 재수집분: 美무역대표 '한국이 중국산 부품 세탁' 발언, 튀르키예 자국어 AI 모델, 키이우 차량 폭발, 삼성 갤럭시 이어폰 마케팅 기사",
-   "reason": "기준 밖(금리 결정·주요 지표·시총 30 실적/공시·시장 급변 아님, 정책 발표 아닌 발언·국제 단신·칼럼성). 신규 알림 없음",
-   "link": null
-  },
   {
    "time": "2026-12-11T23:13+09:00",
    "title": "22:43 수집분: CNBC 美 여론조사(의원 주식거래 금지 지지), 상하이 한지 공예 전시, 신규상장 첫날 239% 급등 종목",
@@ -2124,10 +2140,34 @@
    "title": "22:13 수집분 나머지 신규 10건(미중 반도체 후속, 부실징후기업 종합, TSMC 해설, 금양그린파워, 부고·국제 일반)",
    "reason": "이전 건 후속·상위 30 외·일반. 제목으로만 판단",
    "link": null
+  },
+  {
+   "time": "2026-12-17T07:20+09:00",
+   "title": "미 연준 보먼 부의장 예일 CEO 서밋 연설(16일): 12월 인상 지지, 정책 정해진 경로 없음, 물가 상방 위험에 더 주목",
+   "reason": "기준 1에 해당하고 연준 원문도 확인했으나 한 번 최대 2건 제한으로 후순위. 새 금리 신호 크지 않음",
+   "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
+  },
+  {
+   "time": "2026-12-17T07:20+09:00",
+   "title": "국제유가 3% 안팎 급등(WTI 78.34·브렌트 86.18달러), 유조선 피격",
+   "reason": "최대 2건 제한. 추가 급등·환율 급변 시 재검토",
+   "link": "https://www.yna.co.kr/view/AKR20261217008600072"
+  },
+  {
+   "time": "2026-12-17T07:20+09:00",
+   "title": "10월 은행 대출 연체율 0.65%(10월 기준 10년 만에 최고)",
+   "reason": "금리·물가·성장 등 주요 지표 기준 밖. 제목으로만 판단",
+   "link": "https://www.yna.co.kr/view/AKR20261216175900002"
+  },
+  {
+   "time": "2026-12-17T07:20+09:00",
+   "title": "07:12 수집분 나머지 신규(미 은행주 12일 연속 하락, 구글 벌금, 한국산 車부품 EU산 인정, 기획·국제 일반)",
+   "reason": "실적·공시·국내 지수 급변 아님·일반. 제목으로만 판단",
+   "link": null
   }
  ],
- "last_attempt_at": "2026-12-16T23:18+09:00",
- "last_run_note": "23:12 실행: 최신 수집분 22:13(60분 전, 90분 기준 이내)이라 재수집 안 함, 새 수집 항목 없음. 22:30 발표된 미국 소매판매는 수집분에 없어 웹 검색으로 찾아 알림 1건",
+ "last_attempt_at": "2026-12-17T07:20+09:00",
+ "last_run_note": "07:12 실행: 수집분이 119분 전이라 news.yml 재수집 성공(07:12). 연합·한경 본문은 WebFetch 권한 대기 만료로 못 열고 검색 결과 링크로 확인. 알림 2건",
  "last_error_resolved": {
   "time": "2026-12-03T20:13+09:00",
   "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
