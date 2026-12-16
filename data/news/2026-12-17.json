@@ -20,6 +20,294 @@
    "category": "kr"
   },
   {
+   "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
+   "link": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+   "published": "2026-12-17T07:11+09:00",
+   "source": "CNBC Finance",
+   "source_id": "cnbc_finance",
+   "tier": "press",
+   "category": "us"
+  },
+  {
+   "title": "[우분투칼럼] '오만과 편견' 너머…아프리카 예술·문화의 재발견",
+   "link": "https://www.yna.co.kr/view/AKR20261214129600898",
+   "published": "2026-12-17T07:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "뉴욕증시, AI 반도체주 강세에 일제히 상승…나스닥 1.5%↑(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261217010151072",
+   "published": "2026-12-17T07:00+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "AI 에이전트 내놓자 주가↓…네카오 '기존 수익모델 잠식' 딜레마",
+   "link": "https://www.yna.co.kr/view/AKR20261216167000008",
+   "published": "2026-12-17T07:00+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "멕시코 대통령 \"브라질·캐나다와 협력해도 美 대체 못 해\"",
+   "link": "https://www.yna.co.kr/view/AKR20261217013300087",
+   "published": "2026-12-17T06:48+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "구글, 아동 AI강제적용 1.4조원 벌금…학교·부모 차단기능 도입",
+   "link": "https://www.yna.co.kr/view/AKR20261217012800091",
+   "published": "2026-12-17T06:46+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "한국산 자동차 부품, EU산 인정 '빨간불'…車업계 타격 우려(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261217008251098",
+   "published": "2026-12-17T06:35+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "美기술주, 마이크론-애플 계약·中 협력설에 급등",
+   "link": "https://www.yna.co.kr/view/AKR20261217011500009",
+   "published": "2026-12-17T06:33+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[팩트체크] 낙폭 클수록 회복도 늦다?…46년 코스피 기록 보니",
+   "link": "https://www.yna.co.kr/view/AKR20261216152300518",
+   "published": "2026-12-17T06:30+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"너도나도 일본 가더니…\" 하락장서 주가 30% 훌쩍 날았다 [종목+]",
+   "link": "https://www.hankyung.com/article/2026121641856",
+   "published": "2026-12-17T06:30+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "뉴욕증시, AI 반도체주 강세에 일제히 상승…나스닥 1.5%↑",
+   "link": "https://www.yna.co.kr/view/AKR20261217010100072",
+   "published": "2026-12-17T06:13+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "美매카시·설리번 \"中과 경쟁하려면 한국·일본과 조선협력해야\"",
+   "link": "https://www.yna.co.kr/view/AKR20261217009900071",
+   "published": "2026-12-17T06:12+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "중국군 비기밀 입찰 살펴보니…곳곳에 '엔비디아칩' 확보 시도",
+   "link": "https://www.yna.co.kr/view/AKR20261217008900071",
+   "published": "2026-12-17T06:08+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "한국산 자동차 부품, EU산 인정 '빨간불'",
+   "link": "https://www.yna.co.kr/view/AKR20261217008200098",
+   "published": "2026-12-17T06:07+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "건강관리 열풍에 차 마시는 2030…겨울에도 아이스티 '불티'",
+   "link": "https://www.yna.co.kr/view/AKR20261216187400030",
+   "published": "2026-12-17T06:05+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[코스피·코스닥 전 거래일(16일) 주요공시]",
+   "link": "https://www.yna.co.kr/view/AKR20261216177300008",
+   "published": "2026-12-17T06:05+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "트럭째 털린 2천700억원 엔비디아칩…美고속도로 한복판서 회수",
+   "link": "https://www.yna.co.kr/view/AKR20261217008700075",
+   "published": "2026-12-17T06:02+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"청년들, 일·생활 균형 보장되면 중소기업 취업 의향 높아져\"",
+   "link": "https://www.yna.co.kr/view/AKR20261216100900003",
+   "published": "2026-12-17T06:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "한-중앙아 실질협력 도모…산업부, 정책포럼·수입상담회 개최",
+   "link": "https://www.yna.co.kr/view/AKR20261216168300003",
+   "published": "2026-12-17T06:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "은행 대출 연체율 0.65%…10월 기준 10년 만에 최고",
+   "link": "https://www.yna.co.kr/view/AKR20261216175900002",
+   "published": "2026-12-17T06:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "공장 없이 제품 생산…청주에 '제조 창업 공유 공장' 개소",
+   "link": "https://www.yna.co.kr/view/AKR20261216154100030",
+   "published": "2026-12-17T06:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "한·페루, 스타트업 협력 강화…국장급 회의체 신설",
+   "link": "https://www.yna.co.kr/view/AKR20261216161300030",
+   "published": "2026-12-17T06:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"우리 피땀 눈물 서린 곳\"…사라지는 공무원 '사랑방' 정체 [김익환의 부처 핸즈업]",
+   "link": "https://www.hankyung.com/article/202612163629i",
+   "published": "2026-12-17T06:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"OZ→KE\" 아시아나 품은 '통합 대한항공' 출범…조원태 \"韓 항공산업 새시대 첫걸음\"",
+   "link": "https://www.hankyung.com/article/202612164298g",
+   "published": "2026-12-17T06:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "나오는 족족 품절되더니…다이소의 무서운 '5000원 반란' [권용훈의 트렌드워치]",
+   "link": "https://www.hankyung.com/article/202612099986i",
+   "published": "2026-12-17T06:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "창업기업 324곳 키운 서울먹거리창업센터…그린바이오허브 도약",
+   "link": "https://www.yna.co.kr/view/AKR20261216172700004",
+   "published": "2026-12-17T05:55+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "유조선 피격 호르무즈서 이라크·지부티까지…원유수출은 '견조'",
+   "link": "https://www.yna.co.kr/view/AKR20261217008300079",
+   "published": "2026-12-17T05:55+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "싱가포르 제친 서울, 이젠 파리 정조준…'글로벌 톱3' 도전",
+   "link": "https://www.yna.co.kr/view/AKR20261216165000004",
+   "published": "2026-12-17T05:55+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "국제유가, 美 원유재고 감소·중동 유조선 피격에 3% 안팎 급등",
+   "link": "https://www.yna.co.kr/view/AKR20261217008600072",
+   "published": "2026-12-17T05:49+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "김정관 '삼성 지분요구' 보도 격분에…러트닉 \"FT 기사 내려야\"",
+   "link": "https://www.yna.co.kr/view/AKR20261217008000071",
+   "published": "2026-12-17T05:38+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "지부티 인근 아덴만서 유조선 피격후 침몰…\"선원 4명 실종\"(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261217003751079",
+   "published": "2026-12-17T05:20+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "AI발 '조용한' 고용 충격…美 기업들, 해고 대신 채용문 닫는다",
+   "link": "https://www.yna.co.kr/view/AKR20261217007000072",
+   "published": "2026-12-17T05:16+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
    "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
    "published": "2026-12-17T05:13+09:00",
@@ -27,6 +315,15 @@
    "source_id": "cnbc_finance",
    "tier": "press",
    "category": "us"
+  },
+  {
+   "title": "애플, 마이크론과 11.5조원 美반도체 동맹…5G 모뎀 메모리 공급",
+   "link": "https://www.yna.co.kr/view/AKR20261217006500091",
+   "published": "2026-12-17T05:10+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
   },
   {
    "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
@@ -2207,20 +2504,20 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-17T05:14+09:00",
+ "updated_at": "2026-12-17T07:12+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
-   "fed_speech": 2,
-   "yna_economy": 40,
-   "yna_market": 27,
-   "yna_world": 39,
-   "hk_finance": 40,
-   "hk_economy": 40,
-   "mk_stock": 40,
-   "cnbc_economy": 7,
-   "cnbc_finance": 7,
-   "bok": 3
+   "fed_speech": 0,
+   "yna_economy": 9,
+   "yna_market": 5,
+   "yna_world": 14,
+   "hk_finance": 2,
+   "hk_economy": 2,
+   "mk_stock": 0,
+   "cnbc_economy": 0,
+   "cnbc_finance": 1,
+   "bok": 0
   },
   "errors": {
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
