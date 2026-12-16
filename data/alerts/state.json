@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-16T10:13+09:00",
+ "last_run_at": "2026-12-16T11:12+09:00",
  "alerted_links": [
   "https://www.yna.co.kr/view/AKR20261119010051091",
   "https://www.mk.co.kr/news/stock/12213396",
@@ -2051,8 +2051,8 @@
    "link": null
   }
  ],
- "last_attempt_at": "2026-12-16T10:13+09:00",
- "last_run_note": "10:13 실행: news.yml 재수집 성공(10:13 수집분), 알림 기준 해당 신규 건 없음",
+ "last_attempt_at": "2026-12-16T11:12+09:00",
+ "last_run_note": "11:12 실행: 뉴스 파일 10:13 수집분(90분 이내라 재수집 안 함), 새 수집분 없음. 재검토 대상 검색: 미중 만찬은 휴전 연장 합의 발표 확인 안 됨, 코스피 사이드카 기사 확인 안 됨",
  "last_error_resolved": {
   "time": "2026-12-03T20:13+09:00",
   "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
