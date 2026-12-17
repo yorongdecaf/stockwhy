@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-18T07:19+09:00",
+ "last_run_at": "2026-12-18T08:14+09:00",
  "alerted_links": [
   "https://www.yna.co.kr/view/AKR20261119010051091",
   "https://www.mk.co.kr/news/stock/12213396",
@@ -369,7 +369,14 @@
   "https://www.yna.co.kr/view/AKR20261218011951072",
   "https://www.yna.co.kr/view/AKR20261218013500009",
   "https://www.hankyung.com/article/202612187587i",
-  "https://www.hankyung.com/article/202612187539i"
+  "https://www.hankyung.com/article/202612187539i",
+  "https://www.yna.co.kr/view/AKR20261218002400072",
+  "https://kfgo.com/2026/12/17/feds-hammack-says-a-few-more-rate-hikes-needed/",
+  "https://www.khan.co.kr/article/202612180725001/",
+  "https://m.sedaily.com/article/20128240",
+  "https://www.yna.co.kr/view/AKR20261218009000072",
+  "https://newspim.com/news/view/20261218000063",
+  "https://www.news1.kr/world/international-economy/6390945"
  ],
  "alerts": [
   {
@@ -1724,27 +1731,39 @@
     "뉴스핌 https://www.newspim.com/news/view/20261218000064",
     "뉴스1 https://www.news1.kr/world/international-economy/6390961"
    ]
+  },
+  {
+   "time": "2026-12-18T08:14+09:00",
+   "title": "해맥 클리블랜드 연은 총재 17일(현지) 링크드인: 2027년 금리 몇 차례 더 인상 필요. 굴스비 시카고 연은 총재 CNBC: AI발 물가 압력 확산 경고, 인상·동결·인하 미리 약속 안 함. 현재 4.00~4.25%, 다음 FOMC 1월 26~27일",
+   "files": [
+    "alerts/2026-12-18/0725_hammack-more-hikes.jpg",
+    "alerts/2026-12-18/0725_hammack-more-hikes.txt",
+    "alerts/2026-12-18/0725_hammack-more-hikes.json"
+   ],
+   "sources": [
+    "로이터(KFGO 게재) https://kfgo.com/2026/12/17/feds-hammack-says-a-few-more-rate-hikes-needed/",
+    "FXStreet https://www.fxstreet.com/news/feds-hammack-will-need-to-raise-rates-few-more-times-in-2027-202612171243",
+    "경향신문 https://www.khan.co.kr/article/202612180725001/",
+    "서울경제 https://m.sedaily.com/article/20128240 (페드워치 1월 인상 87.3%는 이곳만 확인돼 카드·캡션에서 제외)"
+   ]
+  },
+  {
+   "time": "2026-12-18T08:14+09:00",
+   "title": "국제유가 17일(현지) 급등: 브렌트 +4.04% 89.66달러, WTI +4.05% 81.51달러, 이틀 연속 상승. 24시간 동안 중동 유조선 최소 8척 피격(로이터 소식통, 이란 지목)",
+   "files": [
+    "alerts/2026-12-18/0551_oil-jump-4pct.jpg",
+    "alerts/2026-12-18/0551_oil-jump-4pct.txt",
+    "alerts/2026-12-18/0551_oil-jump-4pct.json"
+   ],
+   "sources": [
+    "로이터(bbc.bm 전재) https://bbc.bm/oil-prices-settle-up-4-as-middle-east-tanker-attacks-fan-supply-concerns",
+    "뉴스핌 https://newspim.com/news/view/20261218000063",
+    "뉴스1 https://www.news1.kr/world/international-economy/6390945 (UKMTO 집계는 최소 5척)",
+    "investingLive"
+   ]
   }
  ],
  "skipped": [
-  {
-   "time": "2026-12-14T18:12+09:00",
-   "title": "18:12 수집분 신규 약 102건(코스피 +1.32% 마감 종합·국고채 금리(지난 인상·급락 후속), 대신증권 550억 자사주 소각·DB하이텍 애프터마켓 급등, 우리은행 신용대출 한도 1천만원, 월가 내년 S&P500 20% 전망, 트럼프-아이젠코트 회동, 한전 유가 하락 수혜 특징주, 칼 아이칸 디폴트 위기, 매경·한경 기획·특징주, 지역·행사·국제 일반)",
-   "reason": "시장 기사는 11일 급락·연준 인상 알림 후속이고 급변 기준 미달, 대신증권·DB하이텍은 시총 상위 30 외, 은행 대출 한도는 개별 은행 조치, 전망·분석·기획·국제 일반. 알림 기준 해당 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-14T19:12+09:00",
-   "title": "18:54 수집분 신규 42건(바이오 대장주 외국인 지분율 최고 기획, 펀드매니저 삼전닉스 매매 기획, 초고수·MK시그널, 금 투자 기획, 한화운용 ETF 토큰화, 달러보험·엔화예금 증가, 공정위 건설 담합 조사(16:13 건너뜀), 영국 러 FSB 제재, 칼 아이칸·월가 전망(18:12 건너뜀), 인사·지역·생활)",
-   "reason": "기획·전망·특징주·개별 금융사 소식·국제 일반, 이전 실행에서 건너뛴 건 재수집. 새 지표·금리 결정·시총 상위 30 실적·공시·시장 급변 없음. 알림 기준 해당 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-14T21:13+09:00",
-   "title": "21:13 수집분 신규 20건(이란 해군 \"호르무즈 유조선 4척 기뢰 화재\", 리사 쿡 청문회 \"법무부 수사 없음\"(CNBC), 인도 11월 CPI 6.17%, MS 애저 장애로 인도 항공 결항, 中 간쑤 지진, 벨기에 정국, 앤트로픽 CEO 발언, 우리은행 마통 한도·가계대출 여력·전기요금 동결 가닥, 한경 기획·특징주, 시상·성금)",
-   "reason": "호르무즈 건은 이란 측 주장 단독이고 같은 유형 사고 반복(10월·12월 8일), 당일 유가는 하락세라 시장 급변 아님. 쿡 청문회는 금리·물가 발언 아님. 인도 CPI는 대상 지표 아님. 나머지 기획·개별 금융사·국제 일반. 알림 기준 해당 없음",
-   "link": null
-  },
   {
    "time": "2026-12-14T23:12+09:00",
    "title": "23:13 수집분 신규 약 25건(매경 화요일자: 코스피 +1.3% 5130선 마감 종합, 유가 하락·정유주 약세·항공 강세, 칼 아이칸 디폴트 위기, 월가 내년 20% 전망, ETF 담보대출 3배, KB뱅크 투자 철회, 디지털자산기본법 비판 / 한경: 월가 IB 앤트로픽 투자의견, SK하이닉스 '10월의 악몽' 분석 / 연합 국제: 이스라엘 시위, 젤렌스키 무기 공급 지연, 고팍스 지갑 교체, GC녹십자 계열사 대표 직무정지)",
@@ -2326,10 +2345,28 @@
    "title": "07:13 수집분 나머지 신규(러트닉 청문회, ECB 후속, 미래기금 후속, 특징주, 국제·행사 일반)",
    "reason": "이전 알림 후속·기준 밖. 제목으로만 판단",
    "link": null
+  },
+  {
+   "time": "2026-12-18T08:14+09:00",
+   "title": "美 신규 실업수당 청구 18만1천건, 57년 만에 최저권",
+   "reason": "1회 최대 2건 제한. 로이터로 수치 확인했으나 17개 주 이상 실업급여 시스템 사이버 공격으로 낮게 잡혔을 가능성, 이달 초 같은 수준이 이미 나옴. 다음 주 지표에서 재검토",
+   "link": "https://www.yna.co.kr/view/AKR20261217191400072"
+  },
+  {
+   "time": "2026-12-18T08:14+09:00",
+   "title": "외국인 11월 국내 주식 20조원 가까이 순매도, 3개월째",
+   "reason": "1회 최대 2건 제한, 본문 미확인. 다음 실행에서 재검토",
+   "link": "https://www.yna.co.kr/view/AKR20261217176200002"
+  },
+  {
+   "time": "2026-12-18T08:14+09:00",
+   "title": "美하원도 중국차 금지법 가결, 트럼프 서명 남음",
+   "reason": "17일 알림(상원 통과) 후속. 서명·거부 결정 시 재검토",
+   "link": "https://www.yna.co.kr/view/AKR20261218009500075"
   }
  ],
- "last_attempt_at": "2026-12-18T07:19+09:00",
- "last_run_note": "news.yml 재수집 성공(07:13). 알림 2건(마이크론 실적, 나스닥 +4.14%). 연합뉴스·한국경제 링크는 WebFetch 권한 대기 만료로 못 열어 다른 매체로 확인. 23:19~07:12 사이 실행 기록 없음",
+ "last_attempt_at": "2026-12-18T08:14+09:00",
+ "last_run_note": "뉴스 파일 07:13 수집분(90분 이내)이라 재수집 안 함, 새 수집 기사 없음. 지난 실행에서 미룬 건을 재검토해 알림 2건(해맥 금리 발언, 유가 +4%)",
  "last_error_resolved": {
   "time": "2026-12-03T20:13+09:00",
   "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
