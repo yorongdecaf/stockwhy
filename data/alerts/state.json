@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-17T22:31+09:00",
+ "last_run_at": "2026-12-17T23:19+09:00",
  "alerted_links": [
   "https://www.yna.co.kr/view/AKR20261119010051091",
   "https://www.mk.co.kr/news/stock/12213396",
@@ -356,7 +356,11 @@
   "https://www.yna.co.kr/view/AKR20261217186552085",
   "https://www.yna.co.kr/view/AKR20261217186551085",
   "https://www.yna.co.kr/view/AKR20261217186500085",
-  "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+  "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+  "https://www.yna.co.kr/view/AKR20261217189251082",
+  "https://www.yna.co.kr/view/AKR20261217189200082",
+  "https://www.news1.kr/world/europe/6390888",
+  "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
  ],
  "alerts": [
   {
@@ -1667,21 +1671,23 @@
     "유로뉴스 https://euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move",
     "StockAnalysis https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026"
    ]
+  },
+  {
+   "time": "2026-12-17T23:19+09:00",
+   "title": "ECB 17일(현지) 예금금리 2.50→2.75% 인상(6·9월 이어 올해 세 번째, 23일 적용). 내년 물가 전망 2.5→3.1%, 2% 도달 2029년, 금리 경로 사전 약속 안 함, 다음 회의 2월 4일",
+   "files": [
+    "alerts/2026-12-17/2215_ecb-third-hike.jpg",
+    "alerts/2026-12-17/2215_ecb-third-hike.txt",
+    "alerts/2026-12-17/2215_ecb-third-hike.json"
+   ],
+   "sources": [
+    "ECB https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+    "뉴스1 https://www.news1.kr/world/europe/6390888",
+    "AP(News4JAX) https://www.news4jax.com/business/2026/12/17/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-from-iran-war/"
+   ]
   }
  ],
  "skipped": [
-  {
-   "time": "2026-12-13T22:12+09:00",
-   "title": "21:12 이후 신규 5건(매경 특강 \"김용범 랠리\" / 연합 국제: 佛 시위, G20 푸틴 화상참석, 밴스 세계화 발언, 차학경 회고전)",
-   "reason": "칼럼·강연·국제 일반·문화. 새 지표·금리·시총 상위 실적·시장 급변 없음(주말). 알림 기준 해당 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-14T07:12+09:00",
-   "title": "23:12 이후 신규 약 35건(트럼프 \"이재명 대통령 만날 것\", 시진핑 G20 마이애미 도착·15일 트럼프 만찬, USTR 베트남 무관세·韓기업 中 칩생산 발언, 하원 의석 확정, 백악관 고위직 사임설 / 매경·연합 월요일자 기획: 김용범 랠리 특강, S&P500 8500 전망, 가상자산 72조 보유 분석, 리츠 130조, 한은 정년 연구, 11일 주요공시 모음)",
-   "reason": "외교·정치 일정, 통상 발언(정책 결정 아님), 기획·전망·연구. 새 지표·금리 결정·시총 상위 실적·시장 급변 없음(주말 장 휴장). 알림 기준 해당 없음",
-   "link": null
-  },
   {
    "time": "2026-12-14T08:12+09:00",
    "title": "07:13 수집분 매경 기획 4건(PBR 1배 미만 1626개, 1만피 전망 증권사, ETF 하락장 동조화, 스틱인베스트먼트 유수홀딩스 인수 추진)",
@@ -2269,10 +2275,22 @@
    "title": "22:15 수집분 나머지 신규(EU 틱톡 2.8조 과징금, HK이노엔 유럽 기술수출 7,600억, EU 22차 대러 제재, 미래기금·반도체 후속, 특징주·기획·국제 일반)",
    "reason": "이전 알림 후속·코스피 시총 상위 30 아님·기준 밖. 제목으로만 판단",
    "link": null
+  },
+  {
+   "time": "2026-12-17T23:19+09:00",
+   "title": "걸프 유조선 공격에 국제유가 상승(브렌트 88달러 안팎, 약 2~3%)",
+   "reason": "급변으로 보기엔 폭이 작고 장중 수치. 검색 제목으로만 판단, 상승 폭 확대 시 재검토",
+   "link": "https://www.yna.co.kr/view/AKR20261217189800079"
+  },
+  {
+   "time": "2026-12-17T23:19+09:00",
+   "title": "23:13 수집분 나머지 신규(코스피 마감 후속, 미래기금 후속, 마이크론 실적 전망 기사, 보험주, 특징주, 국제·행사 일반)",
+   "reason": "이전 알림 후속·기획·기준 밖. 제목으로만 판단",
+   "link": null
   }
  ],
- "last_attempt_at": "2026-12-17T22:31+09:00",
- "last_run_note": "news.yml 재수집 성공(22:15). 알림 1건(영란은행 깜짝 동결, 기준 4로 판단). ECB 인상은 확인 부족으로 보류, 다음 실행 재확인",
+ "last_attempt_at": "2026-12-17T23:19+09:00",
+ "last_run_note": "news.yml 재수집 성공(23:13). 알림 1건(ECB 인상, 공식 원문·뉴스1·AP 확인, 기준 4로 판단). 매일경제 기사 published가 9시간 늦게 찍힘(미래 시각)",
  "last_error_resolved": {
   "time": "2026-12-03T20:13+09:00",
   "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
