@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-17T21:12+09:00",
+ "last_run_at": "2026-12-17T22:31+09:00",
  "alerted_links": [
   "https://www.yna.co.kr/view/AKR20261119010051091",
   "https://www.mk.co.kr/news/stock/12213396",
@@ -352,7 +352,11 @@
   "https://www.forbes.com/sites/antoniopequenoiv/2026/12/16/senate-passes-sweeping-ban-on-chinese-cars-ahead-of-house-vote/",
   "https://www.yna.co.kr/view/AKR20261217160200083",
   "https://www.yna.co.kr/view/AKR20261217153600083",
-  "https://www.yna.co.kr/view/AKR20261217158400003"
+  "https://www.yna.co.kr/view/AKR20261217158400003",
+  "https://www.yna.co.kr/view/AKR20261217186552085",
+  "https://www.yna.co.kr/view/AKR20261217186551085",
+  "https://www.yna.co.kr/view/AKR20261217186500085",
+  "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
  ],
  "alerts": [
   {
@@ -1649,21 +1653,23 @@
     "중앙이코노미뉴스",
     "PRESS9"
    ]
+  },
+  {
+   "time": "2026-12-17T22:31+09:00",
+   "title": "영란은행 17일(현지) 기준금리 연 4% 깜짝 동결, 표결 5대 4(4명 0.25%p 인상), 시장 인상 확률 70~80%였음. 에너지 가격 하락, 내년 중반 물가 정점 약 4%로 하향, 11월 물가 3.6%, 2월 4일 추가 인상 가능",
+   "files": [
+    "alerts/2026-12-17/2100_boe-surprise-hold.jpg",
+    "alerts/2026-12-17/2100_boe-surprise-hold.txt",
+    "alerts/2026-12-17/2100_boe-surprise-hold.json"
+   ],
+   "sources": [
+    "이데일리 https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04736326645679504",
+    "유로뉴스 https://euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move",
+    "StockAnalysis https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026"
+   ]
   }
  ],
  "skipped": [
-  {
-   "time": "2026-12-13T20:13+09:00",
-   "title": "20:13 재수집 신규 약 34건(한경 월요일자 기획: 삼성 16일 글로벌 전략회의, HD현대중 美 방산 사이버보안 인증, 이번주 소비자물가·금통위 의사록 예고, 오라클·마이크론 실적 관심, 국부펀드·재산세 기획 / 연합 부고·세르비아 폭발 후속·메가스피드)",
-   "reason": "주간 일정 예고·기획·인사·부고·국제 후속. 새 공식 지표·금리 결정·시총 상위 실적·시장 급변 없음(주말). 알림 기준 해당 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-13T21:12+09:00",
-   "title": "20:13 이후 신규 12건(매경 월요일자 기획·내년 전망·머니 캘린더 / 연합 국제: 푸틴 사르마트 배치, 이란 가스난, 美 G20 앞두고 멕시코 301조)",
-   "reason": "기획·전망·주간 일정·국제 일반. 멕시코 301조는 11월 알림한 USTR 301조 과잉생산 관세 후속. 새 지표·금리·시총 상위 실적·시장 급변 없음(주말). 알림 기준 해당 없음",
-   "link": null
-  },
   {
    "time": "2026-12-13T22:12+09:00",
    "title": "21:12 이후 신규 5건(매경 특강 \"김용범 랠리\" / 연합 국제: 佛 시위, G20 푸틴 화상참석, 밴스 세계화 발언, 차학경 회고전)",
@@ -2251,10 +2257,22 @@
    "title": "20:26 수집분 신규 3건(영국 노동당 공영주택 정책, LA 경비원 피습, 아이젠코트·트럼프 회동)",
    "reason": "기준 밖 국제 일반. 제목으로만 판단",
    "link": null
+  },
+  {
+   "time": "2026-12-17T22:31+09:00",
+   "title": "ECB 예금금리 2.50→2.75% 인상(17일 22:15 발표)",
+   "reason": "발표 직후라 본문을 연 곳이 StockAnalysis 1곳뿐, 공식 원문·주요 언론 2곳 미확인. 다음 실행에서 확인되면 재검토",
+   "link": "https://stockanalysis.com/news/ecb-raises-rates-december-2026/"
+  },
+  {
+   "time": "2026-12-17T22:31+09:00",
+   "title": "22:15 수집분 나머지 신규(EU 틱톡 2.8조 과징금, HK이노엔 유럽 기술수출 7,600억, EU 22차 대러 제재, 미래기금·반도체 후속, 특징주·기획·국제 일반)",
+   "reason": "이전 알림 후속·코스피 시총 상위 30 아님·기준 밖. 제목으로만 판단",
+   "link": null
   }
  ],
- "last_attempt_at": "2026-12-17T21:12+09:00",
- "last_run_note": "수집본 20:26(90분 이내라 재수집 안 함), 새 항목 3건 모두 기준 밖, 알림 0건. 한국경제 RSS 2개는 403으로 수집 안 됨",
+ "last_attempt_at": "2026-12-17T22:31+09:00",
+ "last_run_note": "news.yml 재수집 성공(22:15). 알림 1건(영란은행 깜짝 동결, 기준 4로 판단). ECB 인상은 확인 부족으로 보류, 다음 실행 재확인",
  "last_error_resolved": {
   "time": "2026-12-03T20:13+09:00",
   "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
