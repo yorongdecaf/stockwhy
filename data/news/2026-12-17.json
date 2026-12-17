@@ -2,6 +2,42 @@
  "date": "2026-12-17",
  "items": [
   {
+   "title": "메리츠증권 MOUM에 트레이딩뷰 차트 도입…분석 지표 100개 이상 제공",
+   "link": "https://www.mk.co.kr/news/stock/12236594",
+   "published": "2026-12-17T22:37+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "배당 기대감에 삼성전자 담는 초고수...SK하이닉스는 매도세 [주식 초고수는 지금]",
+   "link": "https://www.mk.co.kr/news/stock/12236588",
+   "published": "2026-12-17T22:31+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "비상장 오픈AI·안두릴, 개인에게 투자길 열리나…‘비상장사 ETF’ 美 출시 노려",
+   "link": "https://www.mk.co.kr/news/stock/12236587",
+   "published": "2026-12-17T22:30+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "씽크풀, 대신증권 AI브리핑 서비스 구축 계약…‘시장과 내 종목이 왜 움직였나’ MTS에서 바로 확인",
+   "link": "https://www.mk.co.kr/news/stock/12236579",
+   "published": "2026-12-17T22:16+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "크리에이츠, 상장 후 첫 중장기 배당정책 발표",
    "link": "https://www.mk.co.kr/news/sports/12236543",
    "published": "2026-12-17T20:21+09:00",
@@ -187,6 +223,33 @@
    "published": "2026-12-17T13:40+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[1보] SC제일은행 \"인터넷뱅킹 부가서비스에서 고객 236명 정보유출\"",
+   "link": "https://www.yna.co.kr/view/AKR20261217103200002",
+   "published": "2026-12-17T13:24+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "조선내화 \"인도네시아 계열사 주식 199억원에 취득…지분율 70%\"",
+   "link": "https://www.yna.co.kr/view/AKR20261217102800008",
+   "published": "2026-12-17T13:21+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "파주시, 지역 건설 공사업체 등과 '상생협력 업무협약'",
+   "link": "https://www.yna.co.kr/view/AKR20261217091400060",
+   "published": "2026-12-17T13:21+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -4970,18 +5033,18 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-17T13:12+09:00",
+ "updated_at": "2026-12-17T13:40+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 32,
-   "yna_market": 6,
-   "yna_world": 10,
-   "hk_finance": 7,
-   "hk_economy": 5,
-   "mk_stock": 1,
-   "cnbc_economy": 1,
+   "yna_economy": 3,
+   "yna_market": 0,
+   "yna_world": 0,
+   "hk_finance": 0,
+   "hk_economy": 0,
+   "mk_stock": 4,
+   "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
   },
