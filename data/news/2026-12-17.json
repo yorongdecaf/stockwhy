@@ -2,6 +2,15 @@
  "date": "2026-12-17",
  "items": [
   {
+   "title": "19조 선물보따리면 산타랠리 기대해도 될까요…미래기금 증시투입",
+   "link": "https://www.mk.co.kr/news/stock/12237120",
+   "published": "2026-12-18T05:27+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "국민연금 돈 20년 굴린 최광욱…“자사주 소각·배당 확대로 1만피 가능” [한국의 위대한 투자자]",
    "link": "https://www.mk.co.kr/news/stock/12237043",
    "published": "2026-12-18T03:11+09:00",
@@ -182,6 +191,123 @@
    "category": "kr"
   },
   {
+   "title": "에르도안, 이스라엘 새 정부에 \"가자 잔혹행위 중단 지켜볼 것\"",
+   "link": "https://www.yna.co.kr/view/AKR20261217188200108",
+   "published": "2026-12-17T22:00+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "영국 기준금리 연 4%로 깜짝 동결…\"내년 초 인상 가능성\"(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261217186552085",
+   "published": "2026-12-17T21:56+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "EU, 틱톡에 '중독적 설계' 2.8조원 과징금",
+   "link": "https://www.yna.co.kr/view/AKR20261217188100082",
+   "published": "2026-12-17T21:50+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "Bank of England holds interest rates at 4%, against expectations",
+   "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+   "published": "2026-12-17T21:34+09:00",
+   "source": "CNBC Economy",
+   "source_id": "cnbc_economy",
+   "tier": "press",
+   "category": "us"
+  },
+  {
+   "title": "[2보] 영국 기준금리 연 4%로 깜짝 동결…통화정책위 5대 4로 결정",
+   "link": "https://www.yna.co.kr/view/AKR20261217186551085",
+   "published": "2026-12-17T21:11+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[1보] 영국 기준금리 연 4%로 동결",
+   "link": "https://www.yna.co.kr/view/AKR20261217186500085",
+   "published": "2026-12-17T21:01+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"비싼 호텔 케이크 안 부럽네\"…3000원대 제품까지 나왔다 [트렌드+]",
+   "link": "https://www.hankyung.com/article/202612176828g",
+   "published": "2026-12-17T21:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+   "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+   "published": "2026-12-17T21:00+09:00",
+   "source": "CNBC Finance",
+   "source_id": "cnbc_finance",
+   "tier": "press",
+   "category": "us"
+  },
+  {
+   "title": "러시아 스포츠팀 유럽대회 출전 금지…EU 22차 제재 채택",
+   "link": "https://www.yna.co.kr/view/AKR20261217186100082",
+   "published": "2026-12-17T20:58+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "HK이노엔, 유럽 47개국에 케이캡 기술수출…7천600억원 규모",
+   "link": "https://www.yna.co.kr/view/AKR20261217186300017",
+   "published": "2026-12-17T20:53+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "나이 들어서도 일하고 싶다더니…은퇴한 60대의 '제2의 직업'",
+   "link": "https://www.hankyung.com/article/202612177441g",
+   "published": "2026-12-17T20:50+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "이집트 대박물관, 한국어로 공식 해설…'애굽 민수' 목소리",
+   "link": "https://www.yna.co.kr/view/AKR20261217186000079",
+   "published": "2026-12-17T20:48+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"틱톡은 24시간 슬롯머신\"…EU '중독성 기능'에 2.8조원 과징금",
+   "link": "https://www.hankyung.com/article/202612177448i",
+   "published": "2026-12-17T20:46+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "크리에이츠, 상장 후 첫 중장기 배당정책 발표",
    "link": "https://www.mk.co.kr/news/sports/12236543",
    "published": "2026-12-17T20:21+09:00",
@@ -209,6 +335,24 @@
    "category": "world"
   },
   {
+   "title": "KB자산운용 대표에 이현경 미래운용 부사장",
+   "link": "https://www.hankyung.com/article/2026121774001",
+   "published": "2026-12-17T20:15+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "美, 중국차 금지법 상원 통과…2042년까지 금지 후 연장 가능",
+   "link": "https://www.hankyung.com/article/202612177420i",
+   "published": "2026-12-17T20:14+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "아이젠코트·트럼프, 22일 마러라고 첫 회동…이란전 새 국면 맞나",
    "link": "https://www.yna.co.kr/view/AKR20261217185000079",
    "published": "2026-12-17T20:12+09:00",
@@ -216,6 +360,15 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "삼겹살 단짝인데 '쌀 때 살걸'…일주일 새 가격 2배 뛰었다 [프라이스&]",
+   "link": "https://www.hankyung.com/article/202612176674i",
+   "published": "2026-12-17T20:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "중앙백신연구소, ASF·구제역 백신 상용화·해외 진출 속도",
@@ -232,6 +385,15 @@
    "published": "2026-12-17T19:42+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "한은 \"세종 이전에 최소 9600억…대외신인도 하락 우려\"",
+   "link": "https://www.hankyung.com/article/2026121774027",
+   "published": "2026-12-17T19:41+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -313,6 +475,15 @@
    "published": "2026-12-17T18:33+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "백화점 한 곳서 4조 벌었다…정유경의 '승부수' 통했다",
+   "link": "https://www.hankyung.com/article/2026121771451",
+   "published": "2026-12-17T18:33+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -7355,22 +7526,22 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-17T20:26+09:00",
+ "updated_at": "2026-12-17T22:15+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 0,
+   "yna_economy": 1,
    "yna_market": 0,
-   "yna_world": 3,
-   "mk_stock": 0,
-   "cnbc_economy": 0,
-   "cnbc_finance": 0,
+   "yna_world": 7,
+   "hk_finance": 0,
+   "hk_economy": 8,
+   "mk_stock": 1,
+   "cnbc_economy": 1,
+   "cnbc_finance": 1,
    "bok": 0
   },
   "errors": {
-   "hk_finance": "HTTPError: HTTP Error 403: Forbidden",
-   "hk_economy": "HTTPError: HTTP Error 403: Forbidden",
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
   }
  }
