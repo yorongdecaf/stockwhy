@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-17T12:13+09:00",
+ "last_run_at": "2026-12-17T13:19+09:00",
  "alerted_links": [
   "https://www.yna.co.kr/view/AKR20261119010051091",
   "https://www.mk.co.kr/news/stock/12213396",
@@ -343,7 +343,10 @@
   "https://www.hankyung.com/article/202612174937i",
   "https://www.hankyung.com/article/202612175310i",
   "https://www.yna.co.kr/view/AKR20261217019600009",
-  "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
+  "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+  "https://www.yna.co.kr/view/AKR20261217092700002",
+  "https://biz.heraldcorp.com/article/10972438",
+  "https://www.ajunews.com/view/20261217110945769"
  ],
  "alerts": [
   {
@@ -1580,33 +1583,25 @@
     "지디넷코리아 https://zdnet.co.kr/view/?no=20261217080906",
     "글로벌이코노믹 https://www.g-enews.com/article/World/2026/12/202612170756129519a1f309431_1"
    ]
+  },
+  {
+   "time": "2026-12-17T13:19+09:00",
+   "title": "미래대응기금 공식 출범(17일 제1차 운용심의회): 올해 초과세수 56.2조 중 39.4조원 전입·전액 여유자금 운용, 채권 61.9%·주식 15.2%(약 6조원)·단기 22.9%, 국내 64.9%·해외 12.2%, 목표수익률 연 4.2%, 2027년 201.5조 규모 중 여유자금 약 129조, 내년 하반기 지침 개정·OCIO 선정",
+   "files": [
+    "alerts/2026-12-17/1200_future-fund-launch.jpg",
+    "alerts/2026-12-17/1200_future-fund-launch.txt",
+    "alerts/2026-12-17/1200_future-fund-launch.json"
+   ],
+   "sources": [
+    "헤럴드경제 https://biz.heraldcorp.com/article/10972438",
+    "SBS Biz(서플 게재) https://supple.kr/news/cmxqz1prgrlnkd36i1yunv784",
+    "아주경제 https://www.ajunews.com/view/20261217110945769",
+    "뉴스1 https://www.news1.kr/economy/trend/6389931",
+    "연합뉴스(WebFetch 권한 대기 만료로 못 엶)"
+   ]
   }
  ],
  "skipped": [
-  {
-   "time": "2026-12-12T16:12+09:00",
-   "title": "15:56 수집분: 中軍 난징대학살 추모일 日 비판, 전북대 서울대 10개 만들기 서명운동 (+매경 금 실물·美 야간거래 ETF·연말 업종 기획기사 재확인)",
-   "reason": "국제 단신·교육·기획기사로 알림 기준 밖. 신규 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-12T17:12+09:00",
-   "title": "16:12 이후 신규 수집분 없음(updated_at 15:56)",
-   "reason": "새 후보 기사 없음. 신규 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-12T18:12+09:00",
-   "title": "18:12 재수집분: 日 방위비 5년 66.3조엔·법인세 증세 검토, 왕이-英 안보사령탑 면담, 美 이란 의약품 지원 제안 거부, 세르비아 공장 폭발, 조윤남 삼전 인터뷰, 생활 기사 (+매경 금 실물·美 야간거래 ETF·연말 업종 기획 재확인)",
-   "reason": "국제 단신·인터뷰(의견)·기획기사로 알림 기준 밖. 신규 알림 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-12T19:12+09:00",
-   "title": "18:12 이후 신규 수집분 없음(updated_at 18:12)",
-   "reason": "새 후보 기사 없음(18:12 수집분은 18:12 실행에서 검토 완료). 신규 알림 없음",
-   "link": null
-  },
   {
    "time": "2026-12-12T21:12+09:00",
    "title": "“AI 할아버지가 와도 이건 못 뚫잖아”…해킹 위협 속 실물 金 관심 급증",
@@ -2181,6 +2176,30 @@
    "time": "2026-12-17T11:13+09:00",
    "title": "11:07 수집분 나머지 신규 약 110건(삼성 텍사스 후속, 현대차그룹 임원 인사, LIG D&A 계약, 산업장관 관세 발언, 특징주, 지자체·행사·국제 일반)",
    "reason": "이전 알림 후속·인사·상위 30 외·기획. 제목으로만 판단",
+   "link": null
+  },
+  {
+   "time": "2026-12-17T13:19+09:00",
+   "title": "우리은행 제휴서비스 해킹, 개인정보 1만4천건 유출",
+   "reason": "실적·계약·지수 급변 아님. 제목으로만 판단, 검색에서 이번 건 다른 매체 확인 안 됨",
+   "link": "https://www.yna.co.kr/view/AKR20261217100151002"
+  },
+  {
+   "time": "2026-12-17T13:19+09:00",
+   "title": "코스피 장중 2% 안팎 상승·5,100대, 국고채 3년물 3.496%",
+   "reason": "07:20 알림(美 반도체 반등)의 후속이고 급변 아님. 제목으로만 판단",
+   "link": "https://www.yna.co.kr/view/AKR20261217086400008"
+  },
+  {
+   "time": "2026-12-17T13:19+09:00",
+   "title": "작년 기업 세전 순이익 26% 급증·건설업 매출 49조 감소",
+   "reason": "작년 연간 통계로 주요 지표 기준 밖. 제목으로만 판단",
+   "link": "https://www.yna.co.kr/view/AKR20261217094500002"
+  },
+  {
+   "time": "2026-12-17T13:19+09:00",
+   "title": "13:12 수집분 나머지 신규(ECB 새 총재 승인, 신세계 행동주의, 엔비디아 수출 특혜 논란, 한은 이전 갈등, 국제·지자체 일반)",
+   "reason": "인사·기준 밖·일반. 제목으로만 판단",
    "link": null
   }
  ],
