@@ -2,6 +2,15 @@
  "date": "2026-12-17",
  "items": [
   {
+   "title": "“오늘 코스피 왜 오른 거예요?”…열흘째 던진 외국인도 이긴 호재",
+   "link": "https://www.mk.co.kr/news/stock/12237217",
+   "published": "2026-12-18T07:26+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "19조 선물보따리면 산타랠리 기대해도 될까요…미래기금 증시투입",
    "link": "https://www.mk.co.kr/news/stock/12237120",
    "published": "2026-12-18T05:27+09:00",
@@ -146,11 +155,47 @@
    "category": "kr"
   },
   {
+   "title": "밀라노 보석상에 대낮 무장강도…14억원어치 보석·시계 털어",
+   "link": "https://www.yna.co.kr/view/AKR20261217190300109",
+   "published": "2026-12-17T23:00+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "지에프씨생명과학, PDRN 특허 29건 출원…화장품 소재 확대",
    "link": "https://www.mk.co.kr/news/stock/12236612",
    "published": "2026-12-17T22:56+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "트럼프 \"엡스틴 자료공개법 거부권 무효화돼도 또 거부권\"",
+   "link": "https://www.yna.co.kr/view/AKR20261217190400071",
+   "published": "2026-12-17T22:55+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "이란 혁수대 \"호르무즈서 유조선 폭발…'지능형 감시' 새 단계\"",
+   "link": "https://www.yna.co.kr/view/AKR20261217189800079",
+   "published": "2026-12-17T22:40+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "이익 700%늘어도 반등 어렵다?…마이크론 딜레마",
+   "link": "https://www.hankyung.com/article/202612177486i",
+   "published": "2026-12-17T22:40+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -162,6 +207,15 @@
    "source_id": "mk_stock",
    "tier": "press",
    "category": "kr"
+  },
+  {
+   "title": "[2보] ECB 올해 세번째 금리 인상…예금금리 연 2.75％",
+   "link": "https://www.yna.co.kr/view/AKR20261217189251082",
+   "published": "2026-12-17T22:35+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
   },
   {
    "title": "배당 기대감에 삼성전자 담는 초고수...SK하이닉스는 매도세 [주식 초고수는 지금]",
@@ -182,6 +236,24 @@
    "category": "kr"
   },
   {
+   "title": "이탈리아도 청소년 SNS 제한…13세 미만 이용 금지",
+   "link": "https://www.yna.co.kr/view/AKR20261217188900109",
+   "published": "2026-12-17T22:25+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[1보] ECB 올해 세번째 금리 인상…예금금리 연 2.75％",
+   "link": "https://www.yna.co.kr/view/AKR20261217189200082",
+   "published": "2026-12-17T22:17+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "씽크풀, 대신증권 AI브리핑 서비스 구축 계약…‘시장과 내 종목이 왜 움직였나’ MTS에서 바로 확인",
    "link": "https://www.mk.co.kr/news/stock/12236579",
    "published": "2026-12-17T22:16+09:00",
@@ -198,6 +270,24 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "'잘돼도 걱정, 안 돼도 걱정'…네카오 개미들의 복잡한 속내 [분석+]",
+   "link": "https://www.hankyung.com/article/2026121768026",
+   "published": "2026-12-17T22:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "빌 애크먼 “美 주식 터무니없이 싸다”…기술주에 몰리는 저가 매수세 [월가 업&다운]",
+   "link": "https://www.hankyung.com/article/202612177480i",
+   "published": "2026-12-17T21:58+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "영국 기준금리 연 4%로 깜짝 동결…\"내년 초 인상 가능성\"(종합)",
@@ -7526,19 +7616,19 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-17T22:15+09:00",
+ "updated_at": "2026-12-17T23:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 1,
+   "yna_economy": 0,
    "yna_market": 0,
-   "yna_world": 7,
-   "hk_finance": 0,
-   "hk_economy": 8,
+   "yna_world": 6,
+   "hk_finance": 2,
+   "hk_economy": 1,
    "mk_stock": 1,
-   "cnbc_economy": 1,
-   "cnbc_finance": 1,
+   "cnbc_economy": 0,
+   "cnbc_finance": 0,
    "bok": 0
   },
   "errors": {
