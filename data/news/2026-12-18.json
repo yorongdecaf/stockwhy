@@ -2,6 +2,15 @@
  "date": "2026-12-18",
  "items": [
   {
+   "title": "M83, 드라마 VFX 공급계약 68.7억원으로 증액",
+   "link": "https://www.mk.co.kr/news/stock/12237702",
+   "published": "2026-12-18T22:53+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "엔비디아 웃고 마이크론 울고 … 아직 환호도 실망도 이르다",
    "link": "https://www.mk.co.kr/news/stock/12237559",
    "published": "2026-12-18T19:17+09:00",
@@ -137,11 +146,110 @@
    "category": "kr"
   },
   {
+   "title": "[2보] 서울 전역·경기 12개 지역 토허구역 지정 6개월 연장",
+   "link": "https://www.yna.co.kr/view/AKR20261218101751003",
+   "published": "2026-12-18T14:07+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[2보] 대동, 법원에 회생절차 개시 신청…자율구조조정지원도 요청",
+   "link": "https://www.yna.co.kr/view/AKR20261218098200030",
+   "published": "2026-12-18T14:05+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[1보] 서울 전역·경기 12개 지역 토지거래허가구역 6개월 연장",
+   "link": "https://www.yna.co.kr/view/AKR20261218101700003",
+   "published": "2026-12-18T14:02+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "일반 식품에 '난임탈출' 표시…식약처, 부당광고업체 38곳 적발",
+   "link": "https://www.yna.co.kr/view/AKR20261218028200017",
+   "published": "2026-12-18T14:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "노동부, 고용노동 메타데이터 일반에 공개…중앙부처 최초",
+   "link": "https://www.yna.co.kr/view/AKR20261218050100530",
+   "published": "2026-12-18T14:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "고용노동교육원, 노동법학회 토론회…AI시대 노동교육·법 논의",
+   "link": "https://www.yna.co.kr/view/AKR20261218058100530",
+   "published": "2026-12-18T14:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "재경차관, 한은 지방이전 반발에 \"파업 거론 과해\"",
+   "link": "https://www.yna.co.kr/view/AKR20261218085400002",
+   "published": "2026-12-18T14:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "K-브랜드 국가인증상표 제품 나온다…108개 기업의 546개 제품",
+   "link": "https://www.yna.co.kr/view/AKR20261218097700063",
+   "published": "2026-12-18T13:47+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[인사] 해양수산부",
+   "link": "https://www.yna.co.kr/view/AKR20261218094600051",
+   "published": "2026-12-18T13:42+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "HD현대중 하청노조, 울산조선소 앞서 천막농성",
    "link": "https://www.yna.co.kr/view/AKR20261218090300057",
    "published": "2026-12-18T13:05+09:00",
    "source": "연합뉴스 경제",
    "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "동부이촌동 겨냥한 '이곳'…프리미엄 빵집으로 승부",
+   "link": "https://www.hankyung.com/article/202612187857g",
+   "published": "2026-12-18T13:04+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "137년 전통 프랑스 빵집이 돌아왔다…광화문 직장인 '들썩'",
+   "link": "https://www.hankyung.com/article/202612188367g",
+   "published": "2026-12-18T12:45+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -4754,22 +4862,22 @@
    "category": "kr_policy"
   }
  ],
- "updated_at": "2026-12-18T13:13+09:00",
+ "updated_at": "2026-12-18T14:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 1,
+   "yna_economy": 9,
    "yna_market": 0,
    "yna_world": 0,
-   "mk_stock": 0,
+   "hk_finance": 0,
+   "hk_economy": 2,
+   "mk_stock": 1,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
   },
   "errors": {
-   "hk_finance": "HTTPError: HTTP Error 403: Forbidden",
-   "hk_economy": "HTTPError: HTTP Error 403: Forbidden",
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
   }
  }
