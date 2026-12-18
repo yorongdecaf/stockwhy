@@ -146,6 +146,69 @@
    "category": "kr"
   },
   {
+   "title": "사라졌던 비틀스 녹음 테이프…60여년만에 법정 다툼",
+   "link": "https://www.yna.co.kr/view/AKR20261218170900085",
+   "published": "2026-12-18T19:57+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "VIP운용 \"법원, 대원산업 장부 열람 가처분 일부 인용\"",
+   "link": "https://www.yna.co.kr/view/AKR20261218171000008",
+   "published": "2026-12-18T19:54+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "전쟁 장기화에 이란 경제 10.8% 역성장…한파 속 에너지난 심화",
+   "link": "https://www.yna.co.kr/view/AKR20261218170700079",
+   "published": "2026-12-18T19:51+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[인사] 우리금융그룹",
+   "link": "https://www.yna.co.kr/view/AKR20261218169800002",
+   "published": "2026-12-18T19:45+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "DI동일 \"미국 법인 주식 162억원어치 취득…지분율 9.7%\"",
+   "link": "https://www.yna.co.kr/view/AKR20261218164200008",
+   "published": "2026-12-18T19:38+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "DI동일 \"계열사 디아이로보틱스 주식 27억원에 추가취득\"",
+   "link": "https://www.yna.co.kr/view/AKR20261218164800008",
+   "published": "2026-12-18T19:38+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "DI동일, 100억원 제3자배정 유상증자",
+   "link": "https://www.yna.co.kr/view/AKR20261218162800008",
+   "published": "2026-12-18T19:38+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "엔비디아 웃고 마이크론 울고 … 아직 환호도 실망도 이르다",
    "link": "https://www.mk.co.kr/news/stock/12237559",
    "published": "2026-12-18T19:17+09:00",
@@ -6851,14 +6914,14 @@
    "category": "kr_policy"
   }
  ],
- "updated_at": "2026-12-18T19:23+09:00",
+ "updated_at": "2026-12-18T20:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 0,
+   "yna_economy": 5,
    "yna_market": 0,
-   "yna_world": 1,
+   "yna_world": 2,
    "hk_finance": 0,
    "hk_economy": 0,
    "mk_stock": 0,
