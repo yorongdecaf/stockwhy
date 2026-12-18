@@ -164,6 +164,15 @@
    "category": "kr"
   },
   {
+   "title": "독일, 예비군 군사훈련 의무화…\"전쟁 땐 46만 병력 필요\"",
+   "link": "https://www.yna.co.kr/view/AKR20261218168800082",
+   "published": "2026-12-18T19:17+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "젠큐릭스, 폐암 ‘MET 엑손 14 스키핑’ 진단 제품 식약처 첫 허가",
    "link": "https://www.mk.co.kr/news/stock/12237552",
    "published": "2026-12-18T19:07+09:00",
@@ -6842,17 +6851,17 @@
    "category": "kr_policy"
   }
  ],
- "updated_at": "2026-12-18T19:13+09:00",
+ "updated_at": "2026-12-18T19:23+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 2,
-   "yna_market": 4,
-   "yna_world": 3,
-   "hk_finance": 6,
-   "hk_economy": 30,
-   "mk_stock": 1,
+   "yna_economy": 0,
+   "yna_market": 0,
+   "yna_world": 1,
+   "hk_finance": 0,
+   "hk_economy": 0,
+   "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
