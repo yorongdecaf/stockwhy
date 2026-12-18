@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-18T11:19+09:00",
+ "last_run_at": "2026-12-18T12:13+09:00",
  "alerted_links": [
   "https://www.yna.co.kr/view/AKR20261119010051091",
   "https://www.mk.co.kr/news/stock/12213396",
@@ -390,7 +390,18 @@
   "https://www.fnnews.com/news/202612181107380461",
   "https://view.asiae.co.kr/article/2026121811050739995",
   "https://www.etoday.co.kr/news/view/2662579",
-  "https://www.kukinews.com/article/view/kuk202612180051"
+  "https://www.kukinews.com/article/view/kuk202612180051",
+  "https://www.yna.co.kr/view/AKR20261218084751073",
+  "https://www.yna.co.kr/view/AKR20261218084700073",
+  "https://www.slist.kr/news/articleView.html?idxno=790855",
+  "https://www.oanda.jp/lab-education/market_news/boj-dec-2026-review/",
+  "https://investinglive.com/central-banks/bank-of-japan-signals-more-rate-hikes-after-7-2-vote-how-soon-is-the-next-one-alt-headlines/",
+  "https://www.etoday.co.kr/news/view/2662132",
+  "https://www.yna.co.kr/view/AKR20261218062400003",
+  "https://view.asiae.co.kr/article/2026121810351095830",
+  "https://news.bizwatch.co.kr/article/real_estate/2026/12/18/0008",
+  "https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850130.html",
+  "https://www.ebn.co.kr/news/articleView.html?idxno=1734783"
  ],
  "alerts": [
   {
@@ -1841,21 +1852,40 @@
     "https://www.etoday.co.kr/news/view/2662579",
     "https://www.kukinews.com/article/view/kuk202612180051"
    ]
+  },
+  {
+   "time": "2026-12-18T12:13+09:00",
+   "title": "일본은행 기준금리 1.25→1.5% 인상(31년 만에 최고, 올해 세 번째·37년 만에 최다), 7대 2, 21일 적용. 15:30 우에다 총재 회견, 다음 회의 1월 21~22일",
+   "files": [
+    "alerts/2026-12-18/1157_boj-hike-1p5.jpg",
+    "alerts/2026-12-18/1157_boj-hike-1p5.txt",
+    "alerts/2026-12-18/1157_boj-hike-1p5.json"
+   ],
+   "sources": [
+    "연합뉴스(제목 기준) https://www.yna.co.kr/view/AKR20261218084751073",
+    "https://www.slist.kr/news/articleView.html?idxno=790855",
+    "https://www.oanda.jp/lab-education/market_news/boj-dec-2026-review/",
+    "https://investinglive.com/central-banks/bank-of-japan-signals-more-rate-hikes-after-7-2-vote-how-soon-is-the-next-one-alt-headlines/",
+    "https://www.etoday.co.kr/news/view/2662132"
+   ]
+  },
+  {
+   "time": "2026-12-18T12:13+09:00",
+   "title": "삼성물산 싱가포르 세노코 가스복합화력 1조8,770억원(1GW) 단독 수주, 현지 당국 승인 조건, 2027년 1월 착공·2030년 상업운전 목표",
+   "files": [
+    "alerts/2026-12-18/1035_samsungcnt-senoko.jpg",
+    "alerts/2026-12-18/1035_samsungcnt-senoko.txt",
+    "alerts/2026-12-18/1035_samsungcnt-senoko.json"
+   ],
+   "sources": [
+    "https://view.asiae.co.kr/article/2026121810351095830",
+    "https://news.bizwatch.co.kr/article/real_estate/2026/12/18/0008",
+    "https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850130.html",
+    "https://www.ebn.co.kr/news/articleView.html?idxno=1734783"
+   ]
   }
  ],
  "skipped": [
-  {
-   "time": "2026-12-15T15:13+09:00",
-   "title": "\"엔비디아, 중국용 저사양 AI칩도 출하중단 통보\"",
-   "reason": "외신 인용 보도 단계, 실적·공식 발표 아님. 07:12 알림(대중 수출허가 논란) 후속 성격",
-   "link": "https://www.yna.co.kr/view/AKR20261215130400009"
-  },
-  {
-   "time": "2026-12-15T15:13+09:00",
-   "title": "15:13 수집분 나머지 신규 약 85건(맥쿼리 코스피 전망, 공정위 고려아연 조사, EU 역내산 우대, 호남 반도체 산단, 하나금융 급락, 전망·기획·지역·행사·국제 일반)",
-   "reason": "전망·개별 종목 주가·정책 추진 단계·국제 일반. 알림 기준 해당 없음. 한은 반기별 물가 전망치는 매체 간 불일치(연합 vs 이투데이)로 카드에 쓰지 않고 공식 연간 수치만 사용",
-   "link": null
-  },
   {
    "time": "2026-12-15T16:13+09:00",
    "title": "코스피 15일 마감 -2.36%, 5,010선(장중 4,900선 이탈 후 5,000선 회복)",
@@ -2443,10 +2473,22 @@
    "title": "11:12 수집분 나머지 신규(코스피 장중 5,100대, 내년 정책금융 261조, 日 근원물가 2.6%, 한은 이전 반발, 특징주, 국제·행사 일반)",
    "reason": "이전 알림 후속·기준 밖. 제목으로만 판단",
    "link": null
+  },
+  {
+   "time": "2026-12-18T12:13+09:00",
+   "title": "대우건설, 3조2천억원 파푸아 LNG 프로젝트 단독 수주",
+   "reason": "시총 상위 30 종목 아님, 1회 최대 2건 제한. 본문 미확인",
+   "link": "https://www.yna.co.kr/view/AKR20261218084100003"
+  },
+  {
+   "time": "2026-12-18T12:13+09:00",
+   "title": "12:13 수집분 나머지 신규(국고채 금리 상승, 대미투자 후속, 소비자물가 품목 개편, 특징주, 국제·행사 일반)",
+   "reason": "이전 알림 후속·기준 밖. 제목으로만 판단",
+   "link": null
   }
  ],
- "last_attempt_at": "2026-12-18T11:19+09:00",
- "last_run_note": "뉴스 재수집(11:12) 성공. 알림 2건(대미투자 76억달러, 현대차 새만금 10조). 연합뉴스 원문은 권한 요청 미응답으로 못 열어 다른 매체 본문으로 확인",
+ "last_attempt_at": "2026-12-18T12:13+09:00",
+ "last_run_note": "뉴스 재수집(12:13) 성공. 알림 2건(일본은행 1.5% 인상, 삼성물산 싱가포르 1.9조 수주). 연합뉴스·닛케이·일본은행 원문은 못 열어 다른 매체 본문으로 확인",
  "last_error_resolved": {
   "time": "2026-12-03T20:13+09:00",
   "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
