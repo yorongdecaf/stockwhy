@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-18T23:13+09:00",
+ "last_run_at": "2026-12-19T07:13+09:00",
  "alerted_links": [
   "https://www.yna.co.kr/view/AKR20261119010051091",
   "https://www.mk.co.kr/news/stock/12213396",
@@ -408,23 +408,17 @@
   "https://www.etoday.co.kr/news/view/2662735",
   "https://www.ajunews.com/view/20261218140930935",
   "https://www.segye.com/newsView/20261217512474",
-  "https://www.seoul.co.kr/news/economy/estate/2026/12/17/20261217500280"
+  "https://www.seoul.co.kr/news/economy/estate/2026/12/17/20261217500280",
+  "https://www.yna.co.kr/view/AKR20261219008900072",
+  "https://www.yna.co.kr/view/AKR20261219000200009",
+  "https://www.yna.co.kr/view/AKR20261219010300009",
+  "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+  "https://www.newspim.com/news/view/20261219000025",
+  "https://www.etoday.co.kr/news/view/2662911",
+  "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+  "https://finance.yahoo.com/economy/policy/articles/feds-williams-says-demand-driven-151921453.html"
  ],
  "alerts": [
-  {
-   "time": "2026-11-19T12:15+09:00",
-   "title": "한중 FTA 서비스·투자 협상 8년 8개월 만에 타결, 엔터주 급등",
-   "files": [
-    "alerts/2026-11-19/1215_korea-china-fta.jpg",
-    "alerts/2026-11-19/1215_korea-china-fta.txt",
-    "alerts/2026-11-19/1215_korea-china-fta.json"
-   ],
-   "sources": [
-    "https://www.ddaily.co.kr/page/view/2026111819455714632",
-    "https://www.fnnews.com/news/202611181658459544",
-    "https://www.ajunews.com/view/20261119100443319"
-   ]
-  },
   {
    "time": "2026-11-19T15:12+09:00",
    "title": "한국 수출 1조 달러 돌파, 세계 4번째",
@@ -1892,27 +1886,25 @@
     "https://www.segye.com/newsView/20261217512474",
     "https://www.seoul.co.kr/news/economy/estate/2026/12/17/20261217500280"
    ]
+  },
+  {
+   "time": "2026-12-19T07:13+09:00",
+   "title": "18일(현지) 나스닥 +1.92% 24,888.18·S&P +1.46% 7,301.33·다우 +1.23% 49,574.63, 사흘째 상승, 나스닥 주간 +5.5%. 마이크론 -6.22%, 미시간 소비심리 56.4(10개월 최고), 윌리엄스 CNBC \"다소 더 긴축적일 필요\"",
+   "files": [
+    "alerts/2026-12-19/0618_nasdaq-third-day.jpg",
+    "alerts/2026-12-19/0618_nasdaq-third-day.txt",
+    "alerts/2026-12-19/0618_nasdaq-third-day.json"
+   ],
+   "sources": [
+    "https://www.newspim.com/news/view/20261219000025",
+    "https://www.etoday.co.kr/news/view/2662911",
+    "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+    "https://finance.yahoo.com/economy/policy/articles/feds-williams-says-demand-driven-151921453.html",
+    "https://qz.com/us-consumer-sentiment-10-month-high-michigan-121826"
+   ]
   }
  ],
  "skipped": [
-  {
-   "time": "2026-12-16T12:26+09:00",
-   "title": "코스피 장중 강보합 전환, 5,000선 회복",
-   "reason": "12/15 11:12 알림의 연장, 새 급변 아님",
-   "link": "https://www.yna.co.kr/view/AKR20261216087351008"
-  },
-  {
-   "time": "2026-12-16T12:26+09:00",
-   "title": "美국채 장단기 금리차 역전 눈앞",
-   "reason": "역전 전 단계의 해설 기사. 실제 역전되면 재검토",
-   "link": "https://www.yna.co.kr/view/AKR20261216088800009"
-  },
-  {
-   "time": "2026-12-16T12:26+09:00",
-   "title": "12:13 수집분 나머지 신규(일본 11월 무역수지, 국고채 금리, HD건설기계 공급계약, 부실징후기업, 저축은행 주식한도, 행사·지역·국제 일반)",
-   "reason": "미·한 주요 지표 아님·시총 상위 30 외·일반. 알림 기준 해당 없음",
-   "link": null
-  },
   {
    "time": "2026-12-16T14:25+09:00",
    "title": "14:13 수집분 나머지 신규 약 55건(옴디아 D램 가격 전망, 홈플러스 MBK 제재 연기, 개장·오전 시황, 저축은행 주식한도, 기획·행사·국제 일반)",
@@ -2494,10 +2486,28 @@
    "title": "23:13 수집분 신규 4건(스페인 사이버 공격, 가자 옐로라인, 한은·금융 공공기관 이전 우려, 연말정산 칼럼)",
    "reason": "국제 일반·이전 사안 후속·칼럼으로 기준 밖. 제목으로만 판단",
    "link": null
+  },
+  {
+   "time": "2026-12-19T07:13+09:00",
+   "title": "美 상무부 47곳 수출통제 명단 추가(메가스피드 인도네시아 법인, 한국 소재 1곳 포함)",
+   "reason": "연방관보 원문 확인. 시장 급변 없고 시총 상위 종목 무관해 기준 밖. 엔비디아·국내 대형주 영향이 나오면 재검토",
+   "link": "https://www.yna.co.kr/view/AKR20261219004951071"
+  },
+  {
+   "time": "2026-12-19T07:13+09:00",
+   "title": "트럼프 한국 무역적자·주한미군 발언",
+   "reason": "회담 전 발언으로 정책 발표 아님. 연합뉴스 본문 열지 못함. 한미 정상회담 결과가 나오면 재검토",
+   "link": "https://www.yna.co.kr/view/AKR20261219014400071"
+  },
+  {
+   "time": "2026-12-19T07:13+09:00",
+   "title": "국제유가 18일 혼조(브렌트 90달러), 한은 지방이전 대통령 발언, 그 외 07:13 수집분 신규",
+   "reason": "소폭 변동·이전 사안 후속·기준 밖. 제목으로만 판단",
+   "link": null
   }
  ],
- "last_attempt_at": "2026-12-18T23:13+09:00",
- "last_run_note": "뉴스 재수집(23:13) 성공. 새 알림 없음",
+ "last_attempt_at": "2026-12-19T07:13+09:00",
+ "last_run_note": "뉴스 재수집(07:13) 성공. 알림 1건(뉴욕증시 18일 마감)",
  "last_error_resolved": {
   "time": "2026-12-03T20:13+09:00",
   "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
