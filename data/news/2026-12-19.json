@@ -2,6 +2,393 @@
  "date": "2026-12-19",
  "items": [
   {
+   "title": "삼전 60만원 vs 23만원·하닉 380만원 vs 105만원…극과 극 목표주가, 왜?",
+   "link": "https://www.mk.co.kr/news/stock/12238221",
+   "published": "2026-12-19T15:04+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "“내년에도 원화 강세·저유가”라는데 … 그렇다면 4종목 나눠 담아 볼까",
+   "link": "https://www.mk.co.kr/news/business/12237859",
+   "published": "2026-12-19T15:00+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "트럼프 \"韓, 공짜 軍지원 받고 적자 안겨\"…주한미군 철수 거론",
+   "link": "https://www.yna.co.kr/view/AKR20261219014400071",
+   "published": "2026-12-19T07:06+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[인터뷰] \"반도체 초호황 '28년까지\"…'韓르네상스' 모간스탠리 보고서 공동저자",
+   "link": "https://www.yna.co.kr/view/AKR20261218085900008",
+   "published": "2026-12-19T07:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[금주핫템] 쌍용C&B '코디 겨울에디션'·파타고니아 '스노우 컬렉션'",
+   "link": "https://www.yna.co.kr/view/AKR20261218142800030",
+   "published": "2026-12-19T07:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[신상잇슈] 동원F&B '페이스 브이 이지샷'·해태 '오예스 빅위시케이크'",
+   "link": "https://www.yna.co.kr/view/AKR20261218087000030",
+   "published": "2026-12-19T07:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[특파원시선] 우리는 중국을 너무 모른다",
+   "link": "https://www.yna.co.kr/view/AKR20261218174200083",
+   "published": "2026-12-19T07:00+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"이 동네 곧 뜹니다\"…남들보다 먼저 움직인 '핫플 감별사'",
+   "link": "https://www.hankyung.com/article/2026121894491",
+   "published": "2026-12-19T07:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"12월 지나면 늦는다\"…주식으로 번 돈 지키는 절세법 [고정삼의 절세GPT]",
+   "link": "https://www.hankyung.com/article/2026121892196",
+   "published": "2026-12-19T07:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "트럼프, 李대통령과 골프회동 여부에 \"모르겠다…영부인이 잘쳐\"",
+   "link": "https://www.yna.co.kr/view/AKR20261219009151071",
+   "published": "2026-12-19T06:50+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"테라노스 사기 아녔다\" 엘리자베스 홈스, 유죄판결 취소 신청",
+   "link": "https://www.yna.co.kr/view/AKR20261219013100075",
+   "published": "2026-12-19T06:48+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[속보] 트럼프 \"한국, 공짜 군사지원 받고 美에 막대한 적자 안겨\"",
+   "link": "https://www.yna.co.kr/view/AKR20261219013500071",
+   "published": "2026-12-19T06:48+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[속보] 트럼프, 무역적자 불만 표하며 주한미군 철수 가능성 거론",
+   "link": "https://www.yna.co.kr/view/AKR20261219013300071",
+   "published": "2026-12-19T06:46+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[속보] 트럼프 \"미국, 한국서 무역적자…좋지만 불공정한 관계\"",
+   "link": "https://www.yna.co.kr/view/AKR20261219012800071",
+   "published": "2026-12-19T06:40+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "트럼프 \"김정은과 매우 좋은 관계…내년 중 회동 일정 잡힐수도\"",
+   "link": "https://www.yna.co.kr/view/AKR20261219012400071",
+   "published": "2026-12-19T06:38+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "트럼프 \"李대통령과는 친구…美무역적자 해소 논의할 것\"",
+   "link": "https://www.yna.co.kr/view/AKR20261219012100071",
+   "published": "2026-12-19T06:36+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "어린이 장난감에 어른들 '오픈런'…치이카와 열풍에 업계 '들썩'",
+   "link": "https://www.yna.co.kr/view/AKR20261218156400030",
+   "published": "2026-12-19T06:31+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "한겨울에도 아이스크림 케이크 인기…1만원대 제품 조기 완판",
+   "link": "https://www.yna.co.kr/view/AKR20261218123000030",
+   "published": "2026-12-19T06:30+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[속보] 트럼프, 주한미군 장기 주둔 여부에 \"그 문제 논의할 것\"",
+   "link": "https://www.yna.co.kr/view/AKR20261219011800071",
+   "published": "2026-12-19T06:30+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[속보] 트럼프, 韓 핵잠 질문에 \"우린 많은 일 해내고 있어\"",
+   "link": "https://www.yna.co.kr/view/AKR20261219011600071",
+   "published": "2026-12-19T06:30+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "칠레 법원, 초과수당 받으려고 산불 낸 소방관에 중형",
+   "link": "https://www.yna.co.kr/view/AKR20261219009300087",
+   "published": "2026-12-19T06:29+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[속보] 트럼프 \"남북이 대화할 수 있으면 좋겠다\"",
+   "link": "https://www.yna.co.kr/view/AKR20261219011400071",
+   "published": "2026-12-19T06:28+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "美, 메가스피드 해외 법인 블랙리스트에 추가…한국 기업도 포함(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261219004951071",
+   "published": "2026-12-19T06:26+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "마이크론, 사상 최대 실적에도 장중 11%↓…메모리주 약세",
+   "link": "https://www.yna.co.kr/view/AKR20261219010300009",
+   "published": "2026-12-19T06:25+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[속보] 트럼프 \"김정은과 내년 만날 수도\"",
+   "link": "https://www.yna.co.kr/view/AKR20261219010700071",
+   "published": "2026-12-19T06:24+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[속보] 트럼프 \"한국과 훌륭한 관계…李대통령과는 친구\"",
+   "link": "https://www.yna.co.kr/view/AKR20261219010200071",
+   "published": "2026-12-19T06:23+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[속보] 트럼프 \"이재명 대통령과 아주 생산적 대화할 것\"",
+   "link": "https://www.yna.co.kr/view/AKR20261219009500071",
+   "published": "2026-12-19T06:20+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[속보] 트럼프, 李대통령과 골프 회동 여부에 \"모르겠다\"",
+   "link": "https://www.yna.co.kr/view/AKR20261219009100071",
+   "published": "2026-12-19T06:17+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "뉴욕증시, 기술주 강세에 사흘째 상승…나스닥 1.9%↑",
+   "link": "https://www.yna.co.kr/view/AKR20261219008900072",
+   "published": "2026-12-19T06:14+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[속보] 트럼프 \"김정은과의 관계 매우 좋다…한국에도 좋은 일\"",
+   "link": "https://www.yna.co.kr/view/AKR20261219009000071",
+   "published": "2026-12-19T06:14+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "백악관, 한미회담前 기존성과 자료…알래스카 500억불 또 거론",
+   "link": "https://www.yna.co.kr/view/AKR20261219007800071",
+   "published": "2026-12-19T06:10+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[부동산캘린더] 남한산성입구역 한신더휴 아르크엘 등 전국 3천900가구 분양",
+   "link": "https://www.yna.co.kr/view/AKR20261218152500003",
+   "published": "2026-12-19T06:01+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "주유소 기름값 31주째 하락…서울 5주 연속 평균 1천800원대",
+   "link": "https://www.yna.co.kr/view/AKR20261218153700003",
+   "published": "2026-12-19T06:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[사이테크+] \"청록색으로 빛나는 나무 만들었다…비밀은 발광 곰팡이\"",
+   "link": "https://www.yna.co.kr/view/AKR20261218102700009",
+   "published": "2026-12-19T06:00+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"푹 쉬고 싶어서 10억 썼다\"…30대 청년이 목욕탕 차린 이유 [권용훈의 직업불만족(族)]",
+   "link": "https://www.hankyung.com/article/202612040702i",
+   "published": "2026-12-19T06:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "국제유가, 이틀간 급등세 진정되며 혼조…브렌트유 90달러",
+   "link": "https://www.yna.co.kr/view/AKR20261219007200072",
+   "published": "2026-12-19T05:51+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "李대통령,한은에 \"지방이전 협조해야…정책독립, 예외근거 아냐\"",
+   "link": "https://www.yna.co.kr/view/AKR20261219005200001",
+   "published": "2026-12-19T05:47+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "이란, 새해 맞아 호르무즈 '불법 통항' 선박 제재 해제 시사",
+   "link": "https://www.yna.co.kr/view/AKR20261219006100079",
+   "published": "2026-12-19T05:42+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "브라질, 스웨덴 그리펜 전투기 16대 구매…총 52대 주문",
+   "link": "https://www.yna.co.kr/view/AKR20261219006200087",
+   "published": "2026-12-19T05:34+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "美의회, 농업법안 통과…'엡스틴법 굴욕' 트럼프, 이번엔 환영",
+   "link": "https://www.yna.co.kr/view/AKR20261219005100071",
+   "published": "2026-12-19T04:47+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "美, '젠슨황 내연녀 회사' 인도네시아 법인도 블랙리스트에 추가",
+   "link": "https://www.yna.co.kr/view/AKR20261219004900071",
+   "published": "2026-12-19T04:38+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "GM, 토마호크 미사일 부품 생산…방산 공급망 확장",
+   "link": "https://www.yna.co.kr/view/AKR20261219004800072",
+   "published": "2026-12-19T04:34+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "파리 비거주자 노상 주차료 '폭탄'…SUV 4시간 최대 32만원",
+   "link": "https://www.yna.co.kr/view/AKR20261219004400081",
+   "published": "2026-12-19T04:16+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "“현대모비스 40층 얼마만입니까”…시총 4.5% 소각소식에 급등",
    "link": "https://www.mk.co.kr/news/business/12238072",
    "published": "2026-12-19T04:10+09:00",
@@ -9,6 +396,42 @@
    "source_id": "mk_stock",
    "tier": "press",
    "category": "kr"
+  },
+  {
+   "title": "쿠바, 美 경제 봉쇄 직격탄…\"올해 GDP 12% 역성장\"",
+   "link": "https://www.yna.co.kr/view/AKR20261219004100087",
+   "published": "2026-12-19T04:10+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "AI발 물량 공세에 美우량 회사채 1.85% 손실…정크본드보다 부진",
+   "link": "https://www.yna.co.kr/view/AKR20261219004000072",
+   "published": "2026-12-19T04:07+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "구글, 경량 AI '제미나이 헬륨' 공개…코딩 비용 최대 30% 절감",
+   "link": "https://www.yna.co.kr/view/AKR20261219003500091",
+   "published": "2026-12-19T03:13+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "전도연 이어 설경구도 美비평가단체서 수상…플로리다協 주연상",
+   "link": "https://www.yna.co.kr/view/AKR20261219003400075",
+   "published": "2026-12-19T03:10+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
   },
   {
    "title": "테슬라 의장 연임 반대한 국민연금 왜?",
@@ -29,11 +452,83 @@
    "category": "kr"
   },
   {
+   "title": "독일·사우디 등 8개국 \"호르무즈 상선 공격 중단하라\"",
+   "link": "https://www.yna.co.kr/view/AKR20261219003300082",
+   "published": "2026-12-19T02:37+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "5년만에 풀린 국민연금 회의록…이억원·이찬진 발언 살펴보니",
    "link": "https://www.mk.co.kr/news/stock/12237999",
    "published": "2026-12-19T02:34+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "방미 통상본부장 \"美와 디지털 등 비관세장벽 합의이행 논의\"(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261219000951071",
+   "published": "2026-12-19T02:17+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "전운 감도는 카리브해…美국방부 '쿠바 군사작전' 극비 회의",
+   "link": "https://www.yna.co.kr/view/AKR20261219002300087",
+   "published": "2026-12-19T02:11+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+   "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+   "published": "2026-12-19T02:09+09:00",
+   "source": "CNBC Finance",
+   "source_id": "cnbc_finance",
+   "tier": "press",
+   "category": "us"
+  },
+  {
+   "title": "엔비디아, AI 클라우드 하위 고객까지 심사 요구…수출통제 강화",
+   "link": "https://www.yna.co.kr/view/AKR20261219001500072",
+   "published": "2026-12-19T02:03+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "미셸 오바마 성인용품 언급에 美 '성주체성·품격문제' 찬반대립",
+   "link": "https://www.yna.co.kr/view/AKR20261219001900071",
+   "published": "2026-12-19T01:58+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "위기의 볼보, 벨기에·중국 공장 中지리에 7천800억원에 매각",
+   "link": "https://www.yna.co.kr/view/AKR20261219002100098",
+   "published": "2026-12-19T01:49+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "산타랠리 복병 마이크론…'네 마녀의 날' 운명은?[박신영의 개장전 요것만]",
+   "link": "https://www.hankyung.com/article/202612199821i",
+   "published": "2026-12-19T01:33+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -2198,20 +2693,20 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-19T01:26+09:00",
+ "updated_at": "2026-12-19T07:13+09:00",
  "last_run": {
   "added": {
-   "fed_press": 3,
-   "fed_speech": 2,
-   "yna_economy": 40,
-   "yna_market": 23,
-   "yna_world": 36,
-   "hk_finance": 40,
-   "hk_economy": 40,
-   "mk_stock": 40,
-   "cnbc_economy": 7,
-   "cnbc_finance": 11,
-   "bok": 2
+   "fed_press": 0,
+   "fed_speech": 0,
+   "yna_economy": 8,
+   "yna_market": 2,
+   "yna_world": 38,
+   "hk_finance": 0,
+   "hk_economy": 4,
+   "mk_stock": 2,
+   "cnbc_economy": 0,
+   "cnbc_finance": 1,
+   "bok": 0
   },
   "errors": {
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
