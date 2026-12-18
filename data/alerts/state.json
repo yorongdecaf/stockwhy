@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-18T13:15+09:00",
+ "last_run_at": "2026-12-18T14:25+09:00",
  "alerted_links": [
   "https://www.yna.co.kr/view/AKR20261119010051091",
   "https://www.mk.co.kr/news/stock/12213396",
@@ -401,23 +401,16 @@
   "https://view.asiae.co.kr/article/2026121810351095830",
   "https://news.bizwatch.co.kr/article/real_estate/2026/12/18/0008",
   "https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850130.html",
-  "https://www.ebn.co.kr/news/articleView.html?idxno=1734783"
+  "https://www.ebn.co.kr/news/articleView.html?idxno=1734783",
+  "https://www.yna.co.kr/view/AKR20261218101751003",
+  "https://www.yna.co.kr/view/AKR20261218101700003",
+  "https://www.koreancenter.or.kr/news/articleView.html?idxno=1456193",
+  "https://www.etoday.co.kr/news/view/2662735",
+  "https://www.ajunews.com/view/20261218140930935",
+  "https://www.segye.com/newsView/20261217512474",
+  "https://www.seoul.co.kr/news/economy/estate/2026/12/17/20261217500280"
  ],
  "alerts": [
-  {
-   "time": "2026-11-19T11:13+09:00",
-   "title": "앤트로픽 공모가 $83 확정, 역대 최대 IPO",
-   "files": [
-    "alerts/2026-11-19/0724_anthropic-ipo.jpg",
-    "alerts/2026-11-19/0724_anthropic-ipo.txt",
-    "alerts/2026-11-19/0724_anthropic-ipo.json"
-   ],
-   "sources": [
-    "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html",
-    "https://finance.yahoo.com/markets/stocks/articles/anthropic-prices-ipo-83-per-222443646.html",
-    "https://www.fool.com/investing/2026/11/18/it-s-official-anthropic-prices-its-ipo-at-usd83-a-share-here-s-what-we-know-and-what-we-don-t/"
-   ]
-  },
   {
    "time": "2026-11-19T12:15+09:00",
    "title": "한중 FTA 서비스·투자 협상 8년 8개월 만에 타결, 엔터주 급등",
@@ -1883,21 +1876,25 @@
     "https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850130.html",
     "https://www.ebn.co.kr/news/articleView.html?idxno=1734783"
    ]
+  },
+  {
+   "time": "2026-12-18T14:25+09:00",
+   "title": "국토부 18일 서울 전역·경기 12곳 토지거래허가구역 6개월 연장(2027.1.1~6.30), 규제지역 유지. 서울 아파트값 12월 14일 기준 주간 -0.10%(3주 연속, 3년 8개월 만 최대 낙폭), 송파 -0.76%·노원 +0.09%·의왕 +0.31%",
+   "files": [
+    "alerts/2026-12-18/1402_land-permit-extend.jpg",
+    "alerts/2026-12-18/1402_land-permit-extend.txt",
+    "alerts/2026-12-18/1402_land-permit-extend.json"
+   ],
+   "sources": [
+    "https://www.koreancenter.or.kr/news/articleView.html?idxno=1456193",
+    "https://www.etoday.co.kr/news/view/2662735",
+    "https://www.ajunews.com/view/20261218140930935",
+    "https://www.segye.com/newsView/20261217512474",
+    "https://www.seoul.co.kr/news/economy/estate/2026/12/17/20261217500280"
+   ]
   }
  ],
  "skipped": [
-  {
-   "time": "2026-12-15T17:27+09:00",
-   "title": "17:13 수집분 나머지 신규 약 110건(코스피 마감 종합, 국고채 금리 하락, 하이닉스 자사주 종료 임박, 현대차·GM 공동개발 중단, 엔비디아 외상 공급 보도, 기획·행사·국제 일반)",
-   "reason": "코스피 마감은 환율 카드에 종가로 포함, 나머지는 이전 알림 후속·보도 단계·기획. 알림 기준 해당 없음",
-   "link": null
-  },
-  {
-   "time": "2026-12-15T18:12+09:00",
-   "title": "HD현대일렉트릭, 5,919억원 투자(울산·미국 생산기지 증설)",
-   "reason": "시총 상위 30 목록(12/2 kr 파일)에 없는 종목의 설비투자. 알림 기준 해당 없음",
-   "link": "https://www.yna.co.kr/view/AKR20261215160100003"
-  },
   {
    "time": "2026-12-15T18:12+09:00",
    "title": "18:12 수집분 나머지 신규(코스피 마감·외국인 8거래일 매도 종합, 산은 KDB생명 1조 유증 추진, 中 소비세 개편, 10월 통화량, 엔비디아 외상 공급, SK하이닉스 메모리 전략 발언, 삼성 계열사 성과급, 기획·행사·국제 일반)",
@@ -2485,10 +2482,22 @@
    "title": "13:13 수집분 나머지 신규(HD현대중 하청노조 농성, 코스피 금요일 징크스, 대미투자·새만금 후속, 국제·행사 일반)",
    "reason": "이전 알림 후속·기준 밖. 제목으로만 판단",
    "link": null
+  },
+  {
+   "time": "2026-12-18T14:25+09:00",
+   "title": "대동, 법원에 회생절차 개시 신청",
+   "reason": "코스피 시총 상위 30 종목 아님. 본문 미확인(제목 기준)",
+   "link": "https://www.yna.co.kr/view/AKR20261218098200030"
+  },
+  {
+   "time": "2026-12-18T14:25+09:00",
+   "title": "14:13 수집분 나머지 신규(재경차관 한은 이전 발언, 특징주·리포트·행사·인사 일반)",
+   "reason": "이전 알림 후속·기준 밖. 제목으로만 판단",
+   "link": null
   }
  ],
- "last_attempt_at": "2026-12-18T13:15+09:00",
- "last_run_note": "뉴스 재수집(13:13) 성공. 새 알림 대상 없음",
+ "last_attempt_at": "2026-12-18T14:25+09:00",
+ "last_run_note": "뉴스 재수집(14:13) 성공. 알림 1건(토허구역 연장)",
  "last_error_resolved": {
   "time": "2026-12-03T20:13+09:00",
   "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
