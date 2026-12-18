@@ -146,6 +146,51 @@
    "category": "kr"
   },
   {
+   "title": "일본 홋카이도 아사히카와시 동쪽 바다서 규모 7.2 지진 발생",
+   "link": "https://www.yna.co.kr/view/AKR20261218176900530",
+   "published": "2026-12-18T22:05+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"日 '비핵 3원칙' 향후 수정하려할 것…논의 향방 주시해야\"",
+   "link": "https://www.yna.co.kr/view/AKR20261218172000073",
+   "published": "2026-12-18T21:41+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "크렘린궁 \"日군사화 육안으로도 보여\"…방위비 대폭 증액에 경계",
+   "link": "https://www.yna.co.kr/view/AKR20261218175900108",
+   "published": "2026-12-18T21:36+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "상하이에 한국문화상품 알리는 '집' 문 열었다",
+   "link": "https://www.yna.co.kr/view/AKR20261218175600089",
+   "published": "2026-12-18T21:30+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "EU 제재 맞은 슈뢰더 전 독일 총리…러시아 기업서 사실상 사임",
+   "link": "https://www.yna.co.kr/view/AKR20261218175100082",
+   "published": "2026-12-18T21:24+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "日, 핵추진잠수함 도입 내년도 결론…다카이치 \"방위 이점 커\"(종합2보)",
    "link": "https://www.yna.co.kr/view/AKR20261218108852073",
    "published": "2026-12-18T20:31+09:00",
@@ -6941,22 +6986,22 @@
    "category": "kr_policy"
   }
  ],
- "updated_at": "2026-12-18T21:13+09:00",
+ "updated_at": "2026-12-18T22:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 1,
+   "yna_economy": 0,
    "yna_market": 0,
-   "yna_world": 2,
+   "yna_world": 5,
+   "hk_finance": 0,
+   "hk_economy": 0,
    "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
   },
   "errors": {
-   "hk_finance": "HTTPError: HTTP Error 403: Forbidden",
-   "hk_economy": "HTTPError: HTTP Error 403: Forbidden",
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
   }
  }
