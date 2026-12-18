@@ -2,6 +2,15 @@
  "date": "2026-12-18",
  "items": [
   {
+   "title": "“현대모비스 40층 얼마만입니까”…시총 4.5% 소각소식에 급등",
+   "link": "https://www.mk.co.kr/news/business/12238072",
+   "published": "2026-12-19T04:10+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "테슬라 의장 연임 반대한 국민연금 왜?",
    "link": "https://www.mk.co.kr/news/stock/12238029",
    "published": "2026-12-19T02:44+09:00",
@@ -191,6 +200,15 @@
    "category": "kr"
   },
   {
+   "title": "크림대교 또 공격받아 통행 중단…성탄·새해 휴전 앞두고 긴장",
+   "link": "https://www.yna.co.kr/view/AKR20261218165500108",
+   "published": "2026-12-18T18:53+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "[MK 골든크로스 돌파종목 : 테스(095610) & 제너셈(217190)]",
    "link": "https://www.mk.co.kr/news/stock/12237508",
    "published": "2026-12-18T18:39+09:00",
@@ -205,6 +223,78 @@
    "published": "2026-12-18T18:34+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "EU, 폭발 참사 세르비아 피해 복구에 870억원 지원키로",
+   "link": "https://www.yna.co.kr/view/AKR20261218163700098",
+   "published": "2026-12-18T18:33+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"한은 독립성, 서울있으면 지켜지고 세종 있다고 무너지는 것 아냐\"(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261218150751063",
+   "published": "2026-12-18T18:32+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "서대문구, '담뱃불 화재' 빌라 불법 용도변경 확인…조치 예정",
+   "link": "https://www.yna.co.kr/view/AKR20261218162200004",
+   "published": "2026-12-18T18:21+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "日, 핵추진잠수함 도입 내년도 결론…방위 관련 지출 GDP 3%로(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261218108851073",
+   "published": "2026-12-18T18:20+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[표] 주간 코스닥 외국인 순매수도 상위종목",
+   "link": "https://www.yna.co.kr/view/AKR20261218161600008",
+   "published": "2026-12-18T18:16+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[표] 주간 코스닥 기관 순매수도 상위종목",
+   "link": "https://www.yna.co.kr/view/AKR20261218161300008",
+   "published": "2026-12-18T18:16+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[표] 주간 거래소 외국인 순매수도 상위종목",
+   "link": "https://www.yna.co.kr/view/AKR20261218161400008",
+   "published": "2026-12-18T18:16+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[표] 주간 거래소 기관 순매수도 상위종목",
+   "link": "https://www.yna.co.kr/view/AKR20261218161500008",
+   "published": "2026-12-18T18:15+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
    "tier": "press",
    "category": "kr"
   },
@@ -272,11 +362,83 @@
    "category": "kr"
   },
   {
+   "title": "지역화폐 확대·추경 두 번…확장재정에 나랏빚 불어나",
+   "link": "https://www.hankyung.com/article/2026121895521",
+   "published": "2026-12-18T17:54+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "최채환 대표 \"맛은 지키고 비용은 낮춘다…외식업계의 코스맥스가 목표\"",
+   "link": "https://www.hankyung.com/article/2026121895441",
+   "published": "2026-12-18T17:54+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "“램프 사업부 분할 추진 가능성”…한투증권, 현대모비스 목표주가 64만원",
    "link": "https://www.mk.co.kr/news/stock/12237450",
    "published": "2026-12-18T17:51+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "앤트로픽 아모데이, 美 자수성가 여성 최고 부자",
+   "link": "https://www.hankyung.com/article/2026121895351",
+   "published": "2026-12-18T17:50+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "화재보험협회, 포용금융 캠페인 참여",
+   "link": "https://www.hankyung.com/article/2026121895421",
+   "published": "2026-12-18T17:50+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "현대차그룹, 새만금 AIDC에 10조",
+   "link": "https://www.hankyung.com/article/2026121895611",
+   "published": "2026-12-18T17:49+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "신한금융, 군부대 첫 육아나눔터 개소",
+   "link": "https://www.hankyung.com/article/2026121895411",
+   "published": "2026-12-18T17:49+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "현대ENG, 취약계층에 2억 기부",
+   "link": "https://www.hankyung.com/article/2026121895341",
+   "published": "2026-12-18T17:49+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "공공부문 부채 2000조 육박…작년 부채 GDP 대비 70% 넘어",
+   "link": "https://www.hankyung.com/article/2026121895631",
+   "published": "2026-12-18T17:49+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -299,6 +461,60 @@
    "category": "world"
   },
   {
+   "title": "1년 안에 갚을 돈만 8500억…잘나가던 '농기계 1위' 결국",
+   "link": "https://www.hankyung.com/article/2026121895331",
+   "published": "2026-12-18T17:46+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "SK스퀘어, 비핵심 계열사 정리 속도…AI·반도체 투자에 집중",
+   "link": "https://www.hankyung.com/article/2026121895736",
+   "published": "2026-12-18T17:45+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "北이 올해 훔친 코인 80억弗, 작년보다 4배 늘어 역대 최대",
+   "link": "https://www.hankyung.com/article/2026121895131",
+   "published": "2026-12-18T17:45+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "농기계 1위 대동, 법정관리…'닥치고 AI'의 비극인가",
+   "link": "https://www.hankyung.com/article/2026121895641",
+   "published": "2026-12-18T17:44+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "전력시장 먼저 개방한 日, 전기료는 못 잡았다",
+   "link": "https://www.hankyung.com/article/2026121895511",
+   "published": "2026-12-18T17:41+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "챗GPT 쓰고 마라탕 즐겨 먹더니…고사리·도시락 밀려났다",
+   "link": "https://www.hankyung.com/article/2026121895501",
+   "published": "2026-12-18T17:40+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "日 방위비 1.5배로 껑충…美 요구엔 못 미치나 주변국 반발 예상",
    "link": "https://www.yna.co.kr/view/AKR20261217138300073",
    "published": "2026-12-18T17:39+09:00",
@@ -306,6 +522,24 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "정부, 대미투자 1호에 76억달러 추가 송금",
+   "link": "https://www.hankyung.com/article/2026121895491",
+   "published": "2026-12-18T17:39+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "하나은행, 현대차·기아와 해외 진출 협력사 지원",
+   "link": "https://www.hankyung.com/article/2026121895281",
+   "published": "2026-12-18T17:39+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "효성티앤에스, 영국 2위 ATM 운영업체 2천514억원에 인수",
@@ -326,11 +560,65 @@
    "category": "kr"
   },
   {
+   "title": "현대百 지주·홈쇼핑 합병…'형제 공동경영' 공고화",
+   "link": "https://www.hankyung.com/article/2026121895261",
+   "published": "2026-12-18T17:38+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "누보, 상장 후 첫 현금배당…“주당 75원·비과세 혜택”",
    "link": "https://www.mk.co.kr/news/stock/12237444",
    "published": "2026-12-18T17:37+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "F&F, '3.8조' 테일러메이드 경영권 인수 포기",
+   "link": "https://www.hankyung.com/article/2026121895301",
+   "published": "2026-12-18T17:37+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"삼전닉스 내년 1분기 반등할 것\" [한경 프리미엄9 TODAY]",
+   "link": "https://www.hankyung.com/article/2026121894931",
+   "published": "2026-12-18T17:36+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "삼성, 연간 D램 매출 1위 탈환",
+   "link": "https://www.hankyung.com/article/2026121895311",
+   "published": "2026-12-18T17:36+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "위기의 철강산업…인천 제물포구 '산업위기선제대응지역' 지정",
+   "link": "https://www.hankyung.com/article/202612189536i",
+   "published": "2026-12-18T17:36+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "상상인저축銀 통장 비밀번호 털렸다",
+   "link": "https://www.hankyung.com/article/2026121894981",
+   "published": "2026-12-18T17:36+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -362,6 +650,15 @@
    "category": "kr"
   },
   {
+   "title": "삼전닉스 담는 게 유리?…과거 사례로 본 반등장 '주인공'",
+   "link": "https://www.hankyung.com/article/2026121894681",
+   "published": "2026-12-18T17:30+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "'인도 탄광 폭발' 사망자 42명으로 늘어…매몰자 16명 수색 난항(종합)",
    "link": "https://www.yna.co.kr/view/AKR20261218054551104",
    "published": "2026-12-18T17:29+09:00",
@@ -369,6 +666,33 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "\"한은, 결정된 것 없는데 파업 거론 과해\"",
+   "link": "https://www.hankyung.com/article/2026121894661",
+   "published": "2026-12-18T17:29+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "현대차 10조 쏟아붓는 '미래 승부처' 어디길래…'파격 전망'",
+   "link": "https://www.hankyung.com/article/2026121894591",
+   "published": "2026-12-18T17:29+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "마이크론, 분기 영업익 역대 최대…\"2028년까지 메모리 공급부족\"",
+   "link": "https://www.hankyung.com/article/2026121894751",
+   "published": "2026-12-18T17:29+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "\"한은 독립성, 서울있으면 지켜지고 세종 있다고 무너지는 것 아냐\"",
@@ -380,11 +704,83 @@
    "category": "kr"
   },
   {
+   "title": "로봇주 된 현대모비스, 기아 시총 턱밑 추격",
+   "link": "https://www.hankyung.com/article/2026121894701",
+   "published": "2026-12-18T17:28+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "경영진 300명 모았다…LG전자, 내년 전략점검",
+   "link": "https://www.hankyung.com/article/2026121894551",
+   "published": "2026-12-18T17:28+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "데스틴파워, 코스닥 신규 상장…22일 거래 개시",
    "link": "https://www.yna.co.kr/view/AKR20261218154300008",
    "published": "2026-12-18T17:27+09:00",
    "source": "연합뉴스 마켓+",
    "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "'모두의 AI' 수혜 노타, 한달 새 45% 쑥",
+   "link": "https://www.hankyung.com/article/2026121894731",
+   "published": "2026-12-18T17:27+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "전기 만드는 기술 넘어 파는 기술로…日 재생에너지 산업의 새 경쟁력",
+   "link": "https://www.hankyung.com/article/202612189412i",
+   "published": "2026-12-18T17:27+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "건강에 지갑 여는 3040, 백화점 '웰니스 매장' 경쟁",
+   "link": "https://www.hankyung.com/article/2026121894501",
+   "published": "2026-12-18T17:26+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "풀무원 냉동김밥 中서 '열풍'…2년 만에 580만 줄 팔려",
+   "link": "https://www.hankyung.com/article/2026121894511",
+   "published": "2026-12-18T17:26+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"외국인 몰리는 마트까지 강제 휴업, 시대착오적\"",
+   "link": "https://www.hankyung.com/article/2026121894481",
+   "published": "2026-12-18T17:25+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"가락시장 경매 채소, 온라인 주문 받아요\"",
+   "link": "https://www.hankyung.com/article/2026121894521",
+   "published": "2026-12-18T17:25+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -524,6 +920,15 @@
    "category": "kr"
   },
   {
+   "title": "고객 돈이 공장 투자비 넘었다…마이크론의 달라진 증설 공식 [김주완의 글로벌머니 X파일]",
+   "link": "https://www.hankyung.com/article/202612188815i",
+   "published": "2026-12-18T17:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "화승, 부산 기장에 미래기술 거점 실증테크센터 착공",
    "link": "https://www.yna.co.kr/view/AKR20261218144400051",
    "published": "2026-12-18T16:58+09:00",
@@ -585,6 +990,15 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "현대지에프홀딩스, 현대홈쇼핑지주 흡수합병…배당수익 1000억원 기대",
+   "link": "https://www.hankyung.com/article/202612189310g",
+   "published": "2026-12-18T16:53+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "울산 국회의원 6명 \"부산은행-경남은행 졸속 합병 중단하라\"",
@@ -6428,22 +6842,22 @@
    "category": "kr_policy"
   }
  ],
- "updated_at": "2026-12-18T18:13+09:00",
+ "updated_at": "2026-12-18T19:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 11,
-   "yna_market": 3,
-   "yna_world": 12,
-   "mk_stock": 3,
+   "yna_economy": 2,
+   "yna_market": 4,
+   "yna_world": 3,
+   "hk_finance": 6,
+   "hk_economy": 30,
+   "mk_stock": 1,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
   },
   "errors": {
-   "hk_finance": "HTTPError: HTTP Error 403: Forbidden",
-   "hk_economy": "HTTPError: HTTP Error 403: Forbidden",
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
   }
  }
