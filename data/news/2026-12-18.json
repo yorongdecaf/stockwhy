@@ -146,6 +146,33 @@
    "category": "kr"
   },
   {
+   "title": "스페인서 잇단 사이버 공격…정부기관·기업 해킹 피해",
+   "link": "https://www.yna.co.kr/view/AKR20261218178000085",
+   "published": "2026-12-18T22:51+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "아이젠코트 \"가자 옐로라인서 軍철수 안해\"…트럼프 구상과 엇박자",
+   "link": "https://www.yna.co.kr/view/AKR20261218177500079",
+   "published": "2026-12-18T22:28+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"한은·금융 공공기관 이전, 서울 금융허브 경쟁력 약화 우려\"",
+   "link": "https://www.yna.co.kr/view/AKR20261218176200002",
+   "published": "2026-12-18T22:10+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "일본 홋카이도 아사히카와시 동쪽 바다서 규모 7.2 지진 발생",
    "link": "https://www.yna.co.kr/view/AKR20261218176900530",
    "published": "2026-12-18T22:05+09:00",
@@ -153,6 +180,15 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "연봉 8000만원 남편 대신 아내 카드 썼더니…'뜻밖의 효과' [연말정산의 고수]",
+   "link": "https://www.hankyung.com/article/2026120245736",
+   "published": "2026-12-18T22:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "\"日 '비핵 3원칙' 향후 수정하려할 것…논의 향방 주시해야\"",
@@ -6986,16 +7022,16 @@
    "category": "kr_policy"
   }
  ],
- "updated_at": "2026-12-18T22:13+09:00",
+ "updated_at": "2026-12-18T23:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 0,
+   "yna_economy": 1,
    "yna_market": 0,
-   "yna_world": 5,
+   "yna_world": 2,
    "hk_finance": 0,
-   "hk_economy": 0,
+   "hk_economy": 1,
    "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
