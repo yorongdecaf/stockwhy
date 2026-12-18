@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-19T07:13+09:00",
+ "last_run_at": "2026-12-19T08:13+09:00",
  "alerted_links": [
   "https://www.yna.co.kr/view/AKR20261119010051091",
   "https://www.mk.co.kr/news/stock/12213396",
@@ -416,24 +416,16 @@
   "https://www.newspim.com/news/view/20261219000025",
   "https://www.etoday.co.kr/news/view/2662911",
   "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
-  "https://finance.yahoo.com/economy/policy/articles/feds-williams-says-demand-driven-151921453.html"
+  "https://finance.yahoo.com/economy/policy/articles/feds-williams-says-demand-driven-151921453.html",
+  "https://www.yna.co.kr/view/AKR20261219014451071",
+  "https://www.yna.co.kr/view/AKR20261219014400071",
+  "https://thebusinessjournal.com/trump-south-korea-trade-deal-troop-withdrawal/",
+  "https://www.dt.co.kr/article/12101390",
+  "https://m.sedaily.com/article/20128708",
+  "https://www.newspim.com/news/view/20261219000048",
+  "https://www.mediapen.com/news/view/1145103"
  ],
  "alerts": [
-  {
-   "time": "2026-11-19T15:12+09:00",
-   "title": "한국 수출 1조 달러 돌파, 세계 4번째",
-   "files": [
-    "alerts/2026-11-19/1512_export-1-trillion.jpg",
-    "alerts/2026-11-19/1512_export-1-trillion.txt",
-    "alerts/2026-11-19/1512_export-1-trillion.json"
-   ],
-   "sources": [
-    "https://view.asiae.co.kr/article/2026111914222961475",
-    "https://biz.heraldcorp.com/article/10942813",
-    "https://news.tf.co.kr/read/economy/2390985.htm",
-    "https://www.segye.com/newsView/20261119511982"
-   ]
-  },
   {
    "time": "2026-11-20T07:13+09:00",
    "title": "앤트로픽 상장 첫날 +17%(종가 $97.17), 뉴욕증시 2%대 급락·다우 5만선 아래",
@@ -1902,21 +1894,25 @@
     "https://finance.yahoo.com/economy/policy/articles/feds-williams-says-demand-driven-151921453.html",
     "https://qz.com/us-consumer-sentiment-10-month-high-michigan-121826"
    ]
+  },
+  {
+   "time": "2026-12-19T08:19+09:00",
+   "title": "한미 정상회담(18일 현지, 마러라고): 트럼프 무역적자 900억달러 거론, 합의 못 하면 주한미군 \"떠나야 할 것\". 이 대통령 국방비 GDP 3.5% 장기 목표. 08:11 기준 새 관세·투자 합의 발표 미확인",
+   "files": [
+    "alerts/2026-12-19/0805_trump-deficit-troops.jpg",
+    "alerts/2026-12-19/0805_trump-deficit-troops.txt",
+    "alerts/2026-12-19/0805_trump-deficit-troops.json"
+   ],
+   "sources": [
+    "https://thebusinessjournal.com/trump-south-korea-trade-deal-troop-withdrawal/",
+    "https://www.dt.co.kr/article/12101390",
+    "https://m.sedaily.com/article/20128708",
+    "https://www.newspim.com/news/view/20261219000048",
+    "https://www.mediapen.com/news/view/1145103"
+   ]
   }
  ],
  "skipped": [
-  {
-   "time": "2026-12-16T14:25+09:00",
-   "title": "14:13 수집분 나머지 신규 약 55건(옴디아 D램 가격 전망, 홈플러스 MBK 제재 연기, 개장·오전 시황, 저축은행 주식한도, 기획·행사·국제 일반)",
-   "reason": "기관 전망·이전 알림 후속·기획. 알림 기준 해당 없음. 제목으로만 판단",
-   "link": null
-  },
-  {
-   "time": "2026-12-16T16:19+09:00",
-   "title": "원/달러 16일 15:30 기준가 1,350.0원(+5.6원), 이틀새 약 30원 상승, 종가 기준 11/6 이후 최고",
-   "reason": "12/15 17:27 환율 알림의 연장, 당일 상승폭 0.4%로 새 급변 아님. 추가 급등 시 재검토",
-   "link": "https://www.yna.co.kr/view/AKR20261216140500002"
-  },
   {
    "time": "2026-12-16T16:19+09:00",
    "title": "한은 총재, 한은 지방 이전에 반대 \"대외신인도에 부정적\"",
@@ -2504,10 +2500,22 @@
    "title": "국제유가 18일 혼조(브렌트 90달러), 한은 지방이전 대통령 발언, 그 외 07:13 수집분 신규",
    "reason": "소폭 변동·이전 사안 후속·기준 밖. 제목으로만 판단",
    "link": null
+  },
+  {
+   "time": "2026-12-19T08:19+09:00",
+   "title": "뉴욕연은 총재 \"AI 붐 탓 인플레\" 추가긴축 시사",
+   "reason": "07:13 알림에 이미 포함된 발언의 후속 기사",
+   "link": "https://www.yna.co.kr/view/AKR20261219018400009"
+  },
+  {
+   "time": "2026-12-19T08:19+09:00",
+   "title": "08:13 수집분 나머지 신규(뉴욕증시 종합, 비트코인 미실현손실, 서학개미 순매수, PQC 사이버보안주, 김정은 회동 발언, 바이낸스 해킹, 행사·칼럼 일반)",
+   "reason": "이전 알림 후속·기준 밖. 제목으로만 판단",
+   "link": null
   }
  ],
- "last_attempt_at": "2026-12-19T07:13+09:00",
- "last_run_note": "뉴스 재수집(07:13) 성공. 알림 1건(뉴욕증시 18일 마감)",
+ "last_attempt_at": "2026-12-19T08:13+09:00",
+ "last_run_note": "뉴스 재수집(08:13) 성공. 알림 1건(한미 정상회담 무역적자·주한미군 발언)",
  "last_error_resolved": {
   "time": "2026-12-03T20:13+09:00",
   "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
