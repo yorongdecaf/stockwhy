@@ -2,6 +2,15 @@
  "date": "2026-12-19",
  "items": [
   {
+   "title": "호실적 발표날이 주가 제삿날…마이크론과 함께 파랗게 끝난 코스피",
+   "link": "https://www.mk.co.kr/news/stock/12238408",
+   "published": "2026-12-20T02:57+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "폰카 손떨림 잡는 이 종목…로봇손 기대감에 30% ‘쑥’ [이주의 Bull 기둥]",
    "link": "https://www.mk.co.kr/news/stock/12238335",
    "published": "2026-12-19T20:39+09:00",
@@ -18,6 +27,87 @@
    "source_id": "mk_stock",
    "tier": "press",
    "category": "kr"
+  },
+  {
+   "title": "中, 한·미·EU산 합성고무 반덤핑 관세 5년 연장",
+   "link": "https://www.yna.co.kr/view/AKR20261219057100083",
+   "published": "2026-12-19T18:38+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "'20시간 표류' 한국인 엄마와 아들 구조…필리핀 해경에 감사장",
+   "link": "https://www.yna.co.kr/view/AKR20261219056600104",
+   "published": "2026-12-19T18:31+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "'젤렌스키 정적' 잘루즈니 대선 준비하나…주영대사 사임",
+   "link": "https://www.yna.co.kr/view/AKR20261219056300082",
+   "published": "2026-12-19T18:23+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "'한미정상회담 불참' 미 국방, 보수행사 가서 '성경·다산 전도'",
+   "link": "https://www.yna.co.kr/view/AKR20261219055900009",
+   "published": "2026-12-19T18:17+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "주이스탄불총영사관, 현지 사회공헌 한국기업 3곳에 감사패",
+   "link": "https://www.yna.co.kr/view/AKR20261219055600108",
+   "published": "2026-12-19T18:06+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "비트코인 폭락에 투자자 '비명'…평가손실 538조 넘었다",
+   "link": "https://www.hankyung.com/article/2026121904007",
+   "published": "2026-12-19T18:04+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "이라크 친이란 민병대, 무장해제 최후통첩 거부…긴장 고조",
+   "link": "https://www.yna.co.kr/view/AKR20261219050700079",
+   "published": "2026-12-19T18:00+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[부고] 오미영(한국주택금융공사 전 부실장)씨 부친상",
+   "link": "https://www.yna.co.kr/view/AKR20261219054600002",
+   "published": "2026-12-19T17:39+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "中, 외국군과 합동훈련 체계적 관리…내년부터 새 조례 시행",
+   "link": "https://www.yna.co.kr/view/AKR20261219053700083",
+   "published": "2026-12-19T17:14+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
   },
   {
    "title": "\"AI로 파쇄문서 복원, 손동작만으로 스마트폰 비번 파악까지\"",
@@ -52,6 +142,15 @@
    "published": "2026-12-19T16:28+09:00",
    "source": "연합뉴스 경제",
    "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "코스피 한 달째 못 뚫은 '이 선'…증권가가 긴장한 이유 [분석+]",
+   "link": "https://www.hankyung.com/article/2026121893846",
+   "published": "2026-12-19T16:27+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
    "tier": "press",
    "category": "kr"
   },
@@ -3521,17 +3620,17 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-19T17:12+09:00",
+ "updated_at": "2026-12-19T18:52+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 2,
+   "yna_economy": 1,
    "yna_market": 0,
-   "yna_world": 3,
-   "hk_finance": 0,
-   "hk_economy": 2,
-   "mk_stock": 0,
+   "yna_world": 7,
+   "hk_finance": 2,
+   "hk_economy": 0,
+   "mk_stock": 1,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
