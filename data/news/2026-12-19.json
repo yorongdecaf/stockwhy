@@ -20,11 +20,38 @@
    "category": "kr"
   },
   {
+   "title": "\"미 해병대 관타나모서 훈련 예정\"…전운 감도는 카리브해(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261219002351087",
+   "published": "2026-12-19T15:29+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "美 추가 수출규제 대상에 대만인 설립 등 日기업 3곳 포함",
+   "link": "https://www.yna.co.kr/view/AKR20261219047300073",
+   "published": "2026-12-19T15:19+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "삼전 60만원 vs 23만원·하닉 380만원 vs 105만원…극과 극 목표주가, 왜?",
    "link": "https://www.mk.co.kr/news/stock/12238221",
    "published": "2026-12-19T15:04+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"AI 체르노빌 터질수도\"…구글 핵심 연구원의 섬뜩한 경고",
+   "link": "https://www.hankyung.com/article/2026121902957",
+   "published": "2026-12-19T15:04+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
    "tier": "press",
    "category": "kr"
   },
@@ -45,6 +72,24 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "하이닉스에 꽂혔던 개미 변심…5조 넘게 몰린 '새 투자처' [이수의 ETF줌인]",
+   "link": "https://www.hankyung.com/article/2026121883486",
+   "published": "2026-12-19T15:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "아디다스에 운동화 사러 갔다가 '깜짝'…강남서 무슨 일이 [강윤지의 유통 체크인]",
+   "link": "https://www.hankyung.com/article/202612189133i",
+   "published": "2026-12-19T15:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "[한미정상회담] 외신 \"주한미군 철수 위협, 무역적자 줄이기 협상 전술\"",
@@ -3413,15 +3458,15 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-19T15:13+09:00",
+ "updated_at": "2026-12-19T16:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 2,
+   "yna_economy": 0,
    "yna_market": 0,
-   "yna_world": 7,
-   "hk_finance": 1,
+   "yna_world": 2,
+   "hk_finance": 2,
    "hk_economy": 1,
    "mk_stock": 0,
    "cnbc_economy": 0,
