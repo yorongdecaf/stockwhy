@@ -20,6 +20,69 @@
    "category": "kr"
   },
   {
+   "title": "\"AI로 파쇄문서 복원, 손동작만으로 스마트폰 비번 파악까지\"",
+   "link": "https://www.yna.co.kr/view/AKR20261219051800009",
+   "published": "2026-12-19T17:05+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"베선트, 러트닉 '엔비디아 책임전가'에 격분…급히 마러라고행\"",
+   "link": "https://www.yna.co.kr/view/AKR20261219052300009",
+   "published": "2026-12-19T16:51+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "인도 \"캐나다, 15년 동안 336조 투자 약속…일자리 창출 기대\"",
+   "link": "https://www.yna.co.kr/view/AKR20261219052400104",
+   "published": "2026-12-19T16:45+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "한은 노조, 정부·여당에 \"지방 이전 공개 토론 촉구\"",
+   "link": "https://www.yna.co.kr/view/AKR20261219050600002",
+   "published": "2026-12-19T16:28+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "도공, 여주휴게소 청년창업 매장에 '사라다빵'…공개 경연 선정",
+   "link": "https://www.yna.co.kr/view/AKR20261219049900053",
+   "published": "2026-12-19T16:18+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "장애인 자녀에 5억 증여해도 세금 '0원'…내년엔 10억까지",
+   "link": "https://www.hankyung.com/article/202612114433i",
+   "published": "2026-12-19T16:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"다니던 회사 폐업했는데\"…잊고 지낸 퇴직연금 받을 수 있을까",
+   "link": "https://www.hankyung.com/article/202612114789i",
+   "published": "2026-12-19T16:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "\"미 해병대 관타나모서 훈련 예정\"…전운 감도는 카리브해(종합)",
    "link": "https://www.yna.co.kr/view/AKR20261219002351087",
    "published": "2026-12-19T15:29+09:00",
@@ -3458,16 +3521,16 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-19T16:13+09:00",
+ "updated_at": "2026-12-19T17:12+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 0,
+   "yna_economy": 2,
    "yna_market": 0,
-   "yna_world": 2,
-   "hk_finance": 2,
-   "hk_economy": 1,
+   "yna_world": 3,
+   "hk_finance": 0,
+   "hk_economy": 2,
    "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
