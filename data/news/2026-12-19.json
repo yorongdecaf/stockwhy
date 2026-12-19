@@ -20,6 +20,78 @@
    "category": "kr"
   },
   {
+   "title": "AI 투자 붐에 직격탄…퀄컴, 글로벌 인력감축 공식화",
+   "link": "https://www.yna.co.kr/view/AKR20261219027500009",
+   "published": "2026-12-19T09:48+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "앤트로픽 시총 2조달러…AI 낙관 부활에 나스닥 주간 5.5%↑",
+   "link": "https://www.yna.co.kr/view/AKR20261219027300009",
+   "published": "2026-12-19T09:43+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "美법원 \"불법이민자 관타나모 구금은 불법\"…트럼프 정책 제동",
+   "link": "https://www.yna.co.kr/view/AKR20261219025700009",
+   "published": "2026-12-19T09:43+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[다음주 경제] 정부 내년 경제 전망은…한은 금융안정 점검도",
+   "link": "https://www.yna.co.kr/view/AKR20261218177800002",
+   "published": "2026-12-19T09:31+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "日기상청, 홋카이도 규모 7.4 지진에 \"향후 일주일 주의\"",
+   "link": "https://www.yna.co.kr/view/AKR20261219026500073",
+   "published": "2026-12-19T09:27+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "중국서 11년 만에 메르스 확진…3명 감염·1명 사망",
+   "link": "https://www.yna.co.kr/view/AKR20261219026400083",
+   "published": "2026-12-19T09:17+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "구글 핵심연구원 사임…\"'AI체르노빌' 재앙 전 개발속도 줄여야\"",
+   "link": "https://www.yna.co.kr/view/AKR20261219025200091",
+   "published": "2026-12-19T09:10+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "李대통령 옆에서 골프스윙하더니…트럼프 이내 '비즈니스 회담'",
+   "link": "https://www.yna.co.kr/view/AKR20261219023400071",
+   "published": "2026-12-19T09:08+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "\"두더지잡기 같다\"…미국서 홍역 확진자 2주새 1천700명 늘어",
    "link": "https://www.yna.co.kr/view/AKR20261219024900075",
    "published": "2026-12-19T09:04+09:00",
@@ -3008,22 +3080,22 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-19T09:13+09:00",
+ "updated_at": "2026-12-19T10:04+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 4,
-   "yna_market": 3,
+   "yna_economy": 1,
+   "yna_market": 2,
    "yna_world": 5,
-   "hk_finance": 5,
-   "hk_economy": 1,
    "mk_stock": 0,
    "cnbc_economy": 0,
-   "cnbc_finance": 1,
+   "cnbc_finance": 0,
    "bok": 0
   },
   "errors": {
+   "hk_finance": "HTTPError: HTTP Error 403: Forbidden",
+   "hk_economy": "HTTPError: HTTP Error 403: Forbidden",
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
   }
  }
