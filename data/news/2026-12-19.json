@@ -38,6 +38,105 @@
    "category": "kr"
   },
   {
+   "title": "세계의 날씨(12월19일)",
+   "link": "https://www.yna.co.kr/view/AKR20261219045300009",
+   "published": "2026-12-19T15:00+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[한미정상회담] 외신 \"주한미군 철수 위협, 무역적자 줄이기 협상 전술\"",
+   "link": "https://www.yna.co.kr/view/AKR20261219044700009",
+   "published": "2026-12-19T14:48+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "BIS, 한은 이전 논란에 \"중앙은행 독립성이 통화정책 보호\"",
+   "link": "https://www.yna.co.kr/view/AKR20261219044600002",
+   "published": "2026-12-19T14:45+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "로켓 1·2단 모두 잡을까…스페이스X, 세계 최초 '더블 캐치' 재도전",
+   "link": "https://www.hankyung.com/article/2026121902597",
+   "published": "2026-12-19T14:04+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[한미정상회담] 李대통령옆 골프스윙하더니…트럼프 이내 '비즈니스 회담'(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261219023451071",
+   "published": "2026-12-19T13:45+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "中서 '듄3' 시사회 돌연 취소…달라이 라마 관련 언급 때문 추정",
+   "link": "https://www.yna.co.kr/view/AKR20261219039800083",
+   "published": "2026-12-19T13:22+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "스페이스X, 로켓 1·2단 회수에 재도전…\"기업가치 평가 핵심\"",
+   "link": "https://www.yna.co.kr/view/AKR20261219040200075",
+   "published": "2026-12-19T13:16+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "프랑스, 민법에 '부부간 성관계 의무 없다' 명문화",
+   "link": "https://www.yna.co.kr/view/AKR20261219039000009",
+   "published": "2026-12-19T13:04+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[코인프리즘] 코인도 주식처럼 위탁매매?…중개시장 주목",
+   "link": "https://www.yna.co.kr/view/AKR20261218173800002",
+   "published": "2026-12-19T13:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "박주미·한가인이 아시아나에 작별 인사를 건넨 이유 [김소연의 얼굴전략]",
+   "link": "https://www.hankyung.com/article/202612188988g",
+   "published": "2026-12-19T13:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "美총격사망 한국계 교사…재키량 사건 맞물려 아시아계 연대확산",
+   "link": "https://www.yna.co.kr/view/AKR20261219038700091",
+   "published": "2026-12-19T12:53+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "올리브영 가방이 무신사 입장권으로…'1등'을 광고에 쓰는 법 [권용훈의 트렌드워치]",
    "link": "https://www.hankyung.com/article/202612164610i",
    "published": "2026-12-19T12:00+09:00",
@@ -3314,15 +3413,15 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-19T12:53+09:00",
+ "updated_at": "2026-12-19T15:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 0,
+   "yna_economy": 2,
    "yna_market": 0,
-   "yna_world": 0,
-   "hk_finance": 0,
+   "yna_world": 7,
+   "hk_finance": 1,
    "hk_economy": 1,
    "mk_stock": 0,
    "cnbc_economy": 0,
