@@ -38,6 +38,15 @@
    "category": "kr"
   },
   {
+   "title": "올리브영 가방이 무신사 입장권으로…'1등'을 광고에 쓰는 법 [권용훈의 트렌드워치]",
+   "link": "https://www.hankyung.com/article/202612164610i",
+   "published": "2026-12-19T12:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "마두로 체포작전 기밀로 '베팅 대박'…美특수부대원 유죄",
    "link": "https://www.yna.co.kr/view/AKR20261219034900009",
    "published": "2026-12-19T11:39+09:00",
@@ -3305,17 +3314,17 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-19T12:14+09:00",
+ "updated_at": "2026-12-19T12:53+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
    "yna_economy": 0,
-   "yna_market": 1,
-   "yna_world": 4,
-   "hk_finance": 3,
-   "hk_economy": 0,
-   "mk_stock": 1,
+   "yna_market": 0,
+   "yna_world": 0,
+   "hk_finance": 0,
+   "hk_economy": 1,
+   "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
