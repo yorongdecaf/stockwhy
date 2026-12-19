@@ -2,6 +2,15 @@
  "date": "2026-12-19",
  "items": [
   {
+   "title": "역대급 실적 소식에 주식 샀더니 주가는 ‘뚝뚝’…“도대체 이유가 뭐죠?”",
+   "link": "https://www.mk.co.kr/news/stock/12238324",
+   "published": "2026-12-19T19:28+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "삼전 60만원 vs 23만원·하닉 380만원 vs 105만원…극과 극 목표주가, 왜?",
    "link": "https://www.mk.co.kr/news/stock/12238221",
    "published": "2026-12-19T15:04+09:00",
@@ -18,6 +27,141 @@
    "source_id": "mk_stock",
    "tier": "press",
    "category": "kr"
+  },
+  {
+   "title": "'천일의 앤'·'죽음의 가스' 캐나다 배우 준비에브 뷔조 별세",
+   "link": "https://www.yna.co.kr/view/AKR20261219032000075",
+   "published": "2026-12-19T10:55+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "美 국무부 당국자, 日안보문서 개정에 \"공격 억지 日노력 지지\"",
+   "link": "https://www.yna.co.kr/view/AKR20261219032400073",
+   "published": "2026-12-19T10:52+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[부고] 정성두(검사, 금융위원회 자본시장조사단 파견)씨 부친상",
+   "link": "https://www.yna.co.kr/view/AKR20261219031400002",
+   "published": "2026-12-19T10:50+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "미중 무역전쟁 재발 우려 속 美최대 LA항 '밀어내기 선적'",
+   "link": "https://www.yna.co.kr/view/AKR20261219031300009",
+   "published": "2026-12-19T10:46+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"中화웨이 AI칩 내년 200만개 노린다…HBM이 발목\"",
+   "link": "https://www.yna.co.kr/view/AKR20261219031200009",
+   "published": "2026-12-19T10:40+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+   "link": "https://www.yna.co.kr/view/AKR20261219029800011",
+   "published": "2026-12-19T10:30+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "트럼프, 미중 무역휴전 연장 여부에 \"中에 몇가지 요구한 상태\"",
+   "link": "https://www.yna.co.kr/view/AKR20261219028100071",
+   "published": "2026-12-19T10:24+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "단기 고용 잦은 기업에 고용보험료 최대 40% 할증…법사위 통과",
+   "link": "https://www.yna.co.kr/view/AKR20261219029700530",
+   "published": "2026-12-19T10:23+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "자카르타 한국국제학교서 학폭…'납작 엎드려 사과' 영상 촬영",
+   "link": "https://www.yna.co.kr/view/AKR20261219027000104",
+   "published": "2026-12-19T10:20+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "내년 북미회담 열어둔 트럼프…미군철수 카드로 北에 손짓했나",
+   "link": "https://www.yna.co.kr/view/AKR20261219025500071",
+   "published": "2026-12-19T10:19+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "'거래적 동맹관' 트럼프, 주한미군 고리로 '돈 더내라' 압박",
+   "link": "https://www.yna.co.kr/view/AKR20261219027200071",
+   "published": "2026-12-19T10:18+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "트럼프 \"무역적자 미해결시 주한미군 철수…韓에 공짜 軍지원\"(종합2보)",
+   "link": "https://www.yna.co.kr/view/AKR20261219014452071",
+   "published": "2026-12-19T10:16+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "앤트로픽 주가, 지수편입 기대에 13%↑…스페이스X시총 턱밑추격",
+   "link": "https://www.yna.co.kr/view/AKR20261219029600091",
+   "published": "2026-12-19T10:11+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "美국무 \"전작권 전환 협의 계속 진행중…어느 정도 진전 있어\"",
+   "link": "https://www.yna.co.kr/view/AKR20261219029500071",
+   "published": "2026-12-19T10:09+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "美보험사CEO 살해범 징역 35년형…법원 \"정치적 살해 용납안돼\"",
+   "link": "https://www.yna.co.kr/view/AKR20261219027100072",
+   "published": "2026-12-19T10:05+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
   },
   {
    "title": "AI 투자 붐에 직격탄…퀄컴, 글로벌 인력감축 공식화",
@@ -3080,15 +3224,15 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-19T10:04+09:00",
+ "updated_at": "2026-12-19T11:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 1,
+   "yna_economy": 3,
    "yna_market": 2,
-   "yna_world": 5,
-   "mk_stock": 0,
+   "yna_world": 10,
+   "mk_stock": 1,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
