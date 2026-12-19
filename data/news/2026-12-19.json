@@ -2,6 +2,15 @@
  "date": "2026-12-19",
  "items": [
   {
+   "title": "폰카 손떨림 잡는 이 종목…로봇손 기대감에 30% ‘쑥’ [이주의 Bull 기둥]",
+   "link": "https://www.mk.co.kr/news/stock/12238335",
+   "published": "2026-12-19T20:39+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "역대급 실적 소식에 주식 샀더니 주가는 ‘뚝뚝’…“도대체 이유가 뭐죠?”",
    "link": "https://www.mk.co.kr/news/stock/12238324",
    "published": "2026-12-19T19:28+09:00",
@@ -25,6 +34,60 @@
    "published": "2026-12-19T15:00+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "마두로 체포작전 기밀로 '베팅 대박'…美특수부대원 유죄",
+   "link": "https://www.yna.co.kr/view/AKR20261219034900009",
+   "published": "2026-12-19T11:39+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[한미정상회담] '전작권' 헤그세스 배석안해…루비오 \"오늘 발표 없다\"",
+   "link": "https://www.yna.co.kr/view/AKR20261219028200071",
+   "published": "2026-12-19T11:36+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "유엔 사무총장 선출 실패…65년 만에 임시 대행 체제",
+   "link": "https://www.yna.co.kr/view/AKR20261219033900009",
+   "published": "2026-12-19T11:33+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "美법원, 애플 3G 특허침해 배상 1억1천만달러→2달러 감액",
+   "link": "https://www.yna.co.kr/view/AKR20261219035000009",
+   "published": "2026-12-19T11:31+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "유력 대선주자였던 필리핀 부통령 \"탄핵 수용\"…시위 자제 당부",
+   "link": "https://www.yna.co.kr/view/AKR20261219034100104",
+   "published": "2026-12-19T11:15+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "뉴욕증시 사흘째 상승…23일 밤 美 물가가 연말 랠리 가른다[다음주 주요 변수 미리보기]",
+   "link": "https://www.hankyung.com/article/202612190129i",
+   "published": "2026-12-19T11:13+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
    "tier": "press",
    "category": "kr"
   },
@@ -164,6 +227,15 @@
    "category": "world"
   },
   {
+   "title": "\"한달 만에 3배 급등\"…삼성전자 대신 고수들이 픽한 ○○○ [액티브 ETF로 보는 최신 트렌드]",
+   "link": "https://www.hankyung.com/article/202612189036i",
+   "published": "2026-12-19T10:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "AI 투자 붐에 직격탄…퀄컴, 글로벌 인력감축 공식화",
    "link": "https://www.yna.co.kr/view/AKR20261219027500009",
    "published": "2026-12-19T09:48+09:00",
@@ -196,6 +268,15 @@
    "published": "2026-12-19T09:31+09:00",
    "source": "연합뉴스 경제",
    "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"저력 믿는다\" 53만전자 기다리는 개미들…내년 역대급 전망 [강경주의 테크X]",
+   "link": "https://www.hankyung.com/article/2026121885806",
+   "published": "2026-12-19T09:30+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
    "tier": "press",
    "category": "kr"
   },
@@ -3224,22 +3305,22 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-19T11:13+09:00",
+ "updated_at": "2026-12-19T12:14+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 3,
-   "yna_market": 2,
-   "yna_world": 10,
+   "yna_economy": 0,
+   "yna_market": 1,
+   "yna_world": 4,
+   "hk_finance": 3,
+   "hk_economy": 0,
    "mk_stock": 1,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
   },
   "errors": {
-   "hk_finance": "HTTPError: HTTP Error 403: Forbidden",
-   "hk_economy": "HTTPError: HTTP Error 403: Forbidden",
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
   }
  }
