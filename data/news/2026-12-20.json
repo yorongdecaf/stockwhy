@@ -119,6 +119,24 @@
    "category": "kr"
   },
   {
+   "title": "뚜레쥬르 케이크 선물했는데…\"기프티콘은 돈 더 내라고?\"",
+   "link": "https://www.hankyung.com/article/2026122014467",
+   "published": "2026-12-20T21:23+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "中사회과학원 부원장 \"내년 경제성장률 4.5∼4.6% 전망\"",
+   "link": "https://www.yna.co.kr/view/AKR20261220055100083",
+   "published": "2026-12-20T21:11+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "佛 시위 중 기물파손 '연대 배상' 법안, 2월 하원 심의",
    "link": "https://www.yna.co.kr/view/AKR20261220054500081",
    "published": "2026-12-20T21:06+09:00",
@@ -133,6 +151,15 @@
    "published": "2026-12-20T21:00+09:00",
    "source": "한국경제 증권",
    "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "서울 여성 커트비 2만4500원…5년 새 35% 올랐다 [프라이스&]",
+   "link": "https://www.hankyung.com/article/202612201437i",
+   "published": "2026-12-20T20:55+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -355,6 +382,15 @@
   {
    "title": "[단독] \"3대 리스크 넘자\"…현대차그룹 조직 개편",
    "link": "https://www.hankyung.com/article/2026122012491",
+   "published": "2026-12-20T18:19+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "'내 삼전닉스 어쩌나'…중국 잡겠다며 美서 나온 초강수",
+   "link": "https://www.hankyung.com/article/2026122013181",
    "published": "2026-12-20T18:19+09:00",
    "source": "한국경제 경제",
    "source_id": "hk_economy",
@@ -4178,16 +4214,16 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-20T21:12+09:00",
+ "updated_at": "2026-12-20T23:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 3,
+   "yna_economy": 0,
    "yna_market": 0,
-   "yna_world": 5,
-   "hk_finance": 13,
-   "hk_economy": 11,
+   "yna_world": 1,
+   "hk_finance": 0,
+   "hk_economy": 3,
    "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
