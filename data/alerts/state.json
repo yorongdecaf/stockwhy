@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-12-20T11:14+09:00",
+  "last_run_at": "2026-12-20T12:13+09:00",
   "alerted_links": [
     "https://www.yna.co.kr/view/AKR20261119010051091",
     "https://www.mk.co.kr/news/stock/12213396",
@@ -423,24 +423,10 @@
     "https://www.dt.co.kr/article/12101390",
     "https://m.sedaily.com/article/20128708",
     "https://www.newspim.com/news/view/20261219000048",
-    "https://www.mediapen.com/news/view/1145103"
+    "https://www.mediapen.com/news/view/1145103",
+    "https://www.yna.co.kr/view/AKR20261219051900002"
   ],
   "alerts": [
-    {
-      "time": "2026-11-20T07:13+09:00",
-      "title": "앤트로픽 상장 첫날 +17%(종가 $97.17), 뉴욕증시 2%대 급락·다우 5만선 아래",
-      "files": [
-        "alerts/2026-11-20/0600_anthropic-debut-selloff.jpg",
-        "alerts/2026-11-20/0600_anthropic-debut-selloff.txt",
-        "alerts/2026-11-20/0600_anthropic-debut-selloff.json"
-      ],
-      "sources": [
-        "https://finance.yahoo.com/markets/live/stock-market-today-thursday-november-19-dow-sp-500-nasdaq-anthropic-ipo-live-141306032.html",
-        "https://www.yna.co.kr/view/AKR20261120010700072",
-        "https://www.hankyung.com/article/202611208779i",
-        "https://newspim.com/news/view/20261120000052"
-      ]
-    },
     {
       "time": "2026-11-20T10:13+09:00",
       "title": "코스피 4.08% 급락 출발(시가 4,928.51), 5,000선 붕괴",
@@ -1910,21 +1896,24 @@
         "https://www.newspim.com/news/view/20261219000048",
         "https://www.mediapen.com/news/view/1145103"
       ]
+    },
+    {
+      "time": "2026-12-20T12:19+09:00",
+      "title": "한은 이슈노트(20일): 물가 '고물가 국면' 진입 경계, 긴축 유지 시 2028년 하반기 2% 수렴 전망(약 10분기), 2차 파급은 아직 없음",
+      "files": [
+        "alerts/2026-12-20/1200_bok-inflation-path.jpg",
+        "alerts/2026-12-20/1200_bok-inflation-path.txt",
+        "alerts/2026-12-20/1200_bok-inflation-path.json"
+      ],
+      "sources": [
+        "https://www.etoday.co.kr/news/view/2663019",
+        "https://www.ajunews.com/view/20261218183039681",
+        "https://view.asiae.co.kr/article/2026121817335085514",
+        "연합뉴스(제목 기준, WebFetch 권한 대기 만료로 못 엶) https://www.yna.co.kr/view/AKR20261219051900002"
+      ]
     }
   ],
   "skipped": [
-    {
-      "time": "2026-12-17T17:27+09:00",
-      "title": "산은, 현대차 AI 인프라에 1.8조 금융주선(국내 첫 GPU 금융)",
-      "reason": "한 번 최대 2건 제한. 제목으로만 판단",
-      "link": "https://www.yna.co.kr/view/AKR20261217155900002"
-    },
-    {
-      "time": "2026-12-17T17:27+09:00",
-      "title": "17:13 수집분 나머지 신규(국고채 금리 상승, 4대 은행 정보유출, 중국차 금지법 후속, 특징주, 지역·행사·국제 일반)",
-      "reason": "이전 알림 후속·기준 밖·일반. 제목으로만 판단",
-      "link": null
-    },
     {
       "time": "2026-12-17T18:18+09:00",
       "title": "SK이노베이션, SK인천석유화학 지분 50% 비톨에 9,185억원 매각·공동경영",
@@ -2512,10 +2501,22 @@
       "title": "11:13·11:14 수집분 나머지 신규(美 SEC 디파이 규제 완화 시사, 삼성전자·하이닉스 배당 전망, 해양펀드, 농산물 유통비, 도심복합사업, 재테크·국제 일반)",
       "reason": "전망·기획·기준 밖. 제목으로만 판단. yna_market 피드는 시간 초과로 확인 못 함",
       "link": null
+    },
+    {
+      "time": "2026-12-20T12:19+09:00",
+      "title": "현대건설 파푸아뉴기니 LNG 수주 2.1조원(종합)",
+      "reason": "11:14 실행에서 건너뛴 건의 종합 기사. 현대건설은 시총 상위 30 밖",
+      "link": "https://www.yna.co.kr/view/AKR20261220019851003"
+    },
+    {
+      "time": "2026-12-20T12:19+09:00",
+      "title": "12:13 수집분 나머지 신규(한은 대국민 소통 해설, 금감원 증권사 추종매매 제동, 美 인재 편법인수 심사, 회사채 설문, 실손보험료 전망, 스포티지 미국 판매, SK넥실리스 소송, 행사·국제 일반)",
+      "reason": "해설·전망·후속·기준 밖. 제목으로만 판단",
+      "link": null
     }
   ],
-  "last_attempt_at": "2026-12-20T11:14+09:00",
-  "last_run_note": "11:14 수집분까지 확인. 새 알림 없음. yna_market 피드는 두 번 모두 시간 초과로 미수집",
+  "last_attempt_at": "2026-12-20T12:19+09:00",
+  "last_run_note": "12:13 수집분까지 확인. 알림 1건(한은 이슈노트)",
   "last_error_resolved": {
     "time": "2026-12-03T20:13+09:00",
     "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
