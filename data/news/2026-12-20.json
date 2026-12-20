@@ -11,6 +11,33 @@
    "category": "kr"
   },
   {
+   "title": "요르단 \"10월 정교회 성당 공격 테러범들 사형 집행\"",
+   "link": "https://www.yna.co.kr/view/AKR20261220027200009",
+   "published": "2026-12-20T12:23+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "'지방 이전 반대' 기업은행 노조, 내일 파업 결의대회 취소",
+   "link": "https://www.yna.co.kr/view/AKR20261220027400002",
+   "published": "2026-12-20T12:21+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[영상] 미군, 마약의심 선박 타격…\"생존자 3명, 관련 증언할 듯\"",
+   "link": "https://www.yna.co.kr/view/AKR20261220026700704",
+   "published": "2026-12-20T12:14+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "코이카, 라오스 불발탄제거 땅 96% 농경지로…축구장 830개 규모",
    "link": "https://www.yna.co.kr/view/AKR20261220024100371",
    "published": "2026-12-20T12:08+09:00",
@@ -3269,22 +3296,22 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-20T12:13+09:00",
+ "updated_at": "2026-12-20T12:41+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 18,
-   "yna_market": 1,
-   "yna_world": 5,
-   "hk_finance": 0,
-   "hk_economy": 4,
+   "yna_economy": 1,
+   "yna_market": 0,
+   "yna_world": 2,
    "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
   },
   "errors": {
+   "hk_finance": "HTTPError: HTTP Error 403: Forbidden",
+   "hk_economy": "HTTPError: HTTP Error 403: Forbidden",
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
   }
  }
