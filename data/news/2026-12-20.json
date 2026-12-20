@@ -2,6 +2,15 @@
  "date": "2026-12-20",
  "items": [
   {
+   "title": "엔비디아 웃고 마이크론 울고…아직 환호도 실망도 이르다 [최재원의 마켓워치]",
+   "link": "https://www.mk.co.kr/news/stock/12238702",
+   "published": "2026-12-21T02:24+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "증권주 배당수익률 8%시대…역대급 실적에 '잔칫상' 예고",
    "link": "https://www.mk.co.kr/news/stock/12238646",
    "published": "2026-12-21T02:02+09:00",
@@ -110,6 +119,150 @@
    "category": "kr"
   },
   {
+   "title": "브뤼셀, 에너지 효율 낮은 주택에 물가 연동 임대료 인상 불허",
+   "link": "https://www.yna.co.kr/view/AKR20261220048100098",
+   "published": "2026-12-20T18:42+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "멜라니아 여사도 받은 美 '아인슈타인 비자' 승인율 급감",
+   "link": "https://www.yna.co.kr/view/AKR20261220046500009",
+   "published": "2026-12-20T18:37+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[포토] 삼성전자, 신형 비스포크 AI 콤보 첫선",
+   "link": "https://www.hankyung.com/article/2026122012521",
+   "published": "2026-12-20T18:17+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "인천공항 입성한 웰더마, 30개국에 수출",
+   "link": "https://www.hankyung.com/article/2026122012501",
+   "published": "2026-12-20T18:16+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "LG이노텍, 로봇용 센싱 솔루션 최초 공개",
+   "link": "https://www.hankyung.com/article/2026122012541",
+   "published": "2026-12-20T18:15+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "내년 경제정책·공공기관 이전 이번주 윤곽",
+   "link": "https://www.hankyung.com/article/2026122012151",
+   "published": "2026-12-20T18:10+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "HBM 미세결함 잡는 '테라헤르츠'가 뜬다",
+   "link": "https://www.hankyung.com/article/2026122012561",
+   "published": "2026-12-20T17:59+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "K뷰티 열풍에…ODM社 몸값도 '껑충'",
+   "link": "https://www.hankyung.com/article/2026122012591",
+   "published": "2026-12-20T17:58+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "세종 경제단체 \"한국은행 세종 이전 논의 환영…적극 추진 필요\"",
+   "link": "https://www.yna.co.kr/view/AKR20261220045900063",
+   "published": "2026-12-20T17:54+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[단독] 메타도 인정한 가전 칩 경쟁력…LG, '맞춤형 반도체' 새 먹거리로",
+   "link": "https://www.hankyung.com/article/2026122013211",
+   "published": "2026-12-20T17:51+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[단독] LG전자, 메타 인스타그램 전용칩 개발",
+   "link": "https://www.hankyung.com/article/2026122012861",
+   "published": "2026-12-20T17:50+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "'한 장에 190만원' 난리더니…포켓몬 카드 '이상 신호' 포착",
+   "link": "https://www.hankyung.com/article/2026122012631",
+   "published": "2026-12-20T17:42+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"여보, 올해 가기 전에 한우 먹자\"…내년에 더 비싸진다는데",
+   "link": "https://www.hankyung.com/article/2026122012611",
+   "published": "2026-12-20T17:41+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "'한 팩에 2만원대'…비싸서 못 먹는다던 '겨울 별미' 반전",
+   "link": "https://www.hankyung.com/article/2026122012621",
+   "published": "2026-12-20T17:41+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "천연고무값 50% 급등…車 타이어 교체비 뛴다",
+   "link": "https://www.hankyung.com/article/2026122012651",
+   "published": "2026-12-20T17:40+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "일조량 부족한 상추·깻잎…일주일 새 두 배 넘게 뛰어",
+   "link": "https://www.hankyung.com/article/2026122012661",
+   "published": "2026-12-20T17:40+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "“삼전·하이닉스 싸긴 한데”…맥쿼리가 내년 AI 투자에 던진 경고",
    "link": "https://www.mk.co.kr/news/stock/12238482",
    "published": "2026-12-20T17:33+09:00",
@@ -119,11 +272,83 @@
    "category": "kr"
   },
   {
+   "title": "\"비트코인 3개 중 1개 해킹 위험권\"…'디지털 金' 신화 뒤흔드는 AI",
+   "link": "https://www.hankyung.com/article/2026122011901",
+   "published": "2026-12-20T17:30+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "日, '5년간 방위비 계약 70조엔' 부각…美 압박 의식(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261220024251073",
+   "published": "2026-12-20T17:27+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "중앙 관리자 없는 비트코인 암호체계 바꿀 수 있을까",
+   "link": "https://www.hankyung.com/article/2026122011891",
+   "published": "2026-12-20T17:27+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "임광현 \"공공기관 이전은 시대적 소명…한은, 대의 동참하길\"",
+   "link": "https://www.yna.co.kr/view/AKR20261220043200001",
+   "published": "2026-12-20T17:26+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "韓총리 \"초광역특구법, 상생의 원칙 아래 논의 속도 내겠다\"",
+   "link": "https://www.yna.co.kr/view/AKR20261220042600001",
+   "published": "2026-12-20T17:19+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"美, 고위직 노린 '이란 더티밤 위협' 정보에 긴장…경호 강화\"",
+   "link": "https://www.yna.co.kr/view/AKR20261220042400009",
+   "published": "2026-12-20T17:10+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"역대급 돈잔치 벌였는데…\" 반도체 기업들 '먹구름'",
+   "link": "https://www.hankyung.com/article/2026122011387",
+   "published": "2026-12-20T17:07+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "GS건설, 올해 도시정비 수주 11조원 돌파…창사 이래 최대",
    "link": "https://www.yna.co.kr/view/AKR20261220042700003",
    "published": "2026-12-20T17:04+09:00",
    "source": "연합뉴스 경제",
    "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "코스피200 상장사 4곳 중 1곳...내년에 감사위원 절반 이상 바뀐다",
+   "link": "https://www.hankyung.com/article/202612200768i",
+   "published": "2026-12-20T17:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
    "tier": "press",
    "category": "kr"
   },
@@ -3665,17 +3890,17 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-20T17:13+09:00",
+ "updated_at": "2026-12-20T18:54+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 1,
+   "yna_economy": 3,
    "yna_market": 0,
-   "yna_world": 3,
-   "hk_finance": 3,
-   "hk_economy": 2,
-   "mk_stock": 9,
+   "yna_world": 4,
+   "hk_finance": 1,
+   "hk_economy": 16,
+   "mk_stock": 1,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
