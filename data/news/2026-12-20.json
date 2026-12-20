@@ -11,6 +11,42 @@
    "category": "kr"
   },
   {
+   "title": "전 세계 스벅 중 한국에만 있다…3일 만에 15만잔 돌파",
+   "link": "https://www.hankyung.com/article/202612200822i",
+   "published": "2026-12-20T10:25+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "내년만 기다리는 개미들…삼전닉스 '역대급 돈벼락' 터진다 [분석+]",
+   "link": "https://www.hankyung.com/article/2026122008027",
+   "published": "2026-12-20T10:12+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "“60억 자산가인데 은퇴 후 생활비가 걱정”…60대 부부의 재테크 전략",
+   "link": "https://www.hankyung.com/article/202612187719i",
+   "published": "2026-12-20T10:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "190만원짜리 포켓몬 카드 역대급 '폭락'…리셀 열풍 식어가나 [프라이스&]",
+   "link": "https://www.hankyung.com/article/202612190475i",
+   "published": "2026-12-20T10:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "흥남철수 美항해사 \"무기는 총 한정뿐…韓피란민들은 차분했다\"",
    "link": "https://www.yna.co.kr/view/AKR20261220012200072",
    "published": "2026-12-20T09:10+09:00",
@@ -27,6 +63,15 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "'은둔의 로봇 강자' 화낙도 달라졌다…日 증시 밸류업 확산",
+   "link": "https://www.hankyung.com/article/202612200709i",
+   "published": "2026-12-20T09:04+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "[호주 에너지전환] ③ 석탄발전소가 초대형 배터리로…호주 에너지전환 현장",
@@ -74,6 +119,33 @@
    "category": "world"
   },
   {
+   "title": "한·미 성장률 올리는데 중국은 감속… '안정' 택한 2027년 투자 해법은",
+   "link": "https://www.hankyung.com/article/202612163985i",
+   "published": "2026-12-20T09:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "美 SEC, 디파이 규제 완화 시사…“디지털자산의 큰 승리”",
+   "link": "https://www.hankyung.com/article/202612189259i",
+   "published": "2026-12-20T09:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"전문가가 알아서 굴려준다\"…퇴직연금 '운용 경쟁' 시대 [김연지의 연금빌드업]",
+   "link": "https://www.hankyung.com/article/2026121767486",
+   "published": "2026-12-20T09:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "MLB, 성소수자 인권 기념행사 때 특별 유니폼·모자 착용 불허",
    "link": "https://www.yna.co.kr/view/AKR20261220014200007",
    "published": "2026-12-20T08:59+09:00",
@@ -90,6 +162,15 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "\"답 없는 실업급여를 어찌할꼬\"…수급자 3명 중 1명 60세 이상",
+   "link": "https://www.hankyung.com/article/2026122006937",
+   "published": "2026-12-20T08:49+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "\"세제개편 반영시 5년간 종부세수 5.2조원↑\"…국회예정처 추계",
@@ -2828,22 +2909,22 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-20T09:36+09:00",
+ "updated_at": "2026-12-20T11:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 0,
-   "yna_market": 0,
-   "yna_world": 2,
+   "hk_finance": 2,
+   "hk_economy": 7,
    "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
   },
   "errors": {
-   "hk_finance": "HTTPError: HTTP Error 403: Forbidden",
-   "hk_economy": "HTTPError: HTTP Error 403: Forbidden",
+   "yna_economy": "TimeoutError: The read operation timed out",
+   "yna_market": "TimeoutError: The read operation timed out",
+   "yna_world": "TimeoutError: The read operation timed out",
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
   }
  }
