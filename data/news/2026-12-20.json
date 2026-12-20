@@ -2,11 +2,101 @@
  "date": "2026-12-20",
  "items": [
   {
+   "title": "“250만원 따고 500만원 잃었는데 세금 내라고요?”…서학개미, 稅 덜 내는법",
+   "link": "https://www.mk.co.kr/news/stock/12238539",
+   "published": "2026-12-20T21:43+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "코카콜라로 웃고 케첩에 울었다…‘투자의 귀재’ 버핏의 성패 가른 비밀",
+   "link": "https://www.mk.co.kr/news/world/12238538",
+   "published": "2026-12-20T21:41+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "“삼전·하이닉스 싸긴 한데”…맥쿼리가 내년 AI 투자에 던진 경고",
    "link": "https://www.mk.co.kr/news/stock/12238482",
    "published": "2026-12-20T17:33+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "中주도 AI협력기구 가동…\"공급망 통제 반대·AI 안전장치 구축\"",
+   "link": "https://www.yna.co.kr/view/AKR20261220031200083",
+   "published": "2026-12-20T14:03+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[게시판] 대만 현대시인협회, '동아시아 문학 국제학술심포지엄'",
+   "link": "https://www.yna.co.kr/view/AKR20261220030100009",
+   "published": "2026-12-20T13:31+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "요르단 \"10월 정교회 성당 공격 3명 등 테러범 9명 사형 집행\"(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261220027251009",
+   "published": "2026-12-20T13:22+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "AI 투자 심리 불안 속에서도…고액자산가 원픽은 '삼성전자'",
+   "link": "https://www.hankyung.com/article/202612200998i",
+   "published": "2026-12-20T13:19+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "中, 한국인 추정 외국인 '불법 선교'로 잇따라 처벌·추방",
+   "link": "https://www.yna.co.kr/view/AKR20261220028700083",
+   "published": "2026-12-20T13:02+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"20조 팔더니 또 9조원\"…산타랠리 '이상신호' 포착 [노정동의 어쩌다 투자자]",
+   "link": "https://www.hankyung.com/article/2026121893056",
+   "published": "2026-12-20T13:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "대전시민이 뽑은 10대 뉴스 1위는 '온통대전' 재개",
+   "link": "https://www.yna.co.kr/view/AKR20261220028600063",
+   "published": "2026-12-20T12:48+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "삼전닉스 ETF 우르르 쏟아지더니…하반기 판도 확 바뀌었다",
+   "link": "https://www.hankyung.com/article/2026122009727",
+   "published": "2026-12-20T12:31+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
    "tier": "press",
    "category": "kr"
   },
@@ -137,11 +227,29 @@
    "category": "kr"
   },
   {
+   "title": "\"차선 잘 안 보이는데\" 걱정…운전대도 없는 차에 탔더니 [영상]",
+   "link": "https://www.hankyung.com/article/202612189372g",
+   "published": "2026-12-20T12:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "장기전 대비하는 한은 …'대국민 여론전'으로 전환",
    "link": "https://www.yna.co.kr/view/AKR20261220025400002",
    "published": "2026-12-20T11:54+09:00",
    "source": "연합뉴스 경제",
    "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "고환율 수혜는 반도체·조선 등만…82개 업종 중 65개 '원가 부담'↑",
+   "link": "https://www.hankyung.com/article/202612200885i",
+   "published": "2026-12-20T11:51+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -3296,22 +3404,22 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-20T12:41+09:00",
+ "updated_at": "2026-12-20T14:12+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
    "yna_economy": 1,
-   "yna_market": 0,
-   "yna_world": 2,
-   "mk_stock": 0,
+   "yna_world": 4,
+   "hk_finance": 3,
+   "hk_economy": 2,
+   "mk_stock": 2,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
   },
   "errors": {
-   "hk_finance": "HTTPError: HTTP Error 403: Forbidden",
-   "hk_economy": "HTTPError: HTTP Error 403: Forbidden",
+   "yna_market": "TimeoutError: The read operation timed out",
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
   }
  }
