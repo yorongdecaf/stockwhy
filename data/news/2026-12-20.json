@@ -11,6 +11,24 @@
    "category": "kr"
   },
   {
+   "title": "흥남철수 美항해사 \"무기는 총 한정뿐…韓피란민들은 차분했다\"",
+   "link": "https://www.yna.co.kr/view/AKR20261220012200072",
+   "published": "2026-12-20T09:10+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "흥남바다 건넌 아이와 항해사…백발돼 76년만에 美서 재회",
+   "link": "https://www.yna.co.kr/view/AKR20261220012500072",
+   "published": "2026-12-20T09:10+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "[호주 에너지전환] ③ 석탄발전소가 초대형 배터리로…호주 에너지전환 현장",
    "link": "https://www.yna.co.kr/view/AKR20261217001400002",
    "published": "2026-12-20T09:00+09:00",
@@ -2810,22 +2828,22 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-20T09:12+09:00",
+ "updated_at": "2026-12-20T09:36+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 11,
+   "yna_economy": 0,
    "yna_market": 0,
-   "yna_world": 7,
-   "hk_finance": 2,
-   "hk_economy": 5,
-   "mk_stock": 1,
+   "yna_world": 2,
+   "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
   },
   "errors": {
+   "hk_finance": "HTTPError: HTTP Error 403: Forbidden",
+   "hk_economy": "HTTPError: HTTP Error 403: Forbidden",
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
   }
  }
