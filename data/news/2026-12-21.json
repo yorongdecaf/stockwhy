@@ -2,6 +2,33 @@
  "date": "2026-12-21",
  "items": [
   {
+   "title": "유니온바이오메트릭스, 융합보안 ‘오피스가드’ 내년 1월 상용화",
+   "link": "https://www.mk.co.kr/news/stock/12239147",
+   "published": "2026-12-21T21:45+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "에브리봇모빌리티, 코레일과 AI 자율주행 모빌리티 실증…수서역서 시범운영",
+   "link": "https://www.mk.co.kr/news/stock/12239146",
+   "published": "2026-12-21T21:41+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "에이스테크놀로지, KF-21 전자전 안테나 공동개발 참여…방산 영역 확대",
+   "link": "https://www.mk.co.kr/news/stock/12239145",
+   "published": "2026-12-21T21:35+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "LG CNS, 가트너 선정 ‘피지컬 AI 전문기업’에…한국 기업 유일",
    "link": "https://www.mk.co.kr/news/stock/12239120",
    "published": "2026-12-21T20:40+09:00",
@@ -146,6 +173,60 @@
    "category": "kr"
   },
   {
+   "title": "신세계까사, 아동용 침실 가구 시리즈 '헤이븐' 출시",
+   "link": "https://www.yna.co.kr/view/AKR20261221044300030",
+   "published": "2026-12-21T12:33+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"日, G20서 다카이치 자리 시진핑 근처로 배치 美에 요청\"",
+   "link": "https://www.yna.co.kr/view/AKR20261221079600073",
+   "published": "2026-12-21T12:33+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "中, 62명 사망 지진 피해현장 마르크스 책 발견 영상…연출 논란",
+   "link": "https://www.yna.co.kr/view/AKR20261221079200083",
+   "published": "2026-12-21T12:24+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "MS CEO, AI연구소 공개 비판…\"AI 방어 비용, 영구적 세금인 셈\"",
+   "link": "https://www.yna.co.kr/view/AKR20261221079500075",
+   "published": "2026-12-21T12:21+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[포토] 폴바셋, 베이커리 카페 '폴앤밀도' 2호점 오픈",
+   "link": "https://www.hankyung.com/article/202612212639i",
+   "published": "2026-12-21T12:21+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "금융취약계층 위한 월 50만원 소액 신용카드 나온다",
+   "link": "https://www.hankyung.com/article/202612212115i",
+   "published": "2026-12-21T12:13+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "한국소비자원, 'AI 윤리 준수기관 마크' 획득",
    "link": "https://www.yna.co.kr/view/AKR20261221029600030",
    "published": "2026-12-21T12:07+09:00",
@@ -169,6 +250,15 @@
    "published": "2026-12-21T12:05+09:00",
    "source": "연합뉴스 경제",
    "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "한 달 전엔 재경부·국회 전문위원도 '한은 이전 신중론' 폈다",
+   "link": "https://www.hankyung.com/article/202612212561i",
+   "published": "2026-12-21T12:01+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -245,6 +335,15 @@
    "category": "kr"
   },
   {
+   "title": "\"노조에 우호적\" 기업들 '비상'…정년연장·성과급 폭탄 우려",
+   "link": "https://www.hankyung.com/article/202612212366g",
+   "published": "2026-12-21T12:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "靑 \"한은 이전과 국가신인도 관련없어…집단행동 적절한지 의문\"",
    "link": "https://www.yna.co.kr/view/AKR20261221073800001",
    "published": "2026-12-21T11:56+09:00",
@@ -279,6 +378,15 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "한국 아닌 美 대학에 등장한 'K로봇'…무슨 일 하나 봤더니",
+   "link": "https://www.hankyung.com/article/202612212564i",
+   "published": "2026-12-21T11:44+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "전주시정연구원 \"중국인 관광객 체류·소비 전략 시급\"",
@@ -4241,17 +4349,17 @@
    "category": "us_policy"
   }
  ],
- "updated_at": "2026-12-21T12:13+09:00",
+ "updated_at": "2026-12-21T12:58+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 40,
-   "yna_market": 11,
-   "yna_world": 18,
-   "hk_finance": 8,
-   "hk_economy": 10,
-   "mk_stock": 4,
+   "yna_economy": 1,
+   "yna_market": 0,
+   "yna_world": 3,
+   "hk_finance": 0,
+   "hk_economy": 5,
+   "mk_stock": 3,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
