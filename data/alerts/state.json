@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-21T15:18+09:00",
+ "last_run_at": "2026-12-21T16:20+09:00",
  "alerted_links": [
   "https://www.yna.co.kr/view/AKR20261119010051091",
   "https://www.mk.co.kr/news/stock/12213396",
@@ -428,37 +428,18 @@
   "https://www.yna.co.kr/view/AKR20261221001900071",
   "https://www.yna.co.kr/view/AKR20261221025951002",
   "https://www.yna.co.kr/view/AKR20261221025900002",
-  "https://view.asiae.co.kr/article/2026122109441084799"
+  "https://view.asiae.co.kr/article/2026122109441084799",
+  "https://www.mydaily.co.kr/page/view/2026122116010650312",
+  "https://www.viva100.com/article/20261221500997",
+  "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150336.html",
+  "https://www.blockmedia.co.kr/archives/1181833",
+  "https://www.seoul.co.kr/news/economy/securities/2026/12/21/20261221500082",
+  "https://www.newspim.com/news/view/20261221000867",
+  "https://fnnews.com/news/202612211527572052",
+  "https://www.fntoday.co.kr/news/articleView.html?idxno=409604",
+  "https://www.specialtimes.co.kr/news/articleView.html?idxno=500795"
  ],
  "alerts": [
-  {
-   "time": "2026-11-22T20:13+09:00",
-   "title": "F4 긴급회의: 증안펀드 즉시 가동 준비, 자사주 매수한도 3개월 완화, 불법 공매도 3개월 특별감시",
-   "files": [
-    "alerts/2026-11-22/1822_f4-stabilization-fund.jpg",
-    "alerts/2026-11-22/1822_f4-stabilization-fund.txt",
-    "alerts/2026-11-22/1822_f4-stabilization-fund.json"
-   ],
-   "sources": [
-    "https://www.seoul.co.kr/news/economy/2026/11/22/20261122500096",
-    "https://www.etoday.co.kr/news/view/2651358",
-    "https://news1.kr/economy/trend/6362116"
-   ]
-  },
-  {
-   "time": "2026-11-23T10:13+09:00",
-   "title": "11월 1~20일 수출 774억 달러(+101.5%) 역대 최대, 반도체 384.7억 달러(+294.4%)·비중 49.7%",
-   "files": [
-    "alerts/2026-11-23/0919_export-nov20.jpg",
-    "alerts/2026-11-23/0919_export-nov20.txt",
-    "alerts/2026-11-23/0919_export-nov20.json"
-   ],
-   "sources": [
-    "https://www.ajunews.com/view/20261123092143955",
-    "https://view.asiae.co.kr/article/2026112309193139916",
-    "https://www.yna.co.kr/view/AKR20261123030651002"
-   ]
-  },
   {
    "time": "2026-11-23T10:13+09:00",
    "title": "코스피 -2.77% 출발(시가 4,734.90), 장중 4,709, 美 반도체 급락 여파",
@@ -1915,6 +1896,37 @@
     "https://www.specialtimes.co.kr/news/articleView.html?idxno=500592",
     "연합뉴스(제목만 확인, 본문 열지 못함) https://www.yna.co.kr/view/AKR20261221025951002"
    ]
+  },
+  {
+   "time": "2026-12-21T16:20+09:00",
+   "title": "코스피 21일 5,290.34(+2.72%) 마감, 현대차 +15.23% 31만4,000원(아틀라스 영상·CES 2027 로봇 기대). 기관 1.3조 순매수, 외국인 약 4,200억 순매도(12거래일째), 원/달러 1,332.4원(-12.6원)",
+   "files": [
+    "alerts/2026-12-21/1530_hyundai-kospi-close.jpg",
+    "alerts/2026-12-21/1530_hyundai-kospi-close.txt",
+    "alerts/2026-12-21/1530_hyundai-kospi-close.json"
+   ],
+   "sources": [
+    "https://www.mydaily.co.kr/page/view/2026122116010650312",
+    "https://www.viva100.com/article/20261221500997",
+    "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150336.html",
+    "https://www.blockmedia.co.kr/archives/1181833",
+    "https://www.seoul.co.kr/news/economy/securities/2026/12/21/20261221500082"
+   ]
+  },
+  {
+   "time": "2026-12-21T16:20+09:00",
+   "title": "한화에어로스페이스 방위사업청과 천호 3차 양산 8,612억원 공급계약 공시(2025년 매출 대비 3.23%, 2032.12.30까지)",
+   "files": [
+    "alerts/2026-12-21/1507_hanwha-cheonho.jpg",
+    "alerts/2026-12-21/1507_hanwha-cheonho.txt",
+    "alerts/2026-12-21/1507_hanwha-cheonho.json"
+   ],
+   "sources": [
+    "https://www.newspim.com/news/view/20261221000867",
+    "https://fnnews.com/news/202612211527572052",
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=409604",
+    "https://www.specialtimes.co.kr/news/articleView.html?idxno=500795"
+   ]
   }
  ],
  "skipped": [
@@ -2519,8 +2531,8 @@
    "link": null
   }
  ],
- "last_attempt_at": "2026-12-21T15:18+09:00",
- "last_run_note": "새 알림 없음. 최신 수집 15:13. 다음 실행에서 15:13 이후 기사부터 확인할 것. 코스피 21일 종가는 아직 확인 못 함",
+ "last_attempt_at": "2026-12-21T16:20+09:00",
+ "last_run_note": "알림 2건(코스피·현대차 마감, 한화에어로 천호 계약). 최신 수집은 15:13로 새 수집분 없음(90분 이내라 재수집 안 함), 두 건은 웹 검색으로 찾음. 다음 실행에서 15:13 이후 기사부터 확인할 것",
  "last_error_resolved": {
   "time": "2026-12-03T20:13+09:00",
   "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
