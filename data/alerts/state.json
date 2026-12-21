@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-22T07:14+09:00",
+ "last_run_at": "2026-12-22T08:25+09:00",
  "alerted_links": [
   "https://www.yna.co.kr/view/AKR20261119010051091",
   "https://www.mk.co.kr/news/stock/12213396",
@@ -437,23 +437,11 @@
   "https://www.newspim.com/news/view/20261221000867",
   "https://fnnews.com/news/202612211527572052",
   "https://www.fntoday.co.kr/news/articleView.html?idxno=409604",
-  "https://www.specialtimes.co.kr/news/articleView.html?idxno=500795"
+  "https://www.specialtimes.co.kr/news/articleView.html?idxno=500795",
+  "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11068050&menuNo=201264",
+  "https://www.yna.co.kr/view/AKR20261221149700002"
  ],
  "alerts": [
-  {
-   "time": "2026-11-23T10:13+09:00",
-   "title": "코스피 -2.77% 출발(시가 4,734.90), 장중 4,709, 美 반도체 급락 여파",
-   "files": [
-    "alerts/2026-11-23/0900_kospi-4700.jpg",
-    "alerts/2026-11-23/0900_kospi-4700.txt",
-    "alerts/2026-11-23/0900_kospi-4700.json"
-   ],
-   "sources": [
-    "https://view.asiae.co.kr/article/2026112309284486130",
-    "https://www.seoul.co.kr/news/economy/securities/2026/11/23/20261123500027",
-    "https://www.yna.co.kr/view/AKR20261123032251008"
-   ]
-  },
   {
    "time": "2026-11-24T07:30+09:00",
    "title": "젠슨 황 엔비디아 CEO 복귀, 엔비디아 +31%·나스닥 +6.5%",
@@ -1927,21 +1915,23 @@
     "https://www.fntoday.co.kr/news/articleView.html?idxno=409604",
     "https://www.specialtimes.co.kr/news/articleView.html?idxno=500795"
    ]
+  },
+  {
+   "time": "2026-12-22T08:25+09:00",
+   "title": "11월 생산자물가 전월비 -0.4%(4개월 만에 하락), 전년비 +6.6%. 나프타 -12%, 위탁매매수수료 -14.1%, 산업용 도시가스 +2.3%",
+   "files": [
+    "alerts/2026-12-22/0600_ppi-nov.jpg",
+    "alerts/2026-12-22/0600_ppi-nov.txt",
+    "alerts/2026-12-22/0600_ppi-nov.json"
+   ],
+   "sources": [
+    "https://biz.heraldcorp.com/article/10976393",
+    "https://www.fnnews.com/news/202612211705456189",
+    "한국은행 보도자료(원문 열지 못함, 권한 요청 시간 초과) https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11068050&menuNo=201264"
+   ]
   }
  ],
  "skipped": [
-  {
-   "time": "2026-12-19T07:13+09:00",
-   "title": "트럼프 한국 무역적자·주한미군 발언",
-   "reason": "회담 전 발언으로 정책 발표 아님. 연합뉴스 본문 열지 못함. 한미 정상회담 결과가 나오면 재검토",
-   "link": "https://www.yna.co.kr/view/AKR20261219014400071"
-  },
-  {
-   "time": "2026-12-19T07:13+09:00",
-   "title": "국제유가 18일 혼조(브렌트 90달러), 한은 지방이전 대통령 발언, 그 외 07:13 수집분 신규",
-   "reason": "소폭 변동·이전 사안 후속·기준 밖. 제목으로만 판단",
-   "link": null
-  },
   {
    "time": "2026-12-19T08:19+09:00",
    "title": "뉴욕연은 총재 \"AI 붐 탓 인플레\" 추가긴축 시사",
@@ -2529,10 +2519,22 @@
    "title": "23:13~05:47 수집분 신규 약 55건(이찬진 ETF 상폐 논의 후속, 서학개미 美주식 1천조 매경 단독, 현대차증권 해킹, 한은 美물가 전망 보고서, 엔비디아 고객사 요구, 캐피털원-Cars.com 인수, 국제 일반 등)",
    "reason": "알림 기준 밖이거나 후속·단일 출처. 제목으로만 판단. 뉴욕증시는 상승 출발 기사만 있고 마감 기사는 수집분·검색에서 아직 확인 안 됨",
    "link": null
+  },
+  {
+   "time": "2026-12-22T08:25+09:00",
+   "title": "美의회, 대중 첨단 AI칩 수출통제법 가결…트럼프 서명만 남아",
+   "reason": "정책 후보였으나 교차 확인 실패(검색에 이번 가결 기사 안 잡힘, 연합 1곳). 다음 실행에서 재확인 가능",
+   "link": "https://www.yna.co.kr/view/AKR20261222015600071"
+  },
+  {
+   "time": "2026-12-22T08:25+09:00",
+   "title": "05:47~08:13 수집분 나머지(뉴욕증시 4일 연속 상승 S&P +0.7%, 앤트로픽 나스닥100 편입 첫날 한때 -12%, 아마존 원전 20년 계약, 무연탄 100% 관세·한국 15% 상한, 증권사 목표가 기사, 국제 일반 등)",
+   "reason": "기준 밖이거나 급변 아님(S&P +0.7%). 제목으로만 판단",
+   "link": null
   }
  ],
- "last_attempt_at": "2026-12-22T07:14+09:00",
- "last_run_note": "뉴스 파일 05:47 갱신분(87분 경과, 재수집 안 함) 확인. 새 알림 없음. 21일(현지) 뉴욕증시 마감 결과가 아직 수집되지 않아 다음 실행에서 지수 급변 여부 확인할 것. 매일경제 증권 published는 실제보다 늦게 찍히므로 링크 비교로 판단할 것. 로컬 main이 origin과 갈라져 있어 origin/main으로 맞춤(old-main-backup 브랜치에 보관)",
+ "last_attempt_at": "2026-12-22T08:25+09:00",
+ "last_run_note": "뉴스 05:47→08:13 재수집(news.yml dispatch 성공). 생산자물가 1건 알림. 한은·연합 링크 WebFetch는 권한 요청 시간 초과로 열지 못해 헤럴드경제·파이낸셜뉴스로 확인. 뉴욕증시 21일 마감 확인(S&P +0.7%, 급변 아님)",
  "last_error_resolved": {
   "time": "2026-12-03T20:13+09:00",
   "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
