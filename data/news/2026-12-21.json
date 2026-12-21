@@ -2,6 +2,15 @@
  "date": "2026-12-21",
  "items": [
   {
+   "title": "이찬진 “일부 소규모 ETF 상폐방안 논의…단종레 도입 못막은 것 지금도 후회”",
+   "link": "https://www.mk.co.kr/news/stock/12239753",
+   "published": "2026-12-22T06:57+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "이찬진 “삼전닉스 단일종목 레버리지 ETF 도입 여전히 후회”",
    "link": "https://www.mk.co.kr/news/stock/12239598",
    "published": "2026-12-22T02:57+09:00",
@@ -236,6 +245,15 @@
    "category": "kr"
   },
   {
+   "title": "그린란드 총리 \"마두로처럼 미군에 잡혀갈까봐 겁났다\"",
+   "link": "https://www.yna.co.kr/view/AKR20261221170300082",
+   "published": "2026-12-21T23:00+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "“노후 준비에 절세 혜택까지”…한양증권, 연금저축펀드 활용법 소개",
    "link": "https://www.mk.co.kr/news/stock/12239181",
    "published": "2026-12-21T22:59+09:00",
@@ -243,6 +261,33 @@
    "source_id": "mk_stock",
    "tier": "press",
    "category": "kr"
+  },
+  {
+   "title": "이스라엘 국방 \"레바논 유엔군, 헤즈볼라와 협력…임무연장 안돼\"",
+   "link": "https://www.yna.co.kr/view/AKR20261221170100079",
+   "published": "2026-12-21T22:55+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "유럽 세무당국·은행 줄줄이 해킹…ECB \"현금 챙겨라\"(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261221163751082",
+   "published": "2026-12-21T22:03+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "日간사이 경제단체, 허리펑 中부총리에 경제협력 정상화 촉구",
+   "link": "https://www.yna.co.kr/view/AKR20261221168300073",
+   "published": "2026-12-21T22:00+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
   },
   {
    "title": "유니온바이오메트릭스, 융합보안 ‘오피스가드’ 내년 1월 상용화",
@@ -270,6 +315,33 @@
    "source_id": "mk_stock",
    "tier": "press",
    "category": "kr"
+  },
+  {
+   "title": "中, '전략 광물' 갈륨 3년반만에 미국으로 수출",
+   "link": "https://www.yna.co.kr/view/AKR20261221167000083",
+   "published": "2026-12-21T21:32+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "역사상 가장 강력한 '비핵폭발'…베이루트 참사 진실 밝혀지나",
+   "link": "https://www.yna.co.kr/view/AKR20261221166600079",
+   "published": "2026-12-21T21:28+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "규모 7.4 지진 후 '주의' 발령 홋카이도…휴대용 난로 판매 5배↑(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261221080551009",
+   "published": "2026-12-21T21:17+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
   },
   {
    "title": "LG CNS, 가트너 선정 ‘피지컬 AI 전문기업’에…한국 기업 유일",
@@ -6770,22 +6842,22 @@
    "category": "us_policy"
   }
  ],
- "updated_at": "2026-12-21T21:13+09:00",
+ "updated_at": "2026-12-21T23:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
    "yna_economy": 0,
    "yna_market": 0,
-   "yna_world": 0,
-   "hk_finance": 0,
-   "hk_economy": 0,
-   "mk_stock": 0,
+   "yna_world": 7,
+   "mk_stock": 1,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
   },
   "errors": {
+   "hk_finance": "HTTPError: HTTP Error 403: Forbidden",
+   "hk_economy": "HTTPError: HTTP Error 403: Forbidden",
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
   }
  }
