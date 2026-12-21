@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-21T08:12+09:00",
+ "last_run_at": "2026-12-21T09:12+09:00",
  "alerted_links": [
   "https://www.yna.co.kr/view/AKR20261119010051091",
   "https://www.mk.co.kr/news/stock/12213396",
@@ -2516,8 +2516,8 @@
    "link": null
   }
  ],
- "last_attempt_at": "2026-12-21T08:12+09:00",
- "last_run_note": "07:50 수집분 확인(90분 이내라 재수집 안 함). 00:32 이후 신규 중 미 상원 AI칩 수출통제 패키지 통과 1건 알림. 나머지 기준 밖. 매경 증권 일부 항목 published가 16:34 등 미래 시각으로 찍혀 있음(시각 이상)",
+ "last_attempt_at": "2026-12-21T09:12+09:00",
+ "last_run_note": "07:50 수집분(82분 경과, 90분 이내라 재수집 안 함)은 08:12 실행에서 모두 확인함. 이후 신규 수집 없음 → 새 알림 없음",
  "last_error_resolved": {
   "time": "2026-12-03T20:13+09:00",
   "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
