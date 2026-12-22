@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-22T08:25+09:00",
+ "last_run_at": "2026-12-22T09:13+09:00",
  "alerted_links": [
   "https://www.yna.co.kr/view/AKR20261119010051091",
   "https://www.mk.co.kr/news/stock/12213396",
@@ -2533,8 +2533,8 @@
    "link": null
   }
  ],
- "last_attempt_at": "2026-12-22T08:25+09:00",
- "last_run_note": "뉴스 05:47→08:13 재수집(news.yml dispatch 성공). 생산자물가 1건 알림. 한은·연합 링크 WebFetch는 권한 요청 시간 초과로 열지 못해 헤럴드경제·파이낸셜뉴스로 확인. 뉴욕증시 21일 마감 확인(S&P +0.7%, 급변 아님)",
+ "last_attempt_at": "2026-12-22T09:13+09:00",
+ "last_run_note": "뉴스 파일 updated_at 08:13(60분, 90분 미만)이라 재수집 안 함. 지난 실행(08:25) 이후 새 수집분 없음. 美의회 대중 AI칩 수출통제법 가결 건 재확인 시도했으나 검색에 최종 가결 보도 없음(블룸버그 등 \"막바지\" 기사만) → 계속 보류. 알림 없음",
  "last_error_resolved": {
   "time": "2026-12-03T20:13+09:00",
   "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
