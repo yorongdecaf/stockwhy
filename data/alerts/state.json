@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-12-22T23:12+09:00",
+  "last_run_at": "2026-12-23T07:25+09:00",
   "alerted_links": [
     "https://www.yna.co.kr/view/AKR20261119010051091",
     "https://www.mk.co.kr/news/stock/12213396",
@@ -461,25 +461,16 @@
     "https://www.yna.co.kr/view/AKR20261222044551008",
     "https://www.mk.co.kr/news/stock/12240384",
     "https://www.yna.co.kr/view/AKR20261222136500002",
-    "https://www.yna.co.kr/view/AKR20261222141000002"
+    "https://www.yna.co.kr/view/AKR20261222141000002",
+    "https://www.yna.co.kr/view/AKR20261223009800072",
+    "https://www.yna.co.kr/view/AKR20261223004051075",
+    "https://www.yna.co.kr/view/AKR20261223004000075",
+    "https://www.yna.co.kr/view/AKR20261223006800072",
+    "https://www.yna.co.kr/view/AKR20261223010900009",
+    "https://www.yna.co.kr/view/AKR20261223000300009",
+    "https://www.yna.co.kr/view/AKR20261223007000072"
   ],
   "alerts": [
-    {
-      "time": "2026-11-25T07:20+09:00",
-      "title": "엔비디아 -5.86%(155.38달러) 하루 만에 반락, AMD·마이크론 급락, 나스닥 -1.48%, 다우 +0.85% 5만선 회복",
-      "files": [
-        "alerts/2026-11-25/0600_nvidia-chip-reversal.jpg",
-        "alerts/2026-11-25/0600_nvidia-chip-reversal.txt",
-        "alerts/2026-11-25/0600_nvidia-chip-reversal.json"
-      ],
-      "sources": [
-        "https://www.fool.com/coverage/stock-market-today/2026/11/24/stock-market-today-nov-24-tech-sell-off-drags-nasdaq-as-dow-gains-on-value-rotation/",
-        "https://www.tipranks.com/news/u-s-stocks-post-mixed-results-as-nvidia-rally-fades",
-        "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-november-24-dow-sp-500-nasdaq-chip-stocks-nvidia-140629923.html",
-        "https://www.yna.co.kr/view/AKR20261125011251072",
-        "https://www.yna.co.kr/view/AKR20261125012700009"
-      ]
-    },
     {
       "time": "2026-11-25T10:15+09:00",
       "title": "코스피 4,809.00(-3.94%) 출발, 09:08 매도 사이드카(올해 62번째), 삼전닉스 7%대 급락",
@@ -1953,15 +1944,25 @@
         "https://www.dailian.co.kr/news/view/1730654/",
         "https://www.etoday.co.kr/news/view/2664117"
       ]
+    },
+    {
+      "time": "2026-12-23T07:25+09:00",
+      "title": "22일(현지) 나스닥 -1.08% 24,745.98(나흘 상승 끝), S&P500 -0.42%, 다우 -0.04%. 대중 칩 수출통제법 여파 엔비디아 -4.6%, AMD -5.8%, 마이크론 -3.3%. S&P 엔비디아 신용등급 AA→AA-(전망 부정적). 12월 소비자신뢰 92.2(-10.2p)",
+      "files": [
+        "alerts/2026-12-23/0640_nvidia-downgrade-chips.jpg",
+        "alerts/2026-12-23/0640_nvidia-downgrade-chips.txt",
+        "alerts/2026-12-23/0640_nvidia-downgrade-chips.json"
+      ],
+      "sources": [
+        "https://www.etoday.co.kr/news/view/2664247",
+        "https://www.ddaily.co.kr/page/view/2026122306340898570",
+        "https://www.g-enews.com/article/World/2026/12/202612230629252164e250e8e188_1",
+        "https://finance.yahoo.com/markets/stocks/articles/p-cuts-nvidia-credit-rating-174553261.html",
+        "https://invezz.com/news/2026/12/22/nasdaq-closes-lower-as-us-chip-export-controls-hit-nvidia-and-ai-stocks/"
+      ]
     }
   ],
   "skipped": [
-    {
-      "time": "2026-12-19T11:15+09:00",
-      "title": "한미 정상회담 후속(무역적자·주한미군 종합2보)",
-      "reason": "08:19 알림과 같은 사건. AP 기사와 웹 검색에서 새 관세·투자 합의 발표 확인 안 됨. 결과 발표가 나오면 재검토",
-      "link": "https://www.yna.co.kr/view/AKR20261219014452071"
-    },
     {
       "time": "2026-12-19T11:15+09:00",
       "title": "11:13 수집분 나머지 신규(화웨이 AI칩 전망, LA항 밀어내기 선적, 앤트로픽 주가, 고용보험료 할증 법사위 통과, 부고·국제 일반)",
@@ -2555,10 +2556,16 @@
       "title": "22:13~22:29 수집분 신규 1건(연합 국제: 日 작년 1인당 GDP 한국 6달러 차로 재역전)",
       "reason": "기준 밖(일본 측 통계 기반 국제 비교 기사, 한국 주요 지표 발표 아님). 제목으로만 판단",
       "link": "https://www.yna.co.kr/view/AKR20261222183100073"
+    },
+    {
+      "time": "2026-12-23T07:25+09:00",
+      "title": "22:29~07:13 수집분 나머지(국제유가 3%대↑ 브렌트 5일 연속, 칩통제법 반응·트럼프 서명 고민 분석, 증권사 내년 코스피 전망, 1인당 GDP 5만달러 전망, 서민금융 한은 발권력 검토, 상상인 자사주 소각, 롯데케미칼, 코스닥 승강제·장투 세제 후속, 스페이스X, 국제·지역·칼럼·인사 일반 등)",
+      "reason": "뉴욕증시 알림에 묶었거나 수출통제법·경제정책방향 후속·전망·기준 밖·시총 상위 30 밖. 유가는 원문 확인 못 해 제외. 필라델피아 반도체지수 종가(-4.57%)는 1곳에서만 확인돼 카드에서 뺌. 제목으로만 판단",
+      "link": null
     }
   ],
-  "last_attempt_at": "2026-12-22T23:12+09:00",
-  "last_run_note": "뉴스 파일 22:29 수집분(44분 경과, 재수집 불필요). 신규 1건 기준 밖 → 알림 없음",
+  "last_attempt_at": "2026-12-23T07:25+09:00",
+  "last_run_note": "news.yml dispatch 후 07:13 수집분 사용. 뉴욕증시·엔비디아 강등 1건 알림",
   "last_error_resolved": {
     "time": "2026-12-03T20:13+09:00",
     "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
