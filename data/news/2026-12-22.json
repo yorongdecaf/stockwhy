@@ -227,6 +227,15 @@
    "category": "kr"
   },
   {
+   "title": "한국 다시 앞선 일본…\"작년 1인당 GDP 6달러 차로 역전\"",
+   "link": "https://www.yna.co.kr/view/AKR20261222183100073",
+   "published": "2026-12-22T22:19+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "탑런토탈솔루션, 페로브스카이트 디스플레이 국책과제 참여…최대 200억 지원",
    "link": "https://www.mk.co.kr/news/stock/12240202",
    "published": "2026-12-22T21:53+09:00",
@@ -6824,7 +6833,7 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-22T22:13+09:00",
+ "updated_at": "2026-12-22T22:29+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
@@ -6833,8 +6842,8 @@
    "yna_market": 0,
    "yna_world": 1,
    "hk_finance": 0,
-   "hk_economy": 4,
-   "mk_stock": 1,
+   "hk_economy": 0,
+   "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
