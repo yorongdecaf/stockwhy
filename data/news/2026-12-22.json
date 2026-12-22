@@ -2,6 +2,60 @@
  "date": "2026-12-22",
  "items": [
   {
+   "title": "신한투자증권, 발행어음 첫해 모험자본 2450억 공급…내년 수신 목표 2조",
+   "link": "https://www.mk.co.kr/news/stock/12240288",
+   "published": "2026-12-22T23:30+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "“시각장애인도 손쉽게 주식 거래”…토스증권, AI 개발 가이드 무료 공개",
+   "link": "https://www.mk.co.kr/news/stock/12240275",
+   "published": "2026-12-22T23:25+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "“연 5% 수익률에 최대 3000만원”…iM증권, 국고채 300억원 특판",
+   "link": "https://www.mk.co.kr/news/stock/12240265",
+   "published": "2026-12-22T23:19+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "“증권사 직원은 어떻게 일할까”…한양증권 유튜브 100만뷰 돌파",
+   "link": "https://www.mk.co.kr/news/stock/12240262",
+   "published": "2026-12-22T23:18+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "피노, 신임 대표에 김동환 사내이사 선임…지배구조 개편으로 美 Non-PFE 대응",
+   "link": "https://www.mk.co.kr/news/stock/12240256",
+   "published": "2026-12-22T23:14+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "“돌아온 1세대 ETF 운용사”...유리자산운용, 브랜드 재편하며 15년만에 신규 ETF 출시",
+   "link": "https://www.mk.co.kr/news/stock/12240241",
+   "published": "2026-12-22T23:04+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "삼현, 방사청과 46억 규모 레이저대공무기 MRO 계약…2029년까지 납품",
    "link": "https://www.mk.co.kr/news/stock/12240227",
    "published": "2026-12-22T22:53+09:00",
@@ -164,6 +218,78 @@
    "category": "kr"
   },
   {
+   "title": "정태영, 현대카드 해킹 사고 사과…\"여전히 부족했다\"",
+   "link": "https://www.yna.co.kr/view/AKR20261222119400002",
+   "published": "2026-12-22T14:31+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "네팔, 인도에 무기·군사장비 무상원조 요청…\"인도 긍정 반응\"",
+   "link": "https://www.yna.co.kr/view/AKR20261222119200009",
+   "published": "2026-12-22T14:31+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[연합뉴스 이 시각 헤드라인] - 14:30",
+   "link": "https://www.yna.co.kr/view/AKR20261222116200011",
+   "published": "2026-12-22T14:30+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "철원군 지방 세정 평가 3년 연속 우수상…상금 장학금으로",
+   "link": "https://www.yna.co.kr/view/AKR20261222117300062",
+   "published": "2026-12-22T14:27+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "미국 이동통신 3사 합작법인, 첫 위성 서비스 파트너로 AST 선정",
+   "link": "https://www.yna.co.kr/view/AKR20261222117700009",
+   "published": "2026-12-22T14:20+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "가수 이범학·전 롯데 투수 스트레일리, 고액·상습 체납 명단에(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261222078251002",
+   "published": "2026-12-22T14:19+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "KT·LGU+, 피클과 나란히 맞손…인프라·통신 협력(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261222059451017",
+   "published": "2026-12-22T14:13+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "시진핑, 홍콩 반환 30주년 앞두고 '애국자 통치' 원칙 강조",
+   "link": "https://www.yna.co.kr/view/AKR20261222114900083",
+   "published": "2026-12-22T14:13+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "인기 일드 '고독한 미식가' 성우 노다 게이이치 별세",
    "link": "https://www.yna.co.kr/view/AKR20261222114200009",
    "published": "2026-12-22T14:09+09:00",
@@ -200,11 +326,38 @@
    "category": "kr"
   },
   {
+   "title": "\"구멍 뚫지 마라\"…AI 반도체 유리기판 '차세대 기술' 뭐길래",
+   "link": "https://www.hankyung.com/article/202612225332g",
+   "published": "2026-12-22T14:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "농협, 준법감시위 출범…초대 위원장에 안철상 전 대법관",
    "link": "https://www.yna.co.kr/view/AKR20261222112400030",
    "published": "2026-12-22T13:59+09:00",
    "source": "연합뉴스 경제",
    "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "'지방 거점도시' 제안한 연구진…\"한은 이전은 취지에 역행\"",
+   "link": "https://www.hankyung.com/article/202612225112i",
+   "published": "2026-12-22T13:59+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "비비고·올리브영 성공시킨 '마녀'의 새 도전…\"유명하단 팥빵은 다 먹어봤다\" [씬메이커]",
+   "link": "https://www.hankyung.com/article/202612213111g",
+   "published": "2026-12-22T13:54+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -223,6 +376,15 @@
    "published": "2026-12-22T13:46+09:00",
    "source": "연합뉴스 경제",
    "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "차봇 모빌리티, '2026 벤처창업진흥유공' 중기부 장관상 수상",
+   "link": "https://www.hankyung.com/article/202612225290g",
+   "published": "2026-12-22T13:44+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -304,6 +466,15 @@
    "published": "2026-12-22T13:24+09:00",
    "source": "연합뉴스 경제",
    "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[포토] 범농협 준법감시위원회 출범식",
+   "link": "https://www.hankyung.com/article/202612225241i",
+   "published": "2026-12-22T13:24+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -4601,17 +4772,17 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-22T14:13+09:00",
+ "updated_at": "2026-12-22T14:35+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 21,
-   "yna_market": 2,
-   "yna_world": 5,
+   "yna_economy": 5,
+   "yna_market": 1,
+   "yna_world": 2,
    "hk_finance": 0,
-   "hk_economy": 3,
-   "mk_stock": 4,
+   "hk_economy": 5,
+   "mk_stock": 6,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
