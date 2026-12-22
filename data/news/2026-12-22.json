@@ -2,6 +2,15 @@
  "date": "2026-12-22",
  "items": [
   {
+   "title": "“4년 만에 드디어 찾아올까”…데이터로 따져본 산타랠리의 비밀 [데이터로 읽는 자산시장]",
+   "link": "https://www.mk.co.kr/news/stock/12240703",
+   "published": "2026-12-23T05:15+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "상상인, 자사주 401만주 전량 소각…총 발행주식 7.3% 규모",
    "link": "https://www.mk.co.kr/news/stock/12240669",
    "published": "2026-12-23T03:43+09:00",
@@ -236,11 +245,38 @@
    "category": "kr"
   },
   {
+   "title": "美반도체 봉쇄에 미·중 무역휴전 흔들…中 반격카드는?",
+   "link": "https://www.hankyung.com/article/202612226420i",
+   "published": "2026-12-22T21:47+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "효성중공업, 부패방지 국제표준 ‘ISO 37001’ 획득…해외 수주 경쟁력 강화",
    "link": "https://www.mk.co.kr/news/stock/12240194",
    "published": "2026-12-22T21:31+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "美, 동맹국에 '국방기술 이전' 규제 완화…한국도 포함",
+   "link": "https://www.yna.co.kr/view/AKR20261222181900009",
+   "published": "2026-12-22T21:21+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "제2의 이삭토스트?…\"사라지지 마\" SNS 난리나더니 '반전' [트렌드+]",
+   "link": "https://www.hankyung.com/article/202612224968g",
+   "published": "2026-12-22T21:03+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -254,6 +290,15 @@
    "category": "kr"
   },
   {
+   "title": "\"포르쉐까지 제쳤다\"…중국이 만든 2억짜리 전기車 정체",
+   "link": "https://www.hankyung.com/article/2026122263897",
+   "published": "2026-12-22T20:03+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "크렘린궁 \"우크라 크림대교 공격에도 성탄·새해 휴전 그대로\"",
    "link": "https://www.yna.co.kr/view/AKR20261222180700108",
    "published": "2026-12-22T20:02+09:00",
@@ -261,6 +306,15 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "아들도 딸도 사위도 싫다는데…회장이 꺼낸 '마지막 카드' [트러스트의 가족기업 컨설팅]",
+   "link": "https://www.hankyung.com/article/202612212302i",
+   "published": "2026-12-22T20:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "고려인 우크라 장관 입대 선언…\"정치인·부유층도 나라 지켜야\"",
@@ -6770,16 +6824,16 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-22T20:13+09:00",
+ "updated_at": "2026-12-22T22:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 4,
+   "yna_economy": 0,
    "yna_market": 0,
-   "yna_world": 6,
-   "hk_finance": 4,
-   "hk_economy": 37,
+   "yna_world": 1,
+   "hk_finance": 0,
+   "hk_economy": 4,
    "mk_stock": 1,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
