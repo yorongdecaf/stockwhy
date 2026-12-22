@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-12-22T15:12+09:00",
+  "last_run_at": "2026-12-22T16:30+09:00",
   "alerted_links": [
     "https://www.yna.co.kr/view/AKR20261119010051091",
     "https://www.mk.co.kr/news/stock/12213396",
@@ -452,24 +452,18 @@
     "https://www.hankyung.com/article/2026122248417",
     "https://www.yna.co.kr/view/AKR20261222076800530",
     "https://www.yna.co.kr/view/AKR20261221157300002",
-    "https://www.yna.co.kr/view/AKR20261221134300002"
+    "https://www.yna.co.kr/view/AKR20261221134300002",
+    "https://www.yna.co.kr/view/AKR20261222137700008",
+    "https://www.yna.co.kr/view/AKR20261222137300008",
+    "https://www.yna.co.kr/view/AKR20261222136600008",
+    "https://www.hankyung.com/article/202612225738i",
+    "https://www.hankyung.com/article/2026122257466",
+    "https://www.yna.co.kr/view/AKR20261222044551008",
+    "https://www.mk.co.kr/news/stock/12240384",
+    "https://www.yna.co.kr/view/AKR20261222136500002",
+    "https://www.yna.co.kr/view/AKR20261222141000002"
   ],
   "alerts": [
-    {
-      "time": "2026-11-24T10:13+09:00",
-      "title": "코스피 4,880.16(+3.64%) 출발·장중 5천선 회복, 09:06 매수 사이드카(코스닥도), 삼전닉스 7~8%대 급등",
-      "files": [
-        "alerts/2026-11-24/1013_kospi-buy-sidecar.jpg",
-        "alerts/2026-11-24/1013_kospi-buy-sidecar.txt",
-        "alerts/2026-11-24/1013_kospi-buy-sidecar.json"
-      ],
-      "sources": [
-        "https://www.seoul.co.kr/news/economy/securities/2026/11/24/20261124500025",
-        "https://www.news1.kr/finance/market-exr/6363736",
-        "https://www.yna.co.kr/view/AKR20261124038100008",
-        "https://www.hankyung.com/article/2026112458656"
-      ]
-    },
     {
       "time": "2026-11-25T07:20+09:00",
       "title": "엔비디아 -5.86%(155.38달러) 하루 만에 반락, AMD·마이크론 급락, 나스닥 -1.48%, 다우 +0.85% 5만선 회복",
@@ -1944,15 +1938,24 @@
         "https://www.fnnews.com/news/202612211757236968",
         "https://www.news1.kr/economy/trend/6394221"
       ]
+    },
+    {
+      "time": "2026-12-22T16:30+09:00",
+      "title": "코스피 22일 5,173.41(-2.21%) 마감·5,200선 이탈, 美 수출통제법 우려. SK하이닉스 -5.21%(118만2,000원), 삼성전자 -3.61%(17만8,900원), 외국인 약 1.13조 순매도(13거래일째), 원/달러 1,339.3원(+6.9원)",
+      "files": [
+        "alerts/2026-12-22/1530_kospi-close-chiplaw.jpg",
+        "alerts/2026-12-22/1530_kospi-close-chiplaw.txt",
+        "alerts/2026-12-22/1530_kospi-close-chiplaw.json"
+      ],
+      "sources": [
+        "https://seoul.co.kr/news/economy/securities/2026/12/22/20261222500197",
+        "https://news.mtn.co.kr/article/2026122216021964873",
+        "https://www.dailian.co.kr/news/view/1730654/",
+        "https://www.etoday.co.kr/news/view/2664117"
+      ]
     }
   ],
   "skipped": [
-    {
-      "time": "2026-12-19T09:13+09:00",
-      "title": "09:13 수집분 나머지 신규(금융연 은행 건전성·중기 연체율, 르네사스 아라스 인수, 프랑스 예산안, 한은 지방이전, 뉴욕증시 후속, IPO챗, 칼럼·행사 일반)",
-      "reason": "이전 알림 후속·기준 밖. 제목으로만 판단",
-      "link": null
-    },
     {
       "time": "2026-12-19T10:13+09:00",
       "title": "앤트로픽 시총 2조달러 돌파, 나스닥 주간 5.5%↑",
@@ -2546,10 +2549,16 @@
       "title": "12:08~14:13 수집분 나머지(CJ대한통운 성장목표, 대웅제약 점안제 허가, 국토장관 공적주택 119만가구, 李대통령 추심 발언, 증권사 목표가·MK시그널, 캠페인·인사·지역·국제 일반, 매경 미래 시각 표기 기사 등)",
       "reason": "시총 상위 30 밖·기준 밖·칼럼. 제목으로만 판단",
       "link": null
+    },
+    {
+      "time": "2026-12-22T16:30+09:00",
+      "title": "15:12~16:13 수집분 나머지(中상무부 수출통제법 반격 경고, 中 메모리사 소집, 외국인 부동산 위법 543건, 재정사업 감액 손질, 기아 브라질 공장 단독, 코스닥 상장 지원, 데스틴파워 상장 후속, 방산·식음료 전망, 캠페인·인사·지역·국제 일반, 매경 미래 시각 표기 기사 등)",
+      "reason": "코스피 마감 알림에 묶었거나 기준 밖·후속·단일 출처. 제목으로만 판단. 외국인 순매도는 MTN 1조5,303억으로 달라 서울신문·데일리안(1.1조) 기준 사용",
+      "link": null
     }
   ],
-  "last_attempt_at": "2026-12-22T15:12+09:00",
-  "last_run_note": "뉴스 파일 updated_at 14:35(90분 이내, 재수집 생략). 14:13 이후 신규 19건 검토. 알림 기준 해당 없음",
+  "last_attempt_at": "2026-12-22T16:30+09:00",
+  "last_run_note": "뉴스 파일 14:35(90분 초과) → news.yml 재수집 16:13. 15:12 이후 신규 99건 검토, 코스피 마감 1건 알림",
   "last_error_resolved": {
     "time": "2026-12-03T20:13+09:00",
     "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
