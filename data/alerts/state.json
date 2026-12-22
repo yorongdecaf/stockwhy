@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-22T09:13+09:00",
+ "last_run_at": "2026-12-22T10:13+09:00",
  "alerted_links": [
   "https://www.yna.co.kr/view/AKR20261119010051091",
   "https://www.mk.co.kr/news/stock/12213396",
@@ -439,24 +439,18 @@
   "https://www.fntoday.co.kr/news/articleView.html?idxno=409604",
   "https://www.specialtimes.co.kr/news/articleView.html?idxno=500795",
   "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11068050&menuNo=201264",
-  "https://www.yna.co.kr/view/AKR20261221149700002"
+  "https://www.yna.co.kr/view/AKR20261221149700002",
+  "https://www.yna.co.kr/view/AKR20261222040651008",
+  "https://www.hankyung.com/article/2026122246096",
+  "https://www.hankyung.com/article/202612224589i",
+  "https://www.yna.co.kr/view/AKR20261222044500008",
+  "https://www.hankyung.com/article/2026122244816",
+  "https://www.yna.co.kr/view/AKR20261222015600071",
+  "https://www.yna.co.kr/view/AKR20261222045600003",
+  "https://www.yna.co.kr/view/AKR20261222048000009",
+  "https://www.yna.co.kr/view/AKR20261222024300008"
  ],
  "alerts": [
-  {
-   "time": "2026-11-24T07:30+09:00",
-   "title": "젠슨 황 엔비디아 CEO 복귀, 엔비디아 +31%·나스닥 +6.5%",
-   "files": [
-    "alerts/2026-11-24/0715_nvidia-huang-return.jpg",
-    "alerts/2026-11-24/0715_nvidia-huang-return.txt",
-    "alerts/2026-11-24/0715_nvidia-huang-return.json"
-   ],
-   "sources": [
-    "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm",
-    "https://www.cnn.com/2026/11/23/markets/us-stocks-rebound-intl",
-    "https://www.hankyung.com/article/2026112454807",
-    "https://www.mk.co.kr/news/stock/12216703"
-   ]
-  },
   {
    "time": "2026-11-24T07:30+09:00",
    "title": "윌리엄스 뉴욕연은 총재 '할 일 남았다, 시간 두고 대응'",
@@ -1929,15 +1923,24 @@
     "https://www.fnnews.com/news/202612211705456189",
     "한국은행 보도자료(원문 열지 못함, 권한 요청 시간 초과) https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11068050&menuNo=201264"
    ]
+  },
+  {
+   "time": "2026-12-22T10:13+09:00",
+   "title": "미 하원 21일(현지) 수출통제 현대화법(AI 감시법·칩보안법·매치법) 331대0 가결, 트럼프 서명만 남음. 코스피 9:28 5,232.11(-1.10%), 삼성전자 -2.16%, SK하이닉스 -2.57%, 외국인 13거래일째 순매도",
+   "files": [
+    "alerts/2026-12-22/0928_house-chip-export-kospi.jpg",
+    "alerts/2026-12-22/0928_house-chip-export-kospi.txt",
+    "alerts/2026-12-22/0928_house-chip-export-kospi.json"
+   ],
+   "sources": [
+    "https://supple.kr/news/cmxxzyiy5392sztce8w27gxc2 (연합뉴스 재게재)",
+    "https://biz.heraldcorp.com/article/10976833",
+    "https://www.etoday.co.kr/news/view/2663728",
+    "https://www.kukinews.com/article/view/kuk202612220016"
+   ]
   }
  ],
  "skipped": [
-  {
-   "time": "2026-12-19T08:19+09:00",
-   "title": "뉴욕연은 총재 \"AI 붐 탓 인플레\" 추가긴축 시사",
-   "reason": "07:13 알림에 이미 포함된 발언의 후속 기사",
-   "link": "https://www.yna.co.kr/view/AKR20261219018400009"
-  },
   {
    "time": "2026-12-19T08:19+09:00",
    "title": "08:13 수집분 나머지 신규(뉴욕증시 종합, 비트코인 미실현손실, 서학개미 순매수, PQC 사이버보안주, 김정은 회동 발언, 바이낸스 해킹, 행사·칼럼 일반)",
@@ -2531,10 +2534,16 @@
    "title": "05:47~08:13 수집분 나머지(뉴욕증시 4일 연속 상승 S&P +0.7%, 앤트로픽 나스닥100 편입 첫날 한때 -12%, 아마존 원전 20년 계약, 무연탄 100% 관세·한국 15% 상한, 증권사 목표가 기사, 국제 일반 등)",
    "reason": "기준 밖이거나 급변 아님(S&P +0.7%). 제목으로만 판단",
    "link": null
+  },
+  {
+   "time": "2026-12-22T10:13+09:00",
+   "title": "08:13~10:13 수집분 나머지(이란 쿠웨이트 美기지 공격 주장 후속, 한은 지방이전 논란, 데스틴파워 상장, 산타랠리 전망, 美 현대차 트레일러 덤핑 판정 단독, 증권사 목표가, 매경 18시대 시각 표기 기사 등)",
+   "reason": "기준 밖·후속·단일 출처. 제목으로만 판단. 이란 건은 08:25 실행에서 국제 일반으로 처리, 유가 급변 확인 시 재검토",
+   "link": null
   }
  ],
- "last_attempt_at": "2026-12-22T09:13+09:00",
- "last_run_note": "뉴스 파일 updated_at 08:13(60분, 90분 미만)이라 재수집 안 함. 지난 실행(08:25) 이후 새 수집분 없음. 美의회 대중 AI칩 수출통제법 가결 건 재확인 시도했으나 검색에 최종 가결 보도 없음(블룸버그 등 \"막바지\" 기사만) → 계속 보류. 알림 없음",
+ "last_attempt_at": "2026-12-22T10:13+09:00",
+ "last_run_note": "뉴스 파일 updated_at 08:13(119분)이라 news.yml 재수집 → 10:13 갱신. 08:25 보류했던 美 수출통제법 하원 가결을 이투데이·쿠키뉴스(331대0)로 교차 확인, 코스피 반응(연합·헤럴드)과 묶어 1건 알림",
  "last_error_resolved": {
   "time": "2026-12-03T20:13+09:00",
   "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
