@@ -128,6 +128,42 @@
    "category": "kr"
   },
   {
+   "title": "이탈리아, 삼성바이오에피스 등 4개 제약사에 과징금 1.4억원",
+   "link": "https://www.yna.co.kr/view/AKR20261223180400109",
+   "published": "2026-12-23T21:56+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "한은 직원 1천여명, 청와대 야간 행진…세종 이전 반대(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261223173351002",
+   "published": "2026-12-23T21:52+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "핀란드, 영공 침범한 드론 추정 비행체 격추",
+   "link": "https://www.yna.co.kr/view/AKR20261223180500082",
+   "published": "2026-12-23T21:48+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"닛산, 도요타와 엔진분야 제휴 협상\"…日자동차 업계 재편 주목",
+   "link": "https://www.yna.co.kr/view/AKR20261223179700073",
+   "published": "2026-12-23T21:34+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "“배당금으로 노후 월세 번다”…직장인 울리는 ETF 등 광고 ‘확’ 뜯어고친다",
    "link": "https://www.mk.co.kr/news/economy/12241142",
    "published": "2026-12-23T21:25+09:00",
@@ -135,6 +171,15 @@
    "source_id": "mk_stock",
    "tier": "press",
    "category": "kr"
+  },
+  {
+   "title": "AI 로봇 경쟁 뒤늦게 뛰어든 유럽…제조업 노하우 활용한다",
+   "link": "https://www.yna.co.kr/view/AKR20261223179000085",
+   "published": "2026-12-23T21:20+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
   },
   {
    "title": "[속보] 미래기금 39조원 투자 개시…내년 말 여유자금 129조원 전망",
@@ -151,6 +196,15 @@
    "published": "2026-12-23T20:52+09:00",
    "source": "연합뉴스 경제",
    "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "피치, 한국 국가신용등급 'AA-' 유지…등급 전망 '안정적'",
+   "link": "https://www.hankyung.com/article/202612239110i",
+   "published": "2026-12-23T20:52+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -6851,16 +6905,16 @@
    "category": "kr_policy"
   }
  ],
- "updated_at": "2026-12-23T20:59+09:00",
+ "updated_at": "2026-12-23T22:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 3,
-   "yna_market": 1,
-   "yna_world": 1,
+   "yna_economy": 1,
+   "yna_market": 0,
+   "yna_world": 4,
    "hk_finance": 0,
-   "hk_economy": 4,
+   "hk_economy": 1,
    "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
