@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-23T20:22+09:00",
+ "last_run_at": "2026-12-23T21:20+09:00",
  "alerted_links": [
   "https://www.yna.co.kr/view/AKR20261119010051091",
   "https://www.mk.co.kr/news/stock/12213396",
@@ -478,23 +478,13 @@
   "https://www.yna.co.kr/view/AKR20261223171400009",
   "https://www.yahoo.com/news/politics/articles/trump-says-ai-chips-export-094646637.html",
   "https://www.yahoo.com/news/articles/trump-says-well-see-asked-233337600.html",
-  "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+  "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+  "https://www.yna.co.kr/view/AKR20261223176700008",
+  "https://www.hankyung.com/article/2026122390927",
+  "https://www.yna.co.kr/view/AKR20261223177000008",
+  "https://www.yna.co.kr/view/AKR20261223177051008"
  ],
  "alerts": [
-  {
-   "time": "2026-11-25T17:15+09:00",
-   "title": "코스피 4,697.51(-6.16%) 마감, 1월 13일 이후 최저 종가, 삼성전자 -9.87% 시총 1천조 하회, SK하이닉스 -11.05%, 외국인 약 1.9조 순매도",
-   "files": [
-    "alerts/2026-11-25/1715_kospi-close-crash.jpg",
-    "alerts/2026-11-25/1715_kospi-close-crash.txt",
-    "alerts/2026-11-25/1715_kospi-close-crash.json"
-   ],
-   "sources": [
-    "https://www.sisajournal-e.com/news/articleView.html?idxno=425321",
-    "https://seoul.co.kr/news/economy/securities/2026/11/25/20261125500206",
-    "https://www.kado.net/news/articleView.html?idxno=2087273"
-   ]
-  },
   {
    "time": "2026-11-25T19:13+09:00",
    "title": "삼성전기 보유 자사주 전량(보통주 200만주·우선주 5만3,430주) 소각 결의, 24일 종가 기준 약 1조7,319억원(장부가 1,467억원의 약 12배), 12월 2일 소각",
@@ -1968,15 +1958,23 @@
     "https://www.yahoo.com/news/articles/trump-says-well-see-asked-233337600.html",
     "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
    ]
+  },
+  {
+   "time": "2026-12-23T21:20+09:00",
+   "title": "피치, 23일 한국 국가신용등급 AA-·전망 '안정적' 유지. 성장률 올해 3.8%·내년 3.7% 전망(AI 반도체 수출 호조), 국가채무비율 올해 42.4%→2030년 51%",
+   "files": [
+    "alerts/2026-12-23/2015_fitch-korea-aa.jpg",
+    "alerts/2026-12-23/2015_fitch-korea-aa.txt",
+    "alerts/2026-12-23/2015_fitch-korea-aa.json"
+   ],
+   "sources": [
+    "https://biz.heraldcorp.com/article/10979030",
+    "https://www.ajunews.com/view/20261223202325911",
+    "https://www.news1.kr/economy/trend/6397197"
+   ]
   }
  ],
  "skipped": [
-  {
-   "time": "2026-12-19T15:13+09:00",
-   "title": "한미 정상회담 후속(비즈니스 회담 종합, 외신 반응)",
-   "reason": "08:19 알림과 같은 사건. 수집 제목과 웹 검색에서 새 관세·투자 합의 발표 확인 안 됨. 본문은 열지 않음. 결과 발표가 나오면 재검토",
-   "link": "https://www.yna.co.kr/view/AKR20261219023451071"
-  },
   {
    "time": "2026-12-19T15:13+09:00",
    "title": "15:13 수집분 나머지 신규 8건(스페이스X 로켓 회수 재도전 2건, 코인 중개 칼럼, 국제·문화 일반)",
@@ -2570,10 +2568,16 @@
    "title": "18:13~20:13 수집분 신규 46건(中 희토류 수출통제 보복 검토, 농협금융 회장 내정, 한은 노조 지방이전 반대, 하나금융 조직개편, 집값 띄우기 점검, 미래기금 투자 개시·코스피 5200 회복 후속, 삼성 파운드리 1.4나노 팀, DB증권 애프터마켓 급등, 지역·국제·인사·기획 일반, 매경 미래 시각 표기 기사 등)",
    "reason": "희토류 보복 '검토'는 연합 1곳, 검색엔 애널리스트 전망만 있어 확인 안 됨. 코스피·미래기금은 앞선 알림·스킵의 후속. 나머지는 인사·정책·지역·기획·시총 상위 30 밖. 제목으로만 판단",
    "link": "https://www.yna.co.kr/view/AKR20261223171500083"
+  },
+  {
+   "time": "2026-12-23T21:20+09:00",
+   "title": "20:13~20:59 수집분 신규(하나금융 인사·조직개편, 호주 해킹 셧다운, 日 중의원 감석법, AI 투자 1년 기획, 초광역특구 사회적대화, 미래기금 투자 개시 속보 재송, ETF 광고 개선, 매경 미래 시각 표기 기사 등)",
+   "reason": "미래기금·코스피 5200은 앞선 스킵의 후속. 나머지는 인사·정책·해외 일반·기획·시총 상위 30 밖으로 기준 밖. 제목으로만 판단",
+   "link": null
   }
  ],
- "last_attempt_at": "2026-12-23T20:22+09:00",
- "last_run_note": "뉴스 파일 18:13(2시간 전)이라 news.yml 재수집 → 20:13 갱신. 신규 46건 중 트럼프 칩법 무역전쟁 발언 1건 알림",
+ "last_attempt_at": "2026-12-23T21:20+09:00",
+ "last_run_note": "뉴스 파일 20:59 갱신(90분 이내)이라 재수집 안 함. 피치 한국 신용등급 유지 1건 알림",
  "last_error_resolved": {
   "time": "2026-12-03T20:13+09:00",
   "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
