@@ -146,11 +146,74 @@
    "category": "kr"
   },
   {
+   "title": "피치, 한국 신용등급 'AA-' 유지…내년 성장률 3.7% 전망(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261223177051008",
+   "published": "2026-12-23T20:52+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "초광역특구 사회적대화 '평행선' 여전…주 52시간 완화 등 이견",
+   "link": "https://www.yna.co.kr/view/AKR20261223177600530",
+   "published": "2026-12-23T20:46+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "AI 투자 광풍 1년…반도체주는 웃고 빅테크는 시험대",
    "link": "https://www.mk.co.kr/news/stock/12241120",
    "published": "2026-12-23T20:27+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "피치, 한국 국가신용등급 'AA-' 유지…전망 '안정적'",
+   "link": "https://www.yna.co.kr/view/AKR20261223177000008",
+   "published": "2026-12-23T20:25+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "日 중의원 비례대표 31석 감축법 통과…전후 최대 규모 삭감",
+   "link": "https://www.yna.co.kr/view/AKR20261223176200073",
+   "published": "2026-12-23T20:18+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "해킹 얼마나 심각하면…호주,온라인서비스 줄줄이 '셧다운'",
+   "link": "https://www.hankyung.com/article/202612239087i",
+   "published": "2026-12-23T20:17+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[속보] 피치, 한국신용등급 'AA-' 유지",
+   "link": "https://www.hankyung.com/article/2026122390927",
+   "published": "2026-12-23T20:16+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[속보] 피치, 한국신용등급 'AA-' 유지",
+   "link": "https://www.yna.co.kr/view/AKR20261223176700008",
+   "published": "2026-12-23T20:15+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
    "tier": "press",
    "category": "kr"
   },
@@ -200,6 +263,15 @@
    "category": "kr"
   },
   {
+   "title": "美반도체 봉쇄에 中'희토류 전면 금수 카드'…글로벌 반도체 비상",
+   "link": "https://www.hankyung.com/article/202612239040i",
+   "published": "2026-12-23T19:43+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "독일 극우 주정부, AfD 당원 총기 소유 금지에 제동",
    "link": "https://www.yna.co.kr/view/AKR20261223174200082",
    "published": "2026-12-23T19:37+09:00",
@@ -234,6 +306,15 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "IPTV '점유율 3분의 1' 제한 규제 폐지",
+   "link": "https://www.hankyung.com/article/2026122390341",
+   "published": "2026-12-23T19:25+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "농협금융 차기 회장에 이세훈 금감원 수석부원장 내정",
@@ -6770,16 +6851,16 @@
    "category": "kr_policy"
   }
  ],
- "updated_at": "2026-12-23T20:13+09:00",
+ "updated_at": "2026-12-23T20:59+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 10,
+   "yna_economy": 3,
    "yna_market": 1,
-   "yna_world": 6,
-   "hk_finance": 9,
-   "hk_economy": 40,
+   "yna_world": 1,
+   "hk_finance": 0,
+   "hk_economy": 4,
    "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
