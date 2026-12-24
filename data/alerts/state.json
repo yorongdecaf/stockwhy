@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-24T08:12+09:00",
+ "last_run_at": "2026-12-24T09:25+09:00",
  "alerted_links": [
   "https://www.yna.co.kr/view/AKR20261119010051091",
   "https://www.mk.co.kr/news/stock/12213396",
@@ -491,23 +491,12 @@
   "https://www.yna.co.kr/view/AKR20261223183500072",
   "https://www.yna.co.kr/view/AKR20261223183551072",
   "https://www.hankyung.com/article/202612239181i",
-  "https://www.hankyung.com/article/202612239198i"
+  "https://www.hankyung.com/article/202612239198i",
+  "https://www.yna.co.kr/view/AKR20261224018051003",
+  "https://www.yna.co.kr/view/AKR20261224018000003",
+  "https://www.hankyung.com/article/2026122494857"
  ],
  "alerts": [
-  {
-   "time": "2026-11-26T07:13+09:00",
-   "title": "나스닥 장중 -4.6% → -0.62% 마감(23,585.80), S&P500 -0.25%, 엔비디아 장중 -9%대 → -3.91%, AI 투자 우려·PCE·관세",
-   "files": [
-    "alerts/2026-11-26/0600_nasdaq-rollercoaster.jpg",
-    "alerts/2026-11-26/0600_nasdaq-rollercoaster.txt",
-    "alerts/2026-11-26/0600_nasdaq-rollercoaster.json"
-   ],
-   "sources": [
-    "https://abcnews.com/Business/stocks-tumble-tech-sell-off-resumes-nvidia-falls/story?id=138442070",
-    "https://www.kmib.co.kr/article/20261126500040",
-    "https://www.yna.co.kr/view/AKR20261126001100072"
-   ]
-  },
   {
    "time": "2026-11-26T07:13+09:00",
    "title": "USTR 301조 과잉생산 관세안 14개 경제주체, 한국·일본·EU·대만 15% 상한 유지, 중국 20%, 한국 불충분 시 최대 25%, 1월 공청회",
@@ -1982,15 +1971,23 @@
     "https://www.hankyung.com/article/202612239198i",
     "https://qz.com/how-core-pce-inflation-rose-from-3-in-august-to-3-4-in-november"
    ]
+  },
+  {
+   "time": "2026-12-24T09:25+09:00",
+   "title": "SK하이닉스 24일 공시: AI·반도체 외부 펀드에 100억달러(약 13조4000억원) 출자, 2027년 1~12월 분기별 납입. 설비투자·FCF 50% 이상 주주환원 유지",
+   "files": [
+    "alerts/2026-12-24/0744_skhynix-ai-fund.jpg",
+    "alerts/2026-12-24/0744_skhynix-ai-fund.txt",
+    "alerts/2026-12-24/0744_skhynix-ai-fund.json"
+   ],
+   "sources": [
+    "https://www.hankyung.com/article/2026122494857",
+    "https://www.etoday.co.kr/news/view/2664898",
+    "https://www.yna.co.kr/view/AKR20261224018051003"
+   ]
   }
  ],
  "skipped": [
-  {
-   "time": "2026-12-19T16:18+09:00",
-   "title": "나머지 신규(목표주가 비교, ETF·유통 칼럼, 구글 연구원 AI 경고, 카리브해 정세, 회담 외신 반응)",
-   "reason": "칼럼·기준 밖·기존 알림 후속. 제목으로만 판단",
-   "link": null
-  },
   {
    "time": "2026-12-19T17:18+09:00",
    "title": "베선트, 러트닉 엔비디아(메가스피드) 책임 전가에 반발, 마러라고행",
@@ -2584,10 +2581,16 @@
    "title": "22:13~07:13 수집분 나머지(美 3분기 GDP 확정치 4.3% 잠정치와 동일, 한은 12월 소비자동향조사 소비심리 석달째 후퇴, 국제유가 3%대 급락, 스페이스X 엔비디아칩 구매 보도, 뉴욕증시 나스닥 1.1%↑ 반등, 희토류주 급랭, 쿠팡 공정위, 농협금융 회장, 국제 일반·매경 미래 시각 표기 기사 등)",
    "reason": "GDP는 잠정치와 같아 새 정보 없음. 소비심리는 주요 지표 기준 밖(보조 지표). 유가·뉴욕증시는 급변 아님, 희토류주는 휴전 연장 알림의 후속. 스페이스X는 단일 보도. 나머지 기준 밖. 제목으로만 판단",
    "link": null
+  },
+  {
+   "time": "2026-12-24T09:25+09:00",
+   "title": "07:13~09:13 수집분 나머지(코스피 1.34% 상승 개장 5,293, 美매치법 SMIC 영향, 트럼프 동맹 美제품 구매 압박, 앤트로픽 11% 반등, 우크라·러 성탄 휴전, 증권사 리포트·목표가, 유통·생활 기사, 매경 미래 시각 표기 기사 등)",
+   "reason": "코스피 상승은 급변 아님, 뉴욕증시·휴전 관련은 앞선 알림의 후속. 나머지는 리포트·해외 일반·생활·기획으로 기준 밖. 제목으로만 판단",
+   "link": null
   }
  ],
- "last_attempt_at": "2026-12-24T07:40+09:00",
- "last_run_note": "07:12 news.yml 재수집(03:55 갱신분 90분 초과) → 07:13 갱신. 알림 2건: 미중 무역휴전 6개월 연장, 美 11월 근원 PCE 3.4%(23:13 실행 시 미수집분)",
+ "last_attempt_at": "2026-12-24T09:25+09:00",
+ "last_run_note": "09:12 news.yml 재수집(07:13 갱신분 90분 초과) → 09:13 갱신. 알림 1건: SK하이닉스 AI·반도체 펀드 13.4조 출자",
  "last_error_resolved": {
   "time": "2026-12-03T20:13+09:00",
   "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
