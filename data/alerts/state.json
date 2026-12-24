@@ -1,7 +1,6 @@
 {
- "last_run_at": "2026-12-24T23:13+09:00",
+ "last_run_at": "2026-12-25T07:20+09:00",
  "alerted_links": [
-  "https://www.yna.co.kr/view/AKR20261119010051091",
   "https://www.mk.co.kr/news/stock/12213396",
   "https://www.mk.co.kr/news/stock/12213291",
   "https://www.mk.co.kr/news/stock/12213253",
@@ -497,23 +496,13 @@
   "https://www.hankyung.com/article/2026122494857",
   "https://www.yna.co.kr/view/AKR20261224170800530",
   "https://www.fnnews.com/news/202612242046085714",
-  "https://news.bizwatch.co.kr/article/market/2026/12/24/0035"
+  "https://news.bizwatch.co.kr/article/market/2026/12/24/0035",
+  "https://www.yna.co.kr/view/AKR20261225003600071",
+  "https://www.yna.co.kr/view/AKR20261225003651071",
+  "https://www.yna.co.kr/view/AKR20261225006900071",
+  "https://www.hankyung.com/article/202612251685i"
  ],
  "alerts": [
-  {
-   "time": "2026-11-26T08:25+09:00",
-   "title": "美연준 11월 베이지북: 12개 지역 중 8곳 성장·4곳 보합, 임금·복리후생 '소폭'→'완만한' 상승, 물가 완만한 상승, 에너지·운송·관세 비용 압박",
-   "files": [
-    "alerts/2026-11-26/0800_fed-beige-book.jpg",
-    "alerts/2026-11-26/0800_fed-beige-book.txt",
-    "alerts/2026-11-26/0800_fed-beige-book.json"
-   ],
-   "sources": [
-    "https://www.yna.co.kr/view/AKR20261126018300072",
-    "https://www.investing.com/news/economy-news/fed-beige-book-shows-slight-growth-sticky-inflation-ahead-of-dec-meeting-5051430",
-    "https://www.newsquawk.com/headlines/fed-beige-book-eight-of-the-twelve-federal-reserve-districts-reported-growth-in-the-slight-to-moderate-range-while-four-districts-reported-no-change"
-   ]
-  },
   {
    "time": "2026-11-26T10:13+09:00",
    "title": "한은 금통위 기준금리 연 3.00%→3.25% 0.25%p 인상(석 달 만), 올해 성장률 전망 3.9%, 내년 2.9%→4.1% 상향, 반도체 호황·물가 부담",
@@ -1989,15 +1978,23 @@
     "https://news.bizwatch.co.kr/article/market/2026/12/24/0035",
     "https://www.etoday.co.kr/news/view/2665319"
    ]
+  },
+  {
+   "time": "2026-12-25T07:20+09:00",
+   "title": "트럼프 24일(현지) NBC 인터뷰: 대중 칩 수출통제법(수출통제 현대화법) \"문제 많을 수 있지만 서명하겠다\"·거부권 안 씀(번역). 하루 전 WSJ엔 무역전쟁 경고. 백악관 서명 시점 미확인",
+   "files": [
+    "alerts/2026-12-25/0712_trump-sign-chipbill.jpg",
+    "alerts/2026-12-25/0712_trump-sign-chipbill.txt",
+    "alerts/2026-12-25/0712_trump-sign-chipbill.json"
+   ],
+   "sources": [
+    "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
+    "https://www.yahoo.com/news/politics/articles/trump-tells-nbc-sign-chip-211340925.html",
+    "https://www.yna.co.kr/view/AKR20261225003600071 (제목 기준, WebFetch 권한 대기 만료로 못 엶)"
+   ]
   }
  ],
  "skipped": [
-  {
-   "time": "2026-12-19T21:14+09:00",
-   "title": "새 수집분 없음(최신 수집 20:13)",
-   "reason": "20:13 이후 나온 기사는 아직 수집되지 않음. 다음 실행에서 20:13 이후 발행분부터 확인할 것. 웹 검색은 과거 자료만 나와 새 소식 유무를 확인하지 못함(본문은 열지 않음)",
-   "link": null
-  },
   {
    "time": "2026-12-19T22:13+09:00",
    "title": "새 기사 없음(22:13 재수집)",
@@ -2591,10 +2588,16 @@
    "title": "20:13~21:07 수집분 나머지 7건(우리금융 인사, 네덜란드 메타 안경 판매중지, 국가자격시험 AI부정, 베들레헴, 파키스탄 테러, 서울대병원 개인정보 유출, AI 사이버범죄 기획)",
    "reason": "인사·국제·사회·기획으로 기준 밖. 제목으로만 판단",
    "link": null
+  },
+  {
+   "time": "2026-12-25T07:20+09:00",
+   "title": "21:07~07:13 수집분 나머지(뉴욕증시 산타랠리 상승 마감, 국민연금 한도 후속, 中대사관 '단호 대응', 앤트로픽 상장후 최고가, 美 IPO 통계, 국제유가 혼조, 쿠바·국제 일반, 코스피 전망 성적표, 리튬, 생활 기사, 매경 미래 시각 표기 기사 등)",
+   "reason": "中대사관 반응은 연합 1곳만 확인돼 카드에서 뺌. 뉴욕증시는 급변 아님. 국민연금은 21:12 알림 후속. 나머지 기준 밖·전망·국제 일반. 제목으로만 판단",
+   "link": "https://www.yna.co.kr/view/AKR20261225006900071"
   }
  ],
- "last_attempt_at": "2026-12-24T23:13+09:00",
- "last_run_note": "뉴스 파일 21:07 갱신(126분 전)이라 news.yml 재수집(23:13 갱신). 신규 6건: 국민연금 국내주식 한도(이미 알림한 사건 후속), 러·우크라·북한 국제 기사, 한경 엔비디아 자사주 분석 기사(분석·칼럼성) → 기준 미달. 알림 없음",
+ "last_attempt_at": "2026-12-25T07:20+09:00",
+ "last_run_note": "news 04:05 갱신(187분 전)이라 news.yml 재수집(07:13 갱신). 트럼프 칩법 서명 방침 1건 알림",
  "last_error_resolved": {
   "time": "2026-12-03T20:13+09:00",
   "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
