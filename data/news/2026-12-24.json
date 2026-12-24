@@ -92,6 +92,69 @@
    "category": "kr"
   },
   {
+   "title": "[인사] 우리금융그룹",
+   "link": "https://www.yna.co.kr/view/AKR20261224172000002",
+   "published": "2026-12-24T21:03+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "네덜란드, 메타에 스마트안경 판매 중지 명령…\"사생활 침해\"",
+   "link": "https://www.yna.co.kr/view/AKR20261224171400098",
+   "published": "2026-12-24T20:54+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "국가자격시험 AI부정 검증대상 8천901명 추려…\"의심단계 아냐\"",
+   "link": "https://www.yna.co.kr/view/AKR20261224170600530",
+   "published": "2026-12-24T20:44+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[월드&포토] 최악은 지났다?…조심스러운 희망에 들뜬 베들레헴 성탄 전야",
+   "link": "https://www.yna.co.kr/view/AKR20261224171200079",
+   "published": "2026-12-24T20:44+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "국민연금, 국내주식 투자비중 허용범위 축소…환헤지 1년 연장",
+   "link": "https://www.yna.co.kr/view/AKR20261224170800530",
+   "published": "2026-12-24T20:36+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "파키스탄 장례식장서 자살폭탄테러…최소 27명 사망",
+   "link": "https://www.yna.co.kr/view/AKR20261224171000084",
+   "published": "2026-12-24T20:22+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "서울대병원 환자 개인정보 유출…카드결제 위탁업체 해킹",
+   "link": "https://www.yna.co.kr/view/AKR20261224170700002",
+   "published": "2026-12-24T20:15+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "[단독] 수은, 한화오션 공적자금 회수 시동거나…1.3조 영구채 분할요청",
    "link": "https://www.mk.co.kr/news/stock/12242046",
    "published": "2026-12-24T20:10+09:00",
@@ -108,6 +171,15 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "몇 달 걸리던 해킹이 단 3시간에…AI가 키운 사이버범죄 공포",
+   "link": "https://www.hankyung.com/article/202612241528i",
+   "published": "2026-12-24T19:51+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "프랑스, 성탄절·새해 앞두고 테러 경계 강화",
@@ -6419,17 +6491,17 @@
    "category": "kr_policy"
   }
  ],
- "updated_at": "2026-12-24T20:13+09:00",
+ "updated_at": "2026-12-24T21:07+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 4,
-   "yna_market": 4,
-   "yna_world": 7,
-   "hk_finance": 1,
-   "hk_economy": 33,
-   "mk_stock": 1,
+   "yna_economy": 3,
+   "yna_market": 1,
+   "yna_world": 3,
+   "hk_finance": 0,
+   "hk_economy": 1,
+   "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
