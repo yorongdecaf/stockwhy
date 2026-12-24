@@ -2,6 +2,15 @@
  "date": "2026-12-24",
  "items": [
   {
+   "title": "[단독] 수은, 한화오션 공적자금 회수 시동거나…1.3조 영구채 분할요청",
+   "link": "https://www.mk.co.kr/news/stock/12242046",
+   "published": "2026-12-24T20:10+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "美 반도체주 반등에 코스피, 5300선 목전…삼전닉스 동반 상승",
    "link": "https://www.mk.co.kr/news/stock/12241966",
    "published": "2026-12-24T18:47+09:00",
@@ -79,6 +88,42 @@
    "published": "2026-12-24T13:50+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "다카이치 '불통' 도마에도…자민당, 총리 국회출석 축소 추진",
+   "link": "https://www.yna.co.kr/view/AKR20261224068700073",
+   "published": "2026-12-24T11:12+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "은행연합회 해킹사고…대출모집인 5만9천명 정보 유출",
+   "link": "https://www.yna.co.kr/view/AKR20261224070500002",
+   "published": "2026-12-24T11:11+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "몰디브, 72년 지켜온 사형집행 유예 폐기…야권 반대에도 강행",
+   "link": "https://www.yna.co.kr/view/AKR20261224065800009",
+   "published": "2026-12-24T11:08+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "대구·경북 소비심리 위축…경기·취업 전망 나빠져",
+   "link": "https://www.yna.co.kr/view/AKR20261224065600053",
+   "published": "2026-12-24T11:03+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -4007,17 +4052,17 @@
    "category": "kr_policy"
   }
  ],
- "updated_at": "2026-12-24T11:13+09:00",
+ "updated_at": "2026-12-24T11:18+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 40,
-   "yna_market": 15,
-   "yna_world": 11,
-   "hk_finance": 15,
-   "hk_economy": 17,
-   "mk_stock": 4,
+   "yna_economy": 2,
+   "yna_market": 0,
+   "yna_world": 2,
+   "hk_finance": 0,
+   "hk_economy": 0,
+   "mk_stock": 1,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
