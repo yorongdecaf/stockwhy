@@ -2,6 +2,15 @@
  "date": "2026-12-24",
  "items": [
   {
+   "title": "국민연금, 상승장때 늘린 국내주식 한도 다시 낮춰",
+   "link": "https://www.mk.co.kr/news/stock/12242674",
+   "published": "2026-12-25T07:59+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "“K바이오? 제가 잘한겁니다만”…삼성에피스 나홀로 급등한 이유",
    "link": "https://www.mk.co.kr/news/it/12242612",
    "published": "2026-12-25T04:30+09:00",
@@ -92,11 +101,56 @@
    "category": "kr"
   },
   {
+   "title": "키이우 성탄절엔 '호두까기 인형'이 없다…러 작품 줄퇴출",
+   "link": "https://www.yna.co.kr/view/AKR20261224173600109",
+   "published": "2026-12-24T22:22+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "러시아 외교관 \"북한은 진정한 전략적 동반자…보답할 것\"",
+   "link": "https://www.yna.co.kr/view/AKR20261224173900108",
+   "published": "2026-12-24T22:13+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "불안한 성탄 휴전…러·우크라, 서로 합의 위반 주장(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261224162451109",
+   "published": "2026-12-24T21:42+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "국민연금, 내년 국내주식 비중 상한 24.8%…환헤지 1년 연장(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261224170851530",
+   "published": "2026-12-24T21:10+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "[인사] 우리금융그룹",
    "link": "https://www.yna.co.kr/view/AKR20261224172000002",
    "published": "2026-12-24T21:03+09:00",
    "source": "연합뉴스 경제",
    "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "44% 추락한 엔비디아에 남은 비장의 카드…400조 자사주 매입 가능",
+   "link": "https://www.hankyung.com/article/202612241570i",
+   "published": "2026-12-24T20:55+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -6491,17 +6545,17 @@
    "category": "kr_policy"
   }
  ],
- "updated_at": "2026-12-24T21:07+09:00",
+ "updated_at": "2026-12-24T23:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 3,
+   "yna_economy": 0,
    "yna_market": 1,
    "yna_world": 3,
    "hk_finance": 0,
    "hk_economy": 1,
-   "mk_stock": 0,
+   "mk_stock": 1,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
