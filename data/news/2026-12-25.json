@@ -65,6 +65,24 @@
    "category": "kr"
   },
   {
+   "title": "러·우크라 이틀째 불안한 성탄 휴전…푸틴 '휴전 확대' 선그어",
+   "link": "https://www.yna.co.kr/view/AKR20261225057900109",
+   "published": "2026-12-25T19:27+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "교황, 성탄 미사서 AI 위험성 또 경고…전쟁도 비판",
+   "link": "https://www.yna.co.kr/view/AKR20261225057000109",
+   "published": "2026-12-25T19:17+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "“코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니",
    "link": "https://www.mk.co.kr/news/stock/12242729",
    "published": "2026-12-25T18:46+09:00",
@@ -3395,22 +3413,22 @@
    "category": "kr_policy"
   }
  ],
- "updated_at": "2026-12-25T19:13+09:00",
+ "updated_at": "2026-12-25T20:56+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
    "yna_economy": 0,
    "yna_market": 0,
-   "yna_world": 5,
-   "hk_finance": 8,
-   "hk_economy": 18,
-   "mk_stock": 4,
+   "yna_world": 2,
+   "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
   },
   "errors": {
+   "hk_finance": "HTTPError: HTTP Error 403: Forbidden",
+   "hk_economy": "HTTPError: HTTP Error 403: Forbidden",
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
   }
  }
