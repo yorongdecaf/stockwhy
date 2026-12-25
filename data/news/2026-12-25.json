@@ -2,6 +2,15 @@
  "date": "2026-12-25",
  "items": [
   {
+   "title": "몸값 낮아진 게 되레 약 됐나...코스닥 새내기株 일제히 급등",
+   "link": "https://www.mk.co.kr/news/stock/12242823",
+   "published": "2026-12-25T23:46+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "로봇산업 기대감에…현대차 주가 20% ‘껑충’ [이주의 Bull기둥]",
    "link": "https://www.mk.co.kr/news/stock/12242782",
    "published": "2026-12-25T22:26+09:00",
@@ -25,6 +34,105 @@
    "published": "2026-12-25T17:54+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[연합뉴스 이 시각 헤드라인] - 15:00",
+   "link": "https://www.yna.co.kr/view/AKR20261225037900011",
+   "published": "2026-12-25T15:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "세계의 날씨(12월25일)",
+   "link": "https://www.yna.co.kr/view/AKR20261225039400009",
+   "published": "2026-12-25T15:00+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정",
+   "link": "https://www.yna.co.kr/view/AKR20261225038051002",
+   "published": "2026-12-25T14:54+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "뉴욕 맨해튼 대저택 1천800여억원에 팔려…단독주택 역대 최고가",
+   "link": "https://www.yna.co.kr/view/AKR20261225038400009",
+   "published": "2026-12-25T14:49+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\"",
+   "link": "https://www.yna.co.kr/view/AKR20261225038000002",
+   "published": "2026-12-25T14:43+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"日혼다, 닛산에 출자 협의…장래 경영 통합 가능성도 논의\"",
+   "link": "https://www.yna.co.kr/view/AKR20261225036900073",
+   "published": "2026-12-25T14:20+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[쇼츠] 에스토니아, K9 자주포 마지막 물량 36문 인수",
+   "link": "https://www.yna.co.kr/view/AKR20261225036100704",
+   "published": "2026-12-25T14:06+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "로봇 손가락에 하루 새 20% 급등…울던 부품주의 반전",
+   "link": "https://www.hankyung.com/article/202612240815i",
+   "published": "2026-12-25T14:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "뒤숭숭한 쿠바…마을 곳곳 로켓 발사대에 폭발음까지",
+   "link": "https://www.yna.co.kr/view/AKR20261225035600009",
+   "published": "2026-12-25T13:55+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "中, 기업 해외송금 문턱 낮춘다…한국 기업 자금 운용 숨통 [차이나 워치]",
+   "link": "https://www.hankyung.com/article/202612252094i",
+   "published": "2026-12-25T13:39+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "'개미들, 이번에도 실수하면 안 됩니다'…뼈 때리는 조언 [2027 증시를 묻다]",
+   "link": "https://www.hankyung.com/article/2026121133756",
+   "published": "2026-12-25T13:37+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
    "tier": "press",
    "category": "kr"
   },
@@ -2792,15 +2900,15 @@
    "category": "kr_policy"
   }
  ],
- "updated_at": "2026-12-25T13:40+09:00",
+ "updated_at": "2026-12-25T15:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 0,
+   "yna_economy": 3,
    "yna_market": 0,
-   "yna_world": 0,
-   "hk_finance": 0,
+   "yna_world": 5,
+   "hk_finance": 2,
    "hk_economy": 1,
    "mk_stock": 1,
    "cnbc_economy": 0,
