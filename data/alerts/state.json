@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-12-25T21:12+09:00",
+  "last_run_at": "2026-12-25T22:13+09:00",
   "alerted_links": [
     "https://www.mk.co.kr/news/stock/12213396",
     "https://www.mk.co.kr/news/stock/12213291",
@@ -2596,8 +2596,8 @@
       "link": null
     }
   ],
-  "last_attempt_at": "2026-12-25T21:12+09:00",
-  "last_run_note": "news 20:56 수집분 확인(updated_at 90분 이내라 재수집 생략). 신규 후보(신한은행 포토·한전KPS 사장 인사·스마트링 판매·벨기에 정보기관 경고·교황 성탄 미사 등)는 인사·행사·생활·국제 일반, 나머지는 20:13에 이미 판단한 건으로 기준 미충족, 알림 없음(성탄절 미·국내 휴장)",
+  "last_attempt_at": "2026-12-25T22:13+09:00",
+  "last_run_note": "news updated_at 20:56(77분 전, 90분 이내라 재수집 생략). 21:12 실행 이후 새로 수집된 항목 없음(모든 항목 이미 판단분), 알림 없음(성탄절 미·국내 휴장)",
   "last_error_resolved": {
     "time": "2026-12-03T20:13+09:00",
     "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
