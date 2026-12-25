@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-12-25T10:12+09:00",
+  "last_run_at": "2026-12-25T11:13+09:00",
   "alerted_links": [
     "https://www.mk.co.kr/news/stock/12213396",
     "https://www.mk.co.kr/news/stock/12213291",
@@ -2596,8 +2596,8 @@
       "link": null
     }
   ],
-  "last_attempt_at": "2026-12-25T09:15+09:00",
-  "last_run_note": "news 07:13→09:13 재수집(dispatch). 08:13 이후 신규 후보 검토, 기준 충족 없음, 알림 없음",
+  "last_attempt_at": "2026-12-25T11:13+09:00",
+  "last_run_note": "news 09:13→11:13 재수집(dispatch). 10:12 이후 신규 후보(엔비디아 투자 전망·AI 투자 전망·달러/원화 분석 등) 검토, 기준 충족 없음, 알림 없음",
   "last_error_resolved": {
     "time": "2026-12-03T20:13+09:00",
     "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
