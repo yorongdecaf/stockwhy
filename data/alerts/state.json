@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-12-25T17:12+09:00",
+  "last_run_at": "2026-12-25T18:13+09:00",
   "alerted_links": [
     "https://www.mk.co.kr/news/stock/12213396",
     "https://www.mk.co.kr/news/stock/12213291",
@@ -2596,8 +2596,8 @@
       "link": "https://www.hankyung.com/article/202612251927i"
     }
   ],
-  "last_attempt_at": "2026-12-25T17:12+09:00",
-  "last_run_note": "news 15:13 수집본 2시간 경과로 news.yml dispatch → 17:13 갱신. 신규 중 기준 충족·사실 확인된 건 없음, 알림 없음",
+  "last_attempt_at": "2026-12-25T18:13+09:00",
+  "last_run_note": "news 17:13 수집본(60분 경과, 재수집 불필요). 신규 후보(외국계 내년 전망·KB증권 조직개편·中 관영매체 논평·한은 세종 이전 정치 발언 등)는 전망·인사·논평으로 기준 미충족, 알림 없음",
   "last_error_resolved": {
     "time": "2026-12-03T20:13+09:00",
     "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
