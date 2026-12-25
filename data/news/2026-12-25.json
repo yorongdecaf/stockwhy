@@ -47,6 +47,24 @@
    "category": "kr"
   },
   {
+   "title": "핀란드 \"영공서 격추한 비행체, 폭발물 탑재 러 미사일인 듯\"",
+   "link": "https://www.yna.co.kr/view/AKR20261225064600098",
+   "published": "2026-12-25T23:05+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "이스라엘군, 성탄 전야 가자지구 공습…\"무기 제조시설 파괴\"",
+   "link": "https://www.yna.co.kr/view/AKR20261225064500099",
+   "published": "2026-12-25T22:55+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "“40억 건물주도 은퇴가 두렵다”…부동산 부자들이 뒤늦게 후회하는 이유",
    "link": "https://www.mk.co.kr/news/realestate/12242785",
    "published": "2026-12-25T22:46+09:00",
@@ -56,6 +74,15 @@
    "category": "kr"
   },
   {
+   "title": "중국, 역외송금 규정 완화 방침…해외 진출 기업 지원",
+   "link": "https://www.yna.co.kr/view/AKR20261225064400089",
+   "published": "2026-12-25T22:43+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "로봇산업 기대감에…현대차 주가 20% ‘껑충’ [이주의 Bull기둥]",
    "link": "https://www.mk.co.kr/news/stock/12242782",
    "published": "2026-12-25T22:26+09:00",
@@ -63,6 +90,69 @@
    "source_id": "mk_stock",
    "tier": "press",
    "category": "kr"
+  },
+  {
+   "title": "성탄 휴전 중에도…푸틴, 내년 28만6천명 징집령 서명",
+   "link": "https://www.yna.co.kr/view/AKR20261225063300109",
+   "published": "2026-12-25T22:02+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "교황 \"우크라·가자·수단 아이들의 어둠, 아기예수가 밝혀\"(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261225057051109",
+   "published": "2026-12-25T21:53+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "中, 美반도체법에 \"단호히 반격\" 거듭 경고(종합2보)",
+   "link": "https://www.yna.co.kr/view/AKR20261225049352089",
+   "published": "2026-12-25T21:41+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "유연석도 조심히 접는다?…20대 '아이폰 사랑' 돌변한 이유 [뒤집힌 폰심②]",
+   "link": "https://www.hankyung.com/article/202612240658g",
+   "published": "2026-12-25T21:38+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "5년 전 3만원이면 샀는데…크리스마스 케이크값에 '깜짝'",
+   "link": "https://www.hankyung.com/article/2026122525987",
+   "published": "2026-12-25T21:17+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "키스하고 질투하고 코딩하고…오픈AI 에이전트들 기이한 결혼식",
+   "link": "https://www.yna.co.kr/view/AKR20261225063000009",
+   "published": "2026-12-25T21:12+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "트럼프 보고 있나…독일 소도시 호수, 온타리오로 개명",
+   "link": "https://www.yna.co.kr/view/AKR20261225062900098",
+   "published": "2026-12-25T20:54+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
   },
   {
    "title": "러·우크라 이틀째 불안한 성탄 휴전…푸틴 '휴전 확대' 선그어",
@@ -3413,22 +3503,22 @@
    "category": "kr_policy"
   }
  ],
- "updated_at": "2026-12-25T20:56+09:00",
+ "updated_at": "2026-12-25T23:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
    "yna_economy": 0,
    "yna_market": 0,
-   "yna_world": 2,
+   "yna_world": 8,
+   "hk_finance": 0,
+   "hk_economy": 2,
    "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
   },
   "errors": {
-   "hk_finance": "HTTPError: HTTP Error 403: Forbidden",
-   "hk_economy": "HTTPError: HTTP Error 403: Forbidden",
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
   }
  }
