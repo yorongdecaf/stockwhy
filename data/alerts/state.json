@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-12-25T22:13+09:00",
+  "last_run_at": "2026-12-25T23:13+09:00",
   "alerted_links": [
     "https://www.mk.co.kr/news/stock/12213396",
     "https://www.mk.co.kr/news/stock/12213291",
@@ -2596,8 +2596,8 @@
       "link": null
     }
   ],
-  "last_attempt_at": "2026-12-25T22:13+09:00",
-  "last_run_note": "news updated_at 20:56(77분 전, 90분 이내라 재수집 생략). 21:12 실행 이후 새로 수집된 항목 없음(모든 항목 이미 판단분), 알림 없음(성탄절 미·국내 휴장)",
+  "last_attempt_at": "2026-12-25T23:13+09:00",
+  "last_run_note": "news.yml 재수집(updated_at 23:13). 신규 10건(국제 정세·中 반도체법 반발 후속·中 역외송금 완화 후속·생활 기사) 모두 알림 기준 미충족, 알림 없음(성탄절 미·국내 휴장)",
   "last_error_resolved": {
     "time": "2026-12-03T20:13+09:00",
     "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
