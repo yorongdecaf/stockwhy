@@ -2,6 +2,159 @@
  "date": "2026-12-26",
  "items": [
   {
+   "title": "“산타가 코스닥에 찾아올까”…20년 중 17번 코스피 앞섰다는데",
+   "link": "https://www.mk.co.kr/news/stock/12243092",
+   "published": "2026-12-26T16:02+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "“어디서 코스닥 투자했다 말도 못해”...올해 코스피 24%, 코스닥 -20%",
+   "link": "https://www.mk.co.kr/news/stock/12243088",
+   "published": "2026-12-26T15:35+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[분양캘린더] 올해 마지막주 인천 영종 등 전국 3천432가구 공급",
+   "link": "https://www.yna.co.kr/view/AKR20261224137000003",
+   "published": "2026-12-26T07:05+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "코스피 외국인 비중 8개월만에 최저…새해 다시 돌아올까",
+   "link": "https://www.yna.co.kr/view/AKR20261225019100008",
+   "published": "2026-12-26T07:05+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "대한항공, 29% 낮춘 운임등급 신설…중복 스케줄↓·주요노선↑",
+   "link": "https://www.yna.co.kr/view/AKR20261224171500003",
+   "published": "2026-12-26T07:01+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "순환매 장세속 다시 '빚투'?…신용융자잔고 15거래일 연속 증가",
+   "link": "https://www.yna.co.kr/view/AKR20261225017700008",
+   "published": "2026-12-26T07:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[신상잇슈] 해태제과 '저당 한입 연양갱'·메가커피 '라 크레페 인페르노'",
+   "link": "https://www.yna.co.kr/view/AKR20261224078200030",
+   "published": "2026-12-26T07:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[금주핫템] 탑텐 '에어테크 볼륨파카'·레고 '테크닉 페라리 F80 자동차'",
+   "link": "https://www.yna.co.kr/view/AKR20261224048700030",
+   "published": "2026-12-26T07:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "음식 넘어 뷰티·패션까지 '1시간컷'…배민, 퀵커머스 영역 확장",
+   "link": "https://www.yna.co.kr/view/AKR20261225023400030",
+   "published": "2026-12-26T07:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "이란, 전쟁 중에도 내부단속 고삐…시위대 처형·대규모 감시망",
+   "link": "https://www.yna.co.kr/view/AKR20261226007200072",
+   "published": "2026-12-26T06:47+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "쿠웨이트 \"이라크 무장단체 드론 공격 받아\"(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261226001951099",
+   "published": "2026-12-26T06:14+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "연 30% 성장하는 신약개발AI 시장…\"바이오·AI시대, 韓에 기회\"",
+   "link": "https://www.yna.co.kr/view/AKR20261224147700017",
+   "published": "2026-12-26T06:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "진짜 연 8% 맞나?…예·적금 금리조건 이곳에서 한눈에",
+   "link": "https://www.hankyung.com/article/202612241095i",
+   "published": "2026-12-26T06:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"먹고 환불, 공짜로 받고 되팔고\"…세계로 번진 '거지 소비' [권용훈의 트렌드워치]",
+   "link": "https://www.hankyung.com/article/202612239164i",
+   "published": "2026-12-26T06:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"美 칩수출통제법, 中과의 AI 기술 격차 2개월 더 벌릴 것\"",
+   "link": "https://www.yna.co.kr/view/AKR20261226003800071",
+   "published": "2026-12-26T05:41+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"개발보단 보존\"…클린트 이스트우드의 부동산 사업 스타일",
+   "link": "https://www.yna.co.kr/view/AKR20261226003400075",
+   "published": "2026-12-26T05:31+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "한반도 서해상 '미확인 이상현상', 美국방부 UFO 사이트에 공개",
+   "link": "https://www.yna.co.kr/view/AKR20261226002300071",
+   "published": "2026-12-26T04:07+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "내년 삼전닉스 260조 주주환원 전망…코스피 수급 판이 바뀐다 [김태홍의 포트폴리오]",
    "link": "https://www.mk.co.kr/news/stock/12243051",
    "published": "2026-12-26T02:46+09:00",
@@ -2099,20 +2252,20 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-26T03:23+09:00",
+ "updated_at": "2026-12-26T07:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 40,
-   "yna_market": 26,
-   "yna_world": 40,
-   "hk_finance": 40,
-   "hk_economy": 40,
-   "mk_stock": 40,
-   "cnbc_economy": 3,
-   "cnbc_finance": 3,
-   "bok": 1
+   "yna_economy": 7,
+   "yna_market": 1,
+   "yna_world": 5,
+   "hk_finance": 0,
+   "hk_economy": 2,
+   "mk_stock": 2,
+   "cnbc_economy": 0,
+   "cnbc_finance": 0,
+   "bok": 0
   },
   "errors": {
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
