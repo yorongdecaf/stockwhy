@@ -2,11 +2,110 @@
  "date": "2026-12-25",
  "items": [
   {
+   "title": "“코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니",
+   "link": "https://www.mk.co.kr/news/stock/12242729",
+   "published": "2026-12-25T18:46+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "KB증권, IB 3개 그룹서 2개로 재편...AI·디지털본부 대표 직속으로",
    "link": "https://www.mk.co.kr/news/society/12242713",
    "published": "2026-12-25T17:54+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"하정우 결혼 답례품 나도\"…성수동 팝업에 4500명 몰렸다",
+   "link": "https://www.hankyung.com/article/202612241216i",
+   "published": "2026-12-25T11:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "엔비디아 올해 93조원 투자…내년에는 줄어드나",
+   "link": "https://www.yna.co.kr/view/AKR20261225025200009",
+   "published": "2026-12-25T10:55+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "튀르키예, 러 방공망 7년만에 처분 임박…美F-35 도입 속도전",
+   "link": "https://www.yna.co.kr/view/AKR20261225019900009",
+   "published": "2026-12-25T10:50+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "내년 AI 투자 둔화냐 질주냐…엇갈리는 월가 전망",
+   "link": "https://www.yna.co.kr/view/AKR20261225025300009",
+   "published": "2026-12-25T10:47+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "트럼프 \"패트리엇 미사일, 나토 거쳐 우크라에 곧 지원\"",
+   "link": "https://www.yna.co.kr/view/AKR20261225022200009",
+   "published": "2026-12-25T10:36+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+   "link": "https://www.yna.co.kr/view/AKR20261225023200011",
+   "published": "2026-12-25T10:30+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "오픈AI, AI기기 출시 채비…서울서도 마케팅 인력 채용",
+   "link": "https://www.yna.co.kr/view/AKR20261225021000009",
+   "published": "2026-12-25T10:11+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"크리스마스 기분만 낼래요\"…불티난 다이소 2000원짜리 제품 [류은혁의 유통기한]",
+   "link": "https://www.hankyung.com/article/202612241654i",
+   "published": "2026-12-25T10:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"유로·엔화도 맥 못 췄는데\"…달러 강세 속 원화의 반전",
+   "link": "https://www.hankyung.com/article/2026122518987",
+   "published": "2026-12-25T09:38+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "시진핑 부인이 입은 붉은 드레스…아디다스도 주목한 '중국풍' [차이나 워치]",
+   "link": "https://www.hankyung.com/article/202612251882i",
+   "published": "2026-12-25T09:09+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -38,6 +137,24 @@
    "category": "world"
   },
   {
+   "title": "삼성전자는 팔고 SK하이닉스는 샀다…반도체 투톱 경영진의 엇갈린 선택",
+   "link": "https://www.hankyung.com/article/202612241223i",
+   "published": "2026-12-25T09:04+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "5월에 주식 산 임원 90%가 손실…11월 공포에 사들인 임원은 75%가 웃었다",
+   "link": "https://www.hankyung.com/article/202612241217i",
+   "published": "2026-12-25T09:01+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "HUG, 부정행위 방지경영시스템 인증…공기업 최초",
    "link": "https://www.yna.co.kr/view/AKR20261223125300051",
    "published": "2026-12-25T09:00+09:00",
@@ -61,6 +178,15 @@
    "published": "2026-12-25T09:00+09:00",
    "source": "한국경제 경제",
    "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "中이 꽉 잡고 있는데…삼성·현대차 '로봇 동맹' 기대감 솔솔 [강경주의 테크X]",
+   "link": "https://www.hankyung.com/article/2026122497156",
+   "published": "2026-12-25T09:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
    "tier": "press",
    "category": "kr"
   },
@@ -2558,16 +2684,16 @@
    "category": "kr_policy"
   }
  ],
- "updated_at": "2026-12-25T09:13+09:00",
+ "updated_at": "2026-12-25T11:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 5,
-   "yna_market": 2,
-   "yna_world": 11,
-   "hk_finance": 5,
-   "hk_economy": 3,
+   "yna_economy": 1,
+   "yna_market": 3,
+   "yna_world": 2,
+   "hk_finance": 3,
+   "hk_economy": 4,
    "mk_stock": 1,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
