@@ -2,6 +2,15 @@
  "date": "2026-12-25",
  "items": [
   {
+   "title": "로봇산업 기대감에…현대차 주가 20% ‘껑충’ [이주의 Bull기둥]",
+   "link": "https://www.mk.co.kr/news/stock/12242782",
+   "published": "2026-12-25T22:26+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "“코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니",
    "link": "https://www.mk.co.kr/news/stock/12242729",
    "published": "2026-12-25T18:46+09:00",
@@ -27,6 +36,15 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "\"샤넬백 백화점선 못 구하는데\"…명품족이 '눈독' 들인 곳 [박수림의 요즘 여기]",
+   "link": "https://www.hankyung.com/article/202612238603g",
+   "published": "2026-12-25T13:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "\"미중 무역휴전 연장, 협상 결렬될 뻔…中 '장기 갱신' 요구\"",
@@ -2774,17 +2792,17 @@
    "category": "kr_policy"
   }
  ],
- "updated_at": "2026-12-25T13:13+09:00",
+ "updated_at": "2026-12-25T13:40+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
    "yna_economy": 0,
    "yna_market": 0,
-   "yna_world": 7,
-   "hk_finance": 1,
-   "hk_economy": 2,
-   "mk_stock": 0,
+   "yna_world": 0,
+   "hk_finance": 0,
+   "hk_economy": 1,
+   "mk_stock": 1,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
