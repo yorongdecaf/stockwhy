@@ -20,6 +20,96 @@
    "category": "kr"
   },
   {
+   "title": "방글라데시, 중국산 전투기 J-10 20대 도입 계약",
+   "link": "https://www.yna.co.kr/view/AKR20261225033200084",
+   "published": "2026-12-25T13:07+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"미중 무역휴전 연장, 협상 결렬될 뻔…中 '장기 갱신' 요구\"",
+   "link": "https://www.yna.co.kr/view/AKR20261225031900089",
+   "published": "2026-12-25T12:57+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[영상] 에스토니아, K9 자주포 60문 확보…\"포병 전력 강화\"",
+   "link": "https://www.yna.co.kr/view/AKR20261225030900704",
+   "published": "2026-12-25T12:19+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "美日, 5년간 주일미군 분담금 1조6천600억엔 합의…57% 증가",
+   "link": "https://www.yna.co.kr/view/AKR20261225029800073",
+   "published": "2026-12-25T12:11+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"라면에 대체 뭘 넣었길래\"…마트서 품절 사태까지 벌어졌다 [권용훈의 트렌드워치]",
+   "link": "https://www.hankyung.com/article/202612241571i",
+   "published": "2026-12-25T12:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "美법무부, '블루 쓰나미' 휩쓴 텍사스에 유권자 명부 요청키로",
+   "link": "https://www.yna.co.kr/view/AKR20261225029500075",
+   "published": "2026-12-25T11:48+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "'반토막' 비트코인, 세금 안붙는 지금 손절해야 할까요?",
+   "link": "https://www.hankyung.com/article/202612241018i",
+   "published": "2026-12-25T11:30+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"주식계좌도 안전지대 아니다\"…개인정보 유출에 불안감 확산",
+   "link": "https://www.hankyung.com/article/202612238529i",
+   "published": "2026-12-25T11:28+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "中 성탄전야 교회 주변에 경찰…각지에서 트리·장식 철거도",
+   "link": "https://www.yna.co.kr/view/AKR20261225025500089",
+   "published": "2026-12-25T11:21+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "이라크 내 친이란 근거지 차량 폭발…정부군 공습설 부인",
+   "link": "https://www.yna.co.kr/view/AKR20261225020900009",
+   "published": "2026-12-25T11:14+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "\"하정우 결혼 답례품 나도\"…성수동 팝업에 4500명 몰렸다",
    "link": "https://www.hankyung.com/article/202612241216i",
    "published": "2026-12-25T11:00+09:00",
@@ -2684,16 +2774,16 @@
    "category": "kr_policy"
   }
  ],
- "updated_at": "2026-12-25T11:16+09:00",
+ "updated_at": "2026-12-25T13:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
    "yna_economy": 0,
    "yna_market": 0,
-   "yna_world": 0,
-   "hk_finance": 0,
-   "hk_economy": 0,
+   "yna_world": 7,
+   "hk_finance": 1,
+   "hk_economy": 2,
    "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
