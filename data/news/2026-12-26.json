@@ -29,6 +29,33 @@
    "category": "kr"
   },
   {
+   "title": "인도 북동부 불법 탄광서 폭발…노동자 최소 8명 사망",
+   "link": "https://www.yna.co.kr/view/AKR20261226048200084",
+   "published": "2026-12-26T19:58+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "영국, 2044년 유럽 최대 경제국 전망…\"100년 만에 독일 추월\"",
+   "link": "https://www.yna.co.kr/view/AKR20261226048100098",
+   "published": "2026-12-26T19:55+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "태어나서 처음 성탄 트리 본 우크라 6살 소년…\"큰 별 같아요\"",
+   "link": "https://www.yna.co.kr/view/AKR20261226047300109",
+   "published": "2026-12-26T19:47+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "“새해에는 제발 돌아와라”…코스피 외국인 비중 8개월 만에 최저",
    "link": "https://www.mk.co.kr/news/stock/12243136",
    "published": "2026-12-26T19:27+09:00",
@@ -54,6 +81,15 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "\"1인당 3만원, 룸은 필수\"…회식 준비 통째로 맡겨봤더니 [AI비서 실력고사①]",
+   "link": "https://www.hankyung.com/article/202612236634g",
+   "published": "2026-12-26T18:49+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "세르비아 유력 대선 주자 \"폭발 참사 배후로 러 단정은 잘못\"",
@@ -2891,16 +2927,16 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-26T19:13+09:00",
+ "updated_at": "2026-12-26T20:25+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 1,
+   "yna_economy": 0,
    "yna_market": 0,
-   "yna_world": 4,
-   "hk_finance": 1,
-   "hk_economy": 4,
+   "yna_world": 3,
+   "hk_finance": 0,
+   "hk_economy": 1,
    "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
