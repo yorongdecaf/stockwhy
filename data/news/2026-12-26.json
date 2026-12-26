@@ -38,6 +38,24 @@
    "category": "kr"
   },
   {
+   "title": "日 백화점 11월 면세 매출 17.8% 급감…\"면세방식 변경 영향\"",
+   "link": "https://www.yna.co.kr/view/AKR20261226040800073",
+   "published": "2026-12-26T16:23+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "日, 중장기 체류 외국인 '일본어 학습 프로그램 수강 확인' 검토",
+   "link": "https://www.yna.co.kr/view/AKR20261226039700073",
+   "published": "2026-12-26T16:21+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "“산타가 코스닥에 찾아올까”…20년 중 17번 코스피 앞섰다는데",
    "link": "https://www.mk.co.kr/news/stock/12243092",
    "published": "2026-12-26T16:02+09:00",
@@ -47,6 +65,15 @@
    "category": "kr"
   },
   {
+   "title": "얼굴 훔치는 北해커들…AI로 영상통화 유도해 가상화폐 탈취",
+   "link": "https://www.yna.co.kr/view/AKR20261226038100009",
+   "published": "2026-12-26T15:56+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "“어디서 코스닥 투자했다 말도 못해”...올해 코스피 24%, 코스닥 -20%",
    "link": "https://www.mk.co.kr/news/stock/12243088",
    "published": "2026-12-26T15:35+09:00",
@@ -54,6 +81,15 @@
    "source_id": "mk_stock",
    "tier": "press",
    "category": "kr"
+  },
+  {
+   "title": "파키스탄, 알자지라 취재·보도 등 활동 금지…지국 폐쇄",
+   "link": "https://www.yna.co.kr/view/AKR20261226038700084",
+   "published": "2026-12-26T15:31+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
   },
   {
    "title": "세계의 날씨(12월26일)",
@@ -2765,22 +2801,22 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-26T15:13+09:00",
+ "updated_at": "2026-12-26T17:13+09:00",
  "last_run": {
   "added": {
+   "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 1,
+   "yna_economy": 0,
    "yna_market": 0,
-   "yna_world": 2,
-   "hk_finance": 2,
-   "hk_economy": 2,
-   "mk_stock": 1,
+   "yna_world": 4,
+   "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
   },
   "errors": {
-   "fed_press": "HTTPError: HTTP Error 404: Not Found",
+   "hk_finance": "HTTPError: HTTP Error 403: Forbidden",
+   "hk_economy": "HTTPError: HTTP Error 403: Forbidden",
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
   }
  }
