@@ -2,6 +2,15 @@
  "date": "2026-12-26",
  "items": [
   {
+   "title": "삼성전자 절반밖에 못 버는데 시총은 ‘맞짱’…도대체 뭐지? 마이크론",
+   "link": "https://www.mk.co.kr/news/stock/12243168",
+   "published": "2026-12-26T22:59+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "“주식 왜했나, 내가 밉네요”…예금 이자보다 못한 종목 얼마나 되나",
    "link": "https://www.mk.co.kr/news/stock/12243159",
    "published": "2026-12-26T22:15+09:00",
@@ -43,6 +52,69 @@
    "published": "2026-12-26T15:35+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "세계의 날씨(12월26일)",
+   "link": "https://www.yna.co.kr/view/AKR20261226036500009",
+   "published": "2026-12-26T15:02+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"음의 복리 덫에 빠졌다\"…삼전닉스 단종레 '상폐 경고등' [이수의 ETF줌인]",
+   "link": "https://www.hankyung.com/article/2026122493436",
+   "published": "2026-12-26T15:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "李대통령 \"반대 무릅쓰고 필요한 일 하라고 국민이 권한 준 것\"",
+   "link": "https://www.yna.co.kr/view/AKR20261226035700001",
+   "published": "2026-12-26T14:49+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "3만원에 팔고 8000원에 다시 샀다…폭락장에 돌아온 임원들",
+   "link": "https://www.hankyung.com/article/202612241229i",
+   "published": "2026-12-26T14:07+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "日정부, 내년도 홍보예산 올해 3.5배로…동영상 제작 주력",
+   "link": "https://www.yna.co.kr/view/AKR20261226034800073",
+   "published": "2026-12-26T14:05+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "﻿증여세 10%로 끝?… 가업승계 막차, 상속 때 다시 계산 [대륙아주의 세무전략]",
+   "link": "https://www.hankyung.com/article/202612251909i",
+   "published": "2026-12-26T14:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "퇴직금 중간정산 했다면 '퇴직소득 세액정산' 챙기세요",
+   "link": "https://www.hankyung.com/article/202612240104i",
+   "published": "2026-12-26T14:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -2693,15 +2765,14 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-26T13:38+09:00",
+ "updated_at": "2026-12-26T15:13+09:00",
  "last_run": {
   "added": {
-   "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 0,
+   "yna_economy": 1,
    "yna_market": 0,
-   "yna_world": 1,
-   "hk_finance": 0,
+   "yna_world": 2,
+   "hk_finance": 2,
    "hk_economy": 2,
    "mk_stock": 1,
    "cnbc_economy": 0,
@@ -2709,6 +2780,7 @@
    "bok": 0
   },
   "errors": {
+   "fed_press": "HTTPError: HTTP Error 404: Not Found",
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
   }
  }
