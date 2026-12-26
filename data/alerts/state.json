@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-12-26T11:12+09:00",
+  "last_run_at": "2026-12-26T12:12+09:00",
   "alerted_links": [
     "https://www.mk.co.kr/news/stock/12213396",
     "https://www.mk.co.kr/news/stock/12213291",
@@ -2596,8 +2596,8 @@
       "link": null
     }
   ],
-  "last_attempt_at": "2026-12-26T10:12+09:00",
-  "last_run_note": "뉴스 파일 updated_at 09:13(90분 이내). 09:12 이후 신규 항목 없음, 남은 미알림 항목(코스닥·코스피 시장 해설, 생활·날씨)은 기준 미충족. 알림 없음",
+  "last_attempt_at": "2026-12-26T12:12+09:00",
+  "last_run_note": "뉴스 파일 updated_at 11:06(90분 이내). 11:12 이후 신규 항목 없음, 남은 미알림 항목은 이미 기준 미충족으로 판단한 것(국제 일반·생활·모음·MK 미래 시각 시장 해설). 알림 없음",
   "last_error_resolved": {
     "time": "2026-12-03T20:13+09:00",
     "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
