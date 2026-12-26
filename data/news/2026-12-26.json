@@ -38,6 +38,78 @@
    "category": "kr"
   },
   {
+   "title": "헬기 탑재 美군함, 쿠바 앞바다 접근…군사공격 우려 고조",
+   "link": "https://www.yna.co.kr/view/AKR20261226047500009",
+   "published": "2026-12-26T19:03+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "민주콩고 에볼라 사망자 7천명 넘어…확진 1만4천명",
+   "link": "https://www.yna.co.kr/view/AKR20261226046500109",
+   "published": "2026-12-26T19:01+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "세르비아 유력 대선 주자 \"폭발 참사 배후로 러 단정은 잘못\"",
+   "link": "https://www.yna.co.kr/view/AKR20261226046100098",
+   "published": "2026-12-26T18:31+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "술 가져오는 손님 '대환영'…진짜 노리는 건 따로 있었다 [권용훈의 트렌드워치]",
+   "link": "https://www.hankyung.com/article/202612262914i",
+   "published": "2026-12-26T18:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"새벽시장 이제 안 가요\"…전국 식당 사장님들 몰렸다",
+   "link": "https://www.hankyung.com/article/202612241208i",
+   "published": "2026-12-26T18:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "차드서 보코하람 공격에 차드군 56명 사망·145명 부상",
+   "link": "https://www.yna.co.kr/view/AKR20261226044600109",
+   "published": "2026-12-26T17:53+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "예보 노조, 공공기관 지방이전 관련 공개토론회 요청",
+   "link": "https://www.yna.co.kr/view/AKR20261226044200002",
+   "published": "2026-12-26T17:46+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "현대차 팔고 3배 뛴 종목으로…개미들 아슬아슬한 베팅 [한경우의 돈 되는 데이터]",
+   "link": "https://www.hankyung.com/article/2026122411216",
+   "published": "2026-12-26T17:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "日 백화점 11월 면세 매출 17.8% 급감…\"면세방식 변경 영향\"",
    "link": "https://www.yna.co.kr/view/AKR20261226040800073",
    "published": "2026-12-26T16:23+09:00",
@@ -61,6 +133,15 @@
    "published": "2026-12-26T16:02+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "눈 뜨자마자 커튼만 걷으면 끝…예약 폭주한 '해돋이 명당'",
+   "link": "https://www.hankyung.com/article/202612240704g",
+   "published": "2026-12-26T16:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -115,6 +196,15 @@
    "published": "2026-12-26T14:49+09:00",
    "source": "연합뉴스 경제",
    "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"엔비디아 천하 저문다\"…'빅쇼트' 주인공이 찍은 다음 승자",
+   "link": "https://www.hankyung.com/article/202612262983i",
+   "published": "2026-12-26T14:38+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -2801,22 +2891,22 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-26T17:13+09:00",
+ "updated_at": "2026-12-26T19:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 0,
+   "yna_economy": 1,
    "yna_market": 0,
    "yna_world": 4,
+   "hk_finance": 1,
+   "hk_economy": 4,
    "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
   },
   "errors": {
-   "hk_finance": "HTTPError: HTTP Error 403: Forbidden",
-   "hk_economy": "HTTPError: HTTP Error 403: Forbidden",
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
   }
  }
