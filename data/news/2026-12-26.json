@@ -2,6 +2,15 @@
  "date": "2026-12-26",
  "items": [
   {
+   "title": "“주식 왜했나, 내가 밉네요”…예금 이자보다 못한 종목 얼마나 되나",
+   "link": "https://www.mk.co.kr/news/stock/12243159",
+   "published": "2026-12-26T22:15+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "“왕창 물린 채 해 넘어가네요”…증권가는 내년 코스피 전망 슬그머니 낮춰",
    "link": "https://www.mk.co.kr/news/stock/12243148",
    "published": "2026-12-26T20:06+09:00",
@@ -38,6 +47,15 @@
    "category": "kr"
   },
   {
+   "title": "'사형선고' 방글라 전 총리, 28일 육로 귀국…당국 비상",
+   "link": "https://www.yna.co.kr/view/AKR20261226033100084",
+   "published": "2026-12-26T13:23+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "롤링, 드라마판 '해리포터' 호평…\"새 스네이프 좋아하게 될 것\"",
    "link": "https://www.yna.co.kr/view/AKR20261226032700075",
    "published": "2026-12-26T13:09+09:00",
@@ -45,6 +63,24 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "\"평생 함께하자\"더니 손절 통보…나이키의 속내 알고 보니 [김소연의 얼굴전략]",
+   "link": "https://www.hankyung.com/article/202612240829g",
+   "published": "2026-12-26T13:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "부동산 40억 갖고도 은퇴 못 한다?…세무사의 현실 조언",
+   "link": "https://www.hankyung.com/article/2026122630507",
+   "published": "2026-12-26T12:41+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "中 동북지역 대학들, 고구려·발해 연구소 잇따라 개설",
@@ -2657,15 +2693,15 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-26T13:13+09:00",
+ "updated_at": "2026-12-26T13:38+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 2,
-   "yna_market": 1,
-   "yna_world": 6,
-   "hk_finance": 2,
+   "yna_economy": 0,
+   "yna_market": 0,
+   "yna_world": 1,
+   "hk_finance": 0,
    "hk_economy": 2,
    "mk_stock": 1,
    "cnbc_economy": 0,
