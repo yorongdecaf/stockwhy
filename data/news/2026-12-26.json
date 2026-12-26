@@ -20,11 +20,29 @@
    "category": "kr"
   },
   {
+   "title": "이란 매체 \"호르무즈 인근서 유조선 4척 기뢰와 충돌\"",
+   "link": "https://www.yna.co.kr/view/AKR20261226051100109",
+   "published": "2026-12-26T21:33+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "“왕창 물린 채 해 넘어가네요”…증권가는 내년 코스피 전망 슬그머니 낮춰",
    "link": "https://www.mk.co.kr/news/stock/12243148",
    "published": "2026-12-26T20:06+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "명품 들여오던 백화점의 반전…이젠 K패션 들고 해외로 [류은혁의 유통기한]",
+   "link": "https://www.hankyung.com/article/202612241656i",
+   "published": "2026-12-26T20:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -2927,14 +2945,14 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-26T20:25+09:00",
+ "updated_at": "2026-12-26T22:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
    "yna_economy": 0,
    "yna_market": 0,
-   "yna_world": 3,
+   "yna_world": 1,
    "hk_finance": 0,
    "hk_economy": 1,
    "mk_stock": 0,
