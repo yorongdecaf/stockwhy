@@ -2,6 +2,33 @@
  "date": "2026-12-27",
  "items": [
   {
+   "title": "[단독] ‘긍정왕’ 노무라의 변심?…“새해 반도체 랠리는 어렵다”",
+   "link": "https://www.mk.co.kr/news/stock/12243534",
+   "published": "2026-12-27T23:25+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "하이닉스·엔비디아 ‘역대 최대 자사주 매입’의 함정, 주식은 거의 안 줄었다 [매플 인뎁스]",
+   "link": "https://www.mk.co.kr/news/stock/12243524",
+   "published": "2026-12-27T23:00+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[단독] ‘2600조 운용’ 日연기금 이사장…“시장 영향주는 리밸런싱 경계”",
+   "link": "https://www.mk.co.kr/news/society/12243520",
+   "published": "2026-12-27T22:52+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "“1억 넣었으면 5천만원 넘게 날라갔다”…160%는 더 수익내야 ‘본전’",
    "link": "https://www.mk.co.kr/news/stock/12243437",
    "published": "2026-12-27T17:07+09:00",
@@ -18,6 +45,159 @@
    "source_id": "mk_stock",
    "tier": "press",
    "category": "kr"
+  },
+  {
+   "title": "트럼프의 남미 우파연대 '흔들'…경제난·치안 악화에 민심 이반",
+   "link": "https://www.yna.co.kr/view/AKR20261227038800009",
+   "published": "2026-12-27T15:06+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "세계의 날씨(12월27일)",
+   "link": "https://www.yna.co.kr/view/AKR20261227039300009",
+   "published": "2026-12-27T15:01+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "근로자 데리러 캄보디아 간 경주시 공무원, 인신매매 혐의 구금",
+   "link": "https://www.yna.co.kr/view/AKR20261227039100053",
+   "published": "2026-12-27T15:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[연합뉴스 이 시각 헤드라인] - 15:00",
+   "link": "https://www.yna.co.kr/view/AKR20261227038300011",
+   "published": "2026-12-27T15:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "유럽서 러시아 연계 의심 폭발·방화 절반 이상 새벽에 집중",
+   "link": "https://www.yna.co.kr/view/AKR20261227038000009",
+   "published": "2026-12-27T14:54+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "대구시, 올해 취약계층 주거 지원 806건·상담 8천933건",
+   "link": "https://www.yna.co.kr/view/AKR20261227038200053",
+   "published": "2026-12-27T14:48+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "대구시, 내년 서울에 섬유 상설전시장 조성…판로 확대 지원",
+   "link": "https://www.yna.co.kr/view/AKR20261227037300053",
+   "published": "2026-12-27T14:44+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "'스페이스X 2주' 기부에 '트럼프 계좌' 하루새 100만개 추가개설",
+   "link": "https://www.yna.co.kr/view/AKR20261227033600075",
+   "published": "2026-12-27T14:09+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "LG헬로비전 김지훈 CEO, 취임 한 달 '생생토크'…“현장·AX·긍정 경영으로 재도약”",
+   "link": "https://www.hankyung.com/article/202612273916i",
+   "published": "2026-12-27T14:09+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "부동산 상위 1% 기준선 34억…집값 상승 영향에 1년새 4억↑",
+   "link": "https://www.hankyung.com/article/202612273906i",
+   "published": "2026-12-27T14:02+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "與 \"국힘, 청년 일자리까지 정쟁볼모·패악질\"…필버 철회 촉구",
+   "link": "https://www.yna.co.kr/view/AKR20261227031700001",
+   "published": "2026-12-27T14:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"1000만원 벌고 세금 165만원인데…\" 서학개미 '절세 꿀팁' [노정동의 어쩌다 투자자]",
+   "link": "https://www.hankyung.com/article/2026122736816",
+   "published": "2026-12-27T14:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"1000억 부자도 고점에 못 팔았다\"…개미와 달랐던 대처법은",
+   "link": "https://www.hankyung.com/article/202612252230i",
+   "published": "2026-12-27T13:50+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "서울 아파트 상승폭 4개월 연속 축소…집값 하락 전망 큰폭↑",
+   "link": "https://www.yna.co.kr/view/AKR20261227031600003",
+   "published": "2026-12-27T13:40+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "개미들 공포 덮쳤는데…\"AI 흔들려도 돈 번다\" 뜻밖의 전망",
+   "link": "https://www.hankyung.com/article/202612273876i",
+   "published": "2026-12-27T13:36+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[영상] 美 해상기지함·공중급유기 전진 배치…트럼프, 쿠바 공격할까",
+   "link": "https://www.yna.co.kr/view/AKR20261227031300704",
+   "published": "2026-12-27T13:24+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "쿠바 대통령 \"美에 항복 없을 것\"…미군 집결에 긴장 고조(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261227023951009",
+   "published": "2026-12-27T13:23+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
   },
   {
    "title": "'마오쩌둥 탄생일'에 증손자 \"시진핑 지시 충실히 이행\"",
@@ -3206,17 +3386,17 @@
    "category": "kr"
   }
  ],
- "updated_at": "2026-12-27T13:21+09:00",
+ "updated_at": "2026-12-27T15:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 0,
+   "yna_economy": 6,
    "yna_market": 0,
-   "yna_world": 2,
-   "hk_finance": 2,
-   "hk_economy": 15,
-   "mk_stock": 0,
+   "yna_world": 6,
+   "hk_finance": 3,
+   "hk_economy": 2,
+   "mk_stock": 3,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
