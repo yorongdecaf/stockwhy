@@ -1,7 +1,6 @@
 {
- "last_run_at": "2026-12-27T13:12+09:00",
+ "last_run_at": "2026-12-27T14:12+09:00",
  "alerted_links": [
-  "https://www.fnnews.com/news/202611181658459544",
   "https://www.ajunews.com/view/20261119100443319",
   "https://www.yna.co.kr/view/AKR20261119094200003",
   "https://www.yna.co.kr/view/AKR20261119109900003",
@@ -500,24 +499,10 @@
   "https://www.yna.co.kr/view/AKR20261226048700002",
   "https://www.fnnews.com/news/202612241615126898",
   "https://www.ajunews.com/view/20261224153410471",
-  "https://www.dailian.co.kr/news/view/1732270"
+  "https://www.dailian.co.kr/news/view/1732270",
+  "https://www.hankyung.com/article/202612273664i"
  ],
  "alerts": [
-  {
-   "time": "2026-11-26T13:13+09:00",
-   "title": "삼성SDI 자사주 보통주 333만주·우선주 17.8만주 전량 소각 결정, 25일 종가 기준 1조4234억원(장부가 3451억원의 약 4배), 12월 3일 예정",
-   "files": [
-    "alerts/2026-11-26/1121_samsungsdi-buyback-cancel.jpg",
-    "alerts/2026-11-26/1121_samsungsdi-buyback-cancel.txt",
-    "alerts/2026-11-26/1121_samsungsdi-buyback-cancel.json"
-   ],
-   "sources": [
-    "https://www.yna.co.kr/view/AKR20261126081300003",
-    "https://m.sedaily.com/article/20119264",
-    "https://www.bloter.net/news/articleView.html?idxno=679758",
-    "https://www.chickstockfi.com/disclosures/20261126800186"
-   ]
-  },
   {
    "time": "2026-11-27T12:14+09:00",
    "title": "코스닥 5%대 급등에 매수 사이드카 발동(10:22), 11시 무렵 코스닥 6%대·코스피 2% 안팎(4,800선 회복)",
@@ -1992,15 +1977,23 @@
     "https://ceoscoredaily.com/page/view/2026112613192518151 (기준금리 3.25% 확인)",
     "https://www.yna.co.kr/view/AKR20261226048700002 (제목 기준, WebFetch 권한 대기 만료로 못 엶)"
    ]
+  },
+  {
+   "time": "2026-12-27T14:12+09:00",
+   "title": "SK하이닉스 27일 발표: 7세대 HBM4E 8단(32Gb×8=32GB) 개발 완료·양산 돌입(당초 내년 초 계획보다 앞당김), 핀당 16Gbps 이상, 전력효율 HBM4 대비 20%+, 검증용 양산품 다수 글로벌 고객사에 공급(고객사 비공개)",
+   "files": [
+    "alerts/2026-12-27/1020_skhynix-hbm4e-8h.jpg",
+    "alerts/2026-12-27/1020_skhynix-hbm4e-8h.txt",
+    "alerts/2026-12-27/1020_skhynix-hbm4e-8h.json"
+   ],
+   "sources": [
+    "https://www.hankyung.com/article/202612273664i",
+    "https://www.segye.com/newsView/20261227503267",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911131"
+   ]
   }
  ],
  "skipped": [
-  {
-   "time": "2026-12-20T22:12+09:00",
-   "title": "새 수집분 없음(최신 수집 21:12)",
-   "reason": "21:12 수집분이 90분 이내라 재수집하지 않음. 21:12 이후 나온 기사는 아직 수집되지 않음. 웹 검색 2회(제목만 확인, 본문은 열지 않음)에서 오늘 밤 새 소식은 확인되지 않음. LG전자·메타 칩도 다른 매체·공시 확인 안 됨",
-   "link": null
-  },
   {
    "time": "2026-12-20T23:18+09:00",
    "title": "美 싱크탱크 CTS \"삼성·하이닉스 HBM, 美 정부 승인 기업에만 팔아야\"(한국경제)",
@@ -2594,10 +2587,16 @@
    "title": "12:13 이후 신규 수집분 없음 (매경 고배당 ETF·하락 종목 수익률 특집 2건)",
    "reason": "특집·분석 기사로 기준 밖(주말 휴장). 제목으로만 판단",
    "link": null
+  },
+  {
+   "time": "2026-12-27T14:12+09:00",
+   "title": "13:21 수집 신규분 나머지(마오쩌둥 증손자 발언, 한경 생활·트렌드 기사, 현대차 15% 급등 분석 기사, 코인베이스 등)",
+   "reason": "국제 정치·생활·분석 기사로 기준 밖. 제목으로만 판단",
+   "link": null
   }
  ],
- "last_attempt_at": "2026-12-27T13:12+09:00",
- "last_run_note": "뉴스 파일 updated_at 12:13(59분 전, 90분 이내라 재수집 안 함). 신규 수집분 없음(매경 ETF·수익률 특집 2건은 기준 밖), 알림 없음",
+ "last_attempt_at": "2026-12-27T14:12+09:00",
+ "last_run_note": "뉴스 파일 updated_at 13:21(51분 전, 재수집 안 함). 13:21 수집분에서 SK하이닉스 HBM4E 8단 양산(10:20 한경) 발견, 한경·세계일보·SBS로 확인해 알림 1건",
  "last_error_resolved": {
   "time": "2026-12-03T20:13+09:00",
   "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
