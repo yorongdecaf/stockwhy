@@ -2,11 +2,209 @@
  "date": "2026-12-27",
  "items": [
   {
+   "title": "“1억 넣었으면 5천만원 넘게 날라갔다”…160%는 더 수익내야 ‘본전’",
+   "link": "https://www.mk.co.kr/news/stock/12243437",
+   "published": "2026-12-27T17:07+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "“매수 아닌 고배당 예금 가입” … 삼전닉스 반토막으로 흘린 눈물 닦아주는 ETF",
+   "link": "https://www.mk.co.kr/news/economy/12242938",
+   "published": "2026-12-27T16:30+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "KB금융, 11월까지 생산적금융 25조원 공급…연간목표 153% 달성",
+   "link": "https://www.yna.co.kr/view/AKR20261226044700002",
+   "published": "2026-12-27T09:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "세계의 날씨(12월27일)",
+   "link": "https://www.yna.co.kr/view/AKR20261227013900009",
+   "published": "2026-12-27T09:00+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "춘천시, 민생경제 정책 평가 '우수'…특교세 3억5천만원 확보",
+   "link": "https://www.yna.co.kr/view/AKR20261227013300062",
+   "published": "2026-12-27T08:52+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "이현세에 단편만화 헌정…日 공포만화 거장 히노 히데시 별세",
+   "link": "https://www.yna.co.kr/view/AKR20261227012400505",
+   "published": "2026-12-27T08:49+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "CU, 챗GPT·클로드 등 AI 연동…상품 추천부터 재고 조회까지",
+   "link": "https://www.yna.co.kr/view/AKR20261227012000030",
+   "published": "2026-12-27T08:35+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "인천 주택 매매가 다시 하락…전월세는 상승세",
+   "link": "https://www.yna.co.kr/view/AKR20261227010600065",
+   "published": "2026-12-27T08:30+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "성탄연휴 나토 상공에 러 드론·미사일 잇단 출몰…유럽 결집",
+   "link": "https://www.yna.co.kr/view/AKR20261227008300009",
+   "published": "2026-12-27T07:57+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "외국인 팔자에도 ‘빚투’ 증가 조짐…신용융자잔고 15거래일 연속 증가",
    "link": "https://www.mk.co.kr/news/stock/12243402",
    "published": "2026-12-27T07:48+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "미군, 카리브해 병력 증강…주유엔 美대사 \"쿠바 정권 고립\"(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261227002151071",
+   "published": "2026-12-27T07:45+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "미식축구장만한 공항 라운지…美항공사들 '큰손' 고객 유치 경쟁",
+   "link": "https://www.yna.co.kr/view/AKR20261227006800072",
+   "published": "2026-12-27T07:28+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "인천경제청 올해 외국인투자 목표 달성 불발…\"산업용지 부족\"",
+   "link": "https://www.yna.co.kr/view/AKR20261224045100065",
+   "published": "2026-12-27T07:17+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "킴 카다시안의 '스킴스' 온다…패션계, 새해 해외 브랜드 승부수",
+   "link": "https://www.yna.co.kr/view/AKR20261225062500030",
+   "published": "2026-12-27T07:15+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "한은, 지방이전 대응 TF 가동…부총재 중심 입법 대응 총력",
+   "link": "https://www.yna.co.kr/view/AKR20261226044300002",
+   "published": "2026-12-27T07:13+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "초단기로 바뀌는 편의점 트렌드…'메가히트' 아니면 '조기퇴장'",
+   "link": "https://www.yna.co.kr/view/AKR20261225024800030",
+   "published": "2026-12-27T07:11+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "대한항공, 통합 원년 국내외 브랜드 평가 순위 잇따라 상승",
+   "link": "https://www.yna.co.kr/view/AKR20261223162900003",
+   "published": "2026-12-27T07:11+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[신년인터뷰] ⑬ 이원택 전북지사 \"압축성장 기회 잡도록 전심전력 뛰겠다\"",
+   "link": "https://www.yna.co.kr/view/AKR20261224033600055",
+   "published": "2026-12-27T07:10+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[신년인터뷰] ⑩ 우상호 강원지사 \"강원을 AI 데이터센터 특구로 육성\"",
+   "link": "https://www.yna.co.kr/view/AKR20261224157500062",
+   "published": "2026-12-27T07:10+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[신년인터뷰] ⑧ 조상호 세종시장 \"행정수도 완성 큰 진전…특별법 아쉬워\"",
+   "link": "https://www.yna.co.kr/view/AKR20261224111400063",
+   "published": "2026-12-27T07:10+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[신년인터뷰] ⑤ 박찬대 인천시장 \"인천 '제값 찾기' 본격 추진\"",
+   "link": "https://www.yna.co.kr/view/AKR20261216025100065",
+   "published": "2026-12-27T07:10+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[신년인터뷰] ④ 추경호 \"경제 살리고 일자리 늘리고…신공항·통합도 진전 모색\"",
+   "link": "https://www.yna.co.kr/view/AKR20261223156700053",
+   "published": "2026-12-27T07:10+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[신년인터뷰] ② 민형배 전남광주시장 \"반도체 산단, 호남차별 없앨 기회\"",
+   "link": "https://www.yna.co.kr/view/AKR20261224114100054",
+   "published": "2026-12-27T07:10+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -2459,22 +2657,22 @@
    "category": "kr"
   }
  ],
- "updated_at": "2026-12-27T07:13+09:00",
+ "updated_at": "2026-12-27T09:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 30,
-   "yna_market": 5,
-   "yna_world": 6,
-   "hk_finance": 0,
-   "hk_economy": 1,
-   "mk_stock": 0,
+   "yna_economy": 15,
+   "yna_market": 1,
+   "yna_world": 4,
+   "mk_stock": 2,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
   },
   "errors": {
+   "hk_finance": "HTTPError: HTTP Error 403: Forbidden",
+   "hk_economy": "HTTPError: HTTP Error 403: Forbidden",
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
   }
  }
