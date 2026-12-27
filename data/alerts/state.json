@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-12-27T15:12+09:00",
+  "last_run_at": "2026-12-27T16:12+09:00",
   "alerted_links": [
     "https://www.ajunews.com/view/20261119100443319",
     "https://www.yna.co.kr/view/AKR20261119094200003",
@@ -2595,8 +2595,8 @@
       "link": null
     }
   ],
-  "last_attempt_at": "2026-12-27T15:20+09:00",
-  "last_run_note": "15:13 수집 신규 20건 검토, 기준 충족 없음 → 알림 없음",
+  "last_attempt_at": "2026-12-27T16:13+09:00",
+  "last_run_note": "16:12 확인: 뉴스 파일 updated_at 15:13(90분 이내)로 직전 실행 이후 신규 수집분 없음 → 알림 없음",
   "last_error_resolved": {
     "time": "2026-12-03T20:13+09:00",
     "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
