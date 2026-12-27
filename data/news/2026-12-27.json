@@ -164,6 +164,51 @@
    "category": "kr"
   },
   {
+   "title": "이형일 부총리, 경제현안간담회서 양극화 대응 추진방향 논의",
+   "link": "https://www.yna.co.kr/view/AKR20261227061700002",
+   "published": "2026-12-27T21:36+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"中기업들, 美앤트로픽의 中소프트웨어·자료 접근 잇따라 제한\"(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261227055951083",
+   "published": "2026-12-27T21:06+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "5m 넘는 거구 앞뒤로 움직이더니…1억대 벤츠의 주차 실력 [신차털기]",
+   "link": "https://www.hankyung.com/article/202612239146g",
+   "published": "2026-12-27T21:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "'마오쩌둥 탄생일'에 증손자 \"시진핑 지시 충실히 이행\"(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261227030351089",
+   "published": "2026-12-27T20:45+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "부동산 '상위 1%' 34억…1년새 4억 높아졌다",
+   "link": "https://www.hankyung.com/article/2026122742861",
+   "published": "2026-12-27T20:35+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "\"영국 항공편 2천편, GPS 허위정보 수신 피해…러시아발 의심\"",
    "link": "https://www.yna.co.kr/view/AKR20261227060100085",
    "published": "2026-12-27T20:13+09:00",
@@ -4160,14 +4205,14 @@
    "category": "kr"
   }
  ],
- "updated_at": "2026-12-27T20:21+09:00",
+ "updated_at": "2026-12-27T22:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 0,
+   "yna_economy": 1,
    "yna_market": 0,
-   "yna_world": 5,
+   "yna_world": 2,
    "hk_finance": 0,
    "hk_economy": 2,
    "mk_stock": 0,
