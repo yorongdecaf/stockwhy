@@ -164,6 +164,51 @@
    "category": "kr"
   },
   {
+   "title": "\"영국 항공편 2천편, GPS 허위정보 수신 피해…러시아발 의심\"",
+   "link": "https://www.yna.co.kr/view/AKR20261227060100085",
+   "published": "2026-12-27T20:13+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "휴전 끝나자 공방 재개…젤렌스키 \"러, 연말 전 대공습 준비\"",
+   "link": "https://www.yna.co.kr/view/AKR20261227060000108",
+   "published": "2026-12-27T20:10+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "네팔 산악지대서 헬기 추락…수력발전소 공사장 직원등 4명 사망",
+   "link": "https://www.yna.co.kr/view/AKR20261227059800084",
+   "published": "2026-12-27T20:02+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "올해 日기업 사들인 외국자본 67조원…8년 만에 최대",
+   "link": "https://www.yna.co.kr/view/AKR20261227059600073",
+   "published": "2026-12-27T19:57+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"中기업들, 美앤트로픽의 中소프트웨어·자료 접근 잇따라 제한\"",
+   "link": "https://www.yna.co.kr/view/AKR20261227055900083",
+   "published": "2026-12-27T19:11+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "中, '무역 휴전' 분위기 속 대미 무역장벽 조사 결과 발표 보류",
    "link": "https://www.yna.co.kr/view/AKR20261227054200083",
    "published": "2026-12-27T19:07+09:00",
@@ -189,6 +234,24 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "해외에선 못 먹어 난리인데…한국선 7000곳 줄폐업",
+   "link": "https://www.hankyung.com/article/2026122742877",
+   "published": "2026-12-27T18:55+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "6개월 새 '12조' 늘었다…LH 덮친 '370조 빚 폭탄' 공포",
+   "link": "https://www.hankyung.com/article/202612241027H",
+   "published": "2026-12-27T18:27+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "\"세계서 뜨는데 한국선 고전하는 한식…작년 한식당 7천곳 폐업\"",
@@ -4097,17 +4160,17 @@
    "category": "kr"
   }
  ],
- "updated_at": "2026-12-27T19:13+09:00",
+ "updated_at": "2026-12-27T20:21+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 1,
+   "yna_economy": 0,
    "yna_market": 0,
-   "yna_world": 4,
-   "hk_finance": 7,
-   "hk_economy": 27,
-   "mk_stock": 2,
+   "yna_world": 5,
+   "hk_finance": 0,
+   "hk_economy": 2,
+   "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
