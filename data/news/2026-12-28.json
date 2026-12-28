@@ -2,6 +2,15 @@
  "date": "2026-12-28",
  "items": [
   {
+   "title": "주가 하락 막으려 도입한 공매도 규제…기업에는 이득이라고? [너드의 투자법]",
+   "link": "https://www.mk.co.kr/news/stock/12244486",
+   "published": "2026-12-29T03:46+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "[2027 신년기획] 경제 韓의 절반인데 시총 앞선 대만증시",
    "link": "https://www.mk.co.kr/news/stock/12244443",
    "published": "2026-12-29T02:46+09:00",
@@ -254,11 +263,29 @@
    "category": "kr"
   },
   {
+   "title": "안랩, 애프터마켓서 12%대 급락",
+   "link": "https://www.yna.co.kr/view/AKR20261228162900008",
+   "published": "2026-12-28T20:00+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "[MK시그널] 애피언, 수익률 107.4% 돌파",
    "link": "https://www.mk.co.kr/news/stock/12243975",
    "published": "2026-12-28T19:41+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "'쿠바 공습' 발표 5분 만에 美 선물 급락...삼전닉스도 낙폭 키워",
+   "link": "https://www.hankyung.com/article/202612286683i",
+   "published": "2026-12-28T19:04+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
    "tier": "press",
    "category": "kr"
   },
@@ -272,11 +299,74 @@
    "category": "kr"
   },
   {
+   "title": "케이뱅크, 구로에 AI 전용 데이터센터 신설",
+   "link": "https://www.hankyung.com/article/202612286725i",
+   "published": "2026-12-28T18:56+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "AI 시대에도 돈 번 건 가치주…뒤집힌 성장주 공식",
+   "link": "https://www.hankyung.com/article/202612286713i",
+   "published": "2026-12-28T18:55+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "지아이이노베이션, 유한양행에 알레르기치료제 후보 기술이전",
+   "link": "https://www.yna.co.kr/view/AKR20261228155500017",
+   "published": "2026-12-28T18:54+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "대기업 내년 R&D 채용 축소 전망…'AI 인력 대체' IT서 가속",
+   "link": "https://www.yna.co.kr/view/AKR20261228151900017",
+   "published": "2026-12-28T18:52+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "식약처, '카드뮴 초과' 중국산 고사리 일부 제품 회수",
+   "link": "https://www.yna.co.kr/view/AKR20261228153100017",
+   "published": "2026-12-28T18:50+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "경주시, 캄보디아 정부 대신 민간업체와 거래하다 '사달'(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261228147151053",
+   "published": "2026-12-28T18:48+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "[MK시그널] DB손해보험, 밸류업 정책과 포테그라 인수 등에 주가 상승세... MK시그널 추천 후 상승률 12.89% 기록",
    "link": "https://www.mk.co.kr/news/stock/12243917",
    "published": "2026-12-28T18:40+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "반도체 초호황·해킹·커닝·롤러코스피…AI에 울고 웃었다",
+   "link": "https://www.hankyung.com/article/2026122866041",
+   "published": "2026-12-28T18:40+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -290,11 +380,137 @@
    "category": "kr"
   },
   {
+   "title": "4대 은행에 토스까지 뚫렸다…올해 개인정보 유출만 759만건",
+   "link": "https://www.hankyung.com/article/202612286342i",
+   "published": "2026-12-28T18:34+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "배당 가로막던 보험규제 풀려...현대해상·한화손보 주주환원 나설까",
+   "link": "https://www.hankyung.com/article/202612286789i",
+   "published": "2026-12-28T18:33+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "핑거, 파로스·스텔라 ERP ‘엑셀 플러그인’ 출시…업·다운로드 일원화",
    "link": "https://www.mk.co.kr/news/stock/12243907",
    "published": "2026-12-28T18:31+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "두산, 이웃사랑 성금 20억 기부",
+   "link": "https://www.hankyung.com/article/2026122865341",
+   "published": "2026-12-28T18:30+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "김재철 동원 명예회장 일대기 학습만화로",
+   "link": "https://www.hankyung.com/article/2026122865371",
+   "published": "2026-12-28T18:29+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"정부는 떳떳하지 못했다\"…조종사 노조, 무안참사 2주기 앞두고 성명",
+   "link": "https://www.hankyung.com/article/202612286771i",
+   "published": "2026-12-28T18:29+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "LG전자 임직원, 올해 4544시간 봉사",
+   "link": "https://www.hankyung.com/article/2026122865431",
+   "published": "2026-12-28T18:28+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "美 쿠바 타격에 산업부 \"우리 기업에 미치는 영향 제한적\"",
+   "link": "https://www.hankyung.com/article/2026122867637",
+   "published": "2026-12-28T18:28+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "양이원영 前 민주당 의원 한국환경보전원장 취임",
+   "link": "https://www.hankyung.com/article/2026122865381",
+   "published": "2026-12-28T18:28+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "황병우 회장, iM금융 3년 더 이끈다...시중금융그룹 전환에 잰걸음",
+   "link": "https://www.hankyung.com/article/202612286738i",
+   "published": "2026-12-28T18:27+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "현대로템, 해병대에도 K-2 전차 공급",
+   "link": "https://www.hankyung.com/article/2026122867681",
+   "published": "2026-12-28T18:22+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "캄보디아 계절근로자 데리러 간 경주시 공무원 현지서 재판 회부(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261228100951053",
+   "published": "2026-12-28T18:19+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "DN솔루션즈, BNK경남은행과 맞손…협력기업 금융지원",
+   "link": "https://www.yna.co.kr/view/AKR20261228153500003",
+   "published": "2026-12-28T18:18+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "'빌린 자본' 빼도 탄탄…미래에셋생명 \"기본자본비율 규제 기준의 1.9배\"",
+   "link": "https://www.hankyung.com/article/2026122864536",
+   "published": "2026-12-28T18:16+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "iM금융지주 차기 회장 후보에 황병우 현 회장",
+   "link": "https://www.yna.co.kr/view/AKR20261228152000053",
+   "published": "2026-12-28T18:13+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -317,11 +533,38 @@
    "category": "kr"
   },
   {
+   "title": "반도체도 아닌데 올해만 212% 뛰었다…소외주의 '반란'",
+   "link": "https://www.hankyung.com/article/2026122865111",
+   "published": "2026-12-28T18:08+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[단독] 재매각 추진하는 11번가…SK플래닛에 간편결제 넘긴다",
+   "link": "https://www.hankyung.com/article/2026122865101",
+   "published": "2026-12-28T18:06+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "경주시, 캄보디아정부와 협약하고도 민간업체와 거래하다 '사달'",
    "link": "https://www.yna.co.kr/view/AKR20261228147100053",
    "published": "2026-12-28T18:05+09:00",
    "source": "연합뉴스 경제",
    "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "'파죽지세' 안랩, 시총 100위 진입",
+   "link": "https://www.hankyung.com/article/2026122865061",
+   "published": "2026-12-28T18:04+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
    "tier": "press",
    "category": "kr"
   },
@@ -349,6 +592,15 @@
    "published": "2026-12-28T18:03+09:00",
    "source": "한국경제 증권",
    "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[속보] iM금융 차기 회장 후보에 황병우",
+   "link": "https://www.hankyung.com/article/2026122867297",
+   "published": "2026-12-28T18:03+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -407,6 +659,24 @@
    "category": "kr"
   },
   {
+   "title": "\"지난 30년, 위기 막을 체력 키워…인재·자본 배분방식 바꿀 때\"",
+   "link": "https://www.hankyung.com/article/2026122866061",
+   "published": "2026-12-28T18:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "IMF 쇼크가 오히려 '약' 됐다는데…30년째 풀지 못한 숙제",
+   "link": "https://www.hankyung.com/article/2026122866431",
+   "published": "2026-12-28T18:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "[1보] iM금융 차기 회장 후보에 황병우",
    "link": "https://www.yna.co.kr/view/AKR20261228150500053",
    "published": "2026-12-28T17:58+09:00",
@@ -423,6 +693,24 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "자본시장 힘주는 신한, 지주사에 컨트롤타워",
+   "link": "https://www.hankyung.com/article/2026122864971",
+   "published": "2026-12-28T17:55+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "보험사들 쌓아둔 '39조' 풀린다는데…파격 전망에 '들썩'",
+   "link": "https://www.hankyung.com/article/2026122865021",
+   "published": "2026-12-28T17:55+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "[쇼츠] '사형선고' 방글라 전 총리 귀국 시도…긴장 고조",
@@ -443,6 +731,24 @@
    "category": "world"
   },
   {
+   "title": "[단독] \"사즉생\" 외친 이재용, 반도체 대박에도 '이례적 행보'",
+   "link": "https://www.hankyung.com/article/2026122865471",
+   "published": "2026-12-28T17:54+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "동남아서 美·유럽으로…달라진 보험사 M&A",
+   "link": "https://www.hankyung.com/article/2026122864981",
+   "published": "2026-12-28T17:54+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "트럼프, 공격 대상 '쿠바 해군조선소·드론공장' 추정 사진 공개",
    "link": "https://www.yna.co.kr/view/AKR20261228149400009",
    "published": "2026-12-28T17:53+09:00",
@@ -450,6 +756,24 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "신임 금감원 수석부원장에 안창국",
+   "link": "https://www.hankyung.com/article/2026122864961",
+   "published": "2026-12-28T17:53+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "농협경제지주, 내년에 하나로유통 흡수합병",
+   "link": "https://www.hankyung.com/article/2026122865011",
+   "published": "2026-12-28T17:53+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "[인기검색TOP5] 비에이치, 한텍, 현대오토에버, 씨메스로보틱스, LG전자",
@@ -461,6 +785,15 @@
    "category": "kr"
   },
   {
+   "title": "[단독] 이재용, 반도체 '타운홀 미팅'으로 새해 연다",
+   "link": "https://www.hankyung.com/article/2026122866461",
+   "published": "2026-12-28T17:52+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "[속보] 트럼프 \"쿠바에 지상군은 투입안해…월요일 기자회견\"",
    "link": "https://www.yna.co.kr/view/AKR20261228149300009",
    "published": "2026-12-28T17:51+09:00",
@@ -468,6 +801,42 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "'무모한 확장' 대우의 침몰…\"세계 경영·도전 정신은 이어가야\"",
+   "link": "https://www.hankyung.com/article/2026122866121",
+   "published": "2026-12-28T17:50+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "조선·방산·항공·증권까지…대우가 남긴 '위대한 유산'",
+   "link": "https://www.hankyung.com/article/2026122866081",
+   "published": "2026-12-28T17:49+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "공장서 갓 나온 맥주 팔았더니…주문량 15배 뛰었다",
+   "link": "https://www.hankyung.com/article/2026122864761",
+   "published": "2026-12-28T17:48+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"대우의 성공과 실패, 국가 자산 되길\"",
+   "link": "https://www.hankyung.com/article/2026122866071",
+   "published": "2026-12-28T17:48+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "[속보] 트럼프 \"쿠바 추가 공격은 예상 안해\"…보복시 대응 시사",
@@ -488,11 +857,56 @@
    "category": "world"
   },
   {
+   "title": "유통 신상은 부산·제주서 먼저",
+   "link": "https://www.hankyung.com/article/2026122864801",
+   "published": "2026-12-28T17:47+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "명품 지갑 하나 샀을 뿐인데…루이비통 단골 되는 이유",
+   "link": "https://www.hankyung.com/article/2026122864771",
+   "published": "2026-12-28T17:47+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "다이소몰 회원 1000만…2030세대가 절반 차지",
+   "link": "https://www.hankyung.com/article/2026122864781",
+   "published": "2026-12-28T17:46+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "트럼프 쿠바 공습 소식에 달러강세·가상화폐 가격 하락",
    "link": "https://www.yna.co.kr/view/AKR20261228147200009",
    "published": "2026-12-28T17:45+09:00",
    "source": "연합뉴스 마켓+",
    "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "정덕구 이사장 \"반도체 같은 세계 1위 협상력 산업 지켜야…노사안정·교육시스템 개선이 정부가 할 일\"",
+   "link": "https://www.hankyung.com/article/2026122866051",
+   "published": "2026-12-28T17:44+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[단독] 직원과 소통한 AI 최태원 \"실패 경험도 자산\"",
+   "link": "https://www.hankyung.com/article/2026122865521",
+   "published": "2026-12-28T17:42+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -515,6 +929,15 @@
    "category": "kr"
   },
   {
+   "title": "정용진 \"창업자 자세로 일하겠다\"",
+   "link": "https://www.hankyung.com/article/2026122865511",
+   "published": "2026-12-28T17:40+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "美, 새벽 쿠바에 제한적 기습 공격…\"드론·미사일 정밀타격\"(종합2보)",
    "link": "https://www.yna.co.kr/view/AKR20261228127252009",
    "published": "2026-12-28T17:39+09:00",
@@ -524,11 +947,74 @@
    "category": "world"
   },
   {
+   "title": "허태수 \"AI로 차원이 다른 변화 맞아\"",
+   "link": "https://www.hankyung.com/article/2026122865501",
+   "published": "2026-12-28T17:39+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "한화시스템, 軍 차세대 전술통신망 개발 선정",
+   "link": "https://www.hankyung.com/article/2026122865531",
+   "published": "2026-12-28T17:39+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "美·中 농산물 패권 다툼, 밥상 물가 경고음 켜진다",
+   "link": "https://www.hankyung.com/article/2026122865621",
+   "published": "2026-12-28T17:37+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "품질 경쟁력 재는 기준 NCSI, 고객 신뢰 높여",
+   "link": "https://www.hankyung.com/article/2026122864641",
+   "published": "2026-12-28T17:37+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[단독] \"AI칩 성능 확 높인다\"…삼전닉스 '3D 적층 메모리' 상용화 속도",
+   "link": "https://www.hankyung.com/article/2026122865581",
+   "published": "2026-12-28T17:36+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "삼성은 12단 품질 검증, 하이닉스는 8단 양산",
+   "link": "https://www.hankyung.com/article/2026122865571",
+   "published": "2026-12-28T17:35+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "경남은행장 퇴진촉구 서명 조합원 99% 참여…\"스스로 물러나야\"",
    "link": "https://www.yna.co.kr/view/AKR20261228144100052",
    "published": "2026-12-28T17:33+09:00",
    "source": "연합뉴스 경제",
    "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "'무늬만 슈퍼' 차린 회장…수퍼연합회에 무슨 일이",
+   "link": "https://www.hankyung.com/article/2026122865281",
+   "published": "2026-12-28T17:33+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -6176,22 +6662,22 @@
    "category": "kr"
   }
  ],
- "updated_at": "2026-12-28T18:13+09:00",
+ "updated_at": "2026-12-28T20:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 27,
-   "yna_market": 4,
-   "yna_world": 23,
-   "hk_finance": 14,
-   "hk_economy": 11,
-   "mk_stock": 14,
+   "yna_economy": 7,
+   "yna_market": 1,
+   "hk_finance": 5,
+   "hk_economy": 40,
+   "mk_stock": 1,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
   },
   "errors": {
+   "yna_world": "ParseError: not well-formed (invalid token): line 113, column 80",
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
   }
  }
