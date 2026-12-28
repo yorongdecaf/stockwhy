@@ -254,11 +254,38 @@
    "category": "kr"
   },
   {
+   "title": "[美 쿠바 공격] 이란과 다르다…글로벌 경제 영향은 제한적",
+   "link": "https://www.yna.co.kr/view/AKR20261228166700009",
+   "published": "2026-12-28T21:09+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "대외뉴스에 주가 널뛰기 희토류株…실적 적자에 주의해야",
    "link": "https://www.mk.co.kr/news/stock/12244012",
    "published": "2026-12-28T20:13+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "SK하이닉스 '3D 적층 D램' 판 키운다",
+   "link": "https://www.hankyung.com/article/2026122868641",
+   "published": "2026-12-28T20:04+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"한우 한 팩이 왜 이리 작아요?\"…설 선물 사러 갔다가 '깜짝' [트렌드+]",
+   "link": "https://www.hankyung.com/article/202612285668g",
+   "published": "2026-12-28T20:02+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -272,11 +299,47 @@
    "category": "kr"
   },
   {
+   "title": "37만전자 기대했는데 어쩌나…보고서 한 장에 개미들 '술렁' [종목+]",
+   "link": "https://www.hankyung.com/article/2026122858406",
+   "published": "2026-12-28T20:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "황병우 iM금융 회장 연임…\"시중금융그룹 안착 적임자\"",
+   "link": "https://www.hankyung.com/article/2026122868521",
+   "published": "2026-12-28T19:55+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "[MK시그널] 애피언, 수익률 107.4% 돌파",
    "link": "https://www.mk.co.kr/news/stock/12243975",
    "published": "2026-12-28T19:41+09:00",
    "source": "매일경제 증권",
    "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "최윤범, 고려아연 이사회 과반 지켜",
+   "link": "https://www.hankyung.com/article/2026122868491",
+   "published": "2026-12-28T19:33+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "이란도 안끝났는데 쿠바까지 때린 트럼프…달러강세,엔화추락",
+   "link": "https://www.hankyung.com/article/202612286829i",
+   "published": "2026-12-28T19:19+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -6662,22 +6725,22 @@
    "category": "kr"
   }
  ],
- "updated_at": "2026-12-28T20:13+09:00",
+ "updated_at": "2026-12-28T21:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 7,
+   "yna_economy": 0,
    "yna_market": 1,
-   "hk_finance": 5,
-   "hk_economy": 40,
-   "mk_stock": 1,
+   "hk_finance": 1,
+   "hk_economy": 5,
+   "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
   },
   "errors": {
-   "yna_world": "ParseError: not well-formed (invalid token): line 113, column 80",
+   "yna_world": "ParseError: not well-formed (invalid token): line 216, column 80",
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
   }
  }
