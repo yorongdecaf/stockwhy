@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-28T16:12+09:00",
+ "last_run_at": "2026-12-28T17:12+09:00",
  "alerted_links": [
   "https://www.yna.co.kr/view/AKR20261120002700091",
   "https://www.yna.co.kr/view/AKR20261120003100091",
@@ -2592,8 +2592,8 @@
    "link": null
   }
  ],
- "last_attempt_at": "2026-12-28T16:12+09:00",
- "last_run_note": "16:12 확인: 뉴스 updated_at 13:49(143분)로 news.yml 재수집(16:13). 코스피 -2.05% 마감 1건 알림",
+ "last_attempt_at": "2026-12-28T17:12+09:00",
+ "last_run_note": "17:12 확인: 뉴스 updated_at 16:13(60분)로 재수집 불필요. 신규는 코스피 마감 후속·증권사 리포트·소형주 공시·싱가포르 엔비디아칩 밀수 기소 등으로 알림 기준 미해당. 신규 없음",
  "last_error_resolved": {
   "time": "2026-12-03T20:13+09:00",
   "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
