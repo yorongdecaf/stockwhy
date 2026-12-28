@@ -2,6 +2,15 @@
  "date": "2026-12-28",
  "items": [
   {
+   "title": "M83 자회사 피앤티링크, 국내 보안기업에 7년간 장비 공급…ODM 사업 확대",
+   "link": "https://www.mk.co.kr/news/stock/12244082",
+   "published": "2026-12-28T22:42+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "대외뉴스에 주가 널뛰기 희토류株…실적 적자에 주의해야",
    "link": "https://www.mk.co.kr/news/stock/12244012",
    "published": "2026-12-28T20:13+09:00",
@@ -144,6 +153,78 @@
    "source_id": "mk_stock",
    "tier": "press",
    "category": "kr"
+  },
+  {
+   "title": "단국대, '2027년도 초기창업패키지' 주관기관 재선정",
+   "link": "https://www.yna.co.kr/view/AKR20261228089900063",
+   "published": "2026-12-28T13:42+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "창원 제조업체 새해 1분기 경기전망 부정적…수비경영에 무게",
+   "link": "https://www.yna.co.kr/view/AKR20261228089000052",
+   "published": "2026-12-28T13:40+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "오늘이엔엠, 주당 2.5주 무상증자 결정",
+   "link": "https://www.yna.co.kr/view/AKR20261228087000008",
+   "published": "2026-12-28T13:36+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "KAIST, 내달 6~9일 'CES 2027'서 단독 전시관 운영",
+   "link": "https://www.yna.co.kr/view/AKR20261228087900063",
+   "published": "2026-12-28T13:34+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "허리·어깨 등 질병 산재처리 두달 앞당겨…정부혁신 최우수사례",
+   "link": "https://www.yna.co.kr/view/AKR20261228074000530",
+   "published": "2026-12-28T13:30+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[경제스냅] 데이터처, '한국데이터원' 설립 실무협력 착수",
+   "link": "https://www.yna.co.kr/view/AKR20261228067900002",
+   "published": "2026-12-28T13:30+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "'사형선고' 방글라 前총리 귀국길 올라…폭력충돌 '일촉즉발'",
+   "link": "https://www.yna.co.kr/view/AKR20261228085000084",
+   "published": "2026-12-28T13:24+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "中, AI 개발·규제 포괄한 종합법 제정 착수…등급별 관리 구축",
+   "link": "https://www.yna.co.kr/view/AKR20261228084100083",
+   "published": "2026-12-28T13:09+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
   },
   {
    "title": "[오전시황] 삼전닉스 울고, 희토류株 웃고...美 반도체 수출통제에 코스피 1% 하락",
@@ -4196,19 +4277,19 @@
    "category": "kr"
   }
  ],
- "updated_at": "2026-12-28T13:13+09:00",
+ "updated_at": "2026-12-28T13:49+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 40,
-   "yna_market": 2,
-   "yna_world": 9,
-   "hk_finance": 11,
-   "hk_economy": 9,
+   "yna_economy": 6,
+   "yna_market": 0,
+   "yna_world": 2,
+   "hk_finance": 0,
+   "hk_economy": 0,
    "mk_stock": 1,
-   "cnbc_economy": 1,
-   "cnbc_finance": 1,
+   "cnbc_economy": 0,
+   "cnbc_finance": 0,
    "bok": 0
   },
   "errors": {
