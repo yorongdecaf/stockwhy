@@ -2,6 +2,15 @@
  "date": "2026-12-28",
  "items": [
   {
+   "title": "개미들도 6조씩 던졌다…배당 챙긴 기관마저 떠나면 코스피 어쩌나",
+   "link": "https://www.mk.co.kr/news/stock/12244588",
+   "published": "2026-12-29T07:03+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "주가 하락 막으려 도입한 공매도 규제…기업에는 이득이라고? [너드의 투자법]",
    "link": "https://www.mk.co.kr/news/stock/12244486",
    "published": "2026-12-29T03:46+09:00",
@@ -252,6 +261,15 @@
    "source_id": "mk_stock",
    "tier": "press",
    "category": "kr"
+  },
+  {
+   "title": "From AI bets to oil shocks: turbulent 2026 in six charts",
+   "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+   "published": "2026-12-28T22:29+09:00",
+   "source": "CNBC Finance",
+   "source_id": "cnbc_finance",
+   "tier": "press",
+   "category": "us"
   },
   {
    "title": "[美 쿠바 공격] 이란과 다르다…글로벌 경제 영향은 제한적",
@@ -6725,22 +6743,22 @@
    "category": "kr"
   }
  ],
- "updated_at": "2026-12-28T21:13+09:00",
+ "updated_at": "2026-12-28T22:55+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
    "yna_economy": 0,
-   "yna_market": 1,
-   "hk_finance": 1,
-   "hk_economy": 5,
-   "mk_stock": 0,
+   "yna_market": 0,
+   "mk_stock": 1,
    "cnbc_economy": 0,
-   "cnbc_finance": 0,
+   "cnbc_finance": 1,
    "bok": 0
   },
   "errors": {
-   "yna_world": "ParseError: not well-formed (invalid token): line 216, column 80",
+   "yna_world": "ParseError: not well-formed (invalid token): line 329, column 80",
+   "hk_finance": "HTTPError: HTTP Error 403: Forbidden",
+   "hk_economy": "HTTPError: HTTP Error 403: Forbidden",
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
   }
  }
