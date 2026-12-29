@@ -1,9 +1,6 @@
 {
- "last_run_at": "2026-12-29T18:12+09:00",
+ "last_run_at": "2026-12-29T19:12+09:00",
  "alerted_links": [
-  "https://www.yna.co.kr/view/AKR20261123176000009",
-  "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo-market-rally.html",
-  "https://www.cnbc.com/2026/11/23/john-williams-fed-inflation-rate-hikes.html",
   "https://www.yna.co.kr/view/AKR20261124037651008",
   "https://www.yna.co.kr/view/AKR20261124037600008",
   "https://www.yna.co.kr/view/AKR20261124038100008",
@@ -500,24 +497,12 @@
   "https://www.yna.co.kr/view/AKR20261229134000008",
   "https://www.hankyung.com/article/2026122988096",
   "https://www.yna.co.kr/view/AKR20261229131900008",
-  "https://www.yna.co.kr/view/AKR20261229132000008"
+  "https://www.yna.co.kr/view/AKR20261229132000008",
+  "https://www.yna.co.kr/view/AKR20261229166200017",
+  "https://view.asiae.co.kr/article/2026122918525822277",
+  "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011564"
  ],
  "alerts": [
-  {
-   "time": "2026-11-30T11:13+09:00",
-   "title": "금융위 긴급 점검회의: 증안펀드 기존 약정 10조7600억원 30일부터 출자금 납입 개시, 규모 추가 확대 합의(증액 규모 미확정)",
-   "files": [
-    "alerts/2026-11-30/1054_stabilization-fund-paid-in.jpg",
-    "alerts/2026-11-30/1054_stabilization-fund-paid-in.txt",
-    "alerts/2026-11-30/1054_stabilization-fund-paid-in.json"
-   ],
-   "sources": [
-    "연합뉴스 속보 https://www.yna.co.kr/view/AKR20261130070300002",
-    "헤럴드경제 https://biz.heraldcorp.com/article/10953733",
-    "아시아경제 https://view.asiae.co.kr/article/2026113010045706963",
-    "뉴스토마토 https://www.newstomato.com/ReadNews.aspx?no=1322329"
-   ]
-  },
   {
    "time": "2026-11-30T13:13+09:00",
    "title": "코스피 낮 4%대 급등, 유가증권시장 매수 사이드카 발동(프로그램 매수 5분 정지), 증안펀드 납입 기대",
@@ -1984,15 +1969,23 @@
     "https://www.ajunews.com/view/20261229154223241",
     "https://news.mtn.co.kr/article/2026122915435697158"
    ]
+  },
+  {
+   "time": "2026-12-29T19:12+09:00",
+   "title": "삼성바이오로직스 29일 유럽 제약사 CMO 계약 1,803억 증액 공시: 총 2,738억(기존 935억, 10/2 최초·자율공시→의무공시), 작년 매출의 6.01%, 계약기간 2031-12-31까지, 상대방 비공개",
+   "files": [
+    "alerts/2026-12-29/1725_samsung-bio-cmo-increase.jpg",
+    "alerts/2026-12-29/1725_samsung-bio-cmo-increase.txt",
+    "alerts/2026-12-29/1725_samsung-bio-cmo-increase.json"
+   ],
+   "sources": [
+    "아시아경제 https://view.asiae.co.kr/article/2026122918525822277",
+    "아시아투데이 https://www.asiatoday.co.kr/kn/view.php?key=20261229010011564",
+    "연합뉴스 https://www.yna.co.kr/view/AKR20261229166200017"
+   ]
   }
  ],
  "skipped": [
-  {
-   "time": "2026-12-21T22:13+09:00",
-   "title": "이찬진 금감원장: 증안펀드 가동 중, 증액은 자율 논의",
-   "reason": "증액 규모 미확정, 11/30 알림의 후속. 검색 결과 제목으로만 판단. 증액 확정 시 재검토",
-   "link": "https://www.kukinews.com/article/view/kuk202612210129"
-  },
   {
    "time": "2026-12-21T23:13+09:00",
    "title": "이찬진 금감원장: 일부 소규모 ETF 상폐 방안 논의",
@@ -2586,10 +2579,16 @@
    "title": "17:13 이후 신규 수집분 없음",
    "reason": "뉴스 파일 updated_at 17:13(59분, 90분 이내라 재수집 안 함). 해당 수집분은 17:12 실행에서 이미 검토(매경 미래 시각 표기 기사 포함, 리포트·기획·시황 후속 등 기준 밖)",
    "link": null
+  },
+  {
+   "time": "2026-12-29T19:12+09:00",
+   "title": "17:13~19:13 수집분 나머지 신규 약 87건(소득세 과표 감세 후속, 식대 비과세, 토스증권 개인정보 유출, 삼성전기 영업익 2조 기획, 넷리스트 특허료, 에쓰오일 샤힌 기획, 주담대 금리 하락, 국민성장펀드, 한전 사장 내정, 인사·행사, 쿠바 공습·드론주 후속, 매경 미래 시각 표기 기사 등)",
+   "reason": "소득세는 15:12 스킵 후속. 삼성전기·에쓰오일은 기획 기사(실적 발표 아님). 토스증권 유출·주담대·펀드·인사·행사는 기준 밖. 쿠바·드론주는 기존 알림 후속. 제목으로만 판단",
+   "link": null
   }
  ],
- "last_attempt_at": "2026-12-29T18:12+09:00",
- "last_run_note": "18:12 확인: news updated_at 17:13(59분, 재수집 불필요), 신규 수집분 없음",
+ "last_attempt_at": "2026-12-29T19:12+09:00",
+ "last_run_note": "19:12 확인: news updated_at 17:13(119분)이라 news.yml 재수집(19:13 완료). 신규 88건 중 삼성바이오 CMO 증액 공시 1건 알림",
  "last_error_resolved": {
   "time": "2026-12-03T20:13+09:00",
   "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
