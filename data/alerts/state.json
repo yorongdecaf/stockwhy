@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-29T19:12+09:00",
+ "last_run_at": "2026-12-29T20:13+09:00",
  "alerted_links": [
   "https://www.yna.co.kr/view/AKR20261124037651008",
   "https://www.yna.co.kr/view/AKR20261124037600008",
@@ -2587,8 +2587,8 @@
    "link": null
   }
  ],
- "last_attempt_at": "2026-12-29T19:12+09:00",
- "last_run_note": "19:12 확인: news updated_at 17:13(119분)이라 news.yml 재수집(19:13 완료). 신규 88건 중 삼성바이오 CMO 증액 공시 1건 알림",
+ "last_attempt_at": "2026-12-29T20:13+09:00",
+ "last_run_note": "20:13 확인: news updated_at 19:13(60분)이라 재수집 안 함. 19:12 실행 이후 새로 수집된 기사 없음(남은 항목은 ETF·전망 기사 등 기준 미달)",
  "last_error_resolved": {
   "time": "2026-12-03T20:13+09:00",
   "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
