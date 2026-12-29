@@ -155,6 +155,15 @@
    "category": "kr"
   },
   {
+   "title": "나이지리아 화물차 '승객용' 불법 운행하다 전복…41명 숨져",
+   "link": "https://www.yna.co.kr/view/AKR20261229178500099",
+   "published": "2026-12-29T20:30+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "플랜티넷 ‘오피스가드 SV’, 보안기능 확인서 획득…SSL 가시화 기준 통과",
    "link": "https://www.mk.co.kr/news/stock/12244934",
    "published": "2026-12-29T20:18+09:00",
@@ -173,6 +182,42 @@
    "category": "kr"
   },
   {
+   "title": "그랜드코리아레저 경영본부장에 김용섭 전 문체부 정책관",
+   "link": "https://www.yna.co.kr/view/AKR20261229178300030",
+   "published": "2026-12-29T20:09+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[美 쿠바 공격] 유럽 극우도 갈렸다…르펜은 규탄, 스페인 복스는 지지",
+   "link": "https://www.yna.co.kr/view/AKR20261229177400081",
+   "published": "2026-12-29T20:03+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "미얀마 수치 고문 아들, 가수 비 양곤 공연 취소 요청",
+   "link": "https://www.yna.co.kr/view/AKR20261229177200084",
+   "published": "2026-12-29T19:54+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "'876가구 공급' 서울 미아16구역 도심복합사업 무산",
+   "link": "https://www.yna.co.kr/view/AKR20261229174400003",
+   "published": "2026-12-29T19:51+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "K팝 ETF 요즘 뜬다는데…내년에는 조각투자까지?",
    "link": "https://www.mk.co.kr/news/stock/12244903",
    "published": "2026-12-29T19:48+09:00",
@@ -180,6 +225,33 @@
    "source_id": "mk_stock",
    "tier": "press",
    "category": "kr"
+  },
+  {
+   "title": "中, 내수 부진에 대출 이자 지원정책 내년 말까지 연장",
+   "link": "https://www.yna.co.kr/view/AKR20261229176100083",
+   "published": "2026-12-29T19:43+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "교황청에 반려견 입성…레오 14세가 선물 받은 '맥스'",
+   "link": "https://www.yna.co.kr/view/AKR20261229172600109",
+   "published": "2026-12-29T19:24+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[美 쿠바 공격] 크렘린 \"공습 통보 못 받아…푸틴-트럼프 통화 계획 아직 없어\"",
+   "link": "https://www.yna.co.kr/view/AKR20261229173500108",
+   "published": "2026-12-29T19:11+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
   },
   {
    "title": "[MK시그널] 금융 데이터 기업 팩셋 리서치 시스템즈, 매수신호 발생",
@@ -6131,22 +6203,22 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-29T19:13+09:00",
+ "updated_at": "2026-12-29T21:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 17,
-   "yna_market": 1,
+   "yna_economy": 2,
+   "yna_market": 0,
    "yna_world": 6,
-   "hk_finance": 15,
-   "hk_economy": 39,
-   "mk_stock": 10,
+   "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
   },
   "errors": {
+   "hk_finance": "HTTPError: HTTP Error 403: Forbidden",
+   "hk_economy": "HTTPError: HTTP Error 403: Forbidden",
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
   }
  }
