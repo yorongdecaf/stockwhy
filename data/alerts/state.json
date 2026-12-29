@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-12-29T11:12+09:00",
+  "last_run_at": "2026-12-29T12:12+09:00",
   "alerted_links": [
     "https://www.yna.co.kr/view/AKR20261124011600009",
     "https://www.mk.co.kr/news/stock/12216703",
@@ -1993,12 +1993,6 @@
   "skipped": [
     {
       "time": "2026-12-21T20:13+09:00",
-      "title": "미국 지수 선물 소폭 상승(S&P +0.35%, 나스닥100 +0.60%), 상원 반도체 수출통제 후속",
-      "reason": "급변 아님(야후파이낸스 확인, 18:02 KST 저장본). 수출통제는 08:12 알림의 후속. 하원 표결 결과가 나오면 재검토",
-      "link": "https://finance.yahoo.com/markets/article/stock-market-today-dow-sp-500-nasdaq-edge-higher-to-kick-off-shortened-christmas-trading-week-090000428.html"
-    },
-    {
-      "time": "2026-12-21T20:13+09:00",
       "title": "트럼프, 금리 3%p 인하 효과 '20조달러' 그래픽 공유(20일 현지)",
       "reason": "연준 인사 발언·정책 발표가 아님. 벤징가 1곳만 확인",
       "link": "https://www.benzinga.com/markets/equities/26/12/64329494/stock-market-today-dow-jones-sp-500-futures-rise-after-trump-calls-for-3-point-fed-rate-cut-nvda-ant-spcx-in-focus"
@@ -2590,10 +2584,16 @@
       "title": "10:13 이후 신규 수집분 없음",
       "reason": "뉴스 파일 updated_at 10:13(59분, 90분 이내라 재수집 안 함). 10:13 수집분은 10:12 실행에서 이미 검토",
       "link": null
+    },
+    {
+      "time": "2026-12-29T12:12+09:00",
+      "title": "10:13~12:13 수집분 신규 약 75건(한은 11월 금융기관 가중평균금리·주담대 금리 7개월 만 하락, 국고채 3년물 장중 3.506% 상승, 코스피·코스닥 1%대 강세 중간시황, 日 올해 환율개입 221조원, 李대통령 담보대출·기업대출 발언, 금융위 규제 정비(PF 완화 연장·블록체인 송금 등), 경제단체장 신년사, 中企 정책금융, HBM 수요 전망, 희토류주·쿠바 공습 후속, 매경 미래 시각 표기 기사, 지역·생활 일반 등)",
+      "reason": "가중평균금리는 외화예금(12/28 스킵)처럼 주요 지표 기준 밖. 국고채·코스피는 등락폭 작아 급변 아님. 日 환율개입은 연간 집계로 국내 시장 급변 아님. 대통령 발언·규제 정비·신년사·정책금융은 큰 정책 발표 아님. 희토류·쿠바는 이전 알림 후속. 나머지는 전망·기획·지역·생활 일반. 제목으로만 판단",
+      "link": null
     }
   ],
-  "last_attempt_at": "2026-12-29T11:12+09:00",
-  "last_run_note": "11:12 확인: news updated_at 10:13(59분) → 재수집 불필요, 신규 0건, 알림 0건",
+  "last_attempt_at": "2026-12-29T12:12+09:00",
+  "last_run_note": "12:12 확인: news updated_at 10:13(119분) → news.yml 재수집(12:13), 신규 약 75건, 알림 0건",
   "last_error_resolved": {
     "time": "2026-12-03T20:13+09:00",
     "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
