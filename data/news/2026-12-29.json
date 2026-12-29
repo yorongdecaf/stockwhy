@@ -146,6 +146,24 @@
    "category": "kr"
   },
   {
+   "title": "이탈리아, 우크라 무기 지원에 제동…인도적 지원은 계속",
+   "link": "https://www.yna.co.kr/view/AKR20261229181700109",
+   "published": "2026-12-29T23:21+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "중국인은 싸게 먹는다는데…한국서 가격 뛴 '과일' 정체 [프라이스&]",
+   "link": "https://www.hankyung.com/article/202612299542i",
+   "published": "2026-12-29T23:01+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "튀르키예 첫 원전 3년 늦게 시동…내년 봄 전력 공급 예정",
    "link": "https://www.yna.co.kr/view/AKR20261229181600108",
    "published": "2026-12-29T22:57+09:00",
@@ -153,6 +171,15 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "최고성능 AI에 천문학적 투자했는데…기업들 '가성비AI' 찾는다",
+   "link": "https://www.hankyung.com/article/202612299531i",
+   "published": "2026-12-29T22:56+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "“내년엔 AI로 돈 버는 기업 사라”…월가가 꼽은 유망주 10곳[월가 업&다운]",
@@ -6302,16 +6329,16 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-29T23:13+09:00",
+ "updated_at": "2026-12-29T23:40+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
    "yna_economy": 0,
    "yna_market": 0,
-   "yna_world": 3,
-   "hk_finance": 4,
-   "hk_economy": 4,
+   "yna_world": 1,
+   "hk_finance": 0,
+   "hk_economy": 2,
    "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
