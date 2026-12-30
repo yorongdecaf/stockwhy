@@ -2,6 +2,24 @@
  "date": "2026-12-30",
  "items": [
   {
+   "title": "한국거래소, 다음달 4일 ‘증권·파생상품시장 개장식’ 개최",
+   "link": "https://www.mk.co.kr/news/stock/12245955",
+   "published": "2026-12-30T22:46+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "iM증권, 2027년 조직 개편…AI·디지털 역량 키우고 연금사업 강화",
+   "link": "https://www.mk.co.kr/news/stock/12245952",
+   "published": "2026-12-30T22:46+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "브레인즈컴퍼니, ‘2027년 청년일자리 강소기업’ 선정…유연근무·AI 지원 호평",
    "link": "https://www.mk.co.kr/news/stock/12245862",
    "published": "2026-12-30T19:53+09:00",
@@ -119,11 +137,92 @@
    "category": "kr"
   },
   {
+   "title": "대우건설, 80㎿급 북천안 데이터센터 수주…공사비 6천500억원",
+   "link": "https://www.yna.co.kr/view/AKR20261230100900003",
+   "published": "2026-12-30T13:49+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "한투증권 \"'모바일 전환' 12개 주요업무, 온라인 처리비중 70~80%\"",
+   "link": "https://www.yna.co.kr/view/AKR20261230104800008",
+   "published": "2026-12-30T13:47+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "인천도시공사, 구월2지구 단지조성공사 내년 하반기 발주",
+   "link": "https://www.yna.co.kr/view/AKR20261230100800065",
+   "published": "2026-12-30T13:31+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[인사] 지식재산처",
+   "link": "https://www.yna.co.kr/view/AKR20261230100700063",
+   "published": "2026-12-30T13:27+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "한국투자증권, 대면 업무 12종 MTS로 전환",
+   "link": "https://www.hankyung.com/article/2026123009866",
+   "published": "2026-12-30T13:26+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "개그맨 출신 日미야자키현 지사, '외국인 생활감시원' 추진 논란",
+   "link": "https://www.yna.co.kr/view/AKR20261230098400009",
+   "published": "2026-12-30T13:15+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "DB증권, 최종천 WM·지원 총괄 선임…각자대표 체제 추진",
+   "link": "https://www.hankyung.com/article/2026123009626",
+   "published": "2026-12-30T13:15+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"용접은 싫다\"던 청년들…'이 직업' 제안하자 손 번쩍",
+   "link": "https://www.hankyung.com/article/202612300691i",
+   "published": "2026-12-30T13:11+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "심평원, 도수치료·추나요법 등 내년 자동차보험 선별집중심사",
    "link": "https://www.yna.co.kr/view/AKR20261230059000530",
    "published": "2026-12-30T13:00+09:00",
    "source": "연합뉴스 경제",
    "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"GPU 수만장 있어도 소용없다\"…中 AI 업계에 닥친 새 난관",
+   "link": "https://www.hankyung.com/article/202610253374i",
+   "published": "2026-12-30T13:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -135,6 +234,24 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "'달콤했던 꿈을 꾸었다''…역사가 보여준 포퓰리즘의 함정",
+   "link": "https://www.hankyung.com/article/202612241105i",
+   "published": "2026-12-30T12:54+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "선거철 재정 확대 경쟁…국채시장 불안 키우나",
+   "link": "https://www.hankyung.com/article/202612251948i",
+   "published": "2026-12-30T12:54+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "새해 앞두고 삼성바이오 노사 임단협 타결…'파업 리스크' 해소",
@@ -171,6 +288,15 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "조원태 \"안전에 타협 없다\"…통합 대한항공, 안전 경영 최우선",
+   "link": "https://www.hankyung.com/article/202612300891g",
+   "published": "2026-12-30T12:29+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "노란우산, 정보 유출 추가 확인…주민번호·건강 정보 등 포함(종합)",
@@ -4241,17 +4367,17 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-30T13:13+09:00",
+ "updated_at": "2026-12-30T13:57+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 30,
-   "yna_market": 1,
-   "yna_world": 6,
-   "hk_finance": 6,
-   "hk_economy": 6,
-   "mk_stock": 0,
+   "yna_economy": 4,
+   "yna_market": 0,
+   "yna_world": 1,
+   "hk_finance": 2,
+   "hk_economy": 5,
+   "mk_stock": 2,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
