@@ -1,8 +1,6 @@
 {
- "last_run_at": "2026-12-30T17:12+09:00",
+ "last_run_at": "2026-12-30T18:12+09:00",
  "alerted_links": [
-  "https://www.mk.co.kr/news/stock/12216794",
-  "https://www.yna.co.kr/view/AKR20261125011251072",
   "https://www.yna.co.kr/view/AKR20261125012700009",
   "https://www.yna.co.kr/view/AKR20261125011200072",
   "https://www.yna.co.kr/view/AKR20261125036751008",
@@ -500,23 +498,11 @@
   "https://www.yna.co.kr/view/AKR20261230132700008",
   "https://www.hankyung.com/article/2026123014256",
   "https://www.hankyung.com/article/2026123014066",
-  "https://www.mk.co.kr/news/stock/12246090"
+  "https://www.mk.co.kr/news/stock/12246090",
+  "https://www.yna.co.kr/view/AKR20261230148651008",
+  "https://www.yna.co.kr/view/AKR20261230148600008"
  ],
  "alerts": [
-  {
-   "time": "2026-12-02T09:13+09:00",
-   "title": "11월 소비자물가 2.7%(3개월 연속 둔화), 석유류 +11.1%(기여 0.44%p), 신선식품 -7.4%, 근원물가(식료품·에너지 제외) 2.9%",
-   "files": [
-    "alerts/2026-12-02/0800_nov-cpi.jpg",
-    "alerts/2026-12-02/0800_nov-cpi.txt",
-    "alerts/2026-12-02/0800_nov-cpi.json"
-   ],
-   "sources": [
-    "뉴스핌 https://www.newspim.com/news/view/20261202000053",
-    "이투데이 https://www.etoday.co.kr/news/view/2655603",
-    "뉴스1 https://www.news1.kr/economy/trend/6372689"
-   ]
-  },
   {
    "time": "2026-12-02T09:13+09:00",
    "title": "워런 버핏 별세(향년 96세), 버크셔 해서웨이 공식 성명",
@@ -1978,15 +1964,23 @@
     "쿠키뉴스 https://www.kukinews.com/article/view/kuk202612300185",
     "대전일보 https://www.daejonilbo.com/news/articleView.html?idxno=2324195"
    ]
+  },
+  {
+   "time": "2026-12-30T18:12+09:00",
+   "title": "삼성SDI 30일 스텔란티스 보유 스타플러스에너지(SPE, 인디애나 코코모, 2022년 설립) 지분 49% 전량 인수 발표 → 100%(DOE 승인 등 절차 후). 북미 두 번째 단독 거점, ESS 라인 전환·LFP 양산. 최주선 발언. 출자액 1조821억원은 기사 제목(연합·전기신문)만 있고 본문 미확인이라 제외",
+   "files": [
+    "alerts/2026-12-30/1644_samsung-sdi-spe.jpg",
+    "alerts/2026-12-30/1644_samsung-sdi-spe.txt",
+    "alerts/2026-12-30/1644_samsung-sdi-spe.json"
+   ],
+   "sources": [
+    "디지털데일리 https://www.ddaily.co.kr/page/view/2026123016483437238",
+    "세계일보 https://www.segye.com/newsView/20261230515776",
+    "아시아경제 https://view.asiae.co.kr/article/2026123017094618008"
+   ]
   }
  ],
  "skipped": [
-  {
-   "time": "2026-12-22T22:12+09:00",
-   "title": "20:13~22:13 수집분 신규 7건(美 동맹국 국방기술 이전 규제 완화·한국 포함, 美반도체 봉쇄에 미중 무역휴전 흔들 분석, 효성중공업 ISO 인증, 유니온바이오메트릭스·탑런토탈솔루션 공시성 기사, 트렌드 기사, 삼현 46억 MRO 계약 등)",
-   "reason": "수출통제법 알림의 후속·분석이거나 시총 상위 30 밖·기준 밖(국방기술 규제 완화는 시장 급변 요인 아님). 제목으로만 판단",
-   "link": null
-  },
   {
    "time": "2026-12-22T23:12+09:00",
    "title": "22:13~22:29 수집분 신규 1건(연합 국제: 日 작년 1인당 GDP 한국 6달러 차로 재역전)",
@@ -2580,10 +2574,16 @@
    "link": null,
    "title": "16:13 이후 신규 수집분 없음",
    "reason": "뉴스 파일 updated_at 16:13(59분). 해당 수집분은 16:12 실행에서 이미 검토"
+  },
+  {
+   "time": "2026-12-30T18:12+09:00",
+   "link": "",
+   "title": "16:13~18:13 수집 신규(삼성SDI 외: 삼전닉스 폐장일 시총 53조 감소·연간 결산 기획, 고려아연 최윤범 불기소, 엘앤에프 인니 지분 인수, 가스공사 출자, 한미반도체 자사주 지급, 두나무 급락, 국고채·환율 마감, 보스턴다이내믹스 유증 단독, 인사·기획·일반 등)",
+   "reason": "삼성SDI 1건만 알림. 삼전닉스·두나무·환율은 앞선 폐장·공정위 알림 후속, 고려아연 불기소는 실적·계약·공시 아님, 엘앤에프·가스공사·한미반도체는 시총 상위 30 밖, 보스턴다이내믹스는 단독 1곳, 나머지 기획·인사·일반. 제목으로 판단"
   }
  ],
- "last_attempt_at": "2026-12-30T17:12+09:00",
- "last_run_note": "17:12: 뉴스 파일 updated_at 16:13(59분)으로 재수집 불필요. 신규 수집분 없음",
+ "last_attempt_at": "2026-12-30T18:12+09:00",
+ "last_run_note": "18:12: 뉴스 파일 16:13(119분) → news.yml 재수집(18:13). 삼성SDI SPE 인수 1건 알림",
  "last_error_resolved": {
   "time": "2026-12-03T20:13+09:00",
   "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
