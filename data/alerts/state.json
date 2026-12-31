@@ -1,5 +1,5 @@
 {
- "last_run_at": "2026-12-31T14:12+09:00",
+ "last_run_at": "2026-12-31T15:12+09:00",
  "alerted_links": [
   "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11066953&menuNo=201264",
   "https://www.sisajournal-e.com/news/articleView.html?idxno=425321",
@@ -2581,8 +2581,8 @@
    "reason": "설문·기획·인사·신년사·MOA·국제 일반으로 알림 기준 밖. 외국인 매도는 13:12 판단 후속. 제목으로 판단"
   }
  ],
- "last_attempt_at": "2026-12-31T14:12+09:00",
- "last_run_note": "14:12: 뉴스 파일 updated_at 14:00(12분) 재수집 불필요. 13:13~14:00 신규 8건 모두 기준 밖, 알림 없음",
+ "last_attempt_at": "2026-12-31T15:12+09:00",
+ "last_run_note": "15:12: 뉴스 파일 updated_at 14:00(72분) 재수집 불필요. 14:12 실행 이후 새로 수집된 항목 없음, 알림 없음",
  "last_error_resolved": {
   "time": "2026-12-03T20:13+09:00",
   "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
