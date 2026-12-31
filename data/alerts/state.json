@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-12-31T18:12+09:00",
+  "last_run_at": "2026-12-31T19:12+09:00",
   "alerted_links": [
     "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11066953&menuNo=201264",
     "https://www.sisajournal-e.com/news/articleView.html?idxno=425321",
@@ -2582,7 +2582,7 @@
     }
   ],
   "last_attempt_at": "2026-12-31T16:12+09:00",
-  "last_run_note": "18:12: 뉴스 updated_at 16:13(119분)→news.yml dispatch, 18:13 재수집 완료. 신규 중 기준 충족 건 없음, 알림 없음",
+  "last_run_note": "19:12: 뉴스 updated_at 18:13(60분, 기준 안). 18:13 수집 이후 신규 항목 없음(MK 시각 오표기 건 포함 기준 밖: 단독 단일출처·연말 결산·인사). 알림 없음",
   "last_error_resolved": {
     "time": "2026-12-03T20:13+09:00",
     "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
