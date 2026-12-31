@@ -2,6 +2,33 @@
  "date": "2026-12-31",
  "items": [
   {
+   "title": "“내년에도 반도체가 대세”…한양증권 설문 10명 중 6명 ‘증시 주도’ 전망",
+   "link": "https://www.mk.co.kr/news/stock/12246858",
+   "published": "2026-12-31T22:44+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[인사] 한양증권",
+   "link": "https://www.mk.co.kr/news/society/12246855",
+   "published": "2026-12-31T22:42+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "“올해 232조 넘게 팔았다”…국장 떠난 외국인, 그래도 ‘이것’은 샀네",
+   "link": "https://www.mk.co.kr/news/stock/12246838",
+   "published": "2026-12-31T22:13+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "협력사 연쇄 도산 위기인데 대주주는 자기 몫 챙기기?… 대동 채권단 ‘부글’",
    "link": "https://www.mk.co.kr/news/stock/12246830",
    "published": "2026-12-31T21:43+09:00",
@@ -72,6 +99,51 @@
    "source_id": "mk_stock",
    "tier": "press",
    "category": "kr"
+  },
+  {
+   "title": "[신년사] 우상호 강원지사 \"내년을 민생 대전환의 해로 만들겠다\"",
+   "link": "https://www.yna.co.kr/view/AKR20261231089000062",
+   "published": "2026-12-31T13:47+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "케이위더스, 라오스국립대와 MOA 체결…항공·IT 전문인력 유치",
+   "link": "https://www.yna.co.kr/view/AKR20261231089700371",
+   "published": "2026-12-31T13:42+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[동정] 강태일 부산본부세관장 취임",
+   "link": "https://www.yna.co.kr/view/AKR20261231090500051",
+   "published": "2026-12-31T13:34+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[신년사] 주택건설협회장 \"주택산업 정상화 과제에 역량 집중\"",
+   "link": "https://www.yna.co.kr/view/AKR20261231086700003",
+   "published": "2026-12-31T13:27+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "이란 여행객 294명 귀국 항공편 美제재로 취소…태국서 발 묶여",
+   "link": "https://www.yna.co.kr/view/AKR20261231087000084",
+   "published": "2026-12-31T13:24+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
   },
   {
    "title": "[영상] 쿠바 \"제국 앞에 무릎 꿇지 않아\"…'진퇴양난' 트럼프 또 탄핵론",
@@ -4214,17 +4286,17 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-31T13:13+09:00",
+ "updated_at": "2026-12-31T14:00+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 13,
-   "yna_market": 5,
-   "yna_world": 11,
+   "yna_economy": 4,
+   "yna_market": 0,
+   "yna_world": 1,
    "hk_finance": 0,
-   "hk_economy": 11,
-   "mk_stock": 2,
+   "hk_economy": 0,
+   "mk_stock": 3,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
