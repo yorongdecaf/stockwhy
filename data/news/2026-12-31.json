@@ -65,6 +65,24 @@
    "category": "kr"
   },
   {
+   "title": "인도령 카슈미르, 폭설 눈사태로 최소 28명 사망·60명 실종",
+   "link": "https://www.yna.co.kr/view/AKR20261231160400084",
+   "published": "2026-12-31T20:06+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "대선 앞둔 프랑스 국민 2명 중 1명 \"구매력 개선이 최우선\"",
+   "link": "https://www.yna.co.kr/view/AKR20261231160000081",
+   "published": "2026-12-31T20:05+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "“자녀에게 이왕 물려줄 돈, 더 불려볼까”…유진證, 증여 특화 상품 출시",
    "link": "https://www.mk.co.kr/news/stock/12246771",
    "published": "2026-12-31T19:53+09:00",
@@ -74,6 +92,60 @@
    "category": "kr"
   },
   {
+   "title": "유럽 덮친 사이버 공격…이탈리아선 피해 10배 이상 급증",
+   "link": "https://www.yna.co.kr/view/AKR20261231151200109",
+   "published": "2026-12-31T19:50+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"수협중앙회 여수로\" 1천500명 여수 시민 총궐기대회",
+   "link": "https://www.yna.co.kr/view/AKR20261231157300054",
+   "published": "2026-12-31T19:31+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "극우 부상에 고전하는 메르츠, 신년사서 \"독일에 자부심 가져달라\"",
+   "link": "https://www.yna.co.kr/view/AKR20261231156000098",
+   "published": "2026-12-31T19:27+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[속보] 국힘 \"오후 8시 필버 중단…지방세기본법·지방세법 처리 협조\"",
+   "link": "https://www.yna.co.kr/view/AKR20261231156300001",
+   "published": "2026-12-31T19:18+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "시진핑 \"올해 경제 4.6% 성장\"…내년 당대회 앞두고 안정 강조",
+   "link": "https://www.yna.co.kr/view/AKR20261231154100083",
+   "published": "2026-12-31T19:13+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "양자과학 석학 김명식 임피리얼대 교수, 대영제국훈장 받는다",
+   "link": "https://www.yna.co.kr/view/AKR20261231154000085",
+   "published": "2026-12-31T19:09+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "[MK시그널] 손해보험 기업 트레블러스, 매수신호 발생",
    "link": "https://www.mk.co.kr/news/stock/12246725",
    "published": "2026-12-31T19:07+09:00",
@@ -81,6 +153,123 @@
    "source_id": "mk_stock",
    "tier": "press",
    "category": "kr"
+  },
+  {
+   "title": "트럼프 이란 다시 때리나…유가 5% 폭등, 금리인상 공포",
+   "link": "https://www.hankyung.com/article/202612314221i",
+   "published": "2026-12-31T19:07+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "서울 아파트값 5주째 하락…전세, 99주만에 상승행진 종료(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261231082051003",
+   "published": "2026-12-31T19:01+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "주유소 휘발유 가격, L당 20원 떨어지나",
+   "link": "https://www.hankyung.com/article/2026123142161",
+   "published": "2026-12-31T18:50+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "석유 최고가격제 10개월만에 해제",
+   "link": "https://www.hankyung.com/article/2026123142151",
+   "published": "2026-12-31T18:48+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "휘발유 최고가격제 1월 1일부로 해제…가격 더 내려갈 듯(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261231135451003",
+   "published": "2026-12-31T18:47+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "이란 외무 \"미국 재공격 땐 중동 전체 위협…만반 준비\"",
+   "link": "https://www.yna.co.kr/view/AKR20261231152300099",
+   "published": "2026-12-31T18:47+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "환율 하락에 외환당국 3분기 180억달러 순매수…역대 최대",
+   "link": "https://www.yna.co.kr/view/AKR20261231152800002",
+   "published": "2026-12-31T18:46+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "트럼프 '이란 재공습 검토 보도'에 유가 5%대 급등",
+   "link": "https://www.yna.co.kr/view/AKR20261231151100009",
+   "published": "2026-12-31T18:41+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "PC용 D램 가격 9개월 만에 상승세 멈춰…낸드는 두달새 21% 하락",
+   "link": "https://www.yna.co.kr/view/AKR20261231150300003",
+   "published": "2026-12-31T18:31+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[인사] 국가데이터처",
+   "link": "https://www.yna.co.kr/view/AKR20261231142900002",
+   "published": "2026-12-31T18:28+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "김철회 농협손보 신임 대표 취임…\"현장경영 강화\"",
+   "link": "https://www.yna.co.kr/view/AKR20261231149100002",
+   "published": "2026-12-31T18:28+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "KFC코리아·hy서 잇단 개인정보 유출…임직원 등 피해(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261231146551030",
+   "published": "2026-12-31T18:27+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "튀르키예서 새해맞이 관광버스 빙판길 추락…23명 사망·26명 부상",
+   "link": "https://www.yna.co.kr/view/AKR20261231150000108",
+   "published": "2026-12-31T18:25+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
   },
   {
    "title": "기름값 급등 막아준 방패 최고가격제…손실보전은 해결할 과제",
@@ -5627,17 +5816,17 @@
    "category": "us"
   }
  ],
- "updated_at": "2026-12-31T18:13+09:00",
+ "updated_at": "2026-12-31T20:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 20,
-   "yna_market": 1,
-   "yna_world": 11,
-   "hk_finance": 17,
-   "hk_economy": 40,
-   "mk_stock": 1,
+   "yna_economy": 10,
+   "yna_market": 0,
+   "yna_world": 8,
+   "hk_finance": 0,
+   "hk_economy": 3,
+   "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
