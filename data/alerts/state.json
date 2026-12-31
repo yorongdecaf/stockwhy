@@ -1,12 +1,6 @@
 {
- "last_run_at": "2026-12-31T08:12+09:00",
+ "last_run_at": "2026-12-31T09:12+09:00",
  "alerted_links": [
-  "https://www.yna.co.kr/view/AKR20261125036700008",
-  "https://www.yna.co.kr/view/AKR20261125035700008",
-  "https://www.yna.co.kr/view/AKR20261125035600008",
-  "https://www.yna.co.kr/view/AKR20261125043900008",
-  "https://www.mk.co.kr/news/stock/12217746",
-  "https://www.mk.co.kr/news/stock/12217745",
   "https://www.yna.co.kr/view/AKR20261125080800002",
   "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11066953&menuNo=201264",
   "https://www.sisajournal-e.com/news/articleView.html?idxno=425321",
@@ -500,23 +494,15 @@
   "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
   "https://www.yna.co.kr/view/AKR20261231007100072",
   "https://www.hankyung.com/article/202612312374i",
-  "https://www.hankyung.com/article/202612312377i"
+  "https://www.hankyung.com/article/202612312377i",
+  "https://www.yna.co.kr/view/AKR20261231017352002",
+  "https://www.yna.co.kr/view/AKR20261231017351002",
+  "https://www.yna.co.kr/view/AKR20261231017500002",
+  "https://www.yna.co.kr/view/AKR20261231017300002",
+  "https://www.hankyung.com/article/2026123125797",
+  "https://www.yna.co.kr/view/AKR20261231021700002"
  ],
  "alerts": [
-  {
-   "time": "2026-12-02T12:13+09:00",
-   "title": "한은 잠재성장률 재추정: 2026~2028년 2.4%(2021~2025년 2.3%), 2000년 이후 첫 반등, 자본 기여 1.2→0.9%p",
-   "files": [
-    "alerts/2026-12-02/1200_potential-growth.jpg",
-    "alerts/2026-12-02/1200_potential-growth.txt",
-    "alerts/2026-12-02/1200_potential-growth.json"
-   ],
-   "sources": [
-    "연합뉴스 https://www.yna.co.kr/view/AKR20261202090100002",
-    "디지털타임스 https://www.dt.co.kr/article/12098478",
-    "청년일보 https://www.youthdaily.co.kr/news/article.html?no=230638"
-   ]
-  },
   {
    "time": "2026-12-03T07:13+09:00",
    "title": "美 ADP 11월 민간고용 +7만6천명(예상 8만), 10월 8.6만→6.7만 하향, 임금 유지 3.0%·이직 4.8%",
@@ -1977,15 +1963,22 @@
     "뉴스핌 https://newspim.com/news/view/20261231000021",
     "Quartz https://qz.com/fed-minutes-december-quarter-point-hike-half-point-123026"
    ]
+  },
+  {
+   "time": "2026-12-31T09:12+09:00",
+   "title": "12월 소비자물가 2.9%(11월 2.8%, 넉 달 만에 반등), 2026 연간 2.7%(2023년 3.6% 이후 최고), 12월 석유류 7.8%, 근원(식료품·에너지 제외) 12월 3.0%. 연간 석유류 12.6%는 1곳(세계일보)만이라 제외",
+   "files": [
+    "alerts/2026-12-31/0800_kr-cpi-dec.jpg",
+    "alerts/2026-12-31/0800_kr-cpi-dec.txt",
+    "alerts/2026-12-31/0800_kr-cpi-dec.json"
+   ],
+   "sources": [
+    "세계일보 https://www.segye.com/newsView/20261231502451",
+    "뉴데일리 https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150015.html"
+   ]
   }
  ],
  "skipped": [
-  {
-   "time": "2026-12-23T16:13+09:00",
-   "title": "13:48~16:13 수집분 신규 106건(코스피 5,223.44 +0.97% 마감·기관 1조 순매수, 원/달러 1,338.9원, 삼성전자 1%대↑·하이닉스 0.4%↓, 한화시스템 1,653억 레이저 대공무기 계약, 실손보험료 9.2% 인상, 한은 세종 이전 노조 반발·공공기관 이전, 새출발기금 연장, 희토류주 특징주, 日 150조엔 예산, 도요타 생산계획, 엔비디아 서버 밀수, 표·인사·지역·국제 일반, 매경 미래 시각 표기 8건 등)",
-   "reason": "코스피 마감은 11:19 반등 알림의 후속이고 등락폭 1% 미만으로 급변 아님. 한화시스템은 시총 상위 30 밖. 나머지는 정책·지역·업계·해외 일반·특징주·후속으로 기준 밖. 제목으로만 판단",
-   "link": null
-  },
   {
    "time": "2026-12-23T18:13+09:00",
    "title": "16:13~18:13 수집분 신규 약 85건(한은 세종 이전 공식화·전직 금통위원 반발, 이창용 공공기관 이전 발언, 국고채 3년물 8개월 만 최저·3.463%, 기촉법 국회 통과, 서울 아파트값 상승률 10% 육박, 코스피 5200 회복 마감 분석·미래기금 후속, 엔비디아 신용등급 분석, 한화시스템 계약 후속, 유상증자·인사·지역·국제 일반, 매경 미래 시각 표기 기사 등)",
@@ -2579,10 +2572,16 @@
    "link": null,
    "title": "07:13 이후 신규 수집분 없음 (매경 \"직원 6명 회사 1000억 투자 유치\"는 published 13:50 이상값, 스타트업 기사)",
    "reason": "뉴스 파일 updated_at 07:13(59분). 해당 수집분은 07:12 실행에서 검토, 매경 건은 기준 밖"
+  },
+  {
+   "time": "2026-12-31T09:12+09:00",
+   "link": "",
+   "title": "07:13~09:13 수집 신규(중국 반도체통제법 보복 블룸버그 보도, 테슬라 연간 하락, 산재보험료율 동결, 재초환 부담금, 증시 전망·연말 기획, 국제·지역 일반 등)",
+   "reason": "CPI 1건만 알림. 중국 보복은 단일 외신 보도·정책 확정 아님, 나머지 기준 밖·기획. 제목으로 판단. 연합 원문은 WebFetch 권한 응답 없어 세계일보·뉴데일리로 확인"
   }
  ],
- "last_attempt_at": "2026-12-31T08:12+09:00",
- "last_run_note": "08:12: 뉴스 updated_at 07:13(59분) → 재수집 불필요. 신규 수집분 없음, 알림 0건",
+ "last_attempt_at": "2026-12-31T09:12+09:00",
+ "last_run_note": "09:12: 뉴스 updated_at 07:13(120분) → news.yml dispatch, 09:13 갱신. 12월 소비자물가 알림 1건",
  "last_error_resolved": {
   "time": "2026-12-03T20:13+09:00",
   "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
