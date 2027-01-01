@@ -29,6 +29,51 @@
    "category": "kr"
   },
   {
+   "title": "中, 중국차 美판매 금지법에 보복 예고…\"적시에 조치 발표\"(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20270101043951083",
+   "published": "2027-01-01T15:09+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "세계의 날씨(1월 1일)",
+   "link": "https://www.yna.co.kr/view/AKR20270101047700009",
+   "published": "2027-01-01T15:03+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "佛성당서 \"알라는 위대하다\" 외친 2명 체포…테러공포에 대피소동",
+   "link": "https://www.yna.co.kr/view/AKR20270101046800009",
+   "published": "2027-01-01T15:02+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[연합뉴스 이 시각 헤드라인] - 15:00",
+   "link": "https://www.yna.co.kr/view/AKR20270101046000011",
+   "published": "2027-01-01T15:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "日 총리 \"해외 정상 등에 본인 사칭 가짜 메시지\"…주의 당부",
+   "link": "https://www.yna.co.kr/view/AKR20270101046300073",
+   "published": "2027-01-01T14:37+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "불륜으로 떠들썩했지만 “사랑해요 젠슨” … 대만인들이 그를 감쌀 수 밖에 없는 이유",
    "link": "https://www.mk.co.kr/news/stock/12246976",
    "published": "2027-01-01T14:20+09:00",
@@ -36,6 +81,15 @@
    "source_id": "mk_stock",
    "tier": "press",
    "category": "kr"
+  },
+  {
+   "title": "소니·히타치 등 日기업들, 반도체 설계 인재 공동 육성",
+   "link": "https://www.yna.co.kr/view/AKR20270101045700073",
+   "published": "2027-01-01T14:19+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
   },
   {
    "title": "[시간들] '붉은 양'의 해 밝았다…어게인 1967년!",
@@ -3206,22 +3260,22 @@
    "category": "kr_policy"
   }
  ],
- "updated_at": "2027-01-01T14:24+09:00",
+ "updated_at": "2027-01-01T16:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
    "yna_economy": 1,
    "yna_market": 0,
-   "yna_world": 3,
-   "hk_finance": 0,
-   "hk_economy": 3,
-   "mk_stock": 1,
+   "yna_world": 5,
+   "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
   },
   "errors": {
+   "hk_finance": "HTTPError: HTTP Error 403: Forbidden",
+   "hk_economy": "HTTPError: HTTP Error 403: Forbidden",
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
   }
  }
