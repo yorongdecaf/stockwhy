@@ -38,11 +38,236 @@
    "category": "kr"
   },
   {
+   "title": "카니 \"미국, 자동차 관세 35% 시행하면 주저없이 대응\"",
+   "link": "https://www.yna.co.kr/view/AKR20270101035200009",
+   "published": "2027-01-01T11:03+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "박홍근 \"다투는 사이 민생 뒷전 안 돼…양극화 완화 집중\"",
+   "link": "https://www.yna.co.kr/view/AKR20270101034200002",
+   "published": "2027-01-01T10:51+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "유럽증시, 2년 연속 뉴욕 눌렀다…\"AI 영향 덜 받아\"",
+   "link": "https://www.yna.co.kr/view/AKR20270101033500009",
+   "published": "2027-01-01T10:46+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "월가, 올해 엔비디아 전망 '낙관'…\"자사주 확대 등 반전 조치\"",
+   "link": "https://www.yna.co.kr/view/AKR20270101033200009",
+   "published": "2027-01-01T10:44+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "작년 수출, 역대 최대 1조1천931억달러…세계 4위 전망(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20270101023952003",
+   "published": "2027-01-01T10:41+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "대만, 中반간첩법 강화에 \"일반 자료수집도 안보문제될 수 있어\"",
+   "link": "https://www.yna.co.kr/view/AKR20270101032400083",
+   "published": "2027-01-01T10:31+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+   "link": "https://www.yna.co.kr/view/AKR20270101030300011",
+   "published": "2027-01-01T10:30+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "中, 금융산업 통합감독 강화…해외 금융기관 규제도 가능",
+   "link": "https://www.yna.co.kr/view/AKR20270101028600083",
+   "published": "2027-01-01T10:29+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "다카이치, 신년사서 \"국민 불안 희망으로\"…개헌 언급 안 해",
+   "link": "https://www.yna.co.kr/view/AKR20270101027500073",
+   "published": "2027-01-01T10:27+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "'가위손'·'유령신부' 각본가 캐럴라인 톰프슨 별세…향년 70세",
+   "link": "https://www.yna.co.kr/view/AKR20270101031000075",
+   "published": "2027-01-01T10:17+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[신년사] SK 최태원 \"기회 맞물려 더 큰 성장 이끄는 AI 플라이휠 돌려야\"",
+   "link": "https://www.yna.co.kr/view/AKR20270101028900003",
+   "published": "2027-01-01T10:14+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "전쟁·기상이변 속 지구촌 2027년 새해맞이…곳곳서 평화 기원",
+   "link": "https://www.yna.co.kr/view/AKR20270101030900009",
+   "published": "2027-01-01T10:12+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "노태문 삼성전자 사장, 전자정보통신산업진흥회장 취임",
+   "link": "https://www.yna.co.kr/view/AKR20270101030600003",
+   "published": "2027-01-01T10:10+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "전력 부족에 '자가 발전' 나선 빅테크…달라지는 전력주 지형도",
+   "link": "https://www.hankyung.com/article/202612313653i",
+   "published": "2027-01-01T10:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "삼성전자 주가 '53만 VS 27만'…과연 어떻게 될까",
+   "link": "https://www.hankyung.com/article/202612313642i",
+   "published": "2027-01-01T10:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"9900원 김 옆에 4000만원 위스키\"…극과 극 소비 풍경 [2026 트렌드워치④]",
+   "link": "https://www.hankyung.com/article/202612302282i",
+   "published": "2027-01-01T10:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[신년사] 나명석 프랜차이즈협회장 \"윤리경영 뿌리내리도록 노력할 것\"",
+   "link": "https://www.yna.co.kr/view/AKR20270101026600030",
+   "published": "2027-01-01T09:56+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "올해 국제유가 82달러로 하락 전망…공급과잉 예고",
+   "link": "https://www.yna.co.kr/view/AKR20270101028100009",
+   "published": "2027-01-01T09:48+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[2보] 작년 수출, 역대 최대 1조1천931억달러…세계 4위 전망",
+   "link": "https://www.yna.co.kr/view/AKR20270101023951003",
+   "published": "2027-01-01T09:30+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "트럼프 \"쿠바 연계세력 조사하라\"…매카시즘 '반공법' 부활",
+   "link": "https://www.yna.co.kr/view/AKR20270101026900009",
+   "published": "2027-01-01T09:28+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "'인간 비하' 논란 메타 AI수장 \"불법녹음\" 주장에 내로남불 비판",
+   "link": "https://www.yna.co.kr/view/AKR20270101026100091",
+   "published": "2027-01-01T09:16+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "'한 달만에 50%' 지금이라도 보안주 올라탈까?… 전문가들의 답변은",
+   "link": "https://www.hankyung.com/article/202612313048i",
+   "published": "2027-01-01T09:10+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[속보] 작년 무역수지 역대 최대…4048억달러 흑자",
+   "link": "https://www.hankyung.com/article/2027010147377",
+   "published": "2027-01-01T09:07+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[속보] 12월 반도체 수출 745억달러…월간 첫 700달러 돌파",
+   "link": "https://www.hankyung.com/article/2027010147367",
+   "published": "2027-01-01T09:06+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "[속보] 작년 무역수지 역대 최대 4천48억달러 흑자",
    "link": "https://www.yna.co.kr/view/AKR20270101025600003",
    "published": "2027-01-01T09:05+09:00",
    "source": "연합뉴스 경제",
    "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[속보] 작년 반도체 수출 5342억달러로 208%↑…역대 최대",
+   "link": "https://www.hankyung.com/article/2027010147347",
+   "published": "2027-01-01T09:05+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -70,6 +295,24 @@
    "published": "2027-01-01T09:01+09:00",
    "source": "연합뉴스 경제",
    "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[속보] 12월 수출 1413억달러로 월 기준 최대…103.5%↑",
+   "link": "https://www.hankyung.com/article/2027010147257",
+   "published": "2027-01-01T09:01+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "작년 수출 1조1931억달러로 68% 증가…사상 최대",
+   "link": "https://www.hankyung.com/article/2027010147237",
+   "published": "2027-01-01T09:01+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -119,6 +362,33 @@
    "category": "world"
   },
   {
+   "title": "\"본전만 와도 좋겠다\"…삼전 개미들 주목할 '반등 카드' [강경주의 테크X]",
+   "link": "https://www.hankyung.com/article/2026123134566",
+   "published": "2027-01-01T09:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "CES 개막·美 고용보고서·삼성전자 실적 주목 [다음주 주요변수 미리보기]",
+   "link": "https://www.hankyung.com/article/202612313947i",
+   "published": "2027-01-01T09:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[단독] '서울 하늘' 선점한 스타벅스, 1호점은 경매 넘어가",
+   "link": "https://www.hankyung.com/article/202612241535i",
+   "published": "2027-01-01T09:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "경산시, 일자리 종합계획 마련…\"2030년까지 고용률 64% 달성\"",
    "link": "https://www.yna.co.kr/view/AKR20261231128900053",
    "published": "2027-01-01T08:53+09:00",
@@ -146,6 +416,15 @@
    "category": "kr"
   },
   {
+   "title": "트럼프가 망친 마지막 날…\"다리오 황제\" 앤트로픽 6% 폭락 [김현석의 월스트리트나우]",
+   "link": "https://www.hankyung.com/article/202701014666i",
+   "published": "2027-01-01T08:42+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "진주시, 청년특화주택 공모 선정…청년 공공임대주택 124호 건립",
    "link": "https://www.yna.co.kr/view/AKR20261231103900052",
    "published": "2027-01-01T08:35+09:00",
@@ -162,6 +441,15 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "같은 값에 주식 팔아도 세금 다르다…올해부터 달라지는 주식 제도",
+   "link": "https://www.hankyung.com/article/202612313650i",
+   "published": "2027-01-01T08:30+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "트럼프, 캐나다산 자동차 관세 35%로 인상…美 공장 지으면 10%로 낮춘다",
@@ -2702,17 +2990,17 @@
    "category": "kr_policy"
   }
  ],
- "updated_at": "2027-01-01T09:13+09:00",
+ "updated_at": "2027-01-01T11:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 16,
-   "yna_market": 3,
-   "yna_world": 6,
-   "hk_finance": 4,
-   "hk_economy": 4,
-   "mk_stock": 1,
+   "yna_economy": 8,
+   "yna_market": 2,
+   "yna_world": 8,
+   "hk_finance": 7,
+   "hk_economy": 7,
+   "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
