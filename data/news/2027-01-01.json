@@ -38,6 +38,24 @@
    "category": "kr"
   },
   {
+   "title": "반도체가 쏘아올린 수출 1조2천억달러…새해에도 이어지나",
+   "link": "https://www.yna.co.kr/view/AKR20270101032500003",
+   "published": "2027-01-01T11:14+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "日언론 \"이달 한일국방장관 회담 조율\"…日, 韓협력 강조할 듯",
+   "link": "https://www.yna.co.kr/view/AKR20270101035500073",
+   "published": "2027-01-01T11:09+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "카니 \"미국, 자동차 관세 35% 시행하면 주저없이 대응\"",
    "link": "https://www.yna.co.kr/view/AKR20270101035200009",
    "published": "2027-01-01T11:03+09:00",
@@ -2990,22 +3008,22 @@
    "category": "kr_policy"
   }
  ],
- "updated_at": "2027-01-01T11:13+09:00",
+ "updated_at": "2027-01-01T11:32+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 8,
-   "yna_market": 2,
-   "yna_world": 8,
-   "hk_finance": 7,
-   "hk_economy": 7,
+   "yna_economy": 1,
+   "yna_market": 0,
+   "yna_world": 1,
    "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
   },
   "errors": {
+   "hk_finance": "HTTPError: HTTP Error 403: Forbidden",
+   "hk_economy": "HTTPError: HTTP Error 403: Forbidden",
    "dart": "DART_API_KEY 없음 (GitHub Secrets에 등록하면 수집)"
   }
  }
