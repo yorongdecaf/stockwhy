@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2027-01-01T18:18+09:00",
+  "last_run_at": "2027-01-01T19:12+09:00",
   "alerted_links": [
     "https://www.hankyung.com/article/202611259565i",
     "https://www.hankyung.com/article/2026112584786",
@@ -2583,8 +2583,8 @@
       "reason": "두나무는 12/30 공정위 불허 알림의 후속, 빅테크는 연간 회고(실적 발표 아님), 나머지 기획·국제 일반. 제목으로 판단"
     }
   ],
-  "last_attempt_at": "2027-01-01T18:18+09:00",
-  "last_run_note": "18:18: 뉴스 updated_at 16:13(119분)이라 news.yml dispatch → 18:13 갱신. 신규는 후속·회고·일반 기사뿐, 알림 없음",
+  "last_attempt_at": "2027-01-01T19:12+09:00",
+  "last_run_note": "19:12: 뉴스 updated_at 18:13(59분)으로 재수집 불필요. 지난 실행(18:18) 이후 새로 수집된 기사 없음, 알림 없음",
   "last_error_resolved": {
     "time": "2026-12-03T20:13+09:00",
     "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
