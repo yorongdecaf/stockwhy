@@ -2,6 +2,24 @@
  "date": "2027-01-01",
  "items": [
   {
+   "title": "두나무 합병 무산에 '불똥' … 미래에셋, 8000억 묶일 판",
+   "link": "https://www.mk.co.kr/news/stock/12247790",
+   "published": "2027-01-02T02:10+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "애플·메타 웃고 엔비디아·테슬라 울고",
+   "link": "https://www.mk.co.kr/news/stock/12247789",
+   "published": "2027-01-02T02:10+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "“코스피 1만 시대 꿈꿨는데”…5100선으로 밀린 코스피, 올해는 웃을까",
    "link": "https://www.mk.co.kr/news/stock/12247696",
    "published": "2027-01-01T23:08+09:00",
@@ -18,6 +36,87 @@
    "source_id": "mk_stock",
    "tier": "press",
    "category": "kr"
+  },
+  {
+   "title": "쿠바 실권자 라울 카스트로 \"모든 장애 극복할 수 있어\"",
+   "link": "https://www.yna.co.kr/view/AKR20270101059500009",
+   "published": "2027-01-01T17:36+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[속보] 쿠바 실권자 라울 카스트로 \"모든 장애 극복할 수 있어\"",
+   "link": "https://www.yna.co.kr/view/AKR20270101059100009",
+   "published": "2027-01-01T17:22+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "美 흑인 배우들, 뉴욕 주택가서 기념사진 찍다 경찰 신고당해",
+   "link": "https://www.yna.co.kr/view/AKR20270101055000009",
+   "published": "2027-01-01T17:02+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "파키스탄 분리주의 무장단체, 치안초소 공격…군인 18명 사망",
+   "link": "https://www.yna.co.kr/view/AKR20270101055900084",
+   "published": "2027-01-01T16:58+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "일본 곳곳 강풍…쓰러진 나무에 새해 첫날 신사 참배객들 부상",
+   "link": "https://www.yna.co.kr/view/AKR20270101055300073",
+   "published": "2027-01-01T16:53+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "美대법원장 \"입법·사법·행정부 상호존중해야…각자 역할 있어\"",
+   "link": "https://www.yna.co.kr/view/AKR20270101053400009",
+   "published": "2027-01-01T16:49+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[쇼츠] \"살려줘!\" 공포의 관람차…비명 지르고 '아수라장'",
+   "link": "https://www.yna.co.kr/view/AKR20270101054100704",
+   "published": "2027-01-01T16:33+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[쇼츠] 로봇도 축구하다 '알까기'?…또 진화한 옵티머스 3세대",
+   "link": "https://www.yna.co.kr/view/AKR20270101053700704",
+   "published": "2027-01-01T16:30+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[영상] \"살려줘!\" 공포의 순간…'통제 불능' 관람차에 아이들 '비명'",
+   "link": "https://www.yna.co.kr/view/AKR20270101053200704",
+   "published": "2027-01-01T16:15+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
   },
   {
    "title": "1조 클럽 ETF, 1년새 19개 늘었다…이 펀드 담았다면 수익률 84%",
@@ -3260,15 +3359,15 @@
    "category": "kr_policy"
   }
  ],
- "updated_at": "2027-01-01T16:13+09:00",
+ "updated_at": "2027-01-01T18:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 1,
+   "yna_economy": 0,
    "yna_market": 0,
-   "yna_world": 5,
-   "mk_stock": 0,
+   "yna_world": 9,
+   "mk_stock": 2,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
