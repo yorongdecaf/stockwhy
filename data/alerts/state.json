@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2027-01-01T20:13+09:00",
+  "last_run_at": "2027-01-01T21:13+09:00",
   "alerted_links": [
     "https://www.hankyung.com/article/202611259565i",
     "https://www.hankyung.com/article/2026112584786",
@@ -2583,8 +2583,8 @@
       "reason": "테슬라 가격 인상은 실적·공시 아님(코스피 상위30·빅테크 실적 기준 밖), 쿠바 건은 해설성 국제 기사로 시장 급변 근거 없음, 나머지 국제 일반·부고. 제목으로 판단"
     }
   ],
-  "last_attempt_at": "2027-01-01T20:13+09:00",
-  "last_run_note": "20:13: 뉴스 updated_at 18:13(119분)이라 news.yml 재수집(20:13 완료). 신규 7건 모두 기준 밖, 알림 없음",
+  "last_attempt_at": "2027-01-01T21:13+09:00",
+  "last_run_note": "21:13: 뉴스 updated_at 20:13(60분)이라 재수집 안 함. 20:13 이후 신규 수집 없음(이전 실행에서 검토한 항목뿐), 알림 없음",
   "last_error_resolved": {
     "time": "2026-12-03T20:13+09:00",
     "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
