@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2027-01-02T14:13+09:00",
+  "last_run_at": "2027-01-02T15:13+09:00",
   "alerted_links": [
     "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611250203",
     "https://www.yna.co.kr/view/AKR20261126001100072",
@@ -2581,8 +2581,8 @@
       "reason": "이란 관련은 08:13 공습 재개 알림의 후속(같은 사건 전개), BoA 전략은 전망 해설로 기준 밖, 매경 4건은 11:13에 이미 판단. 제목으로 판단"
     }
   ],
-  "last_attempt_at": "2027-01-02T14:13+09:00",
-  "last_run_note": "14:12: news updated_at 13:52(20분, 재수집 안 함). 신규 후보는 연합 이란 공습 후속 6건과 한경 BoA 전략 해설 → 알림 없음",
+  "last_attempt_at": "2027-01-02T15:13+09:00",
+  "last_run_note": "15:13: news updated_at 13:52(81분, 90분 미만이라 재수집 안 함). 14:13 이후 새로 수집된 항목 없음(매경 4건은 published가 미래 시각으로 잘못 찍혀 있고, 11:13에 이미 판단) → 알림 없음",
   "last_error_resolved": {
     "time": "2026-12-03T20:13+09:00",
     "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
