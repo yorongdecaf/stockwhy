@@ -2,6 +2,87 @@
  "date": "2027-01-02",
  "items": [
   {
+   "title": "“누가 뭐래도 주식보단 부동산?”…광교 집주인 vs 증시 투자자 자산 보니",
+   "link": "https://www.mk.co.kr/news/economy/12248063",
+   "published": "2027-01-03T06:14+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[美 이란 공격] 이란 정부 \"최소 97명 사망, 389명 다쳐\"(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20270102069951009",
+   "published": "2027-01-02T22:58+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[美 이란 공격] 이란 고위 당국자들 속속 사망 확인(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20270102068751009",
+   "published": "2027-01-02T22:40+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[美 이란 공격] 헤즈볼라 \"이란 편에 서있어…완전한 연대\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102071900109",
+   "published": "2027-01-02T22:15+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "VIP 레스토랑 향한 이재용 회장…새해 첫 주말 일정은?",
+   "link": "https://www.hankyung.com/article/2027010261547",
+   "published": "2027-01-02T22:03+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[美 이란공격 재개] 유럽, 양측에 \"대화로 문제 해결\" 촉구(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20270102067651082",
+   "published": "2027-01-02T21:25+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[美 이란공격 재개] 호르무즈 해협 긴장감 고조…에너지 위기 재점화 우려",
+   "link": "https://www.yna.co.kr/view/AKR20270102069600109",
+   "published": "2027-01-02T21:15+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[美 이란공격 재개] 파키스탄·이란 외무장관 통화…중재 시도",
+   "link": "https://www.yna.co.kr/view/AKR20270102070100082",
+   "published": "2027-01-02T20:58+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[美 이란공격 재개] 이란 최고지도자 모즈타바 '사망설' 속 생사불명(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20270102060751109",
+   "published": "2027-01-02T20:54+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "이란 \"미·이스라엘 공습에 최소 97명 사망, 389명 다쳐\"",
    "link": "https://www.yna.co.kr/view/AKR20270102069900009",
    "published": "2027-01-02T20:50+09:00",
@@ -45,6 +126,15 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "\"설탕 빼고 단백질 넣고\"…사탕·젤리가 달라졌다 [류은혁의 유통기한]",
+   "link": "https://www.hankyung.com/article/202701014840i",
+   "published": "2027-01-02T20:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "[美 이란공격 재개] 이란 \"美·동맹국 경제 마비시킬 것\"…공격 확대 경고",
@@ -3836,17 +3926,17 @@
    "category": "kr"
   }
  ],
- "updated_at": "2027-01-02T20:57+09:00",
+ "updated_at": "2027-01-02T23:13+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
    "yna_economy": 0,
    "yna_market": 0,
-   "yna_world": 4,
+   "yna_world": 7,
    "hk_finance": 0,
-   "hk_economy": 0,
-   "mk_stock": 0,
+   "hk_economy": 2,
+   "mk_stock": 1,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
