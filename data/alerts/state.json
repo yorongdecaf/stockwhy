@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2027-01-02T18:13+09:00",
+  "last_run_at": "2027-01-02T19:13+09:00",
   "alerted_links": [
     "https://www.yna.co.kr/view/AKR20261125188100009",
     "https://www.yna.co.kr/view/AKR20261125185751071",
@@ -2580,8 +2580,8 @@
       "reason": "이란 관련은 08:13 공습 재개 알림의 후속, 최고가격제 재도입은 조건부 검토로 16:13에 이미 기준 밖 판단, 매경 전망·해설은 기준 밖, 빚투 단독은 1곳뿐, 나머지 국제·생활. 제목으로 판단"
     }
   ],
-  "last_attempt_at": "2027-01-02T18:13+09:00",
-  "last_run_note": "18:13: news updated_at 16:13(120분) → news.yml dispatch, 18:13 재수집 완료. 호르무즈 미군 지원 중단 1건 알림",
+  "last_attempt_at": "2027-01-02T19:13+09:00",
+  "last_run_note": "19:13: news updated_at 18:13(60분, 기준 90분 이내) → 재수집 없음. 18:13 이후 새로 수집된 항목 없음(매경 3건은 18:13에 이미 기준 밖 판단). 알림 없음",
   "last_error_resolved": {
     "time": "2026-12-03T20:13+09:00",
     "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
