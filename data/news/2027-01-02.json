@@ -56,6 +56,69 @@
    "category": "kr"
   },
   {
+   "title": "[美 이란공격 재개] 이란 적신월사 \"27개주 이상 피격…주거지역도\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102045900009",
+   "published": "2027-01-02T13:47+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[美 이란공격 재개] 중동 하늘길 또 마비…두바이 국제공항 지연·결항 속출",
+   "link": "https://www.yna.co.kr/view/AKR20270102044000108",
+   "published": "2027-01-02T13:42+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"올해 투자자의 필승 전략 10가지…AI도 거품 아냐\" [BoA 분석]",
+   "link": "https://www.hankyung.com/article/202612313670i",
+   "published": "2027-01-02T13:30+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "美 이란 공격 재개에 시민단체 \"국제법 유린한 명백한 침략행위\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102043800004",
+   "published": "2027-01-02T13:26+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[美 이란공격 재개] 주이스라엘 中대사관, 국민에 안전조치 당부",
+   "link": "https://www.yna.co.kr/view/AKR20270102043600009",
+   "published": "2027-01-02T13:22+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[美 이란공격 재개] 이스라엘 국방 \"대화의 시간 끝나…수개월간 공습 준비\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102041800079",
+   "published": "2027-01-02T13:17+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[美 이란공격 재개] 이란, 거의 전면적 인터넷 차단…영공도 폐쇄",
+   "link": "https://www.yna.co.kr/view/AKR20270102043300099",
+   "published": "2027-01-02T13:15+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "[코인프리즘] 코인 한파 속 거래 판도 변화…비트코인·이더리움 희비",
    "link": "https://www.yna.co.kr/view/AKR20270101054400002",
    "published": "2027-01-02T13:00+09:00",
@@ -3323,16 +3386,16 @@
    "category": "kr"
   }
  ],
- "updated_at": "2027-01-02T13:13+09:00",
+ "updated_at": "2027-01-02T13:52+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 1,
-   "yna_market": 1,
-   "yna_world": 19,
-   "hk_finance": 0,
-   "hk_economy": 2,
+   "yna_economy": 0,
+   "yna_market": 0,
+   "yna_world": 6,
+   "hk_finance": 1,
+   "hk_economy": 0,
    "mk_stock": 0,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
