@@ -1,5 +1,5 @@
 {
- "last_run_at": "2027-01-02T08:13+09:00",
+ "last_run_at": "2027-01-02T09:13+09:00",
  "alerted_links": [
   "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611250203",
   "https://www.yna.co.kr/view/AKR20261126001100072",
@@ -2581,8 +2581,8 @@
    "reason": "기획·전망·해설·지역·생활로 기준 밖. 미중 칩통제·중국차 금지는 12/31 알림 후속. 제목으로 판단"
   }
  ],
- "last_attempt_at": "2027-01-02T08:13+09:00",
- "last_run_note": "08:13: updated_at 06:09(124분)라 news.yml dispatch → 08:13 재수집. 미·이스라엘 이란 공습 재개 1건 알림",
+ "last_attempt_at": "2027-01-02T09:13+09:00",
+ "last_run_note": "09:13: updated_at 08:13(60분, 90분 이내)라 재수집 안 함. 08:13 이후 새 수집 항목 없음 → 알림 없음",
  "last_error_resolved": {
   "time": "2026-12-03T20:13+09:00",
   "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
