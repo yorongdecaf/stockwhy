@@ -1,7 +1,6 @@
 {
-  "last_run_at": "2027-01-02T17:12+09:00",
+  "last_run_at": "2027-01-02T18:13+09:00",
   "alerted_links": [
-    "https://www.yna.co.kr/view/AKR20261126001100072",
     "https://www.yna.co.kr/view/AKR20261125188100009",
     "https://www.yna.co.kr/view/AKR20261125185751071",
     "https://www.yna.co.kr/view/AKR20261125185700071",
@@ -500,24 +499,10 @@
     "https://www.yna.co.kr/view/AKR20270102012100009",
     "https://www.yna.co.kr/view/AKR20270102011600009",
     "https://www.yna.co.kr/view/AKR20270102014800009",
-    "https://www.yna.co.kr/view/AKR20270102047500079"
+    "https://www.yna.co.kr/view/AKR20270102047500079",
+    "https://www.yna.co.kr/view/AKR20270102061400009"
   ],
   "alerts": [
-    {
-      "time": "2026-12-04T13:30+09:00",
-      "title": "코스피 장중 5,682.55(+2.98%) 고점 후 하락 전환, 13:05 5,364.20(-2.79%)·코스닥 725.52(-4.05%). WSJ 오픈AI 4분기 매출 내부 목표 약 20% 미달(연환산 약 500억달러) 보도 계기, 외국인 순매도 전환, 삼성전자·SK하이닉스 3%대 하락",
-      "files": [
-        "alerts/2026-12-04/1305_kospi-openai-reversal.jpg",
-        "alerts/2026-12-04/1305_kospi-openai-reversal.txt",
-        "alerts/2026-12-04/1305_kospi-openai-reversal.json"
-      ],
-      "sources": [
-        "연합뉴스 https://www.yna.co.kr/view/AKR20261204081851008 (서플 게재본으로 확인)",
-        "이투데이 https://www.etoday.co.kr/news/view/2656990",
-        "아시아경제 https://view.asiae.co.kr/article/2026120412190205323",
-        "인베스팅닷컴(WSJ 인용) https://kr.investing.com/news/stock-market-news/article-2199133"
-      ]
-    },
     {
       "time": "2026-12-04T15:12+09:00",
       "title": "코스닥(14:13, 코스닥150 선물 -6.02%) 이어 코스피(14:43, 코스피200 선물 -5.13% 814.88) 매도 사이드카 발동. 코스피 -4%대 후반·고점 5,682.55 대비 7%대 중반 하락, WSJ 오픈AI 매출 미달 보도 여파",
@@ -1977,15 +1962,23 @@
         "Investing.com https://www.investing.com/news/general-news/us-and-israel-said-to-launch-iran-strikes-as-major-combat-operations-resume-5109722",
         "The Week https://www.theweek.in/news/middle-east/2027/01/02/irgc-issues-oil-tanker-ultimatum-what-happens-after-5-pm.html"
       ]
+    },
+    {
+      "time": "2027-01-02T18:13+09:00",
+      "title": "미군, 해운사에 호르무즈 통항 안전 지원 중단 통보(블룸버그 보도, 로이터·연합뉴스·뉴스핌 인용): 통과 비권고, 선박·선원 안전 보장 불가, 재개 시점 미정. 이란 혁수대 접안 금지(16:13 알림)에 이은 미국 측 새 조치로 판단. 일일 39척 통과 수치는 1곳뿐이라 제외",
+      "files": [
+        "alerts/2027-01-02/1735_us-hormuz-support-halt.jpg",
+        "alerts/2027-01-02/1735_us-hormuz-support-halt.txt",
+        "alerts/2027-01-02/1735_us-hormuz-support-halt.json"
+      ],
+      "sources": [
+        "연합뉴스 https://www.yna.co.kr/view/AKR20270102061400009",
+        "Reuters via Al-Monitor https://www.al-monitor.com/originals/2027/01/us-military-suspends-hormuz-transit-support-shipping-companies-bloomberg-news",
+        "뉴스핌 https://www.newspim.com/news/view/20270102000146"
+      ]
     }
   ],
   "skipped": [
-    {
-      "time": "2026-12-26T23:12+09:00",
-      "title": "22:13 이후 신규 수집분 없음 — MK 미래 시각 기획 기사(마이크론 시총·예금보다 못한 종목) 재확인",
-      "reason": "기획 기사·이미 판단한 기사로 기준 밖(주말 휴장). 제목으로만 판단",
-      "link": null
-    },
     {
       "time": "2026-12-27T08:12+09:00",
       "title": "07:12 이후 수집분(MK 신용융자잔고 15거래일 연속 증가, 연합 2026 증시 결산 ①~⑤, 뉴욕증시 주간전망, 북극항로·전남광주·신차·K푸드 기획 등)",
@@ -2579,10 +2572,16 @@
       "link": null,
       "title": "13:50~15:56 수집 신규 나머지(美 이란공격 후속: 안보리 소집 요청, 日총리, 8개월만 전면 확전, 두바이 요격 파편, 장대한 분노 작전·초대형폭탄, 中대사관, 이란 대통령 대응 발언, 유가 재급등 우려 해설 / 한경 휘발유 최고가격제·ETF·정용진, 매경 기획·PDF, 혁신당, 날씨)",
       "reason": "이란 관련은 08:13 공습 재개 알림의 후속, 유가는 휴장 중 전망 해설, 나머지 기획·정치·생활로 기준 밖. 제목으로 판단"
+    },
+    {
+      "time": "2027-01-02T18:13+09:00",
+      "link": null,
+      "title": "16:13~18:13 수집 신규 나머지(美 이란공격 후속: 모즈타바 겨냥 공습, 키프로스 미사일, 日총리, 하늘길 마비, 대사관 드론, 외교부 회의, 초대형폭탄, 탄저균 시나리오 / 정부 휘발유 최고가격제 재도입 검토, 매경 유가·주가 전망·에너지주·빚투 단독, 한경 채소값, 방글라데시, 플로리다 비상착륙)",
+      "reason": "이란 관련은 08:13 공습 재개 알림의 후속, 최고가격제 재도입은 조건부 검토로 16:13에 이미 기준 밖 판단, 매경 전망·해설은 기준 밖, 빚투 단독은 1곳뿐, 나머지 국제·생활. 제목으로 판단"
     }
   ],
-  "last_attempt_at": "2027-01-02T17:12+09:00",
-  "last_run_note": "17:12: news updated_at 16:13(59분, 재수집 불필요). 16:13 이후 새로 수집된 항목 없음 → 알림 없음",
+  "last_attempt_at": "2027-01-02T18:13+09:00",
+  "last_run_note": "18:13: news updated_at 16:13(120분) → news.yml dispatch, 18:13 재수집 완료. 호르무즈 미군 지원 중단 1건 알림",
   "last_error_resolved": {
     "time": "2026-12-03T20:13+09:00",
     "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
