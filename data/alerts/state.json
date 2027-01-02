@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2027-01-02T21:13+09:00",
+  "last_run_at": "2027-01-02T22:13+09:00",
   "alerted_links": [
     "https://www.yna.co.kr/view/AKR20261125188100009",
     "https://www.yna.co.kr/view/AKR20261125185751071",
@@ -2580,8 +2580,8 @@
       "reason": "모두 08:13 공습 재개 알림의 후속 군사·인명 피해 보도로 새 경제 조치·지표 아님, 주말 휴장. 제목으로 판단"
     }
   ],
-  "last_attempt_at": "2027-01-02T21:13+09:00",
-  "last_run_note": "21:13: news updated_at 20:57(16분) 최신. 신규 4건 모두 이란 공습 후속(사상자·공관 드론·포르도/나탄즈 피격). 알림 없음",
+  "last_attempt_at": "2027-01-02T22:13+09:00",
+  "last_run_note": "22:13: news updated_at 20:57(76분, 90분 이내라 재수집 생략). 21:13 이후 신규 수집 없음. 알림 없음",
   "last_error_resolved": {
     "time": "2026-12-03T20:13+09:00",
     "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
