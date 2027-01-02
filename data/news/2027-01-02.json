@@ -2,6 +2,24 @@
  "date": "2027-01-02",
  "items": [
   {
+   "title": "美 에너지 주식, AI주 압도…이란 대공습에 올해도 ‘기름주’ 담아야 하나",
+   "link": "https://www.mk.co.kr/news/business/12247967",
+   "published": "2027-01-02T19:36+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[단독] “나도 모르게 빚투”…현금보다 많이 사지는 주식앱, 3년간 제재 0건",
+   "link": "https://www.mk.co.kr/news/stock/12247966",
+   "published": "2027-01-02T19:22+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "미, 이란 대규모 공습 재개 … 유가 월요일 급등 주가 급락 예고",
    "link": "https://www.mk.co.kr/news/economy/12247957",
    "published": "2027-01-02T18:42+09:00",
@@ -38,6 +56,195 @@
    "category": "kr"
   },
   {
+   "title": "[美 이란공격 재개] 트럼프 \"공격 계속…곡괭이산 타격 가능성 매우 커\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102036600071",
+   "published": "2027-01-02T11:21+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "시진핑 \"부패는 당의 최대 위험\"…5중전회 연설문 공개",
+   "link": "https://www.yna.co.kr/view/AKR20270102035800009",
+   "published": "2027-01-02T11:21+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[美 이란공격 재개] \"미국, 이란 곡괭이산 타격\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102036200009",
+   "published": "2027-01-02T11:21+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[美 이란공격 재개] 유가 재급등 우려…브렌트유 100달러 재돌파하나",
+   "link": "https://www.yna.co.kr/view/AKR20270102036000009",
+   "published": "2027-01-02T11:20+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[美 이란공격 재개] 이스라엘 총리 \"앞으로 며칠 힘든 시기…작전 길어질수도\"(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20270102027651108",
+   "published": "2027-01-02T11:14+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[속보] 사우디 \"이란이 쏜 탄도미사일 5발 요격\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102035000108",
+   "published": "2027-01-02T11:02+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[속보] 트럼프 \"이란 공격 끝나려면 멀었다…필요시 B-2 투입\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102034300071",
+   "published": "2027-01-02T10:56+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[속보] 트럼프 \"이란 곡괭이산 타격 가능성 매우 크다\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102034200071",
+   "published": "2027-01-02T10:55+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "진보당, 美 '이란 공습'에 \"정부, 청해부대 우회파병 중단해야\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102032700001",
+   "published": "2027-01-02T10:46+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[美 이란공격 재개] \"대통령 암살공작·펜타닐 화학무기\"…트럼프가 내세운 명분",
+   "link": "https://www.yna.co.kr/view/AKR20270102031500075",
+   "published": "2027-01-02T10:44+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[美 이란공격 재개] 이란 혁명수비대, 반격 작전 '명백한 승리'로 명명",
+   "link": "https://www.yna.co.kr/view/AKR20270102032400099",
+   "published": "2027-01-02T10:43+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[美 이란공격 재개] '모든 폭탄의 어머니' 초대형 비핵폭탄 투하",
+   "link": "https://www.yna.co.kr/view/AKR20270102032500071",
+   "published": "2027-01-02T10:42+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"日 무역수지 6년연속 적자…올해 경상수지 최대 흑자 전망\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102031200073",
+   "published": "2027-01-02T10:37+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[속보] \"쿠웨이트서 사이렌 울려\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102032300108",
+   "published": "2027-01-02T10:34+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[마켓노트] 비정상의 정상화는 물가에서 시작된다",
+   "link": "https://www.yna.co.kr/view/AKR20261230061100980",
+   "published": "2027-01-02T10:30+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[마이더스] 법인 대표의 1월…개정 세법으로 점검할 3가지",
+   "link": "https://www.yna.co.kr/view/AKR20261230062800980",
+   "published": "2027-01-02T10:30+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+   "link": "https://www.yna.co.kr/view/AKR20270102031000011",
+   "published": "2027-01-02T10:30+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "산타랠리도 1월 효과도 믿지 마라…새해 증시 예언의 허상",
+   "link": "https://www.hankyung.com/article/202612313059i",
+   "published": "2027-01-02T10:25+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[美 이란공격 재개] UAE·요르단, 잇따라 방공망 가동…두바이선 폭발음",
+   "link": "https://www.yna.co.kr/view/AKR20270102029800108",
+   "published": "2027-01-02T10:20+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[美 이란공격 재개] 이스라엘 총리 \"앞으로 며칠 힘든 시기…작전 길어질수도\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102027600108",
+   "published": "2027-01-02T10:18+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[美 이란공격 재개] 전쟁 발발부터 전면 재타격까지 주요 일지",
+   "link": "https://www.yna.co.kr/view/AKR20270102029000009",
+   "published": "2027-01-02T10:12+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
    "title": "[美 이란공격 재개] 이란 \"중대한 결과 초래할것\"…이스라엘에 미사일 반격(종합)",
    "link": "https://www.yna.co.kr/view/AKR20270102022751099",
    "published": "2027-01-02T10:05+09:00",
@@ -61,6 +268,15 @@
    "published": "2027-01-02T10:00+09:00",
    "source": "연합뉴스 경제",
    "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "반도체 ETF 20% 손실…3000만원으로 물타기할까, 빚 갚을까",
+   "link": "https://www.hankyung.com/article/202612313141i",
+   "published": "2027-01-02T10:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
    "tier": "press",
    "category": "kr"
   },
@@ -2900,17 +3116,17 @@
    "category": "kr"
   }
  ],
- "updated_at": "2027-01-02T10:12+09:00",
+ "updated_at": "2027-01-02T11:30+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 4,
+   "yna_economy": 3,
    "yna_market": 1,
-   "yna_world": 31,
-   "hk_finance": 2,
-   "hk_economy": 5,
-   "mk_stock": 1,
+   "yna_world": 16,
+   "hk_finance": 1,
+   "hk_economy": 1,
+   "mk_stock": 2,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
