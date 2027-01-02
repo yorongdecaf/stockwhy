@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2027-01-02T16:13+09:00",
+  "last_run_at": "2027-01-02T17:12+09:00",
   "alerted_links": [
     "https://www.yna.co.kr/view/AKR20261126001100072",
     "https://www.yna.co.kr/view/AKR20261125188100009",
@@ -2581,8 +2581,8 @@
       "reason": "이란 관련은 08:13 공습 재개 알림의 후속, 유가는 휴장 중 전망 해설, 나머지 기획·정치·생활로 기준 밖. 제목으로 판단"
     }
   ],
-  "last_attempt_at": "2027-01-02T16:13+09:00",
-  "last_run_note": "16:13: news updated_at 13:52(141분) → news.yml 재수집(16:13 갱신). 이란 혁수대 유조선 접안 금지 1건 알림, 나머지 공습 후속·기획 제외",
+  "last_attempt_at": "2027-01-02T17:12+09:00",
+  "last_run_note": "17:12: news updated_at 16:13(59분, 재수집 불필요). 16:13 이후 새로 수집된 항목 없음 → 알림 없음",
   "last_error_resolved": {
     "time": "2026-12-03T20:13+09:00",
     "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
