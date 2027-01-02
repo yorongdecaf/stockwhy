@@ -2,6 +2,15 @@
  "date": "2027-01-02",
  "items": [
   {
+   "title": "미, 이란 대규모 공습 재개 … 유가 월요일 급등 주가 급락 예고",
+   "link": "https://www.mk.co.kr/news/economy/12247957",
+   "published": "2027-01-02T18:42+09:00",
+   "source": "매일경제 증권",
+   "source_id": "mk_stock",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
    "title": "“젠슨황 한대 쥐어박고 싶습니다”…빅테크 서학개미 성적표 까보니",
    "link": "https://www.mk.co.kr/news/stock/12247903",
    "published": "2027-01-02T15:04+09:00",
@@ -27,6 +36,375 @@
    "source_id": "mk_stock",
    "tier": "press",
    "category": "kr"
+  },
+  {
+   "title": "[美 이란공격 재개] 이란 \"중대한 결과 초래할것\"…이스라엘에 미사일 반격(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20270102022751099",
+   "published": "2027-01-02T10:05+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "트럼프, 새해 첫날 이란 대규모 공격…최고지도자 참수 시도(종합2보)",
+   "link": "https://www.yna.co.kr/view/AKR20270102013252071",
+   "published": "2027-01-02T10:03+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[바이오사이언스] K바이오, 새해 JP모건 출격…글로벌 확장 승부수",
+   "link": "https://www.yna.co.kr/view/AKR20261231085600017",
+   "published": "2027-01-02T10:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[속보] \"두바이서 폭발음 들려\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102027400108",
+   "published": "2027-01-02T09:52+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[속보] 미군 \"대이란 작전 진행중…이란 민간인 실내 머물라\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102026800071",
+   "published": "2027-01-02T09:49+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[속보] 요르단 \"영공 진입 미사일에 대응 중\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102025800108",
+   "published": "2027-01-02T09:38+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[속보] UAE \"미사일 위협 감지\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102024600108",
+   "published": "2027-01-02T09:33+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"다시 긴장의 끈 조일 때\"…SK하이닉스 곽노정의 새해 주문",
+   "link": "https://www.hankyung.com/article/2027010256967",
+   "published": "2027-01-02T09:33+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "中법원, 헝다부동산 파산 선고…채권액 240조원 규모",
+   "link": "https://www.yna.co.kr/view/AKR20270102023800009",
+   "published": "2027-01-02T09:30+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[美 이란공격 재개] \"최고지도자 모즈타바 하메네이 공습 표적\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102021900072",
+   "published": "2027-01-02T09:28+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[美 이란공격 재개] 英총리, 공습직전 트럼프와 통화…무력 외 대안 촉구",
+   "link": "https://www.yna.co.kr/view/AKR20270102022900009",
+   "published": "2027-01-02T09:27+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "이란군 \"美·이스라엘 공격에 압도적·결정적 대응 개시\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102022700099",
+   "published": "2027-01-02T09:25+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "이란, 반정부시위 1주년 앞두고 33명 체포…\"美·이스라엘 용병\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102021800009",
+   "published": "2027-01-02T09:09+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[속보] 美당국자 \"이란 핵시설·화학무기 개발시설도 공격대상\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102021700071",
+   "published": "2027-01-02T09:07+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "트럼프 \"현대전 사상 유례 찾기 힘든 규모로 이란 타격\"(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20270102018451071",
+   "published": "2027-01-02T09:06+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[속보] 이란 군사령부 \"美·이스라엘 공격에 압도적·결정적 대응 개시\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102021600099",
+   "published": "2027-01-02T09:06+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "호남 반도체산단 북측에 44만평 규모 배후도시 구상",
+   "link": "https://www.yna.co.kr/view/AKR20261231122600054",
+   "published": "2027-01-02T09:03+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "'나의 아저씨' 수록곡 작곡가 \"다른 OST가 표절\" 주장 소송 패소",
+   "link": "https://www.yna.co.kr/view/AKR20261231130200004",
+   "published": "2027-01-02T09:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[코인인사이트] 거래도 상담도 멈췄다…'개점휴업' 코인 거래소",
+   "link": "https://www.yna.co.kr/view/AKR20270101059600002",
+   "published": "2027-01-02T09:00+09:00",
+   "source": "연합뉴스 경제",
+   "source_id": "yna_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[IPO챗] 새해 첫 주 제이앤티지 등 3개사 기관 수요예측",
+   "link": "https://www.yna.co.kr/view/AKR20261231144300008",
+   "published": "2027-01-02T09:00+09:00",
+   "source": "연합뉴스 마켓+",
+   "source_id": "yna_market",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "세계의 날씨(1월2일)",
+   "link": "https://www.yna.co.kr/view/AKR20270102021200009",
+   "published": "2027-01-02T09:00+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"이란, 페르시아만 지역 미군기지 겨냥 미사일 발사\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102021100099",
+   "published": "2027-01-02T09:00+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "中 큰손 매출 7% 줄어든 日 백화점…韓 백화점은 2.6배로 [권용훈의 트렌드워치]",
+   "link": "https://www.hankyung.com/article/202612309780i",
+   "published": "2027-01-02T09:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "30년 터줏대감도 못 버텼다…사라지는 '밤의 랜드마크' [벼랑 끝 자영업②]",
+   "link": "https://www.hankyung.com/article/202612312547g",
+   "published": "2027-01-02T09:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "\"유통기한 단 하루\"…중국 MZ 몰려간 간식 가게의 비밀",
+   "link": "https://www.hankyung.com/article/202610253682i",
+   "published": "2027-01-02T09:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "이스라엘군 \"美와 대이란 작전 개시…핵프로그럼 저지 목표\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102020100099",
+   "published": "2027-01-02T08:56+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[속보] \"대이란 美·이스라엘 작전 며칠간 이어질 수도\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102020500071",
+   "published": "2027-01-02T08:50+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[속보] \"이스라엘 텔아비브서 수차례 폭발음 들려\"\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102020300099",
+   "published": "2027-01-02T08:48+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "피로 물든 새해…美전역서 신년 축하 사격에 어린이 등 사상",
+   "link": "https://www.yna.co.kr/view/AKR20270102019100075",
+   "published": "2027-01-02T08:43+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[속보] \"美 공습, 이란 최고 지도자 은신처 추정지 겨냥\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102018800071",
+   "published": "2027-01-02T08:35+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "트럼프 \"현대전 사상 유례 찾기 힘든 규모로 이란 타격\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102018400071",
+   "published": "2027-01-02T08:34+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "\"이런 종목도 있어?\"…고수들이 한달만에 '130% 수익률' 챙긴 비결 [액티브 ETF로 보는 최신 트렌드]",
+   "link": "https://www.hankyung.com/article/202612313423i",
+   "published": "2027-01-02T08:30+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "[속보] 이스라엘군 \"이란서 이스라엘 향해 발사된 미사일 식별\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102017800099",
+   "published": "2027-01-02T08:29+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "트럼프, 새해 첫날 이란 공습 재개…테헤란 등 주요도시 폭발음(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20270102013251071",
+   "published": "2027-01-02T08:29+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[속보] 이스라엘군 \"美와 대이란 연합작전…핵프로그램 저지 목적\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102017300099",
+   "published": "2027-01-02T08:23+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[속보] 트럼프 \"이란, 역내 에너지시설 공격시 이란 기반시설 초토화\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102017100071",
+   "published": "2027-01-02T08:22+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "美공습 재개 후 테헤란·핵시설 위치 이스파한 등 수차례 폭발음",
+   "link": "https://www.yna.co.kr/view/AKR20270102016500009",
+   "published": "2027-01-02T08:21+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[속보] 트럼프 \"현대전 유례 찾기 힘든 규모로 이란 타격\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102016700071",
+   "published": "2027-01-02T08:19+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[속보] \"이스라엘, 이란 최고지도자 암살 시도\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102016400071",
+   "published": "2027-01-02T08:18+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[속보] \"이란군, 표적들 공격 중\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102016200009",
+   "published": "2027-01-02T08:14+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
+  },
+  {
+   "title": "[속보] 美고위당국자 \"미·이스라엘, 이란 합동 공습 재개\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102015800071",
+   "published": "2027-01-02T08:13+09:00",
+   "source": "연합뉴스 국제",
+   "source_id": "yna_world",
+   "tier": "press",
+   "category": "world"
   },
   {
    "title": "[속보] 이스라엘 전역에 이란 보복 대비 경보 사이렌",
@@ -81,6 +459,15 @@
    "source_id": "yna_world",
    "tier": "press",
    "category": "world"
+  },
+  {
+   "title": "美 빅테크보다 훨씬 싸다…새해 중국株 눈여겨봐야 하는 이유",
+   "link": "https://www.hankyung.com/article/202612313822i",
+   "published": "2027-01-02T08:00+09:00",
+   "source": "한국경제 증권",
+   "source_id": "hk_finance",
+   "tier": "press",
+   "category": "kr"
   },
   {
    "title": "美·이스라엘, 새해 첫날 이란 공격 재개…여러 목표물 타격",
@@ -418,6 +805,15 @@
   {
    "title": "\"옷 사러 편의점, 어묵탕 먹으러 카페\"…무너진 업종의 경계 [2026 트렌드워치 ⑤]",
    "link": "https://www.hankyung.com/article/202612302295i",
+   "published": "2027-01-02T06:00+09:00",
+   "source": "한국경제 경제",
+   "source_id": "hk_economy",
+   "tier": "press",
+   "category": "kr"
+  },
+  {
+   "title": "“사내 연애했으니 4200만원 토해내\"…황당 규정에 '눈물' [곽용희의 인사노무노트]",
+   "link": "https://www.hankyung.com/article/202612274428i",
    "published": "2027-01-02T06:00+09:00",
    "source": "한국경제 경제",
    "source_id": "hk_economy",
@@ -2504,17 +2900,17 @@
    "category": "kr"
   }
  ],
- "updated_at": "2027-01-02T08:13+09:00",
+ "updated_at": "2027-01-02T10:12+09:00",
  "last_run": {
   "added": {
    "fed_press": 0,
    "fed_speech": 0,
-   "yna_economy": 14,
+   "yna_economy": 4,
    "yna_market": 1,
-   "yna_world": 20,
-   "hk_finance": 6,
-   "hk_economy": 2,
-   "mk_stock": 0,
+   "yna_world": 31,
+   "hk_finance": 2,
+   "hk_economy": 5,
+   "mk_stock": 1,
    "cnbc_economy": 0,
    "cnbc_finance": 0,
    "bok": 0
