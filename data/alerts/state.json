@@ -1,7 +1,6 @@
 {
-  "last_run_at": "2027-01-02T15:13+09:00",
+  "last_run_at": "2027-01-02T16:13+09:00",
   "alerted_links": [
-    "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611250203",
     "https://www.yna.co.kr/view/AKR20261126001100072",
     "https://www.yna.co.kr/view/AKR20261125188100009",
     "https://www.yna.co.kr/view/AKR20261125185751071",
@@ -500,24 +499,10 @@
     "https://www.yna.co.kr/view/AKR20270102012200071",
     "https://www.yna.co.kr/view/AKR20270102012100009",
     "https://www.yna.co.kr/view/AKR20270102011600009",
-    "https://www.yna.co.kr/view/AKR20270102014800009"
+    "https://www.yna.co.kr/view/AKR20270102014800009",
+    "https://www.yna.co.kr/view/AKR20270102047500079"
   ],
   "alerts": [
-    {
-      "time": "2026-12-04T07:13+09:00",
-      "title": "美 신규 실업수당 청구 18만1천건(예상 19.6만), 1969년 5월 이후 최저·추수감사절 주간 착시 가능성, 계속청구 173만(+4.4만), 4일 밤 11월 고용보고서(예상 +9만·4.1%)",
-      "files": [
-        "alerts/2026-12-04/0416_jobless-claims-1969.jpg",
-        "alerts/2026-12-04/0416_jobless-claims-1969.txt",
-        "alerts/2026-12-04/0416_jobless-claims-1969.json"
-      ],
-      "sources": [
-        "MTN https://news.mtn.co.kr/article/2026120406001890734",
-        "서울경제 https://www.sedaily.com/article/20122618",
-        "연합뉴스 https://www.yna.co.kr/view/AKR20261204004600072",
-        "AIR News https://www.airnews.in/articles/fd53946bbd-us-jobless-claims-fall-to-181-000-as-hiring-stays-weak"
-      ]
-    },
     {
       "time": "2026-12-04T13:30+09:00",
       "title": "코스피 장중 5,682.55(+2.98%) 고점 후 하락 전환, 13:05 5,364.20(-2.79%)·코스닥 725.52(-4.05%). WSJ 오픈AI 4분기 매출 내부 목표 약 20% 미달(연환산 약 500억달러) 보도 계기, 외국인 순매도 전환, 삼성전자·SK하이닉스 3%대 하락",
@@ -1977,15 +1962,24 @@
         "https://m.sedaily.com/article/20133471",
         "https://www.etoday.co.kr/news/view/2667602"
       ]
+    },
+    {
+      "time": "2027-01-02T16:13+09:00",
+      "title": "이란 혁명수비대, 페르시아만·오만해 석유터미널 유조선 접안 금지(테헤란 1/2 17:00=KST 22:30 시행), 위반 터미널은 '정당한 공격 목표' 경고, 대상국·종료 시점 미공개. 공습 후속이지만 걸프 전역 원유 선적 위협이라는 새 경제 조치로 판단. 유가 수치는 휴장·시점 불명확해 제외",
+      "files": [
+        "alerts/2027-01-02/1428_irgc-gulf-tanker-ban.jpg",
+        "alerts/2027-01-02/1428_irgc-gulf-tanker-ban.txt",
+        "alerts/2027-01-02/1428_irgc-gulf-tanker-ban.json"
+      ],
+      "sources": [
+        "연합뉴스 https://www.yna.co.kr/view/AKR20270102047500079",
+        "Washington Examiner https://www.washingtonexaminer.com/news/world/4850022/irgc-announces-prohibition-on-the-docking-of-all-oil-tankers-in-persian-gulf-and-sea-of-oman/",
+        "Investing.com https://www.investing.com/news/general-news/us-and-israel-said-to-launch-iran-strikes-as-major-combat-operations-resume-5109722",
+        "The Week https://www.theweek.in/news/middle-east/2027/01/02/irgc-issues-oil-tanker-ultimatum-what-happens-after-5-pm.html"
+      ]
     }
   ],
   "skipped": [
-    {
-      "time": "2026-12-26T22:13+09:00",
-      "title": "한경 유통 칼럼(백화점 K패션)",
-      "reason": "칼럼, 기준 밖",
-      "link": "https://www.hankyung.com/article/202612241656i"
-    },
     {
       "time": "2026-12-26T23:12+09:00",
       "title": "22:13 이후 신규 수집분 없음 — MK 미래 시각 기획 기사(마이크론 시총·예금보다 못한 종목) 재확인",
@@ -2579,10 +2573,16 @@
       "link": "https://www.yna.co.kr/view/AKR20270102045900009",
       "title": "13:13~14:12 신규(美 이란공격 재개 후속: 적신월사 27개주 피격, 두바이공항 결항, 이스라엘 국방 수개월 공습 준비, 이란 인터넷·영공 차단, 시민단체 성명, 中대사관 안전 당부 / 한경 BoA 투자전략 10가지)",
       "reason": "이란 관련은 08:13 공습 재개 알림의 후속(같은 사건 전개), BoA 전략은 전망 해설로 기준 밖, 매경 4건은 11:13에 이미 판단. 제목으로 판단"
+    },
+    {
+      "time": "2027-01-02T16:13+09:00",
+      "link": null,
+      "title": "13:50~15:56 수집 신규 나머지(美 이란공격 후속: 안보리 소집 요청, 日총리, 8개월만 전면 확전, 두바이 요격 파편, 장대한 분노 작전·초대형폭탄, 中대사관, 이란 대통령 대응 발언, 유가 재급등 우려 해설 / 한경 휘발유 최고가격제·ETF·정용진, 매경 기획·PDF, 혁신당, 날씨)",
+      "reason": "이란 관련은 08:13 공습 재개 알림의 후속, 유가는 휴장 중 전망 해설, 나머지 기획·정치·생활로 기준 밖. 제목으로 판단"
     }
   ],
-  "last_attempt_at": "2027-01-02T15:13+09:00",
-  "last_run_note": "15:13: news updated_at 13:52(81분, 90분 미만이라 재수집 안 함). 14:13 이후 새로 수집된 항목 없음(매경 4건은 published가 미래 시각으로 잘못 찍혀 있고, 11:13에 이미 판단) → 알림 없음",
+  "last_attempt_at": "2027-01-02T16:13+09:00",
+  "last_run_note": "16:13: news updated_at 13:52(141분) → news.yml 재수집(16:13 갱신). 이란 혁수대 유조선 접안 금지 1건 알림, 나머지 공습 후속·기획 제외",
   "last_error_resolved": {
     "time": "2026-12-03T20:13+09:00",
     "cause": "news.yml workflow dispatch 권한 거부(자동 실행 환경의 권한 분류기). 뉴스 재수집 못 함",
